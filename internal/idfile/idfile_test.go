@@ -1,7 +1,6 @@
 package idfile
 
 import (
-	"fmt"
 	"maps"
 	"os"
 	"path/filepath"
@@ -10,54 +9,89 @@ import (
 	"testing"
 )
 
+// hostile are names YAML would read as something else unless quoted.
+var hostile = []string{
+	"true",
+	"123",
+	"- dash",
+	"[flow]",
+	"a: b",
+	"a # b",
+	"#lead",
+	" padded ",
+	"Booster \"Box\" 'quoted'",
+	"null",
+	"~",
+	"Pokémon & Co.",
+}
+
 func sampleGame() *Game {
-	return &Game{
-		Sets: map[string][]Entry{
+	g := &Game{
+		Sets: map[string]map[string]Product{
 			"ROF": {
-				{
-					TCGplayerProductID: 543210,
-					Name:               "Rise of the Floodborn Booster Box",
-					Identifiers: map[string][]string{
-						"mcmId":        {"731234"},
-						"cardtraderId": {"245678"},
-						"csiId":        {"390123"},
+				"Rise of the Floodborn Booster Box": {
+					Identifiers: map[string]string{
+						"tcgplayerProductId": "543210",
+						"mcmId":              "731234",
+						"cardtraderId":       "245678",
+						"csiId":              "390123",
+						"scgId":              "s-1",
+						"miniaturemarketId":  "MM 1",
 					},
 					Proposed: []string{"mcmId", "csiId"},
 				},
-				{TCGplayerProductID: 543211, Name: "true: a \"name\" # odd"},
-			},
-			"SV1": {
-				{
-					TCGplayerProductID: 100,
-					Name:               "Scarlet Box",
-					Identifiers:        map[string][]string{"scgId": {"7", "8"}, "miniaturemarketId": {"abc"}},
+				"Rise of the Floodborn Booster Box (Japanese)": {
+					Identifiers: map[string]string{"mcmId": "799999"},
 				},
+			},
+			"1": {
+				"Plain": {Identifiers: map[string]string{"tcgplayerProductId": "100"}},
 			},
 		},
 		Ignore: []Ignored{
 			{Store: "mcmId", ID: "5", Name: "Tin", Reason: "not sealed"},
 			{Store: "csiId", ID: "12", Name: "Sleeves", Reason: "accessory"},
 		},
+		Review: []Review{
+			{Store: "cardtraderId", ID: "44", Name: "Starter Deck", Reason: "two candidates"},
+			{Store: "scgId", ID: "x-1", Name: "Gift Box", Reason: "taken back", Hold: true},
+		},
 	}
+	for i, n := range hostile {
+		g.Sets["1"][n] = Product{Identifiers: map[string]string{"tcgplayerProductId": strings.Repeat("9", i+1)}}
+	}
+	return g
 }
 
-func entryEqual(a, b Entry) bool {
-	if a.TCGplayerProductID != b.TCGplayerProductID || a.Name != b.Name {
-		return false
-	}
-	if !slices.Equal(a.Proposed, b.Proposed) {
-		return false
-	}
-	return maps.EqualFunc(a.Identifiers, b.Identifiers, slices.Equal[[]string])
+func productEqual(a, b Product) bool {
+	return slices.Equal(a.Proposed, b.Proposed) && maps.Equal(a.Identifiers, b.Identifiers)
 }
 
 func gamesEqual(a, b *Game) bool {
-	if !maps.EqualFunc(a.Sets, b.Sets, func(x, y []Entry) bool {
-		return slices.EqualFunc(x, y, entryEqual)
+	if !maps.EqualFunc(a.Sets, b.Sets, func(x, y map[string]Product) bool {
+		return maps.EqualFunc(x, y, productEqual)
 	}) {
 		return false
 	}
-	return slices.Equal(a.Ignore, b.Ignore)
+	return slices.Equal(a.Ignore, b.Ignore) && slices.Equal(a.Review, b.Review)
+}
+
+// readDir maps every file of dir to its bytes.
+func readDir(t *testing.T, dir string) map[string]string {
+	t.Helper()
+	out := map[string]string{}
+	ents, err := os.ReadDir(dir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, e := range ents {
+		b, err := os.ReadFile(filepath.Join(dir, e.Name()))
+		if err != nil {
+			t.Fatal(err)
+		}
+		out[e.Name()] = string(b)
+	}
+	return out
 }
 
 func TestSaveLoadRoundTrip(t *testing.T) {
@@ -70,68 +104,100 @@ func TestSaveLoadRoundTrip(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	// The sample already lists ignore entries in store order.
-	want := sampleGame()
-	if !gamesEqual(got, want) {
-		t.Fatalf("round trip differs:\n got %+v\nwant %+v", got, want)
+	if !gamesEqual(got, sampleGame()) {
+		t.Fatalf("round trip differs:\n got %+v\nwant %+v", got, sampleGame())
+	}
+	first := readDir(t, dir)
+	if err := got.Save(dir); err != nil {
+		t.Fatal(err)
+	}
+	if !maps.Equal(first, readDir(t, dir)) {
+		t.Fatal("load and save changed the files")
+	}
+	if !strings.HasPrefix(first[FileName("1")], "code: \"1\"\n") {
+		t.Fatalf("a numeric set code is not quoted:\n%s", first[FileName("1")])
 	}
 }
 
-const goldenROF = `# set: ROF
-- tcgplayerProductId: 543210
-  name: Rise of the Floodborn Booster Box
-  identifiers:
-    mcmId: [731234]
-    cardtraderId: [245678]
-    csiId: ["390123"]
-  proposed: [mcmId, csiId]
+const goldenROF = `code: ROF
+products:
+  Rise of the Floodborn Booster Box:
+    identifiers:
+      tcgplayerProductId: "543210"
+      mcmId: "731234"
+      csiId: "390123"
+    proposed: [mcmId, csiId]
+  Rise of the Floodborn Booster Box (Japanese):
+    identifiers:
+      mcmId: "799999"
 `
 
 func TestSaveIsStable(t *testing.T) {
 	dir := t.TempDir()
-	g := &Game{Sets: map[string][]Entry{"ROF": sampleGame().Sets["ROF"][:1]}}
-	read := func() map[string]string {
-		out := map[string]string{}
-		ents, err := os.ReadDir(dir)
-		if err != nil {
-			t.Fatal(err)
-		}
-		for _, e := range ents {
-			b, err := os.ReadFile(filepath.Join(dir, e.Name()))
-			if err != nil {
-				t.Fatal(err)
-			}
-			out[e.Name()] = string(b)
-		}
-		return out
-	}
+	g := &Game{Sets: map[string]map[string]Product{"ROF": {
+		"Rise of the Floodborn Booster Box (Japanese)": {Identifiers: map[string]string{"mcmId": "799999"}},
+		"Rise of the Floodborn Booster Box": {
+			Identifiers: map[string]string{"csiId": "390123", "tcgplayerProductId": "543210", "mcmId": "731234"},
+			Proposed:    []string{"csiId", "mcmId"},
+		},
+	}}}
 	if err := g.Save(dir); err != nil {
 		t.Fatal(err)
 	}
-	first := read()
+	first := readDir(t, dir)
 	if err := g.Save(dir); err != nil {
 		t.Fatal(err)
 	}
-	second := read()
-	if !maps.Equal(first, second) {
-		t.Fatalf("second save changed files:\n%v\n%v", first, second)
+	if !maps.Equal(first, readDir(t, dir)) {
+		t.Fatal("second save changed files")
 	}
 	if first["ROF.yaml"] != goldenROF {
-		t.Fatalf("golden mismatch:\n%q\nwant\n%q", first["ROF.yaml"], goldenROF)
+		t.Fatalf("golden mismatch:\n%s\nwant\n%s", first["ROF.yaml"], goldenROF)
 	}
 	if len(first) != 1 {
 		t.Fatalf("unexpected files: %v", first)
 	}
 }
 
-func TestSaveSorts(t *testing.T) {
+func TestSaveSortsNames(t *testing.T) {
+	dir := t.TempDir()
+	g := &Game{Sets: map[string]map[string]Product{"AA": {
+		"b":  {Identifiers: map[string]string{"tcgplayerProductId": "2"}},
+		"B":  {Identifiers: map[string]string{"tcgplayerProductId": "3"}},
+		"a":  {Identifiers: map[string]string{"tcgplayerProductId": "1"}},
+		"a2": {Identifiers: map[string]string{"scgId": "x"}},
+	}}}
+	if err := g.Save(dir); err != nil {
+		t.Fatal(err)
+	}
+	b, err := os.ReadFile(filepath.Join(dir, "AA.yaml"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := `code: AA
+products:
+  B:
+    identifiers:
+      tcgplayerProductId: "3"
+  a:
+    identifiers:
+      tcgplayerProductId: "1"
+  a2:
+    identifiers:
+      scgId: "x"
+  b:
+    identifiers:
+      tcgplayerProductId: "2"
+`
+	if string(b) != want {
+		t.Fatalf("got\n%s\nwant\n%s", b, want)
+	}
+}
+
+func TestSaveSortsLists(t *testing.T) {
 	dir := t.TempDir()
 	g := &Game{
-		Sets: map[string][]Entry{"AA": {
-			{TCGplayerProductID: 9, Name: "b", Identifiers: map[string][]string{
-				"mcmId": {"100", "20", "3"}, "csiId": {"b", "a"}}},
-			{TCGplayerProductID: 2, Name: "a"},
-		}},
+		Sets: map[string]map[string]Product{"AA": {"a": {Identifiers: map[string]string{"tcgplayerProductId": "1"}}}},
 		Ignore: []Ignored{
 			{Store: "csiId", ID: "b", Name: "n", Reason: "r"},
 			{Store: "mcmId", ID: "10", Name: "n", Reason: "r"},
@@ -141,22 +207,6 @@ func TestSaveSorts(t *testing.T) {
 	}
 	if err := g.Save(dir); err != nil {
 		t.Fatal(err)
-	}
-	b, err := os.ReadFile(filepath.Join(dir, "AA.yaml"))
-	if err != nil {
-		t.Fatal(err)
-	}
-	want := `# set: AA
-- tcgplayerProductId: 2
-  name: a
-- tcgplayerProductId: 9
-  name: b
-  identifiers:
-    mcmId: [3, 20, 100]
-    csiId: ["a", "b"]
-`
-	if string(b) != want {
-		t.Fatalf("got\n%s\nwant\n%s", b, want)
 	}
 	got, err := Load(dir)
 	if err != nil {
@@ -183,63 +233,153 @@ func TestLoadMissingDir(t *testing.T) {
 	}
 }
 
-func TestLoadRejects(t *testing.T) {
-	cases := map[string]string{
-		"unknown key": "# set: X\n- tcgplayerProductId: 1\n  name: a\n  bogus: 1\n",
-		"no set line": "- tcgplayerProductId: 1\n  name: a\n",
-		"bad mcm":     "# set: X\n- tcgplayerProductId: 1\n  name: a\n  identifiers:\n    mcmId: [abc]\n",
-		"bad store":   "# set: X\n- tcgplayerProductId: 1\n  name: a\n  identifiers:\n    nope: [1]\n",
+func writeSet(t *testing.T, dir, name, body string) {
+	t.Helper()
+	if err := os.WriteFile(filepath.Join(dir, name), []byte(body), 0o644); err != nil {
+		t.Fatal(err)
 	}
-	for name, body := range cases {
+}
+
+func TestLoadRejects(t *testing.T) {
+	head := "code: X\nproducts:\n  a:\n"
+	cases := map[string]struct{ file, body string }{
+		"unknown key":          {"X.yaml", head + "    bogus: 1\n"},
+		"unknown top key":      {"X.yaml", "code: X\nset: X\nproducts: {}\n"},
+		"no code":              {"X.yaml", "products:\n  a:\n    identifiers:\n      mcmId: \"1\"\n"},
+		"empty code":           {"X~.yaml", "code: \"\"\nproducts: {}\n"},
+		"names disagree":       {"Y.yaml", head + "    identifiers:\n      mcmId: \"1\"\n"},
+		"duplicate name":       {"X.yaml", head + "    identifiers:\n      mcmId: \"1\"\n  a:\n    identifiers:\n      mcmId: \"2\"\n"},
+		"unknown id name":      {"X.yaml", head + "    identifiers:\n      nope: \"1\"\n"},
+		"tcgplayer proposed":   {"X.yaml", head + "    identifiers:\n      tcgplayerProductId: \"1\"\n    proposed: [tcgplayerProductId]\n"},
+		"unknown proposed":     {"X.yaml", head + "    identifiers:\n      mcmId: \"1\"\n    proposed: [nope]\n"},
+		"list for id":          {"X.yaml", head + "    identifiers:\n      mcmId: [\"1\"]\n"},
+		"list for name":        {"X.yaml", "code: X\nproducts:\n  - a\n"},
+		"list for code":        {"X.yaml", "code: [X]\nproducts: {}\n"},
+		"string for proposed":  {"X.yaml", head + "    identifiers:\n      mcmId: \"1\"\n    proposed: mcmId\n"},
+		"bad mcm":              {"X.yaml", head + "    identifiers:\n      mcmId: \"abc\"\n"},
+		"bad tcgplayer":        {"X.yaml", head + "    identifiers:\n      tcgplayerProductId: \"x1\"\n"},
+		"zero tcgplayer":       {"X.yaml", head + "    identifiers:\n      tcgplayerProductId: \"0\"\n"},
+		"zero id":              {"X.yaml", head + "    identifiers:\n      mcmId: \"0\"\n"},
+		"negative id":          {"X.yaml", head + "    identifiers:\n      cardtraderId: \"-3\"\n"},
+		"leading space":        {"X.yaml", head + "    identifiers:\n      csiId: \" 390123\"\n"},
+		"trailing space":       {"X.yaml", head + "    identifiers:\n      scgId: \"390123 \"\n"},
+		"empty":                {"X.yaml", head + "    identifiers:\n      miniaturemarketId: \"\"\n"},
+		"tab":                  {"X.yaml", head + "    identifiers:\n      csiId: \"a\t\"\n"},
+		"empty name":           {"X.yaml", "code: X\nproducts:\n  \"\":\n    identifiers:\n      mcmId: \"1\"\n"},
+		"null name":            {"X.yaml", "code: X\nproducts:\n  null:\n    identifiers:\n      mcmId: \"1\"\n"},
+		"null id name":         {"X.yaml", head + "    identifiers:\n      mcmId: \"1\"\n      ~: \"2\"\n"},
+		"second document":      {"X.yaml", head + "    identifiers:\n      mcmId: \"1\"\n---\ncode: X\n"},
+		"old list format":      {"X.yaml", "- tcgplayerProductId: 1\n  name: a\n"},
+		"ignore padded":        {"ignore.yaml", "- store: csiId\n  id: \"a \"\n  name: n\n  reason: r\n"},
+		"ignore empty":         {"ignore.yaml", "- store: scgId\n  id: \"\"\n  name: n\n  reason: r\n"},
+		"ignore tcgplayer row": {"ignore.yaml", "- store: tcgplayerProductId\n  id: \"5\"\n  name: n\n  reason: r\n"},
+	}
+	for name, tc := range cases {
 		t.Run(name, func(t *testing.T) {
 			dir := t.TempDir()
-			if err := os.WriteFile(filepath.Join(dir, "BAD.yaml"), []byte(body), 0o644); err != nil {
-				t.Fatal(err)
-			}
+			writeSet(t, dir, tc.file, tc.body)
 			_, err := Load(dir)
-			if err == nil || !strings.Contains(err.Error(), "BAD.yaml") {
-				t.Fatalf("want error naming BAD.yaml, got %v", err)
+			if err == nil || !strings.Contains(err.Error(), tc.file) {
+				t.Fatalf("want error naming %s, got %v", tc.file, err)
 			}
 		})
 	}
 }
 
-func TestLoadDuplicateSetAndRename(t *testing.T) {
+func TestLoadNamesDisagreeSaysWhy(t *testing.T) {
 	dir := t.TempDir()
-	body := "# set: X\n- tcgplayerProductId: 1\n  name: a\n"
-	for _, n := range []string{"one.yaml", "two.yaml"} {
-		if err := os.WriteFile(filepath.Join(dir, n), []byte(body), 0o644); err != nil {
-			t.Fatal(err)
-		}
-	}
+	writeSet(t, dir, "one.yaml", "code: X\nproducts:\n  a:\n    identifiers:\n      mcmId: \"1\"\n")
 	_, err := Load(dir)
-	if err == nil || !strings.Contains(err.Error(), "one.yaml") || !strings.Contains(err.Error(), "two.yaml") {
-		t.Fatalf("want error naming both files, got %v", err)
+	if err == nil || !strings.Contains(err.Error(), "X.yaml") || !strings.Contains(err.Error(), `"X"`) {
+		t.Fatalf("want error naming the code and the file it belongs in, got %v", err)
 	}
-	if err := os.Remove(filepath.Join(dir, "two.yaml")); err != nil {
+}
+
+func TestLoadDuplicateSet(t *testing.T) {
+	dir := t.TempDir()
+	body := "code: X\nproducts:\n  a:\n    identifiers:\n      mcmId: \"1\"\n"
+	writeSet(t, dir, "X.yaml", body)
+	writeSet(t, dir, "x.yaml", body)
+	ents, err := os.ReadDir(dir)
+	if err != nil {
 		t.Fatal(err)
 	}
+	if len(ents) < 2 {
+		t.Skip("case-insensitive disk: the two names are one file")
+	}
+	_, err = Load(dir)
+	if err == nil || !strings.Contains(err.Error(), "X.yaml") || !strings.Contains(err.Error(), "x.yaml") {
+		t.Fatalf("want error naming both files, got %v", err)
+	}
+}
+
+func TestLoadNormalizes(t *testing.T) {
+	dir := t.TempDir()
+	writeSet(t, dir, "X.yaml", "code: X\nproducts:\n  a:\n    identifiers:\n      tcgplayerProductId: 0042\n      mcmId: \"007\"\n      cardtraderId: +9\n      csiId: 12\n    proposed: [csiId, mcmId, csiId]\n")
 	g, err := Load(dir)
 	if err != nil {
 		t.Fatal(err)
 	}
+	p := g.Sets["X"]["a"]
+	want := map[string]string{"tcgplayerProductId": "42", "mcmId": "7", "cardtraderId": "9", "csiId": "12"}
+	if !maps.Equal(p.Identifiers, want) {
+		t.Fatalf("load: %v", p.Identifiers)
+	}
 	if err := g.Save(dir); err != nil {
 		t.Fatal(err)
 	}
-	if _, err := os.Stat(filepath.Join(dir, FileName("X"))); err != nil {
-		t.Fatal("renamed file not written:", err)
+	b, err := os.ReadFile(filepath.Join(dir, "X.yaml"))
+	if err != nil {
+		t.Fatal(err)
 	}
-	if _, err := os.Stat(filepath.Join(dir, "one.yaml")); err == nil {
-		t.Fatal("old file not removed")
+	wantFile := "code: X\nproducts:\n  a:\n    identifiers:\n      tcgplayerProductId: \"42\"\n      mcmId: \"7\"\n      cardtraderId: \"9\"\n      csiId: \"12\"\n    proposed: [mcmId, csiId]\n"
+	if string(b) != wantFile {
+		t.Fatalf("got\n%s\nwant\n%s", b, wantFile)
+	}
+}
+
+func TestSaveRefusesWhatItCannotWrite(t *testing.T) {
+	cases := map[string]Product{
+		"zero id":          {Identifiers: map[string]string{"mcmId": "0"}},
+		"padded id":        {Identifiers: map[string]string{"csiId": "7 "}},
+		"empty id":         {Identifiers: map[string]string{"scgId": ""}},
+		"bad tcgplayer":    {Identifiers: map[string]string{"tcgplayerProductId": "x"}},
+		"unknown id name":  {Identifiers: map[string]string{"bogusId": "1"}},
+		"unknown proposed": {Identifiers: map[string]string{"mcmId": "1"}, Proposed: []string{"bogusId"}},
+		"tcgplayer proposed": {Identifiers: map[string]string{"tcgplayerProductId": "1"},
+			Proposed: []string{"tcgplayerProductId"}},
+	}
+	for name, p := range cases {
+		t.Run(name, func(t *testing.T) {
+			dir := t.TempDir()
+			g := &Game{Sets: map[string]map[string]Product{"X": {"a": p}}}
+			if err := g.Save(dir); err == nil {
+				t.Fatal("Save wrote it")
+			}
+			ents, err := os.ReadDir(dir)
+			if err != nil {
+				t.Fatal(err)
+			}
+			if len(ents) != 0 {
+				t.Fatalf("files written: %v", ents)
+			}
+		})
+	}
+	g := &Game{Sets: map[string]map[string]Product{"X": {"": {Identifiers: map[string]string{"mcmId": "1"}}}}}
+	if err := g.Save(t.TempDir()); err == nil {
+		t.Fatal("Save wrote an empty name")
+	}
+	g = &Game{Sets: map[string]map[string]Product{"": {"a": {Identifiers: map[string]string{"mcmId": "1"}}}}}
+	if err := g.Save(t.TempDir()); err == nil {
+		t.Fatal("Save wrote an empty set code")
 	}
 }
 
 func TestLoadIgnoresOtherFiles(t *testing.T) {
 	dir := t.TempDir()
-	for n, b := range map[string]string{".gitkeep": "", "README.md": "hi", "review.yaml": "not: a set\n"} {
-		if err := os.WriteFile(filepath.Join(dir, n), []byte(b), 0o644); err != nil {
-			t.Fatal(err)
-		}
+	review := "- store: csiId\n  id: \"a\"\n  name: n\n  reason: r\n"
+	for n, b := range map[string]string{".gitkeep": "", "README.md": "hi", "review.yaml": review} {
+		writeSet(t, dir, n, b)
 	}
 	g, err := Load(dir)
 	if err != nil {
@@ -248,12 +388,16 @@ func TestLoadIgnoresOtherFiles(t *testing.T) {
 	if len(g.Sets) != 0 {
 		t.Fatalf("got %+v", g)
 	}
+	if !slices.Equal(g.Review, []Review{{Store: "csiId", ID: "a", Name: "n", Reason: "r"}}) {
+		t.Fatalf("review: %+v", g.Review)
+	}
 	if err := g.Save(dir); err != nil {
 		t.Fatal(err)
 	}
-	for _, n := range []string{".gitkeep", "README.md", "review.yaml"} {
-		if _, err := os.Stat(filepath.Join(dir, n)); err != nil {
-			t.Fatalf("%s touched: %v", n, err)
+	for n, want := range map[string]string{".gitkeep": "", "README.md": "hi", "review.yaml": review} {
+		b, err := os.ReadFile(filepath.Join(dir, n))
+		if err != nil || string(b) != want {
+			t.Fatalf("%s changed: %q %v", n, b, err)
 		}
 	}
 }
@@ -293,14 +437,32 @@ func TestFileName(t *testing.T) {
 	}
 }
 
+func TestSaveLoadOddSetCodes(t *testing.T) {
+	dir := t.TempDir()
+	g := &Game{Sets: map[string]map[string]Product{}}
+	for i, code := range []string{"ST #2", " ST", "A/B", "1", "true", "con"} {
+		g.Sets[code] = map[string]Product{"a": {Identifiers: map[string]string{"tcgplayerProductId": strings.Repeat("1", i+1)}}}
+	}
+	if err := g.Save(dir); err != nil {
+		t.Fatal(err)
+	}
+	got, err := Load(dir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !gamesEqual(got, g) {
+		t.Fatalf("got %+v\nwant %+v", got.Sets, g.Sets)
+	}
+}
+
 func TestSaveFileNameCollision(t *testing.T) {
 	// FileName cannot collide, so stub it to exercise Save's guard.
 	old := fileName
 	fileName = func(string) string { return "same.yaml" }
 	t.Cleanup(func() { fileName = old })
-	g := &Game{Sets: map[string][]Entry{
-		"A": {{TCGplayerProductID: 1, Name: "a"}},
-		"B": {{TCGplayerProductID: 2, Name: "b"}},
+	g := &Game{Sets: map[string]map[string]Product{
+		"A": {"a": {Identifiers: map[string]string{"tcgplayerProductId": "1"}}},
+		"B": {"b": {Identifiers: map[string]string{"tcgplayerProductId": "2"}}},
 	}}
 	err := g.Save(t.TempDir())
 	if err == nil || !strings.Contains(err.Error(), `"A"`) || !strings.Contains(err.Error(), `"B"`) {
@@ -315,34 +477,29 @@ func TestSaveDropsEmptySet(t *testing.T) {
 		t.Fatal(err)
 	}
 	review := filepath.Join(dir, "review.yaml")
-	if err := os.WriteFile(review, []byte("keep\n"), 0o644); err != nil {
+	before, err := os.ReadFile(review)
+	if err != nil {
 		t.Fatal(err)
 	}
-	g.Sets["SV1"] = nil
+	g.Sets["1"] = nil
 	if err := g.Save(dir); err != nil {
 		t.Fatal(err)
 	}
-	if _, err := os.Stat(filepath.Join(dir, "SV1.yaml")); err == nil {
+	if _, err := os.Stat(filepath.Join(dir, FileName("1"))); err == nil {
 		t.Fatal("empty set file still present")
 	}
 	if _, err := os.Stat(filepath.Join(dir, "ROF.yaml")); err != nil {
 		t.Fatal(err)
 	}
-	if b, err := os.ReadFile(review); err != nil || string(b) != "keep\n" {
-		t.Fatalf("review.yaml changed: %q %v", b, err)
-	}
-}
-
-func writeSet(t *testing.T, dir, name, body string) {
-	t.Helper()
-	if err := os.WriteFile(filepath.Join(dir, name), []byte(body), 0o644); err != nil {
-		t.Fatal(err)
+	after, err := os.ReadFile(review)
+	if err != nil || string(after) != string(before) {
+		t.Fatalf("review.yaml changed: %q %v", after, err)
 	}
 }
 
 func TestSaveRemovesCaseVariant(t *testing.T) {
 	dir := t.TempDir()
-	writeSet(t, dir, "rof.yaml", "# set: ROF\n- tcgplayerProductId: 1\n  name: a\n")
+	writeSet(t, dir, "rof.yaml", "code: ROF\nproducts:\n  a:\n    identifiers:\n      tcgplayerProductId: \"1\"\n")
 	g, err := Load(dir)
 	if err != nil {
 		t.Fatal(err)
@@ -361,75 +518,47 @@ func TestSaveRemovesCaseVariant(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if len(ents) != 1 {
-		t.Fatalf("want one file, got %v", ents)
+	if len(ents) != 1 || ents[0].Name() != "ROF.yaml" {
+		t.Fatalf("want ROF.yaml alone, got %v", ents)
 	}
 }
 
-func TestLoadRejectsMore(t *testing.T) {
-	head := "# set: X\n- tcgplayerProductId: 1\n  name: a\n"
-	cases := map[string]string{
-		"empty unknown store": head + "  identifiers:\n    nope: []\n",
-		"second document":     head + "---\n- tcgplayerProductId: 2\n  name: b\n",
-		"zero id":             head + "  identifiers:\n    mcmId: [0]\n",
-		"negative id":         head + "  identifiers:\n    mcmId: [-3]\n",
-	}
-	for name, body := range cases {
-		t.Run(name, func(t *testing.T) {
-			dir := t.TempDir()
-			writeSet(t, dir, "BAD.yaml", body)
-			if _, err := Load(dir); err == nil || !strings.Contains(err.Error(), "BAD.yaml") {
-				t.Fatalf("want error naming BAD.yaml, got %v", err)
-			}
-		})
-	}
-}
-
-func TestNormalizeAndDedupe(t *testing.T) {
+func TestSaveKeepsForeignYAML(t *testing.T) {
 	dir := t.TempDir()
-	writeSet(t, dir, "X.yaml", "# set: X\n- tcgplayerProductId: 1\n  name: a\n  identifiers:\n    mcmId: [007, 7, +9]\n    csiId: [\"a\", \"a\"]\n  proposed: [csiId, mcmId, csiId]\n")
-	g, err := Load(dir)
-	if err != nil {
-		t.Fatal(err)
-	}
-	e := g.Sets["X"][0]
-	if !slices.Equal(e.Identifiers["mcmId"], []string{"7", "9"}) || !slices.Equal(e.Identifiers["csiId"], []string{"a"}) {
-		t.Fatalf("load: %v", e.Identifiers)
-	}
-	// Save normalizes what was built in memory too.
-	g.Sets["X"] = []Entry{{TCGplayerProductID: 1, Name: "a",
-		Identifiers: map[string][]string{"mcmId": {"007", "7", "12"}},
-		Proposed:    []string{"csiId", "mcmId", "csiId"}}}
+	g := sampleGame()
 	if err := g.Save(dir); err != nil {
 		t.Fatal(err)
 	}
-	b, err := os.ReadFile(filepath.Join(dir, "X.yaml"))
-	if err != nil {
+	// A set file Save no longer writes is removed; one that is not ours
+	// would fail Load, so Save never meets it, but it must not delete it.
+	if err := removeStale(dir, []string{"ROF.yaml"}); err != nil {
 		t.Fatal(err)
 	}
-	want := "# set: X\n- tcgplayerProductId: 1\n  name: a\n  identifiers:\n    mcmId: [7, 12]\n  proposed: [mcmId, csiId]\n"
-	if string(b) != want {
-		t.Fatalf("got\n%s\nwant\n%s", b, want)
+	writeSet(t, dir, "notes.yaml", "a: b\n")
+	if err := removeStale(dir, []string{"ROF.yaml"}); err != nil {
+		t.Fatal(err)
 	}
-	g.Sets["X"][0].Identifiers["mcmId"] = []string{"0"}
-	if err := g.Save(dir); err == nil {
-		t.Fatal("want error for id 0")
+	files := readDir(t, dir)
+	if _, ok := files[FileName("1")]; ok {
+		t.Fatal("stale set file kept")
+	}
+	if files["notes.yaml"] != "a: b\n" {
+		t.Fatalf("foreign file removed: %v", files)
 	}
 }
 
 func TestLoadRejectsComments(t *testing.T) {
+	body := "code: X\nproducts:\n  a:\n    identifiers:\n      mcmId: \"1\"\n"
 	cases := map[string]struct {
 		file, body, line string
 	}{
-		"head comment":       {"BAD.yaml", "# set: X\n# note\n- tcgplayerProductId: 1\n  name: a\n", "line 2:"},
-		"line comment":       {"BAD.yaml", "# set: X\n- tcgplayerProductId: 1 # note\n  name: a\n", "line 2:"},
-		"inner comment":      {"BAD.yaml", "# set: X\n- tcgplayerProductId: 1\n  # note\n  name: a\n", "line 3:"},
-		"foot comment":       {"BAD.yaml", "# set: X\n- tcgplayerProductId: 1\n  name: a\n\n# note\n", "line 5:"},
-		"after blank header": {"BAD.yaml", "# set: X\n\n# note\n- tcgplayerProductId: 1\n  name: a\n", "line 3:"},
-		"only a comment":     {"BAD.yaml", "# set: X\n# note\n", "line 2:"},
-		"header comment":     {"BAD.yaml", "# set: X # note\n- tcgplayerProductId: 1\n  name: a\n", "line 1:"},
-		"ignore comment":     {"ignore.yaml", "- store: csiId\n  id: \"a\" # note\n  name: n\n  reason: r\n", "line 2:"},
-		"ignore only":        {"ignore.yaml", "\n# nothing ignored yet\n", "line 2:"},
+		"head comment":   {"X.yaml", "# set: X\n" + body, "line 1:"},
+		"line comment":   {"X.yaml", "code: X # note\nproducts:\n  a:\n    identifiers:\n      mcmId: \"1\"\n", "line 1:"},
+		"inner comment":  {"X.yaml", "code: X\nproducts:\n  # note\n  a:\n    identifiers:\n      mcmId: \"1\"\n", "line 3:"},
+		"foot comment":   {"X.yaml", body + "\n# note\n", "line 7:"},
+		"only a comment": {"X.yaml", "# note\n", "line 1:"},
+		"ignore comment": {"ignore.yaml", "- store: csiId\n  id: \"a\" # note\n  name: n\n  reason: r\n", "line 2:"},
+		"ignore only":    {"ignore.yaml", "\n# nothing ignored yet\n", "line 2:"},
 	}
 	for name, tc := range cases {
 		t.Run(name, func(t *testing.T) {
@@ -450,43 +579,17 @@ func TestLoadRejectsComments(t *testing.T) {
 
 func TestLoadKeepsHashInValues(t *testing.T) {
 	dir := t.TempDir()
-	writeSet(t, dir, "X.yaml", "# set: X\n- tcgplayerProductId: 1\n  name: \"a # b\"\n- tcgplayerProductId: 2\n  name: |-\n    # not a comment\n")
+	writeSet(t, dir, "X.yaml", "code: X\nproducts:\n  \"a # b\":\n    identifiers:\n      scgId: \"#1\"\n")
 	writeSet(t, dir, "ignore.yaml", "- store: csiId\n  id: \"#1\"\n  name: 'n # m'\n  reason: r\n")
 	g, err := Load(dir)
 	if err != nil {
 		t.Fatal(err)
 	}
-	if got := g.Sets["X"]; len(got) != 2 || got[0].Name != "a # b" || got[1].Name != "# not a comment" {
-		t.Fatalf("names: %+v", got)
+	if p, ok := g.Sets["X"]["a # b"]; !ok || p.Identifiers["scgId"] != "#1" {
+		t.Fatalf("set: %+v", g.Sets)
 	}
 	if len(g.Ignore) != 1 || g.Ignore[0].ID != "#1" || g.Ignore[0].Name != "n # m" {
 		t.Fatalf("ignore: %+v", g.Ignore)
-	}
-}
-
-func TestLoadRejectsPaddedIDs(t *testing.T) {
-	head := "# set: X\n- tcgplayerProductId: 1\n  name: a\n  identifiers:\n"
-	cases := map[string]struct{ file, body string }{
-		"leading space":  {"BAD.yaml", head + "    csiId: [\" 390123\"]\n"},
-		"trailing space": {"BAD.yaml", head + "    scgId: [\"390123 \", \"390123\"]\n"},
-		"empty":          {"BAD.yaml", head + "    miniaturemarketId: [\"\"]\n"},
-		"blank":          {"BAD.yaml", head + "    csiId: [\" \"]\n"},
-		"tab":            {"BAD.yaml", head + "    csiId: [\"a\t\"]\n"},
-		"ignore padded":  {"ignore.yaml", "- store: csiId\n  id: \"a \"\n  name: n\n  reason: r\n"},
-		"ignore empty":   {"ignore.yaml", "- store: scgId\n  id: \"\"\n  name: n\n  reason: r\n"},
-	}
-	for name, tc := range cases {
-		t.Run(name, func(t *testing.T) {
-			dir := t.TempDir()
-			writeSet(t, dir, tc.file, tc.body)
-			if _, err := Load(dir); err == nil || !strings.Contains(err.Error(), tc.file) {
-				t.Fatalf("want error naming %s, got %v", tc.file, err)
-			}
-		})
-	}
-	g := &Game{Sets: map[string][]Entry{"X": {{TCGplayerProductID: 1, Name: "a", Identifiers: map[string][]string{"csiId": {"7 "}}}}}}
-	if err := g.Save(t.TempDir()); err == nil {
-		t.Fatal("Save wrote a padded id")
 	}
 }
 
@@ -494,7 +597,7 @@ func TestLoadRejectsYml(t *testing.T) {
 	for _, name := range []string{"X.yml", "X.YML", "X.YAML"} {
 		t.Run(name, func(t *testing.T) {
 			dir := t.TempDir()
-			writeSet(t, dir, name, "# set: X\n- tcgplayerProductId: 1\n  name: a\n")
+			writeSet(t, dir, name, "code: X\nproducts: {}\n")
 			_, err := Load(dir)
 			if err == nil || !strings.Contains(err.Error(), name) || !strings.Contains(err.Error(), ".yaml") {
 				t.Fatalf("want error naming %s and .yaml, got %v", name, err)
@@ -524,21 +627,296 @@ func TestSaveRemovesEmptyIgnore(t *testing.T) {
 	}
 }
 
-func TestSaveRefusesUnreadableSetCode(t *testing.T) {
-	for _, code := range []string{"ST #2", "ST\t#2", " ST", "ST ", "S\nT", "S\rT"} {
-		t.Run(code, func(t *testing.T) {
+func TestFind(t *testing.T) {
+	g := sampleGame()
+	for _, c := range []struct {
+		idName, id, set, name string
+		ok                    bool
+	}{
+		{"tcgplayerProductId", "543210", "ROF", "Rise of the Floodborn Booster Box", true},
+		{"mcmId", "799999", "ROF", "Rise of the Floodborn Booster Box (Japanese)", true},
+		{"tcgplayerProductId", "100", "1", "Plain", true},
+		{"miniaturemarketId", "MM 1", "ROF", "Rise of the Floodborn Booster Box", true},
+		{"mcmId", "543210", "", "", false},
+		{"csiId", "nope", "", "", false},
+		{"bogusId", "1", "", "", false},
+	} {
+		set, name, ok := g.Find(c.idName, c.id)
+		if set != c.set || name != c.name || ok != c.ok {
+			t.Errorf("Find(%s, %s) = %q %q %v, want %q %q %v", c.idName, c.id, set, name, ok, c.set, c.name, c.ok)
+		}
+	}
+}
+
+func TestFindIsStableOnDuplicates(t *testing.T) {
+	g := &Game{Sets: map[string]map[string]Product{
+		"B": {"x": {Identifiers: map[string]string{"mcmId": "1"}}},
+		"A": {"z": {Identifiers: map[string]string{"mcmId": "1"}}, "y": {Identifiers: map[string]string{"mcmId": "1"}}},
+	}}
+	for range 20 {
+		set, name, ok := g.Find("mcmId", "1")
+		if set != "A" || name != "y" || !ok {
+			t.Fatalf("Find = %q %q %v, want the first by set then name", set, name, ok)
+		}
+	}
+}
+
+func TestSlug(t *testing.T) {
+	for in, want := range map[string]string{
+		"Rise of the Floodborn Booster Box":     "rise-of-the-floodborn-booster-box",
+		"  Booster -- Box (Japanese)!  ":        "booster-box-japanese",
+		"Pokémon":                               "pok-mon",
+		"Box \"Special\" 'Edition'":             "box-special-edition",
+		"2024":                                  "2024",
+		"***":                                   "",
+		"":                                      "",
+		"ABC123def":                             "abc123def",
+		"a_b":                                   "a-b",
+		"Booster Box [543210]":                  "booster-box-543210",
+		"Trainer\u2019s Toolkit":                "trainer-s-toolkit",
+		"-lead":                                 "lead",
+		"Rise of the Floodborn - Booster Box  ": "rise-of-the-floodborn-booster-box",
+	} {
+		if got := Slug(in); got != want {
+			t.Errorf("Slug(%q) = %q, want %q", in, got, want)
+		}
+	}
+}
+
+func TestIDNames(t *testing.T) {
+	want := []string{"tcgplayerProductId", "mcmId", "cardtraderId", "csiId", "scgId", "miniaturemarketId"}
+	if !slices.Equal(IDNames, want) {
+		t.Fatalf("IDNames = %v", IDNames)
+	}
+}
+
+func TestNormIdentifier(t *testing.T) {
+	for _, c := range []struct {
+		name, id, want string
+		ok             bool
+	}{
+		{"tcgplayerProductId", "0042", "42", true},
+		{"tcgplayerProductId", "0", "", false},
+		{"tcgplayerProductId", "a", "", false},
+		{"mcmId", "+7", "7", true},
+		{"csiId", "007", "007", true},
+		{"csiId", " a", "", false},
+		{"bogusId", "1", "", false},
+	} {
+		got, err := NormIdentifier(c.name, c.id)
+		if got != c.want || (err == nil) != c.ok {
+			t.Errorf("NormIdentifier(%s, %q) = %q, %v", c.name, c.id, got, err)
+		}
+	}
+	if _, err := NormID("tcgplayerProductId", "1"); err == nil {
+		t.Error("NormID took tcgplayerProductId as a store")
+	}
+}
+
+const goldenReview = `- store: mcmId
+  id: "9"
+  name: Tin
+  reason: no product matches
+- store: mcmId
+  id: "10"
+  name: a
+  reason: two candidates
+  hold: true
+- store: mcmId
+  id: "10"
+  name: b
+  reason: two candidates
+- store: csiId
+  id: "a"
+  name: Box
+  reason: not sealed
+- store: miniaturemarketId
+  id: "10"
+  name: Deck
+  reason: r
+- store: miniaturemarketId
+  id: "9"
+  name: Deck
+  reason: r
+`
+
+func TestSaveReviewSortsAndIsStable(t *testing.T) {
+	dir := t.TempDir()
+	g := &Game{Review: []Review{
+		{Store: "miniaturemarketId", ID: "9", Name: "Deck", Reason: "r"},
+		{Store: "csiId", ID: "a", Name: "Box", Reason: "not sealed"},
+		{Store: "mcmId", ID: "10", Name: "b", Reason: "two candidates"},
+		{Store: "miniaturemarketId", ID: "10", Name: "Deck", Reason: "r"},
+		{Store: "mcmId", ID: "010", Name: "a", Reason: "two candidates", Hold: true},
+		{Store: "mcmId", ID: "9", Name: "Tin", Reason: "no product matches"},
+	}}
+	if err := g.Save(dir); err != nil {
+		t.Fatal(err)
+	}
+	path := filepath.Join(dir, "review.yaml")
+	first, err := os.ReadFile(path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if string(first) != goldenReview {
+		t.Fatalf("got\n%s\nwant\n%s", first, goldenReview)
+	}
+	loaded, err := Load(dir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if loaded.Review[1].ID != "10" || !loaded.Review[1].Hold || loaded.Review[2].Hold {
+		t.Fatalf("review: %+v", loaded.Review)
+	}
+	if err := loaded.Save(dir); err != nil {
+		t.Fatal(err)
+	}
+	second, err := os.ReadFile(path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if string(second) != string(first) {
+		t.Fatalf("load and save changed review.yaml:\n%s", second)
+	}
+}
+
+func TestCompareReview(t *testing.T) {
+	want := []Review{
+		{Store: "mcmId", ID: "9", Name: "b"},
+		{Store: "mcmId", ID: "10", Name: "a"},
+		{Store: "mcmId", ID: "10", Name: "b"},
+		{Store: "csiId", ID: "10", Name: "a"},
+		{Store: "csiId", ID: "9", Name: "a"},
+		{Store: "miniaturemarketId", ID: "1", Name: "a"},
+	}
+	got := slices.Clone(want)
+	slices.Reverse(got)
+	slices.SortStableFunc(got, CompareReview)
+	if !slices.Equal(got, want) {
+		t.Fatalf("got %+v\nwant %+v", got, want)
+	}
+}
+
+func TestSaveRemovesEmptyReview(t *testing.T) {
+	dir := t.TempDir()
+	g := sampleGame()
+	if err := g.Save(dir); err != nil {
+		t.Fatal(err)
+	}
+	path := filepath.Join(dir, "review.yaml")
+	if _, err := os.Stat(path); err != nil {
+		t.Fatal(err)
+	}
+	g.Review = nil
+	if err := g.Save(dir); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := os.Stat(path); !os.IsNotExist(err) {
+		t.Fatalf("review.yaml still present: %v", err)
+	}
+	// Saving again with the file already gone is not an error.
+	if err := g.Save(dir); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := os.Stat(filepath.Join(dir, "ignore.yaml")); err != nil {
+		t.Fatal(err)
+	}
+}
+
+func TestLoadRejectsBadReview(t *testing.T) {
+	cases := map[string]string{
+		"comment":       "- store: csiId\n  id: \"a\" # note\n  name: n\n  reason: r\n",
+		"only comment":  "\n# nothing to review\n",
+		"unknown store": "- store: bogusId\n  id: \"a\"\n  name: n\n  reason: r\n",
+		"tcgplayer":     "- store: tcgplayerProductId\n  id: \"5\"\n  name: n\n  reason: r\n",
+		"unknown key":   "- store: csiId\n  id: \"a\"\n  name: n\n  reason: r\n  bogus: 1\n",
+		"padded":        "- store: csiId\n  id: \"a \"\n  name: n\n  reason: r\n",
+		"empty":         "- store: scgId\n  id: \"\"\n  name: n\n  reason: r\n",
+		"zero":          "- store: mcmId\n  id: 0\n  name: n\n  reason: r\n",
+		"not a number":  "- store: cardtraderId\n  id: abc\n  name: n\n  reason: r\n",
+	}
+	for name, body := range cases {
+		t.Run(name, func(t *testing.T) {
 			dir := t.TempDir()
-			g := &Game{Sets: map[string][]Entry{
-				"AAA": {{TCGplayerProductID: 1, Name: "a"}},
-				code:  {{TCGplayerProductID: 2, Name: "b"}},
-			}}
-			err := g.Save(dir)
-			if err == nil || !strings.Contains(err.Error(), fmt.Sprintf("%q", code)) || !strings.Contains(err.Error(), "header") {
-				t.Fatalf("want error naming %q and the header, got %v", code, err)
-			}
-			if ents, _ := os.ReadDir(dir); len(ents) != 0 {
-				t.Fatalf("files written: %v", ents)
+			writeSet(t, dir, "review.yaml", body)
+			_, err := Load(dir)
+			if err == nil || !strings.Contains(err.Error(), "review.yaml") {
+				t.Fatalf("want error naming review.yaml, got %v", err)
 			}
 		})
+	}
+}
+
+func TestLoadRejectsHoldInIgnore(t *testing.T) {
+	dir := t.TempDir()
+	writeSet(t, dir, "ignore.yaml", "- store: csiId\n  id: \"a\"\n  name: n\n  reason: r\n  hold: true\n")
+	_, err := Load(dir)
+	if err == nil || !strings.Contains(err.Error(), "ignore.yaml") {
+		t.Fatalf("want error naming ignore.yaml, got %v", err)
+	}
+}
+
+func TestLoadNormalizesReviewID(t *testing.T) {
+	dir := t.TempDir()
+	writeSet(t, dir, "review.yaml", "- store: mcmId\n  id: 007\n  name: n\n  reason: r\n")
+	g, err := Load(dir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(g.Review) != 1 || g.Review[0].ID != "7" {
+		t.Fatalf("review: %+v", g.Review)
+	}
+	g.Review[0].ID = "-1"
+	if err := g.Save(dir); err == nil {
+		t.Fatal("Save wrote a negative id")
+	}
+}
+
+func TestSaveQuotesIgnoredIDs(t *testing.T) {
+	dir := t.TempDir()
+	g := &Game{Ignore: []Ignored{{Store: "cardtraderId", ID: "12", Name: "Sleeves", Reason: "accessory"}}}
+	if err := g.Save(dir); err != nil {
+		t.Fatal(err)
+	}
+	got, err := os.ReadFile(filepath.Join(dir, "ignore.yaml"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := "- store: cardtraderId\n  id: \"12\"\n  name: Sleeves\n  reason: accessory\n"
+	if string(got) != want {
+		t.Fatalf("got\n%s\nwant\n%s", got, want)
+	}
+}
+
+func TestCleanText(t *testing.T) {
+	for in, want := range map[string]string{
+		"Booster Box":                "Booster Box",
+		"Caf\xe9 Box":                "Caf� Box",
+		"evil\x1b[2Jname\rX":         "evil[2JnameX",
+		"line\nbreak\ttab\x7f\u0085": "linebreaktab",
+		"Pokémon “Box”":              "Pokémon “Box”",
+	} {
+		got := CleanText(in)
+		if got != want {
+			t.Errorf("CleanText(%q) = %q, want %q", in, got, want)
+		}
+		if !IsCleanText(got) {
+			t.Errorf("IsCleanText(%q) = false", got)
+		}
+	}
+	for _, s := range []string{"Caf\xe9", "a\x00b", "a\nb", "a\u009bb"} {
+		if IsCleanText(s) {
+			t.Errorf("IsCleanText(%q) = true", s)
+		}
+	}
+}
+
+func TestRefString(t *testing.T) {
+	got := Ref{SetCode: "S\"1", Name: "Box\x1b"}.String()
+	if want := `"Box\x1b" (set "S\"1")`; got != want {
+		t.Errorf("String() = %s, want %s", got, want)
+	}
+	if got := QuoteAll([]string{"a", `b"c`}); got != `"a", "b\"c"` {
+		t.Errorf("QuoteAll = %s", got)
 	}
 }
