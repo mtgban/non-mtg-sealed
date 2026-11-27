@@ -3,17 +3,26 @@ name: sync
 run-name: sync (${{ inputs.game || 'all' }})
 
 on:
+  # Daily, hours after the datastores are published. A scheduled run has no
+  # inputs, so it syncs every game, and it runs on master.
+  schedule:
+    - cron: "17 16 * * *"
   workflow_dispatch:
     inputs:
       game:
         description: Which game to sync, or empty for all eight
         type: string
         default: ""
+      floor:
+        description: Percent of a store's known ids a pull must show (0 to 100), or empty for the default
+        type: string
+        default: ""
 
 permissions:
   contents: read
 
-# Two runs never overlap, and one in progress is left to finish.
+# Two runs never overlap, and one in progress is left to finish. GitHub
+# keeps one waiting run per group: a newer one cancels an older one waiting.
 concurrency:
   group: sync
   cancel-in-progress: false
@@ -22,6 +31,8 @@ jobs:
   # The matrix context is not available in a job level if, so the selection
   # is applied by building the matrix itself.
   select:
+    # A fork has none of the secrets, so its schedule would only fail.
+    if: ${{ github.repository == 'mtgban/non-mtg-sealed' }}
     runs-on: ubuntu-latest
     outputs:
       matrix: ${{ steps.select.outputs.matrix }}
@@ -57,6 +68,8 @@ jobs:
   sync:
     needs: select
     runs-on: ubuntu-latest
+    # A store that hangs ends its game, not the whole run's six hours.
+    timeout-minutes: 90
     strategy:
       # A game that fails does not stop the others.
       fail-fast: false
@@ -73,26 +86,10 @@ jobs:
         with:
           go-version-file: go.mod
 
-      # The venv links the image's Python, so the key moves with the image,
-      # and b2 is reinstalled, at its latest, whenever the image changes.
-      - name: Name the b2 cache
-        id: b2
-        run: echo "key=b2-$ImageOS-$ImageVersion" >> "$GITHUB_OUTPUT"
-
-      - name: Restore b2
-        uses: actions/cache@v6
-        with:
-          path: ~/b2
-          key: ${{ steps.b2.outputs.key }}
-
       - name: Install b2
-        run: |
-          # Anything the restore left that does not run is installed over.
-          if ! "$HOME/b2/bin/b2" version > /dev/null 2>&1; then
-            PIPX_HOME="$HOME/b2/pipx" PIPX_BIN_DIR="$HOME/b2/bin" pipx install --force b2
-          fi
-          echo "$HOME/b2/bin" >> "$GITHUB_PATH"
+        uses: ./.github/actions/b2
 
+      # This key only reads; the upload in the commit job has its own.
       - name: Download the datastore
         env:
           B2_APPLICATION_KEY_ID: ${{ secrets.B2_APPLICATION_KEY_ID_DATASTORE }}
@@ -103,21 +100,49 @@ jobs:
             "b2://mtgban-datastore/$GAME/$GAME.json.xz" "$GAME.json.xz"
           xz -d "$GAME.json.xz"
 
-      - name: Sync the set files to the datastore
+      # Built rather than run with go run, which reports every failure as
+      # exit 1 and so hides propose's usage error.
+      - name: Build the tool
+        run: go build -o sealedids ./cmd/sealedids
+
+      # Exit 1 (a store failed, the others saved) still builds and commits;
+      # exit 2, 3 (files partly saved) or anything else skips the rest. The
+      # last step fails the job.
+      - name: Propose store ids
+        id: propose
+        continue-on-error: true
         env:
           GAME: ${{ matrix.game }}
-        run: go run ./cmd/sealedids validate -game "$GAME" -datastore "$GAME.json"
+          FLOOR: ${{ inputs.floor }}
+          CARDTRADER_TOKEN_BEARER: ${{ secrets.CARDTRADER_TOKEN_BEARER }}
+          SCG_API_KEY: ${{ secrets.SCG_API_KEY }}
+        run: |
+          set -euo pipefail
+          args=(-game "$GAME" -datastore "$GAME.json")
+          if [ -n "${FLOOR:-}" ]; then
+            args+=(-floor "$FLOOR")
+          fi
+          code=0
+          ./sealedids propose "${args[@]}" || code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          exit "$code"
 
       - name: Build the output
+        id: build
+        if: ${{ steps.propose.outputs.code == '0' || steps.propose.outputs.code == '1' }}
         env:
           GAME: ${{ matrix.game }}
-        run: go run ./cmd/sealedids build -game "$GAME"
+        run: ./sealedids build -game "$GAME"
 
-      # Staged, so the artifact keeps the same layout whatever it holds.
+      # Staged, so the artifact keeps the same layout whatever it holds. The
+      # status file carries propose's exit code to the commit job.
       - name: Stage the files
+        if: ${{ steps.build.outcome == 'success' }}
         env:
           GAME: ${{ matrix.game }}
+          CODE: ${{ steps.propose.outputs.code }}
         run: |
+          set -euo pipefail
           shopt -s nullglob
           mkdir -p "stage/data/$GAME" stage/outputs
           files=("data/$GAME/"*.yaml)
@@ -125,13 +150,24 @@ jobs:
             cp "${files[@]}" "stage/data/$GAME/"
           fi
           cp "outputs/$GAME.json" stage/outputs/
+          echo "$CODE" > stage/propose-status
 
       - name: Keep the files for the commit job
+        if: ${{ steps.build.outcome == 'success' }}
         uses: actions/upload-artifact@v7
         with:
           name: sync-${{ matrix.game }}
           path: stage
           retention-days: 1
+
+      # After the upload, so a store that failed still saves the others.
+      - name: Fail if propose failed
+        if: ${{ steps.propose.outcome == 'failure' }}
+        env:
+          CODE: ${{ steps.propose.outputs.code }}
+        run: |
+          echo "::error::propose exited ${CODE:-without a code}"
+          exit 1
 
   # The only job that writes to the branch, so the games cannot race on it.
   # It runs after a game failed, but not after a cancel or a refused ref.
@@ -139,6 +175,7 @@ jobs:
     needs: [select, sync]
     if: ${{ !cancelled() && needs.select.result == 'success' }}
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     permissions:
       contents: write
     steps:
@@ -155,12 +192,13 @@ jobs:
           pattern: sync-*
           path: ${{ runner.temp }}/artifacts
 
-      # A game with no artifact failed and is left as it is. For one with an
-      # artifact the set files are replaced whole, so a file the sync
-      # deleted is deleted here too.
+      # A built game's files are replaced whole, deletions included; a game
+      # without an artifact is left as it is. Built games are listed.
       - name: Restore the files
         run: |
+          set -euo pipefail
           shopt -s nullglob
+          : > "$RUNNER_TEMP/built"
           for dir in "$RUNNER_TEMP"/artifacts/sync-*/; do
             dir=${dir%/}
             game=${dir##*/sync-}
@@ -171,31 +209,72 @@ jobs:
               cp "${files[@]}" "data/$game/"
             fi
             cp "$dir/outputs/$game.json" outputs/
+            echo "$game" >> "$RUNNER_TEMP/built"
           done
 
-      # The push is refused if master moved since the run started; "Re-run
-      # failed jobs" reuses this commit and is refused again, so dispatch a
-      # new run, which starts from the new master.
+      # Pushed even with nothing to commit: a run on a commit master has
+      # moved past is refused, so it never uploads an older tree. To retry,
+      # dispatch a new run, which starts from the new master.
       - name: Commit and push
         run: |
+          set -euo pipefail
           git add data outputs
           if git diff --cached --quiet; then
             echo "nothing changed"
-            exit 0
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "data: propose store ids"
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "data: sync with the datastores"
           git push origin HEAD:master
 
-      # After the push, so the games that worked are saved and the run still
-      # shows the ones that did not; it runs whether or not a commit was made.
+      # Only after the push, so the bucket never holds what master does not.
+      - name: Install b2
+        uses: ./.github/actions/b2
+
+      # Every built game, changed or not, so each object exists. A failed
+      # upload does not stop the games after it. The .xz is not committed.
+      - name: Upload the outputs
+        env:
+          B2_APPLICATION_KEY_ID: ${{ secrets.B2_APPLICATION_KEY_ID_SEALED_IDS }}
+          B2_APPLICATION_KEY: ${{ secrets.B2_APPLICATION_KEY_SEALED_IDS }}
+        run: |
+          set -euo pipefail
+          mapfile -t games < "$RUNNER_TEMP/built"
+          failed=()
+          for game in "${games[@]}"; do
+            if ! xz -k -f "outputs/$game.json" ||
+              ! b2 file upload --no-progress \
+                mtgban-datastore "outputs/$game.json.xz" "$game/sealed-ids.json.xz"; then
+              echo "::error::uploading $game failed"
+              failed+=("$game")
+            fi
+          done
+          if [ "${#failed[@]}" -gt 0 ]; then
+            exit 1
+          fi
+
+      # After the push and the upload, so the games that worked are saved
+      # and the run still shows the ones that did not.
       - name: Fail if a game failed
         if: ${{ !cancelled() }}
         env:
           RESULT: ${{ needs.sync.result }}
         run: |
+          set -euo pipefail
+          shopt -s nullglob
+          failed=0
+          for status in "$RUNNER_TEMP"/artifacts/sync-*/propose-status; do
+            game=${status%/propose-status}
+            game=${game##*/sync-}
+            code=$(cat "$status")
+            echo "$game: propose exited $code"
+            if [ "$code" != "0" ]; then
+              failed=1
+            fi
+          done
           if [ "$RESULT" != "success" ]; then
             echo "::error::the sync job ended as $RESULT"
-            exit 1
+            failed=1
           fi
+          exit "$failed"

@@ -12,3 +12,6 @@
 
 # Local scratch
 .superpowers/
+
+# Compressed outputs, made only for the upload
+*.xz
