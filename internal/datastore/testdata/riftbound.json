@@ -1,0 +1,20 @@
+{
+  "meta":{"date":"0000-00-00","version":"1"},
+  "data":{
+    "pageProps":{
+      "page":{
+        "blades":[
+          {"type":"other"},
+          {
+            "type":"riftboundCardGallery",
+            "cards":{"items":[]},
+            "sealed":{"items":[
+              {"id":"unl-678150","name":"Unleashed - Booster Box","setCode":"UNL","releaseDate":"2026-05-08","image":"https://tcgplayer-cdn.tcgplayer.com/product/678150_400w.jpg","externalLinks":{"tcgPlayerId":678150}},
+              {"id":"unl-678149","name":"Unleashed - Booster Pack","setCode":"UNL","releaseDate":"2026-05-08","image":"https://tcgplayer-cdn.tcgplayer.com/product/678149_400w.jpg","externalLinks":{"tcgPlayerId":678149}}
+            ]}
+          }
+        ]
+      }
+    }
+  }
+}

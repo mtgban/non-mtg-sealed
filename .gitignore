@@ -1,0 +1,14 @@
+# Binaries and test output
+*.exe
+*.test
+*.out
+/sealedids
+
+# Local configuration and editor state
+.env
+.DS_Store
+.idea/
+.vscode/
+
+# Local scratch
+.superpowers/

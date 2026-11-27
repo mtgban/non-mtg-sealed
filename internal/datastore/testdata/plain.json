@@ -1,0 +1,13 @@
+{
+  "meta":{"date":"0000-00-00","version":"1"},
+  "data":{
+    "game":"pokemon",
+    "properties":{"rarity":["Common"]},
+    "sets":{"SV1":{"name":"Scarlet & Violet","releaseDate":"2023-03-31"}},
+    "cards":[],
+    "sealed":[
+      {"id":"sv1-500","name":"Scarlet & Violet Elite Trainer Box","setCode":"SV1","releaseDate":"2023-03-31","image":"https://tcgplayer-cdn.tcgplayer.com/product/500_400w.jpg","externalLinks":{"tcgPlayerId":500}},
+      {"id":"sv1-200","name":"Scarlet & Violet Booster Pack","setCode":"SV1","releaseDate":"2023-03-31","image":"https://tcgplayer-cdn.tcgplayer.com/product/200_400w.jpg","externalLinks":{"tcgPlayerId":200}}
+    ]
+  }
+}
