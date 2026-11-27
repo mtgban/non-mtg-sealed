@@ -1,0 +1,13 @@
+{
+  "meta":{"date":"0000-00-00","version":"1"},
+  "data":{
+    "metadata":{"formatVersion":"2.0.0"},
+    "properties":{"color":["Sapphire"]},
+    "sets":{"1":{"name":"The First Chapter"}},
+    "cards":[],
+    "sealed":[
+      {"id":"1-482407","name":"Disney Lorcana: The First Chapter Booster Box","setCode":"1","releaseDate":"2023-08-18","image":"https://tcgplayer-cdn.tcgplayer.com/product/482407_400w.jpg","externalLinks":{"tcgPlayerId":482407}},
+      {"id":"1-482406","name":"Disney Lorcana: The First Chapter Booster Pack","setCode":"1","releaseDate":"2023-08-18","image":"https://tcgplayer-cdn.tcgplayer.com/product/482406_400w.jpg","externalLinks":{"tcgPlayerId":482406}}
+    ]
+  }
+}
