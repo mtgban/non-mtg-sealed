@@ -1,6 +1,7 @@
 package datastore
 
 import (
+	"fmt"
 	"os"
 	"slices"
 	"strings"
@@ -79,10 +80,60 @@ func TestReadUnknownGame(t *testing.T) {
 }
 
 func TestReadZeroID(t *testing.T) {
-	doc := `{"meta":{},"data":{"game":"gundam","sealed":[{"name":"Starter Deck","setCode":"ST01","externalLinks":{}}]}}`
-	_, err := Read(strings.NewReader(doc), "gundam")
-	if err == nil || !strings.Contains(err.Error(), "Starter Deck") {
-		t.Errorf("got %v, want an error naming Starter Deck", err)
+	doc := `{"meta":{},"data":{"game":"gundam","sealed":[
+		{"name":"Starter Deck","setCode":"ST01","externalLinks":{},"identifiers":{"mcmId":"5"}},
+		{"name":"Booster Box","setCode":"ST01","externalLinks":{"tcgPlayerId":9}},
+		{"name":"Another","setCode":"AA","externalLinks":{}},
+		{"name":"Also","setCode":"ST01"}]}}`
+	got, err := Read(strings.NewReader(doc), "gundam")
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := []Product{{9, "Booster Box", "ST01"}, {0, "Another", "AA"}, {0, "Also", "ST01"}, {0, "Starter Deck", "ST01"}}
+	if !slices.Equal(got, want) {
+		t.Errorf("got %v, want %v", got, want)
+	}
+}
+
+// TestReadCreated reads a product our list created, with no TCGplayer id,
+// in each of the three shapes.
+func TestReadCreated(t *testing.T) {
+	created := `{"id":"x-created","name":"Made Here","setCode":"%s","externalLinks":{},"identifiers":{"mcmId":"7"}},`
+	for _, c := range []struct{ fixture, game, set, marker string }{
+		{"plain.json", "pokemon", "SV1", `"sealed":[`},
+		{"riftbound.json", "riftbound", "UNL", `"sealed":{"items":[`},
+		{"lorcana.json", "lorcana", "1", `"sealed":[`},
+	} {
+		t.Run(c.game, func(t *testing.T) {
+			raw, err := os.ReadFile("testdata/" + c.fixture)
+			if err != nil {
+				t.Fatal(err)
+			}
+			if !strings.Contains(string(raw), c.marker) {
+				t.Fatalf("%s lacks %s", c.fixture, c.marker)
+			}
+			doc := strings.Replace(string(raw), c.marker, c.marker+fmt.Sprintf(created, c.set), 1)
+			got, err := Read(strings.NewReader(doc), c.game)
+			if err != nil {
+				t.Fatal(err)
+			}
+			if len(got) != 3 {
+				t.Fatalf("got %v, want 3 products", got)
+			}
+			if last := got[2]; last != (Product{0, "Made Here", c.set}) {
+				t.Errorf("created product = %v, want it last with no TCGplayer id", last)
+			}
+		})
+	}
+}
+
+func TestReadDuplicateCreatedAllowed(t *testing.T) {
+	doc := `{"meta":{},"data":{"game":"gundam","sealed":[
+		{"name":"A","setCode":"S","externalLinks":{}},
+		{"name":"B","setCode":"S","externalLinks":{}}]}}`
+	got, err := Read(strings.NewReader(doc), "gundam")
+	if err != nil || len(got) != 2 {
+		t.Fatalf("got %v, %v: two created products share no TCGplayer id", got, err)
 	}
 }
 
@@ -93,6 +144,52 @@ func TestReadDuplicateID(t *testing.T) {
 	_, err := Read(strings.NewReader(doc), "gundam")
 	if err == nil || !strings.Contains(err.Error(), "7") {
 		t.Errorf("got %v, want an error naming id 7", err)
+	}
+}
+
+// The matcher reads identifiers.tcgplayerProductId before
+// externalLinks.tcgPlayerId, so Read takes either and refuses a clash.
+func TestReadIdentifiersTCGplayerID(t *testing.T) {
+	doc := `{"meta":{},"data":{"game":"gundam","sealed":[
+		{"name":"Links","setCode":"S","externalLinks":{"tcgPlayerId":7}},
+		{"name":"Ids","setCode":"S","externalLinks":{},"identifiers":{"tcgplayerProductId":"8","mcmId":"1"}},
+		{"name":"Both","setCode":"S","externalLinks":{"tcgPlayerId":9},"identifiers":{"tcgplayerProductId":"09"}},
+		{"name":"Empty","setCode":"S","externalLinks":{"tcgPlayerId":10},"identifiers":{"tcgplayerProductId":""}}]}}`
+	got, err := Read(strings.NewReader(doc), "gundam")
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := []Product{{7, "Links", "S"}, {8, "Ids", "S"}, {9, "Both", "S"}, {10, "Empty", "S"}}
+	if !slices.Equal(got, want) {
+		t.Errorf("got %v, want %v", got, want)
+	}
+	for name, entry := range map[string]string{
+		"disagree":  `{"name":"Disagree","setCode":"S","externalLinks":{"tcgPlayerId":900},"identifiers":{"tcgplayerProductId":"200"}}`,
+		"not an id": `{"name":"Disagree","setCode":"S","externalLinks":{},"identifiers":{"tcgplayerProductId":"abc"}}`,
+		"shared":    `{"name":"Disagree","setCode":"S","externalLinks":{},"identifiers":{"tcgplayerProductId":"7"}},{"name":"Links","setCode":"S","externalLinks":{"tcgPlayerId":7}}`,
+		"zero":      `{"name":"Disagree","setCode":"S","externalLinks":{},"identifiers":{"tcgplayerProductId":"0"}}`,
+	} {
+		doc := `{"meta":{},"data":{"game":"gundam","sealed":[` + entry + `]}}`
+		_, err := Read(strings.NewReader(doc), "gundam")
+		if err == nil || !strings.Contains(err.Error(), "Disagree") {
+			t.Errorf("%s: got %v, want an error naming the entry", name, err)
+		}
+	}
+}
+
+func TestReadIdentifiersRiftbound(t *testing.T) {
+	raw, err := os.ReadFile("testdata/riftbound.json")
+	if err != nil {
+		t.Fatal(err)
+	}
+	doc := strings.Replace(string(raw), `"sealed":{"items":[`,
+		`"sealed":{"items":[{"name":"Clash","setCode":"UNL","externalLinks":{"tcgPlayerId":5},"identifiers":{"tcgplayerProductId":"6"}},`, 1)
+	if doc == string(raw) {
+		t.Fatal("fixture shape changed")
+	}
+	_, err = Read(strings.NewReader(doc), "riftbound")
+	if err == nil || !strings.Contains(err.Error(), "Clash") {
+		t.Errorf("got %v, want an error naming the entry", err)
 	}
 }
 
