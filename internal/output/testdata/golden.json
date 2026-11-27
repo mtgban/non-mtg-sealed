@@ -1,11 +1,6 @@
 {
-  "99": {
-    "cardtraderId": [9, 100],
-    "scgId": ["s1"],
-    "miniaturemarketId": ["a", "b\"x"]
-  },
-  "543210": {
-    "mcmId": [731234],
-    "csiId": ["390123"]
+  "ROF": {
+    "Rise of the Floodborn Booster Box": {"tcgplayerProductId": "543210", "mcmId": "731234", "csiId": "390123"},
+    "Rise of the Floodborn Booster Box (Japanese)": {"mcmId": "799999"}
   }
 }

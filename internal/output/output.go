@@ -3,114 +3,77 @@ package output
 
 import (
 	"bytes"
-	"cmp"
 	"encoding/json"
 	"fmt"
 	"maps"
 	"slices"
-	"strconv"
 	"strings"
 
 	"github.com/mtgban/non-mtg-sealed/internal/idfile"
 )
 
-// numeric reports whether a store's ids are written as JSON numbers.
-func numeric(store string) bool { return store == "mcmId" || store == "cardtraderId" }
-
-// Build is outputs/<game>.json: every product holding an id, keyed by its
-// TCGplayer product id. It fails on an unknown store, or on a number
-// store's id that is not a positive number.
+// Build is outputs/<game>.json: set, product name, then identifiers in file
+// order, for every product holding a store id, sorted. It fails on an id or
+// identifier name the set files could not hold.
 func Build(g *idfile.Game) ([]byte, error) {
-	ids := map[int]map[string][]string{} // product -> store -> ids
-	for _, entries := range g.Sets {
-		for _, e := range entries {
-			for store, list := range e.Identifiers {
-				pid := e.TCGplayerProductID
-				if !slices.Contains(idfile.Stores, store) {
-					return nil, fmt.Errorf("product %d: unknown store %q", pid, store)
-				}
-				if len(list) == 0 {
-					continue
-				}
-				if ids[pid] == nil {
-					ids[pid] = map[string][]string{}
-				}
-				for _, id := range list {
-					if numeric(store) {
-						n, err := strconv.Atoi(id)
-						if err != nil || n <= 0 {
-							return nil, fmt.Errorf("product %d: %s %q is not a positive number", pid, store, id)
-						}
-						id = strconv.Itoa(n)
-					}
-					if !slices.Contains(ids[pid][store], id) {
-						ids[pid][store] = append(ids[pid][store], id)
-					}
-				}
-			}
-		}
-	}
-	var buf bytes.Buffer
-	if len(ids) == 0 {
-		return []byte("{}\n"), nil
-	}
-	_, _ = buf.WriteString("{\n")
-	first := true
-	for _, pid := range slices.Sorted(maps.Keys(ids)) {
+	var sets []string
+	for _, code := range slices.Sorted(maps.Keys(g.Sets)) {
 		var lines []string
-		for _, store := range idfile.Stores {
-			list := ids[pid][store]
-			if len(list) == 0 {
-				continue
-			}
-			vals, err := items(pid, store, list)
+		for _, name := range slices.Sorted(maps.Keys(g.Sets[code])) {
+			line, err := product(g.Sets[code][name].Identifiers)
 			if err != nil {
-				return nil, err
+				return nil, fmt.Errorf("product %q of set %q: %w", name, code, err)
 			}
-			lines = append(lines, fmt.Sprintf("    %q: [%s]", store, strings.Join(vals, ", ")))
+			if line != "" {
+				lines = append(lines, "    "+quote(name)+": "+line)
+			}
 		}
-		if len(lines) == 0 {
-			continue
+		if len(lines) > 0 {
+			sets = append(sets, "  "+quote(code)+": {\n"+strings.Join(lines, ",\n")+"\n  }")
 		}
-		if !first {
-			_, _ = buf.WriteString(",\n")
-		}
-		first = false
-		fmt.Fprintf(&buf, "  \"%d\": {\n%s\n  }", pid, strings.Join(lines, ",\n"))
 	}
-	_, _ = buf.WriteString("\n}\n")
-	if first {
+	if len(sets) == 0 {
 		return []byte("{}\n"), nil
 	}
-	return buf.Bytes(), nil
+	return []byte("{\n" + strings.Join(sets, ",\n") + "\n}\n"), nil
 }
 
-// items renders one store's ids as sorted JSON values.
-func items(pid int, store string, list []string) ([]string, error) {
-	if numeric(store) {
-		nums := make([]int, 0, len(list))
-		for _, id := range list {
-			n, err := strconv.Atoi(id)
-			if err != nil {
-				return nil, fmt.Errorf("product %d: %s %q is not a number", pid, store, id)
-			}
-			nums = append(nums, n)
+// product renders one product's identifiers as a JSON object on one line,
+// or "" when it holds no store id.
+func product(ids map[string]string) (string, error) {
+	for idName := range ids {
+		if !slices.Contains(idfile.IDNames, idName) {
+			return "", fmt.Errorf("unknown identifier %q", idName)
 		}
-		slices.SortFunc(nums, cmp.Compare[int])
-		out := make([]string, len(nums))
-		for i, n := range nums {
-			out[i] = strconv.Itoa(n)
-		}
-		return out, nil
 	}
-	sorted := slices.Sorted(slices.Values(list))
-	out := make([]string, len(sorted))
-	for i, s := range sorted {
-		b, err := json.Marshal(s)
+	var parts []string
+	stores := 0
+	for _, idName := range idfile.IDNames {
+		id, ok := ids[idName]
+		if !ok {
+			continue
+		}
+		n, err := idfile.NormIdentifier(idName, id)
 		if err != nil {
-			return nil, fmt.Errorf("product %d: %s %q: %w", pid, store, s, err)
+			return "", err
 		}
-		out[i] = string(b)
+		if idName != idfile.TCGplayerID {
+			stores++
+		}
+		parts = append(parts, quote(idName)+": "+quote(n))
 	}
-	return out, nil
+	if stores == 0 {
+		return "", nil
+	}
+	return "{" + strings.Join(parts, ", ") + "}", nil
+}
+
+// quote writes s as a JSON string, leaving <, > and & as they are.
+func quote(s string) string {
+	var buf bytes.Buffer
+	enc := json.NewEncoder(&buf)
+	enc.SetEscapeHTML(false)
+	// A string always encodes.
+	_ = enc.Encode(s)
+	return strings.TrimSuffix(buf.String(), "\n")
 }
