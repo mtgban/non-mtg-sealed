@@ -1,0 +1,201 @@
+name: sync
+
+run-name: sync (${{ inputs.game || 'all' }})
+
+on:
+  workflow_dispatch:
+    inputs:
+      game:
+        description: Which game to sync, or empty for all eight
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+# Two runs never overlap, and one in progress is left to finish.
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  # The matrix context is not available in a job level if, so the selection
+  # is applied by building the matrix itself.
+  select:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.select.outputs.matrix }}
+    steps:
+      # Every job works on the commit the run started from, and the commit
+      # job pushes it to master, so a run from another branch is refused.
+      - name: Refuse a run off master
+        env:
+          REF: ${{ github.ref }}
+        run: |
+          if [ "$REF" != "refs/heads/master" ]; then
+            echo "::error::run sync from master: it commits to master, and $REF is not master"
+            exit 1
+          fi
+
+      - id: select
+        env:
+          SELECTED: ${{ inputs.game }}
+        run: |
+          games='["riftbound","lorcana","onepiece","yugioh","fleshandblood","pokemon","gundam","palworld"]'
+          if [ -z "$SELECTED" ]; then
+            selection=$games
+          else
+            selection=$(jq -c --arg name "$SELECTED" '[.[] | select(. == $name)]' <<< "$games")
+          fi
+          if [ "$selection" = "[]" ]; then
+            echo "::error::unknown game: $SELECTED"
+            exit 1
+          fi
+          echo "Syncing: $selection"
+          echo "matrix=$selection" >> "$GITHUB_OUTPUT"
+
+  sync:
+    needs: select
+    runs-on: ubuntu-latest
+    strategy:
+      # A game that fails does not stop the others.
+      fail-fast: false
+      matrix:
+        game: ${{ fromJSON(needs.select.outputs.matrix) }}
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+
+      - name: Set up Go
+        uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+
+      # The venv links the image's Python, so the key moves with the image,
+      # and b2 is reinstalled, at its latest, whenever the image changes.
+      - name: Name the b2 cache
+        id: b2
+        run: echo "key=b2-$ImageOS-$ImageVersion" >> "$GITHUB_OUTPUT"
+
+      - name: Restore b2
+        uses: actions/cache@v6
+        with:
+          path: ~/b2
+          key: ${{ steps.b2.outputs.key }}
+
+      - name: Install b2
+        run: |
+          # Anything the restore left that does not run is installed over.
+          if ! "$HOME/b2/bin/b2" version > /dev/null 2>&1; then
+            PIPX_HOME="$HOME/b2/pipx" PIPX_BIN_DIR="$HOME/b2/bin" pipx install --force b2
+          fi
+          echo "$HOME/b2/bin" >> "$GITHUB_PATH"
+
+      - name: Download the datastore
+        env:
+          B2_APPLICATION_KEY_ID: ${{ secrets.B2_APPLICATION_KEY_ID_DATASTORE }}
+          B2_APPLICATION_KEY: ${{ secrets.B2_APPLICATION_KEY_DATASTORE }}
+          GAME: ${{ matrix.game }}
+        run: |
+          b2 file download --no-progress \
+            "b2://mtgban-datastore/$GAME/$GAME.json.xz" "$GAME.json.xz"
+          xz -d "$GAME.json.xz"
+
+      - name: Sync the set files to the datastore
+        env:
+          GAME: ${{ matrix.game }}
+        run: go run ./cmd/sealedids validate -game "$GAME" -datastore "$GAME.json"
+
+      - name: Build the output
+        env:
+          GAME: ${{ matrix.game }}
+        run: go run ./cmd/sealedids build -game "$GAME"
+
+      # Staged, so the artifact keeps the same layout whatever it holds.
+      - name: Stage the files
+        env:
+          GAME: ${{ matrix.game }}
+        run: |
+          shopt -s nullglob
+          mkdir -p "stage/data/$GAME" stage/outputs
+          files=("data/$GAME/"*.yaml)
+          if [ "${#files[@]}" -gt 0 ]; then
+            cp "${files[@]}" "stage/data/$GAME/"
+          fi
+          cp "outputs/$GAME.json" stage/outputs/
+
+      - name: Keep the files for the commit job
+        uses: actions/upload-artifact@v7
+        with:
+          name: sync-${{ matrix.game }}
+          path: stage
+          retention-days: 1
+
+  # The only job that writes to the branch, so the games cannot race on it.
+  # It runs after a game failed, but not after a cancel or a refused ref.
+  commit:
+    needs: [select, sync]
+    if: ${{ !cancelled() && needs.select.result == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      # The tree the games started from, so replacing their files whole
+      # cannot revert anything they did not see.
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+
+      # Outside the checkout, so the artifacts never show up as changes.
+      - name: Fetch what the games produced
+        uses: actions/download-artifact@v8
+        with:
+          pattern: sync-*
+          path: ${{ runner.temp }}/artifacts
+
+      # A game with no artifact failed and is left as it is. For one with an
+      # artifact the set files are replaced whole, so a file the sync
+      # deleted is deleted here too.
+      - name: Restore the files
+        run: |
+          shopt -s nullglob
+          for dir in "$RUNNER_TEMP"/artifacts/sync-*/; do
+            dir=${dir%/}
+            game=${dir##*/sync-}
+            mkdir -p "data/$game" outputs
+            rm -f "data/$game/"*.yaml
+            files=("$dir/data/$game/"*.yaml)
+            if [ "${#files[@]}" -gt 0 ]; then
+              cp "${files[@]}" "data/$game/"
+            fi
+            cp "$dir/outputs/$game.json" outputs/
+          done
+
+      # The push is refused if master moved since the run started; "Re-run
+      # failed jobs" reuses this commit and is refused again, so dispatch a
+      # new run, which starts from the new master.
+      - name: Commit and push
+        run: |
+          git add data outputs
+          if git diff --cached --quiet; then
+            echo "nothing changed"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: sync with the datastores"
+          git push origin HEAD:master
+
+      # After the push, so the games that worked are saved and the run still
+      # shows the ones that did not; it runs whether or not a commit was made.
+      - name: Fail if a game failed
+        if: ${{ !cancelled() }}
+        env:
+          RESULT: ${{ needs.sync.result }}
+        run: |
+          if [ "$RESULT" != "success" ]; then
+            echo "::error::the sync job ended as $RESULT"
+            exit 1
+          fi
