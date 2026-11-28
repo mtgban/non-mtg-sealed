@@ -134,8 +134,9 @@ jobs:
           GAME: ${{ matrix.game }}
         run: ./sealedids build -game "$GAME"
 
-      # Staged, so the artifact keeps the same layout whatever it holds. The
-      # status file carries propose's exit code to the commit job.
+      # Staged under the game's own directory, so the commit job finds it
+      # there however the download nests one artifact or eight. The status
+      # file carries propose's exit code to the commit job.
       - name: Stage the files
         if: ${{ steps.build.outcome == 'success' }}
         env:
@@ -144,13 +145,14 @@ jobs:
         run: |
           set -euo pipefail
           shopt -s nullglob
-          mkdir -p "stage/data/$GAME" stage/outputs
+          dir="stage/sync-$GAME"
+          mkdir -p "$dir/data/$GAME" "$dir/outputs"
           files=("data/$GAME/"*.yaml)
           if [ "${#files[@]}" -gt 0 ]; then
-            cp "${files[@]}" "stage/data/$GAME/"
+            cp "${files[@]}" "$dir/data/$GAME/"
           fi
-          cp "outputs/$GAME.json" stage/outputs/
-          echo "$CODE" > stage/propose-status
+          cp "outputs/$GAME.json" "$dir/outputs/"
+          echo "$CODE" > "$dir/propose-status"
 
       - name: Keep the files for the commit job
         if: ${{ steps.build.outcome == 'success' }}
@@ -191,10 +193,14 @@ jobs:
         with:
           pattern: sync-*
           path: ${{ runner.temp }}/artifacts
+          merge-multiple: true
 
       # A built game's files are replaced whole, deletions included; a game
-      # without an artifact is left as it is. Built games are listed.
+      # without an artifact is left as it is. Built games are listed, and
+      # finding none after every game passed is a fault here, not a quiet day.
       - name: Restore the files
+        env:
+          RESULT: ${{ needs.sync.result }}
         run: |
           set -euo pipefail
           shopt -s nullglob
@@ -211,6 +217,10 @@ jobs:
             cp "$dir/outputs/$game.json" outputs/
             echo "$game" >> "$RUNNER_TEMP/built"
           done
+          if [ ! -s "$RUNNER_TEMP/built" ] && [ "$RESULT" = "success" ]; then
+            echo "::error::the games passed but none of their files were found"
+            exit 1
+          fi
 
       # Pushed even with nothing to commit: a run on a commit master has
       # moved past is refused, so it never uploads an older tree. To retry,
