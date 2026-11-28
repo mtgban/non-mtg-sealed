@@ -1,0 +1,17 @@
+code: ST09
+products:
+  'Starter Deck 09: Destiny Ignition':
+    identifiers:
+      tcgplayerProductId: "680468"
+      mcmId: "908757"
+      cardtraderId: "374970"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 09: Destiny Ignition Display':
+    identifiers:
+      tcgplayerProductId: "680469"
+  'Starter Deck 09: Destiny Ignition Display Case':
+    identifiers:
+      tcgplayerProductId: "680470"
+  'Starter Deck: Destiny Ignition Bonus Pack':
+    identifiers:
+      tcgplayerProductId: "680471"

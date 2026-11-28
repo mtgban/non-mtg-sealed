@@ -1,0 +1,17 @@
+code: ST13
+products:
+  'Starter Deck 13: Silent Barrage':
+    identifiers:
+      tcgplayerProductId: "710638"
+      mcmId: "908761"
+      cardtraderId: "376100"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 13: Silent Barrage Display':
+    identifiers:
+      tcgplayerProductId: "710640"
+  'Starter Deck 13: Silent Barrage Display Case':
+    identifiers:
+      tcgplayerProductId: "710641"
+  'Starter Deck: Silent Barrage Bonus Pack':
+    identifiers:
+      tcgplayerProductId: "710642"

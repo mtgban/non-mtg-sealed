@@ -1,0 +1,26 @@
+code: GD04
+products:
+  Phantom Aria Booster Box:
+    identifiers:
+      tcgplayerProductId: "682302"
+      mcmId: "908781"
+      cardtraderId: "372286"
+    proposed: [mcmId, cardtraderId]
+  Phantom Aria Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "682303"
+      mcmId: "909662"
+      cardtraderId: "372287"
+    proposed: [mcmId, cardtraderId]
+  Phantom Aria Booster Pack:
+    identifiers:
+      tcgplayerProductId: "682301"
+      mcmId: "908774"
+      cardtraderId: "372285"
+    proposed: [mcmId, cardtraderId]
+  Phantom Aria Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "691191"
+  Phantom Aria Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "693616"

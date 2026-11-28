@@ -1,0 +1,17 @@
+code: ST08
+products:
+  'Starter Deck 08: Flash of Radiance':
+    identifiers:
+      tcgplayerProductId: "662118"
+      mcmId: "908756"
+      cardtraderId: "364767"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 08: Flash of Radiance Display':
+    identifiers:
+      tcgplayerProductId: "662119"
+  'Starter Deck 08: Flash of Radiance Display Case':
+    identifiers:
+      tcgplayerProductId: "662120"
+  'Starter Deck: Flash of Radiance Bonus Pack':
+    identifiers:
+      tcgplayerProductId: "672971"

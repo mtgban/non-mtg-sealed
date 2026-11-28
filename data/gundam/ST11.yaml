@@ -1,0 +1,17 @@
+code: ST11
+products:
+  'Starter Deck 11: Aquatic Assault':
+    identifiers:
+      tcgplayerProductId: "710628"
+      mcmId: "908759"
+      cardtraderId: "376098"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 11: Aquatic Assault Display':
+    identifiers:
+      tcgplayerProductId: "710631"
+  'Starter Deck 11: Aquatic Assault Display Case':
+    identifiers:
+      tcgplayerProductId: "710632"
+  'Starter Deck: Aquatic Assault Bonus Pack':
+    identifiers:
+      tcgplayerProductId: "710633"

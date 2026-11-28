@@ -1,0 +1,33 @@
+code: ST04
+products:
+  'Starter Deck 04: SEED Strike':
+    identifiers:
+      tcgplayerProductId: "619173"
+      mcmId: "908752"
+      cardtraderId: "341515"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 04: SEED Strike - Gundam Assemble Starter Set':
+    identifiers:
+      tcgplayerProductId: "619178"
+      mcmId: "909669"
+      cardtraderId: "341520"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 04: SEED Strike - Gundam Assemble Starter Set Display':
+    identifiers:
+      tcgplayerProductId: "619179"
+  'Starter Deck 04: SEED Strike - Gundam Assemble Starter Set Display Case':
+    identifiers:
+      tcgplayerProductId: "619180"
+  'Starter Deck 04: SEED Strike Display':
+    identifiers:
+      tcgplayerProductId: "619176"
+      cardtraderId: "341524"
+    proposed: [cardtraderId]
+  'Starter Deck 04: SEED Strike Display Case':
+    identifiers:
+      tcgplayerProductId: "619177"
+  'Starter Deck: SEED Strike Bonus Pack':
+    identifiers:
+      tcgplayerProductId: "643144"
+      cardtraderId: "341529"
+    proposed: [cardtraderId]

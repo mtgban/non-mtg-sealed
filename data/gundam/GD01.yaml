@@ -1,0 +1,26 @@
+code: GD01
+products:
+  Newtype Rising Booster Box:
+    identifiers:
+      tcgplayerProductId: "619072"
+      mcmId: "908778"
+      cardtraderId: "341508"
+    proposed: [mcmId, cardtraderId]
+  Newtype Rising Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "619073"
+      mcmId: "909659"
+      cardtraderId: "366664"
+    proposed: [mcmId, cardtraderId]
+  Newtype Rising Booster Pack:
+    identifiers:
+      tcgplayerProductId: "619067"
+      mcmId: "908771"
+      cardtraderId: "341525"
+    proposed: [mcmId, cardtraderId]
+  Newtype Rising Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "651983"
+  Newtype Rising Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "651984"

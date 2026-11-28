@@ -1,0 +1,17 @@
+code: ST14
+products:
+  'Starter Deck 14: Heavy Dominion':
+    identifiers:
+      tcgplayerProductId: "710643"
+      mcmId: "908762"
+      cardtraderId: "376101"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 14: Heavy Dominion Display':
+    identifiers:
+      tcgplayerProductId: "710644"
+  'Starter Deck 14: Heavy Dominion Display Case':
+    identifiers:
+      tcgplayerProductId: "710646"
+  'Starter Deck: Heavy Dominion Bonus Pack':
+    identifiers:
+      tcgplayerProductId: "710647"

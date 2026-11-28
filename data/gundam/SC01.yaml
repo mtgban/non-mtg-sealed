@@ -1,0 +1,14 @@
+code: SC01
+products:
+  Deck Build Box Freedom Ascension Bonus Pack:
+    identifiers:
+      tcgplayerProductId: "712924"
+  Freedom Ascension Deck Build Box:
+    identifiers:
+      tcgplayerProductId: "693625"
+      mcmId: "909258"
+      cardtraderId: "376110"
+    proposed: [mcmId, cardtraderId]
+  Freedom Ascension Deck Build Box Case:
+    identifiers:
+      tcgplayerProductId: "693626"

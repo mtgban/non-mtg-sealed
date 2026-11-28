@@ -1,0 +1,26 @@
+code: GD02
+products:
+  Dual Impact Booster Box:
+    identifiers:
+      tcgplayerProductId: "650748"
+      mcmId: "908779"
+      cardtraderId: "353541"
+    proposed: [mcmId, cardtraderId]
+  Dual Impact Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "650749"
+      mcmId: "909660"
+      cardtraderId: "366665"
+    proposed: [mcmId, cardtraderId]
+  Dual Impact Booster Pack:
+    identifiers:
+      tcgplayerProductId: "650747"
+      mcmId: "908772"
+      cardtraderId: "353542"
+    proposed: [mcmId, cardtraderId]
+  Dual Impact Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "660721"
+  Dual Impact Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "678553"

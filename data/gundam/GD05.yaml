@@ -1,0 +1,31 @@
+code: GD05
+products:
+  Freedom Ascension Booster Box:
+    identifiers:
+      tcgplayerProductId: "693621"
+      mcmId: "908783"
+      cardtraderId: "376108"
+      miniaturemarketId: "019cd43f18d5728a92183ab1b037ff11"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Freedom Ascension Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "693622"
+      mcmId: "909663"
+      cardtraderId: "397722"
+    proposed: [mcmId, cardtraderId]
+  Freedom Ascension Booster Pack:
+    identifiers:
+      tcgplayerProductId: "693620"
+      mcmId: "908775"
+      cardtraderId: "376102"
+      miniaturemarketId: "019cd43f1c6671f09cef14a9bb04c5c8"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Freedom Ascension Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "693623"
+  Freedom Ascension Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "693624"
+  Freedom Ascension Sleeved Booster Pack Case:
+    identifiers:
+      tcgplayerProductId: "711242"

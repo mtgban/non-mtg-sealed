@@ -1,0 +1,18 @@
+code: ST05
+products:
+  'Starter Deck 05: Iron Bloom':
+    identifiers:
+      tcgplayerProductId: "650741"
+      mcmId: "908753"
+      cardtraderId: "351197"
+      miniaturemarketId: "26e394a2a4263fa1331c50237ab0d030"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  'Starter Deck 05: Iron Bloom Display':
+    identifiers:
+      tcgplayerProductId: "650742"
+  'Starter Deck 05: Iron Bloom Display Case':
+    identifiers:
+      tcgplayerProductId: "650743"
+  'Starter Deck: Iron Bloom Bonus Pack':
+    identifiers:
+      tcgplayerProductId: "670919"

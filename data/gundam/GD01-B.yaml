@@ -1,0 +1,13 @@
+code: GD01-B
+products:
+  Gundam Card Game Edition Beta Box:
+    identifiers:
+      tcgplayerProductId: "617436"
+      mcmId: "909257"
+      cardtraderId: "341509"
+    proposed: [mcmId, cardtraderId]
+  Gundam Card Game Edition Beta Pack:
+    identifiers:
+      tcgplayerProductId: "617437"
+      cardtraderId: "341530"
+    proposed: [cardtraderId]

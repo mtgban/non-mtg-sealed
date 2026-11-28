@@ -1,0 +1,25 @@
+code: GD06
+products:
+  Stardust Trails Booster Box:
+    identifiers:
+      tcgplayerProductId: "710652"
+      mcmId: "908784"
+      cardtraderId: "376109"
+      miniaturemarketId: "019fd36d60c170f4831c1ea6480c94a4"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Stardust Trails Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "710653"
+      mcmId: "909664"
+      cardtraderId: "406518"
+    proposed: [mcmId, cardtraderId]
+  Stardust Trails Booster Pack:
+    identifiers:
+      tcgplayerProductId: "710651"
+      mcmId: "908776"
+      cardtraderId: "376103"
+      miniaturemarketId: "019fd36d6bb673d8969ff4365f67ff5c"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Stardust Trails Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "710654"

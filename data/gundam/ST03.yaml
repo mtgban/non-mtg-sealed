@@ -1,0 +1,33 @@
+code: ST03
+products:
+  'Starter Deck 03: Zeon''s Rush':
+    identifiers:
+      tcgplayerProductId: "619148"
+      mcmId: "908751"
+      cardtraderId: "341514"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 03: Zeon''s Rush - Gundam Assemble Starter Set':
+    identifiers:
+      tcgplayerProductId: "619162"
+      mcmId: "909668"
+      cardtraderId: "341518"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 03: Zeon''s Rush - Gundam Assemble Starter Set Display':
+    identifiers:
+      tcgplayerProductId: "619164"
+  'Starter Deck 03: Zeon''s Rush - Gundam Assemble Starter Set Display Case':
+    identifiers:
+      tcgplayerProductId: "619167"
+  'Starter Deck 03: Zeon''s Rush Display':
+    identifiers:
+      tcgplayerProductId: "619151"
+      cardtraderId: "341523"
+    proposed: [cardtraderId]
+  'Starter Deck 03: Zeon''s Rush Display Case':
+    identifiers:
+      tcgplayerProductId: "619157"
+  'Starter Deck: Zeon''s Rush Bonus Pack':
+    identifiers:
+      tcgplayerProductId: "643143"
+      cardtraderId: "341528"
+    proposed: [cardtraderId]

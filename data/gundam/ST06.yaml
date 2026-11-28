@@ -1,0 +1,18 @@
+code: ST06
+products:
+  'Starter Deck 06: Clan Unity':
+    identifiers:
+      tcgplayerProductId: "650744"
+      mcmId: "908754"
+      cardtraderId: "353545"
+      miniaturemarketId: "00fc8e087bf514db3bb3159c76f3f03e"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  'Starter Deck 06: Clan Unity Display':
+    identifiers:
+      tcgplayerProductId: "650745"
+  'Starter Deck 06: Clan Unity Display Case':
+    identifiers:
+      tcgplayerProductId: "650746"
+  'Starter Deck: Clan Unity Bonus Pack':
+    identifiers:
+      tcgplayerProductId: "670920"

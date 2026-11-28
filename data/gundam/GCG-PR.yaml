@@ -1,0 +1,145 @@
+code: GCG-PR
+products:
+  1st Anniversary Event Pack:
+    identifiers:
+      tcgplayerProductId: "713275"
+      mcmId: "917568"
+      cardtraderId: "406366"
+    proposed: [mcmId, cardtraderId]
+  1st Anniversary Resource Pack:
+    identifiers:
+      tcgplayerProductId: "717866"
+      mcmId: "917561"
+      cardtraderId: "418380"
+    proposed: [mcmId, cardtraderId]
+  First Anniversary Event Pack:
+    identifiers:
+      tcgplayerProductId: "717407"
+  G Generation Eternal Collaboration Pack:
+    identifiers:
+      tcgplayerProductId: "671150"
+  Gundam Card Game Accessory and Card Set 01 FIRST COMBAT [EVX01]:
+    identifiers:
+      tcgplayerProductId: "641688"
+      mcmId: "914236"
+      cardtraderId: "341510"
+    proposed: [mcmId, cardtraderId]
+  Premium Card Collection 01 [EVX05]:
+    identifiers:
+      tcgplayerProductId: "670968"
+  'Premium Card Collection GUNDAM ASSEMBLE - Mobile Suit Gundam: GQuuuuuuX- [PC02A]':
+    identifiers:
+      tcgplayerProductId: "679514"
+      mcmId: "925947"
+      cardtraderId: "375598"
+    proposed: [mcmId, cardtraderId]
+  'Premium Card Collection GUNDAM ASSEMBLE - Mobile Suit Gundam: Iron-Blooded Orphans - [PC01A]':
+    identifiers:
+      tcgplayerProductId: "679506"
+      mcmId: "925948"
+    proposed: [mcmId]
+  'Premium Card Collection GUNDAM ASSEMBLE Case - Mobile Suit Gundam: GQuuuuuuX- [PC02A]':
+    identifiers:
+      tcgplayerProductId: "679518"
+  'Premium Card Collection GUNDAM ASSEMBLE Case - Mobile Suit Gundam: Iron-Blooded Orphans - [PC01A]':
+    identifiers:
+      tcgplayerProductId: "679511"
+  'Premium Card Collection GUNDAM ASSEMBLE Display - Mobile Suit Gundam: GQuuuuuuX- [PC02A]':
+    identifiers:
+      tcgplayerProductId: "679516"
+  'Premium Card Collection GUNDAM ASSEMBLE Display - Mobile Suit Gundam: Iron-Blooded Orphans - [PC01A]':
+    identifiers:
+      tcgplayerProductId: "679508"
+  ST11-ST14 Release Event Pack:
+    identifiers:
+      tcgplayerProductId: "722741"
+  Storage Box & Resource Card Set [EVX07]:
+    identifiers:
+      tcgplayerProductId: "708431"
+  Store Tournament Participation Pack 01:
+    identifiers:
+      tcgplayerProductId: "656288"
+      mcmId: "909524"
+      cardtraderId: "385271"
+    proposed: [mcmId, cardtraderId]
+  Store Tournament Participation Pack 02:
+    identifiers:
+      tcgplayerProductId: "671146"
+      mcmId: "909525"
+      cardtraderId: "385281"
+    proposed: [mcmId, cardtraderId]
+  Store Tournament Participation Pack 03:
+    identifiers:
+      tcgplayerProductId: "671155"
+      mcmId: "909526"
+      cardtraderId: "385282"
+    proposed: [mcmId, cardtraderId]
+  Store Tournament Participation Pack 04:
+    identifiers:
+      tcgplayerProductId: "708471"
+      mcmId: "917562"
+      cardtraderId: "385283"
+    proposed: [mcmId, cardtraderId]
+  Store Tournament Participation Pack 05:
+    identifiers:
+      tcgplayerProductId: "708472"
+      mcmId: "917566"
+      cardtraderId: "418385"
+    proposed: [mcmId, cardtraderId]
+  Store Tournament Participation Pack 06:
+    identifiers:
+      tcgplayerProductId: "721556"
+      mcmId: "917567"
+      cardtraderId: "418387"
+    proposed: [mcmId, cardtraderId]
+  Store Tournament Winner Pack 01:
+    identifiers:
+      tcgplayerProductId: "656289"
+      mcmId: "909527"
+      cardtraderId: "385272"
+    proposed: [mcmId, cardtraderId]
+  Store Tournament Winner Pack 02:
+    identifiers:
+      tcgplayerProductId: "671153"
+      mcmId: "909528"
+      cardtraderId: "385273"
+    proposed: [mcmId, cardtraderId]
+  Store Tournament Winner Pack 03:
+    identifiers:
+      tcgplayerProductId: "671158"
+      mcmId: "909529"
+      cardtraderId: "385274"
+    proposed: [mcmId, cardtraderId]
+  Store Tournament Winner Pack 04:
+    identifiers:
+      tcgplayerProductId: "708469"
+      mcmId: "917563"
+      cardtraderId: "385275"
+    proposed: [mcmId, cardtraderId]
+  Store Tournament Winner Pack 05:
+    identifiers:
+      tcgplayerProductId: "708470"
+      mcmId: "917564"
+      cardtraderId: "418381"
+    proposed: [mcmId, cardtraderId]
+  Store Tournament Winner Pack 06:
+    identifiers:
+      tcgplayerProductId: "721557"
+      mcmId: "917565"
+      cardtraderId: "418384"
+    proposed: [mcmId, cardtraderId]
+  '[EVX09] Special Booster Bundle 01':
+    identifiers:
+      tcgplayerProductId: "717019"
+  '[PB01] Gundam Card Game Premium Accessory Set - Mobile Suit Gundam Wing':
+    identifiers:
+      tcgplayerProductId: "685689"
+      mcmId: "914234"
+      cardtraderId: "353483"
+    proposed: [mcmId, cardtraderId]
+  '[PB02] Gundam Card Game Premium Accessory Set - Mobile Suit Gundam: Iron-Blooded Orphans':
+    identifiers:
+      tcgplayerProductId: "701482"
+      mcmId: "914235"
+      cardtraderId: "353485"
+    proposed: [mcmId, cardtraderId]

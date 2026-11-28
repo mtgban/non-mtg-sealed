@@ -1,0 +1,14 @@
+code: ST10
+products:
+  'Starter Deck 10: Generation Pulse':
+    identifiers:
+      tcgplayerProductId: "693099"
+      mcmId: "908758"
+      cardtraderId: "376097"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 10: Generation Pulse Display':
+    identifiers:
+      tcgplayerProductId: "693100"
+  'Starter Deck 10: Generation Pulse Display Case':
+    identifiers:
+      tcgplayerProductId: "693101"

@@ -1,0 +1,26 @@
+code: GD03
+products:
+  Steel Requiem Booster Box:
+    identifiers:
+      tcgplayerProductId: "662114"
+      mcmId: "908780"
+      cardtraderId: "359467"
+    proposed: [mcmId, cardtraderId]
+  Steel Requiem Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "662115"
+      mcmId: "909661"
+      cardtraderId: "366666"
+    proposed: [mcmId, cardtraderId]
+  Steel Requiem Booster Pack:
+    identifiers:
+      tcgplayerProductId: "662113"
+      mcmId: "908773"
+      cardtraderId: "359468"
+    proposed: [mcmId, cardtraderId]
+  Steel Requiem Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "662117"
+  Steel Requiem Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "678554"

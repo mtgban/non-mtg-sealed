@@ -1,0 +1,17 @@
+code: ST12
+products:
+  'Starter Deck 12: Raging Onslaught':
+    identifiers:
+      tcgplayerProductId: "710634"
+      mcmId: "908760"
+      cardtraderId: "376099"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 12: Raging Onslaught Display':
+    identifiers:
+      tcgplayerProductId: "710635"
+  'Starter Deck 12: Raging Onslaught Display Case':
+    identifiers:
+      tcgplayerProductId: "710637"
+  'Starter Deck: Raging Onslaught Bonus Pack':
+    identifiers:
+      tcgplayerProductId: "710639"

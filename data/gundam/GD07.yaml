@@ -1,0 +1,20 @@
+code: GD07
+products:
+  Blazing Fist Booster Box:
+    identifiers:
+      tcgplayerProductId: "735345"
+      cardtraderId: "402866"
+    proposed: [cardtraderId]
+  Blazing Fist Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "735347"
+      cardtraderId: "406519"
+    proposed: [cardtraderId]
+  Blazing Fist Booster Pack:
+    identifiers:
+      tcgplayerProductId: "735340"
+      cardtraderId: "402867"
+    proposed: [cardtraderId]
+  Blazing Fist Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "735342"

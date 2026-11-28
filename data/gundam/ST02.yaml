@@ -1,0 +1,33 @@
+code: ST02
+products:
+  'Starter Deck 02: Wings of Advance':
+    identifiers:
+      tcgplayerProductId: "619107"
+      mcmId: "908750"
+      cardtraderId: "341512"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 02: Wings of Advance - Gundam Assemble Starter Set':
+    identifiers:
+      tcgplayerProductId: "619111"
+      mcmId: "909667"
+      cardtraderId: "341517"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 02: Wings of Advance - Gundam Assemble Starter Set Display':
+    identifiers:
+      tcgplayerProductId: "619136"
+  'Starter Deck 02: Wings of Advance - Gundam Assemble Starter Set Display Case':
+    identifiers:
+      tcgplayerProductId: "619137"
+  'Starter Deck 02: Wings of Advance Display':
+    identifiers:
+      tcgplayerProductId: "619112"
+  'Starter Deck 02: Wings of Advance Display Case':
+    identifiers:
+      tcgplayerProductId: "619114"
+      cardtraderId: "341522"
+    proposed: [cardtraderId]
+  'Starter Deck: Wings of Advance Bonus Pack':
+    identifiers:
+      tcgplayerProductId: "643142"
+      cardtraderId: "341527"
+    proposed: [cardtraderId]

@@ -1,0 +1,20 @@
+code: EB01
+products:
+  Eternal Nexus Booster Box:
+    identifiers:
+      tcgplayerProductId: "693103"
+      mcmId: "908782"
+      cardtraderId: "376107"
+    proposed: [mcmId, cardtraderId]
+  Eternal Nexus Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "693104"
+      mcmId: "909665"
+      cardtraderId: "399550"
+    proposed: [mcmId, cardtraderId]
+  Eternal Nexus Booster Pack:
+    identifiers:
+      tcgplayerProductId: "693102"
+      mcmId: "908777"
+      cardtraderId: "376106"
+    proposed: [mcmId, cardtraderId]

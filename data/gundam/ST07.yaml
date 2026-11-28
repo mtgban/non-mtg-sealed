@@ -1,0 +1,17 @@
+code: ST07
+products:
+  'Starter Deck 07: Celestial Drive':
+    identifiers:
+      tcgplayerProductId: "662121"
+      mcmId: "908755"
+      cardtraderId: "364768"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 07: Celestial Drive Display':
+    identifiers:
+      tcgplayerProductId: "662122"
+  'Starter Deck 07: Celestial Drive Display Case':
+    identifiers:
+      tcgplayerProductId: "662123"
+  'Starter Deck: Celestial Drive Bonus Pack':
+    identifiers:
+      tcgplayerProductId: "672972"

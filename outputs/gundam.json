@@ -1,1 +1,124 @@
-{}
+{
+  "EB01": {
+    "Eternal Nexus Booster Box": {"tcgplayerProductId": "693103", "mcmId": "908782", "cardtraderId": "376107"},
+    "Eternal Nexus Booster Box Case": {"tcgplayerProductId": "693104", "mcmId": "909665", "cardtraderId": "399550"},
+    "Eternal Nexus Booster Pack": {"tcgplayerProductId": "693102", "mcmId": "908777", "cardtraderId": "376106"}
+  },
+  "GCG-PR": {
+    "1st Anniversary Event Pack": {"tcgplayerProductId": "713275", "mcmId": "917568", "cardtraderId": "406366"},
+    "1st Anniversary Resource Pack": {"tcgplayerProductId": "717866", "mcmId": "917561", "cardtraderId": "418380"},
+    "Gundam Card Game Accessory and Card Set 01 FIRST COMBAT [EVX01]": {"tcgplayerProductId": "641688", "mcmId": "914236", "cardtraderId": "341510"},
+    "Premium Card Collection GUNDAM ASSEMBLE - Mobile Suit Gundam: GQuuuuuuX- [PC02A]": {"tcgplayerProductId": "679514", "mcmId": "925947", "cardtraderId": "375598"},
+    "Premium Card Collection GUNDAM ASSEMBLE - Mobile Suit Gundam: Iron-Blooded Orphans - [PC01A]": {"tcgplayerProductId": "679506", "mcmId": "925948"},
+    "Store Tournament Participation Pack 01": {"tcgplayerProductId": "656288", "mcmId": "909524", "cardtraderId": "385271"},
+    "Store Tournament Participation Pack 02": {"tcgplayerProductId": "671146", "mcmId": "909525", "cardtraderId": "385281"},
+    "Store Tournament Participation Pack 03": {"tcgplayerProductId": "671155", "mcmId": "909526", "cardtraderId": "385282"},
+    "Store Tournament Participation Pack 04": {"tcgplayerProductId": "708471", "mcmId": "917562", "cardtraderId": "385283"},
+    "Store Tournament Participation Pack 05": {"tcgplayerProductId": "708472", "mcmId": "917566", "cardtraderId": "418385"},
+    "Store Tournament Participation Pack 06": {"tcgplayerProductId": "721556", "mcmId": "917567", "cardtraderId": "418387"},
+    "Store Tournament Winner Pack 01": {"tcgplayerProductId": "656289", "mcmId": "909527", "cardtraderId": "385272"},
+    "Store Tournament Winner Pack 02": {"tcgplayerProductId": "671153", "mcmId": "909528", "cardtraderId": "385273"},
+    "Store Tournament Winner Pack 03": {"tcgplayerProductId": "671158", "mcmId": "909529", "cardtraderId": "385274"},
+    "Store Tournament Winner Pack 04": {"tcgplayerProductId": "708469", "mcmId": "917563", "cardtraderId": "385275"},
+    "Store Tournament Winner Pack 05": {"tcgplayerProductId": "708470", "mcmId": "917564", "cardtraderId": "418381"},
+    "Store Tournament Winner Pack 06": {"tcgplayerProductId": "721557", "mcmId": "917565", "cardtraderId": "418384"},
+    "[PB01] Gundam Card Game Premium Accessory Set - Mobile Suit Gundam Wing": {"tcgplayerProductId": "685689", "mcmId": "914234", "cardtraderId": "353483"},
+    "[PB02] Gundam Card Game Premium Accessory Set - Mobile Suit Gundam: Iron-Blooded Orphans": {"tcgplayerProductId": "701482", "mcmId": "914235", "cardtraderId": "353485"}
+  },
+  "GD01": {
+    "Newtype Rising Booster Box": {"tcgplayerProductId": "619072", "mcmId": "908778", "cardtraderId": "341508"},
+    "Newtype Rising Booster Box Case": {"tcgplayerProductId": "619073", "mcmId": "909659", "cardtraderId": "366664"},
+    "Newtype Rising Booster Pack": {"tcgplayerProductId": "619067", "mcmId": "908771", "cardtraderId": "341525"}
+  },
+  "GD01-B": {
+    "Gundam Card Game Edition Beta Box": {"tcgplayerProductId": "617436", "mcmId": "909257", "cardtraderId": "341509"},
+    "Gundam Card Game Edition Beta Pack": {"tcgplayerProductId": "617437", "cardtraderId": "341530"}
+  },
+  "GD02": {
+    "Dual Impact Booster Box": {"tcgplayerProductId": "650748", "mcmId": "908779", "cardtraderId": "353541"},
+    "Dual Impact Booster Box Case": {"tcgplayerProductId": "650749", "mcmId": "909660", "cardtraderId": "366665"},
+    "Dual Impact Booster Pack": {"tcgplayerProductId": "650747", "mcmId": "908772", "cardtraderId": "353542"}
+  },
+  "GD03": {
+    "Steel Requiem Booster Box": {"tcgplayerProductId": "662114", "mcmId": "908780", "cardtraderId": "359467"},
+    "Steel Requiem Booster Box Case": {"tcgplayerProductId": "662115", "mcmId": "909661", "cardtraderId": "366666"},
+    "Steel Requiem Booster Pack": {"tcgplayerProductId": "662113", "mcmId": "908773", "cardtraderId": "359468"}
+  },
+  "GD04": {
+    "Phantom Aria Booster Box": {"tcgplayerProductId": "682302", "mcmId": "908781", "cardtraderId": "372286"},
+    "Phantom Aria Booster Box Case": {"tcgplayerProductId": "682303", "mcmId": "909662", "cardtraderId": "372287"},
+    "Phantom Aria Booster Pack": {"tcgplayerProductId": "682301", "mcmId": "908774", "cardtraderId": "372285"}
+  },
+  "GD05": {
+    "Freedom Ascension Booster Box": {"tcgplayerProductId": "693621", "mcmId": "908783", "cardtraderId": "376108", "miniaturemarketId": "019cd43f18d5728a92183ab1b037ff11"},
+    "Freedom Ascension Booster Box Case": {"tcgplayerProductId": "693622", "mcmId": "909663", "cardtraderId": "397722"},
+    "Freedom Ascension Booster Pack": {"tcgplayerProductId": "693620", "mcmId": "908775", "cardtraderId": "376102", "miniaturemarketId": "019cd43f1c6671f09cef14a9bb04c5c8"}
+  },
+  "GD06": {
+    "Stardust Trails Booster Box": {"tcgplayerProductId": "710652", "mcmId": "908784", "cardtraderId": "376109", "miniaturemarketId": "019fd36d60c170f4831c1ea6480c94a4"},
+    "Stardust Trails Booster Box Case": {"tcgplayerProductId": "710653", "mcmId": "909664", "cardtraderId": "406518"},
+    "Stardust Trails Booster Pack": {"tcgplayerProductId": "710651", "mcmId": "908776", "cardtraderId": "376103", "miniaturemarketId": "019fd36d6bb673d8969ff4365f67ff5c"}
+  },
+  "GD07": {
+    "Blazing Fist Booster Box": {"tcgplayerProductId": "735345", "cardtraderId": "402866"},
+    "Blazing Fist Booster Box Case": {"tcgplayerProductId": "735347", "cardtraderId": "406519"},
+    "Blazing Fist Booster Pack": {"tcgplayerProductId": "735340", "cardtraderId": "402867"}
+  },
+  "SC01": {
+    "Freedom Ascension Deck Build Box": {"tcgplayerProductId": "693625", "mcmId": "909258", "cardtraderId": "376110"}
+  },
+  "ST01": {
+    "Starter Deck 01: Heroic Beginnings": {"tcgplayerProductId": "619080", "mcmId": "908749", "cardtraderId": "341513"},
+    "Starter Deck 01: Heroic Beginnings - Gundam Assemble Starter Set": {"tcgplayerProductId": "619085", "mcmId": "909666", "cardtraderId": "341516"},
+    "Starter Deck 01: Heroic Beginnings Display": {"tcgplayerProductId": "619092", "cardtraderId": "341521"},
+    "Starter Deck: Heroic Beginnings Bonus Pack": {"tcgplayerProductId": "643141", "cardtraderId": "341526"}
+  },
+  "ST02": {
+    "Starter Deck 02: Wings of Advance": {"tcgplayerProductId": "619107", "mcmId": "908750", "cardtraderId": "341512"},
+    "Starter Deck 02: Wings of Advance - Gundam Assemble Starter Set": {"tcgplayerProductId": "619111", "mcmId": "909667", "cardtraderId": "341517"},
+    "Starter Deck 02: Wings of Advance Display Case": {"tcgplayerProductId": "619114", "cardtraderId": "341522"},
+    "Starter Deck: Wings of Advance Bonus Pack": {"tcgplayerProductId": "643142", "cardtraderId": "341527"}
+  },
+  "ST03": {
+    "Starter Deck 03: Zeon's Rush": {"tcgplayerProductId": "619148", "mcmId": "908751", "cardtraderId": "341514"},
+    "Starter Deck 03: Zeon's Rush - Gundam Assemble Starter Set": {"tcgplayerProductId": "619162", "mcmId": "909668", "cardtraderId": "341518"},
+    "Starter Deck 03: Zeon's Rush Display": {"tcgplayerProductId": "619151", "cardtraderId": "341523"},
+    "Starter Deck: Zeon's Rush Bonus Pack": {"tcgplayerProductId": "643143", "cardtraderId": "341528"}
+  },
+  "ST04": {
+    "Starter Deck 04: SEED Strike": {"tcgplayerProductId": "619173", "mcmId": "908752", "cardtraderId": "341515"},
+    "Starter Deck 04: SEED Strike - Gundam Assemble Starter Set": {"tcgplayerProductId": "619178", "mcmId": "909669", "cardtraderId": "341520"},
+    "Starter Deck 04: SEED Strike Display": {"tcgplayerProductId": "619176", "cardtraderId": "341524"},
+    "Starter Deck: SEED Strike Bonus Pack": {"tcgplayerProductId": "643144", "cardtraderId": "341529"}
+  },
+  "ST05": {
+    "Starter Deck 05: Iron Bloom": {"tcgplayerProductId": "650741", "mcmId": "908753", "cardtraderId": "351197", "miniaturemarketId": "26e394a2a4263fa1331c50237ab0d030"}
+  },
+  "ST06": {
+    "Starter Deck 06: Clan Unity": {"tcgplayerProductId": "650744", "mcmId": "908754", "cardtraderId": "353545", "miniaturemarketId": "00fc8e087bf514db3bb3159c76f3f03e"}
+  },
+  "ST07": {
+    "Starter Deck 07: Celestial Drive": {"tcgplayerProductId": "662121", "mcmId": "908755", "cardtraderId": "364768"}
+  },
+  "ST08": {
+    "Starter Deck 08: Flash of Radiance": {"tcgplayerProductId": "662118", "mcmId": "908756", "cardtraderId": "364767"}
+  },
+  "ST09": {
+    "Starter Deck 09: Destiny Ignition": {"tcgplayerProductId": "680468", "mcmId": "908757", "cardtraderId": "374970"}
+  },
+  "ST10": {
+    "Starter Deck 10: Generation Pulse": {"tcgplayerProductId": "693099", "mcmId": "908758", "cardtraderId": "376097"}
+  },
+  "ST11": {
+    "Starter Deck 11: Aquatic Assault": {"tcgplayerProductId": "710628", "mcmId": "908759", "cardtraderId": "376098"}
+  },
+  "ST12": {
+    "Starter Deck 12: Raging Onslaught": {"tcgplayerProductId": "710634", "mcmId": "908760", "cardtraderId": "376099"}
+  },
+  "ST13": {
+    "Starter Deck 13: Silent Barrage": {"tcgplayerProductId": "710638", "mcmId": "908761", "cardtraderId": "376100"}
+  },
+  "ST14": {
+    "Starter Deck 14: Heavy Dominion": {"tcgplayerProductId": "710643", "mcmId": "908762", "cardtraderId": "376101"}
+  }
+}

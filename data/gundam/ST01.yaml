@@ -1,0 +1,33 @@
+code: ST01
+products:
+  'Starter Deck 01: Heroic Beginnings':
+    identifiers:
+      tcgplayerProductId: "619080"
+      mcmId: "908749"
+      cardtraderId: "341513"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 01: Heroic Beginnings - Gundam Assemble Starter Set':
+    identifiers:
+      tcgplayerProductId: "619085"
+      mcmId: "909666"
+      cardtraderId: "341516"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 01: Heroic Beginnings - Gundam Assemble Starter Set Display':
+    identifiers:
+      tcgplayerProductId: "619097"
+  'Starter Deck 01: Heroic Beginnings - Gundam Assemble Starter Set Display Case':
+    identifiers:
+      tcgplayerProductId: "619098"
+  'Starter Deck 01: Heroic Beginnings Display':
+    identifiers:
+      tcgplayerProductId: "619092"
+      cardtraderId: "341521"
+    proposed: [cardtraderId]
+  'Starter Deck 01: Heroic Beginnings Display Case':
+    identifiers:
+      tcgplayerProductId: "619102"
+  'Starter Deck: Heroic Beginnings Bonus Pack':
+    identifiers:
+      tcgplayerProductId: "643141"
+      cardtraderId: "341526"
+    proposed: [cardtraderId]
