@@ -1,0 +1,22 @@
+code: DTD
+products:
+  Dusk Till Dawn Booster Box:
+    identifiers:
+      tcgplayerProductId: "496434"
+      mcmId: "719665"
+      cardtraderId: "247360"
+      scgId: "SLD-FAB-BBX-DTD-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Dusk Till Dawn Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "496436"
+      mcmId: "720953"
+      scgId: "SLD-FAB-BBX-DTDCASE-EN"
+    proposed: [mcmId, scgId]
+  Dusk Till Dawn Booster Pack:
+    identifiers:
+      tcgplayerProductId: "496438"
+      mcmId: "719664"
+      cardtraderId: "247362"
+      scgId: "SLD-FAB-PCK-DTD-EN"
+    proposed: [mcmId, cardtraderId, scgId]

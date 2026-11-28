@@ -1,0 +1,11 @@
+code: ST-03-PRE
+products:
+  'Super Pre-Release Starter Deck 3: The Seven Warlords of The Sea':
+    identifiers:
+      tcgplayerProductId: "411279"
+      mcmId: "692264"
+      cardtraderId: "244420"
+    proposed: [mcmId, cardtraderId]
+  'Super Pre-Release Starter Deck 3: The Seven Warlords of The Sea Display':
+    identifiers:
+      tcgplayerProductId: "412137"

@@ -1,0 +1,17 @@
+code: TAMA
+products:
+  Tactical Masters Blister Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "270773"
+  Tactical Masters Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "270772"
+      mcmId: "607049"
+      cardtraderId: "220408"
+    proposed: [mcmId, cardtraderId]
+  Tactical Masters Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "270771"
+      mcmId: "607051"
+      cardtraderId: "220409"
+    proposed: [mcmId, cardtraderId]

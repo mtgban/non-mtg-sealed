@@ -1,0 +1,14 @@
+code: STBL
+products:
+  Starstrike Blast - Booster Box:
+    identifiers:
+      tcgplayerProductId: "57199"
+      mcmId: "254505"
+      cardtraderId: "103716"
+    proposed: [mcmId, cardtraderId]
+  Starstrike Blast - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "38635"
+      mcmId: "244362"
+      cardtraderId: "103715"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,14 @@
+code: DB1
+products:
+  Dark Beginning 1 - Booster Box:
+    identifiers:
+      tcgplayerProductId: "57183"
+      mcmId: "364539"
+      cardtraderId: "103409"
+    proposed: [mcmId, cardtraderId]
+  Dark Beginning 1 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "254762"
+      mcmId: "230022"
+      cardtraderId: "103408"
+    proposed: [mcmId, cardtraderId]

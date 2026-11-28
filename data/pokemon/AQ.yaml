@@ -1,0 +1,8 @@
+code: AQ
+products:
+  Aquapolis Booster Pack:
+    identifiers:
+      tcgplayerProductId: "138152"
+      mcmId: "271864"
+      cardtraderId: "105230"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,8 @@
+code: FLR
+products:
+  Rosetta Blitz Deck - Florian:
+    identifiers:
+      tcgplayerProductId: "586041"
+      mcmId: "811993"
+      cardtraderId: "291982"
+    proposed: [mcmId, cardtraderId]

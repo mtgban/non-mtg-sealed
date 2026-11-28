@@ -1,0 +1,17 @@
+code: LTR
+products:
+  Legendary Treasures Booster Box:
+    identifiers:
+      tcgplayerProductId: "98580"
+      mcmId: "271895"
+      cardtraderId: "105571"
+    proposed: [mcmId, cardtraderId]
+  Legendary Treasures Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98581"
+      mcmId: "271829"
+      cardtraderId: "105570"
+    proposed: [mcmId, cardtraderId]
+  Legendary Treasures Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276608"

@@ -1,0 +1,171 @@
+code: EVO
+products:
+  Alola Collection [Lunala]:
+    identifiers:
+      tcgplayerProductId: "125740"
+      mcmId: "294709"
+    proposed: [mcmId]
+  Alola Collection [Solgaleo]:
+    identifiers:
+      tcgplayerProductId: "125739"
+      mcmId: "294708"
+    proposed: [mcmId]
+  Autumn 2016 Collector Chest:
+    identifiers:
+      tcgplayerProductId: "169636"
+  BREAK Evolution Box [Arcanine]:
+    identifiers:
+      tcgplayerProductId: "126570"
+      mcmId: "295129"
+      cardtraderId: "104729"
+    proposed: [mcmId, cardtraderId]
+  Charizard EX Box:
+    identifiers:
+      tcgplayerProductId: "125731"
+      mcmId: "294703"
+      cardtraderId: "104799"
+    proposed: [mcmId, cardtraderId]
+  Dragonite EX Box:
+    identifiers:
+      tcgplayerProductId: "125734"
+      mcmId: "294704"
+      cardtraderId: "104801"
+    proposed: [mcmId, cardtraderId]
+  Evolutions Booster Pack:
+    identifiers:
+      tcgplayerProductId: "129907"
+      mcmId: "293335"
+      cardtraderId: "105732"
+    proposed: [mcmId, cardtraderId]
+  Evolutions Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "272649"
+  Evolutions Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "627740"
+  Evolutions Mini Pack:
+    identifiers:
+      tcgplayerProductId: "686507"
+  Evolutions Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276600"
+  Evolutions Theme Deck - "Mewtwo Mayhem" [Mewtwo]:
+    identifiers:
+      tcgplayerProductId: "123450"
+      mcmId: "293334"
+      cardtraderId: "105735"
+    proposed: [mcmId, cardtraderId]
+  Evolutions Theme Deck - "Pikachu Power" [Pikachu]:
+    identifiers:
+      tcgplayerProductId: "123449"
+      mcmId: "293333"
+      cardtraderId: "105734"
+    proposed: [mcmId, cardtraderId]
+  Gengar EX Box:
+    identifiers:
+      tcgplayerProductId: "125733"
+      mcmId: "294705"
+      cardtraderId: "104802"
+    proposed: [mcmId, cardtraderId]
+  Kangaskhan EX Box:
+    identifiers:
+      tcgplayerProductId: "125732"
+      mcmId: "294706"
+      cardtraderId: "104803"
+    proposed: [mcmId, cardtraderId]
+  Kanto Power Collection [Dragonite EX/Pidgeot EX]:
+    identifiers:
+      tcgplayerProductId: "222989"
+      mcmId: "523050"
+      cardtraderId: "200831"
+    proposed: [mcmId, cardtraderId]
+  Kanto Power Collection [Mewtwo EX/Slowbro EX]:
+    identifiers:
+      tcgplayerProductId: "222988"
+      mcmId: "523045"
+      cardtraderId: "200877"
+    proposed: [mcmId, cardtraderId]
+  Mega Beedrill EX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "125563"
+  Mega Garchomp EX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "125738"
+  Mega Salamence EX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "125737"
+  Mewtwo EX Box:
+    identifiers:
+      tcgplayerProductId: "125735"
+      mcmId: "294707"
+      cardtraderId: "104804"
+    proposed: [mcmId, cardtraderId]
+  Mythical Collection [Magearna]:
+    identifiers:
+      tcgplayerProductId: "127179"
+      mcmId: "295136"
+      cardtraderId: "104736"
+    proposed: [mcmId, cardtraderId]
+  Mythical Collection [Volcanion]:
+    identifiers:
+      tcgplayerProductId: "127180"
+      mcmId: "295135"
+      cardtraderId: "104735"
+    proposed: [mcmId, cardtraderId]
+  Snorlax GX Box:
+    identifiers:
+      tcgplayerProductId: "125736"
+      mcmId: "295128"
+      cardtraderId: "104726"
+    proposed: [mcmId, cardtraderId]
+  XY - Evolutions 3 Pack Blister [Black Kyurem]:
+    identifiers:
+      tcgplayerProductId: "224946"
+  XY - Evolutions 3 Pack Blister [Braixen]:
+    identifiers:
+      tcgplayerProductId: "224945"
+  XY - Evolutions Pin Collection [Mega Blastoise]:
+    identifiers:
+      tcgplayerProductId: "229351"
+  XY - Evolutions Pin Collection [Mega Venusaur]:
+    identifiers:
+      tcgplayerProductId: "229352"
+  XY - Evolutions Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "272648"
+      mcmId: "926216"
+      cardtraderId: "424066"
+    proposed: [mcmId, cardtraderId]
+  XY Evolutions Booster Box:
+    identifiers:
+      tcgplayerProductId: "123446"
+      mcmId: "293332"
+      cardtraderId: "105733"
+    proposed: [mcmId, cardtraderId]
+  XY Evolutions Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "226363"
+  XY Evolutions Elite Trainer Box [Mega Blastoise]:
+    identifiers:
+      tcgplayerProductId: "123448"
+      mcmId: "293331"
+      cardtraderId: "105737"
+    proposed: [mcmId, cardtraderId]
+  XY Evolutions Elite Trainer Box [Mega Charizard Y]:
+    identifiers:
+      tcgplayerProductId: "123447"
+      mcmId: "293929"
+      cardtraderId: "105738"
+    proposed: [mcmId, cardtraderId]
+  XY Evolutions Prerelease Kit:
+    identifiers:
+      tcgplayerProductId: "125741"
+      mcmId: "319727"
+      cardtraderId: "105736"
+    proposed: [mcmId, cardtraderId]
+  XY Evolutions Single Pack Blister [Greninja]:
+    identifiers:
+      tcgplayerProductId: "603422"
+  XY Evolutions Single Pack Blister [Weezing]:
+    identifiers:
+      tcgplayerProductId: "603423"

@@ -1,0 +1,17 @@
+code: BODE
+products:
+  Burst of Destiny Blister Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "251927"
+  Burst of Destiny Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "243716"
+      mcmId: "574176"
+      cardtraderId: "163520"
+    proposed: [mcmId, cardtraderId]
+  Burst of Destiny Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "243715"
+      mcmId: "574178"
+      cardtraderId: "163525"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,12 @@
+code: AMA
+products:
+  'Armory Deck: Malice':
+    identifiers:
+      tcgplayerProductId: "705075"
+      mcmId: "902275"
+      cardtraderId: "401934"
+      scgId: "SLD-FAB-ARM-AMA-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Armory Deck: Malice Case':
+    identifiers:
+      tcgplayerProductId: "705076"

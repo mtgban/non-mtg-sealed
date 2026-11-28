@@ -1,0 +1,40 @@
+code: OP16
+products:
+  Double Pack Set Vol. 11:
+    identifiers:
+      tcgplayerProductId: "693364"
+      mcmId: "891014"
+      cardtraderId: "394848"
+    proposed: [mcmId, cardtraderId]
+  Double Pack Set Vol. 11 Display:
+    identifiers:
+      tcgplayerProductId: "693365"
+  Special DON!! Card Pack DP-11:
+    identifiers:
+      tcgplayerProductId: "701593"
+      mcmId: "891013"
+    proposed: [mcmId]
+  The Time of Battle Booster Box:
+    identifiers:
+      tcgplayerProductId: "689336"
+      mcmId: "867938"
+      miniaturemarketId: "019cbf3aade9710597b030aad89f9e37"
+    proposed: [mcmId, miniaturemarketId]
+  The Time of Battle Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "689338"
+      mcmId: "867937"
+      cardtraderId: "380846"
+    proposed: [mcmId, cardtraderId]
+  The Time of Battle Booster Pack:
+    identifiers:
+      tcgplayerProductId: "689341"
+      mcmId: "891007"
+      miniaturemarketId: "019cbf3ab66e72c9b0a7253de55f004a"
+    proposed: [mcmId, miniaturemarketId]
+  The Time of Battle Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "689347"
+      mcmId: "894417"
+      cardtraderId: "408544"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,14 @@
+code: INCH
+products:
+  The Infinity Chasers Booster Box:
+    identifiers:
+      tcgplayerProductId: "184335"
+      mcmId: "369482"
+      cardtraderId: "104364"
+    proposed: [mcmId, cardtraderId]
+  The Infinity Chasers Booster Pack:
+    identifiers:
+      tcgplayerProductId: "184336"
+      mcmId: "369483"
+      cardtraderId: "104363"
+    proposed: [mcmId, cardtraderId]

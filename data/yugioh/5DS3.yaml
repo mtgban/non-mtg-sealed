@@ -1,0 +1,11 @@
+code: 5DS3
+products:
+  Duelist Toolbox Starter Deck Display Box:
+    identifiers:
+      tcgplayerProductId: "164616"
+  Duelist Toolbox Starter Deck [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "164615"
+      mcmId: "249106"
+      cardtraderId: "103694"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,86 @@
+code: SM12
+products:
+  Cosmic Eclipse 3 Pack Blister [Celebi]:
+    identifiers:
+      tcgplayerProductId: "199767"
+      mcmId: "585903"
+    proposed: [mcmId]
+  Cosmic Eclipse 3 Pack Blister [Victini]:
+    identifiers:
+      tcgplayerProductId: "199766"
+      mcmId: "585904"
+    proposed: [mcmId]
+  Cosmic Eclipse Booster Box:
+    identifiers:
+      tcgplayerProductId: "199261"
+      mcmId: "398439"
+    proposed: [mcmId]
+  Cosmic Eclipse Booster Pack:
+    identifiers:
+      tcgplayerProductId: "199263"
+      mcmId: "398444"
+      cardtraderId: "105913"
+    proposed: [mcmId, cardtraderId]
+  Cosmic Eclipse Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "267047"
+  Cosmic Eclipse Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "199310"
+      mcmId: "399654"
+      cardtraderId: "105917"
+    proposed: [mcmId, cardtraderId]
+  Cosmic Eclipse Build & Battle Display:
+    identifiers:
+      tcgplayerProductId: "199309"
+  Cosmic Eclipse Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "199308"
+      mcmId: "398434"
+      cardtraderId: "105920"
+    proposed: [mcmId, cardtraderId]
+  Cosmic Eclipse Single Pack Blister [Mismagius]:
+    identifiers:
+      tcgplayerProductId: "199768"
+  Cosmic Eclipse Single Pack Blister [Terrakion]:
+    identifiers:
+      tcgplayerProductId: "199769"
+  Cosmic Eclipse Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "656706"
+  Cosmic Eclipse Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276587"
+  Cosmic Eclipse Theme Deck Display:
+    identifiers:
+      tcgplayerProductId: "199307"
+  Cosmic Eclipse Theme Deck [Groudon]:
+    identifiers:
+      tcgplayerProductId: "199306"
+      mcmId: "399644"
+      cardtraderId: "105915"
+    proposed: [mcmId, cardtraderId]
+  Cosmic Eclipse Theme Deck [Kyogre]:
+    identifiers:
+      tcgplayerProductId: "199305"
+      mcmId: "399649"
+      cardtraderId: "105916"
+    proposed: [mcmId, cardtraderId]
+  Cosmic Eclipse Theme Deck [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "199304"
+  Pikachu GX & Eevee GX Special Collection:
+    identifiers:
+      tcgplayerProductId: "199772"
+  SM - Cosmic Eclipse Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "546609"
+      mcmId: "926204"
+      cardtraderId: "424071"
+    proposed: [mcmId, cardtraderId]
+  Sun & Moon Single Blister Pack [Growlithe & Arcanine]:
+    identifiers:
+      tcgplayerProductId: "668512"
+  Sun & Moon Single Blister Pack [Meltan & Melmetal]:
+    identifiers:
+      tcgplayerProductId: "668510"

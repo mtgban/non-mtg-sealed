@@ -1,0 +1,98 @@
+code: SM10
+products:
+  Alolan Marowak GX Box:
+    identifiers:
+      tcgplayerProductId: "189658"
+      mcmId: "370815"
+      cardtraderId: "104682"
+    proposed: [mcmId, cardtraderId]
+  Blastoise GX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "192230"
+      mcmId: "373176"
+      cardtraderId: "104716"
+    proposed: [mcmId, cardtraderId]
+  Kangaskhan GX Box:
+    identifiers:
+      tcgplayerProductId: "192083"
+      mcmId: "372218"
+      cardtraderId: "104757"
+    proposed: [mcmId, cardtraderId]
+  Reshiram & Charizard GX Figure Collection:
+    identifiers:
+      tcgplayerProductId: "194597"
+  Unbroken Bonds 3 Pack Blister [Sceptile]:
+    identifiers:
+      tcgplayerProductId: "188410"
+      mcmId: "585916"
+    proposed: [mcmId]
+  Unbroken Bonds 3 Pack Blister [Typhlosion]:
+    identifiers:
+      tcgplayerProductId: "188411"
+      mcmId: "585915"
+    proposed: [mcmId]
+  Unbroken Bonds 3 Pack Hanger Box:
+    identifiers:
+      tcgplayerProductId: "232315"
+  Unbroken Bonds Battle Minds Theme Deck - [Mewtwo]:
+    identifiers:
+      tcgplayerProductId: "188399"
+      mcmId: "370731"
+      cardtraderId: "105884"
+    proposed: [mcmId, cardtraderId]
+  Unbroken Bonds Booster Box:
+    identifiers:
+      tcgplayerProductId: "185717"
+      mcmId: "370620"
+    proposed: [mcmId]
+  Unbroken Bonds Booster Pack:
+    identifiers:
+      tcgplayerProductId: "185718"
+      mcmId: "370621"
+      cardtraderId: "105881"
+    proposed: [mcmId, cardtraderId]
+  Unbroken Bonds Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "267045"
+  Unbroken Bonds Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "185719"
+      mcmId: "370619"
+      cardtraderId: "105886"
+    proposed: [mcmId, cardtraderId]
+  Unbroken Bonds Lightning Loop Theme Deck - [Zeraora]:
+    identifiers:
+      tcgplayerProductId: "188400"
+      mcmId: "370730"
+      cardtraderId: "105883"
+    proposed: [mcmId, cardtraderId]
+  Unbroken Bonds Prerelease Kit:
+    identifiers:
+      tcgplayerProductId: "189823"
+      mcmId: "373088"
+      cardtraderId: "105885"
+    proposed: [mcmId, cardtraderId]
+  Unbroken Bonds Single Pack Blister [Eevee]:
+    identifiers:
+      tcgplayerProductId: "188412"
+  Unbroken Bonds Single Pack Blister [Pikachu]:
+    identifiers:
+      tcgplayerProductId: "188413"
+  Unbroken Bonds Single Pack Blister [Steelix]:
+    identifiers:
+      tcgplayerProductId: "240188"
+  Unbroken Bonds Single Pack Blister [Wailord]:
+    identifiers:
+      tcgplayerProductId: "240189"
+  Unbroken Bonds Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "656707"
+  Unbroken Bonds Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "524331"
+      mcmId: "926202"
+      cardtraderId: "424073"
+    proposed: [mcmId, cardtraderId]
+  Unbroken Bonds Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276585"

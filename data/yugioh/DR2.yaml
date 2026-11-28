@@ -1,0 +1,17 @@
+code: DR2
+products:
+  Dark Revelation 2 - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "216733"
+  Dark Revelation 2 - Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "57187"
+      mcmId: "357196"
+      cardtraderId: "103444"
+    proposed: [mcmId, cardtraderId]
+  Dark Revelation 2 - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "216732"
+      mcmId: "230007"
+      cardtraderId: "103443"
+    proposed: [mcmId, cardtraderId]

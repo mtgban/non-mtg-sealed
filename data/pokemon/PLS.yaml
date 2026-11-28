@@ -1,0 +1,23 @@
+code: PLS
+products:
+  Kanto Two Pack Blister [Legendary Birds]:
+    identifiers:
+      tcgplayerProductId: "99153"
+  Kanto Two Pack Blister [Starters]:
+    identifiers:
+      tcgplayerProductId: "99152"
+  Plasma Storm Booster Box:
+    identifiers:
+      tcgplayerProductId: "98527"
+      mcmId: "271899"
+      cardtraderId: "105533"
+    proposed: [mcmId, cardtraderId]
+  Plasma Storm Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98526"
+      mcmId: "271866"
+      cardtraderId: "105532"
+    proposed: [mcmId, cardtraderId]
+  Plasma Storm Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276601"

@@ -1,0 +1,14 @@
+code: TSHD
+products:
+  The Shining Darkness - Booster Box:
+    identifiers:
+      tcgplayerProductId: "35089"
+      mcmId: "254503"
+      cardtraderId: "103692"
+    proposed: [mcmId, cardtraderId]
+  The Shining Darkness - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "35088"
+      mcmId: "240939"
+      cardtraderId: "103691"
+    proposed: [mcmId, cardtraderId]

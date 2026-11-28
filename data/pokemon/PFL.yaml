@@ -1,0 +1,129 @@
+code: PFL
+products:
+  Phantasmal Flames 3 Pack Blister [Sneasel]:
+    identifiers:
+      tcgplayerProductId: "654154"
+      mcmId: "846739"
+      cardtraderId: "356951"
+    proposed: [mcmId, cardtraderId]
+  Phantasmal Flames 3 Pack Blister [Weavile]:
+    identifiers:
+      tcgplayerProductId: "654156"
+      mcmId: "846740"
+      cardtraderId: "356952"
+    proposed: [mcmId, cardtraderId]
+  Phantasmal Flames 3-Pack Blister Case:
+    identifiers:
+      tcgplayerProductId: "685215"
+  Phantasmal Flames Booster Box:
+    identifiers:
+      tcgplayerProductId: "654137"
+      mcmId: "846746"
+    proposed: [mcmId]
+  Phantasmal Flames Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "655281"
+      mcmId: "846733"
+      cardtraderId: "349987"
+    proposed: [mcmId, cardtraderId]
+  Phantasmal Flames Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "654160"
+      mcmId: "846734"
+      cardtraderId: "349986"
+    proposed: [mcmId, cardtraderId]
+  Phantasmal Flames Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "654162"
+  Phantasmal Flames Booster Pack:
+    identifiers:
+      tcgplayerProductId: "654144"
+      mcmId: "846729"
+      cardtraderId: "359025"
+    proposed: [mcmId, cardtraderId]
+  Phantasmal Flames Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "654174"
+  Phantasmal Flames Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "662725"
+      mcmId: "846742"
+      cardtraderId: "350027"
+    proposed: [mcmId, cardtraderId]
+  Phantasmal Flames Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "654164"
+      mcmId: "846741"
+      cardtraderId: "350026"
+    proposed: [mcmId, cardtraderId]
+  Phantasmal Flames Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "654136"
+      mcmId: "846744"
+      cardtraderId: "349988"
+    proposed: [mcmId, cardtraderId]
+  Phantasmal Flames Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "654170"
+      mcmId: "846732"
+      cardtraderId: "349996"
+    proposed: [mcmId, cardtraderId]
+  Phantasmal Flames Fun Pack:
+    identifiers:
+      tcgplayerProductId: "715708"
+      mcmId: "859056"
+      cardtraderId: "371502"
+    proposed: [mcmId, cardtraderId]
+  Phantasmal Flames Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "654135"
+      mcmId: "846743"
+      cardtraderId: "349991"
+    proposed: [mcmId, cardtraderId]
+  Phantasmal Flames Premium Checklane Blister [Arven's Greedent]:
+    identifiers:
+      tcgplayerProductId: "668931"
+  Phantasmal Flames Premium Checklane Blister [Blaziken]:
+    identifiers:
+      tcgplayerProductId: "654147"
+      mcmId: "846735"
+      cardtraderId: "356953"
+    proposed: [mcmId, cardtraderId]
+  Phantasmal Flames Premium Checklane Blister [Ethan's Magcargo]:
+    identifiers:
+      tcgplayerProductId: "672588"
+  Phantasmal Flames Premium Checklane Blister [Hydrapple]:
+    identifiers:
+      tcgplayerProductId: "654146"
+      mcmId: "846736"
+      cardtraderId: "356954"
+    proposed: [mcmId, cardtraderId]
+  Phantasmal Flames Single Pack Blister [Cottonee]:
+    identifiers:
+      tcgplayerProductId: "654151"
+      mcmId: "846737"
+      cardtraderId: "356955"
+    proposed: [mcmId, cardtraderId]
+  Phantasmal Flames Single Pack Blister [Whimsicott]:
+    identifiers:
+      tcgplayerProductId: "654150"
+      mcmId: "846738"
+      cardtraderId: "356956"
+    proposed: [mcmId, cardtraderId]
+  Phantasmal Flames Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "655282"
+      mcmId: "846731"
+    proposed: [mcmId]
+  Phantasmal Flames Sleeved Booster Case (48 ct):
+    identifiers:
+      tcgplayerProductId: "688345"
+  Phantasmal Flames Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "654145"
+      mcmId: "846730"
+      cardtraderId: "359026"
+    proposed: [mcmId, cardtraderId]
+  Phantasmal Flames Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "664903"

@@ -1,0 +1,32 @@
+code: PLB
+products:
+  Plasma Blast Booster Box:
+    identifiers:
+      tcgplayerProductId: "98572"
+      mcmId: "271898"
+      cardtraderId: "105546"
+    proposed: [mcmId, cardtraderId]
+  Plasma Blast Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98573"
+      mcmId: "271832"
+      cardtraderId: "105545"
+    proposed: [mcmId, cardtraderId]
+  Plasma Blast Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "701595"
+      mcmId: "926223"
+      cardtraderId: "424058"
+    proposed: [mcmId, cardtraderId]
+  Plasma Blast Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276604"
+  Team Plasma Tin [Deoxys EX]:
+    identifiers:
+      tcgplayerProductId: "137096"
+  Team Plasma Tin [Lugia EX]:
+    identifiers:
+      tcgplayerProductId: "137095"
+  Team Plasma Tin [Thundurus EX]:
+    identifiers:
+      tcgplayerProductId: "137097"

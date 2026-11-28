@@ -1,0 +1,16 @@
+code: LED8
+products:
+  'Legendary Duelist: Synchro Storm - Blister Pack':
+    identifiers:
+      tcgplayerProductId: "725262"
+  'Legendary Duelists: Synchro Storm Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "240556"
+      mcmId: "562127"
+    proposed: [mcmId]
+  'Legendary Duelists: Synchro Storm Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "240555"
+      mcmId: "562128"
+      cardtraderId: "155793"
+    proposed: [mcmId, cardtraderId]

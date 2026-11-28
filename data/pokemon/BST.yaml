@@ -1,0 +1,20 @@
+code: BST
+products:
+  'EX Battle Stadium: Blaziken vs. Gardevoir':
+    identifiers:
+      tcgplayerProductId: "210078"
+      mcmId: "570260"
+      cardtraderId: "147798"
+    proposed: [mcmId, cardtraderId]
+  EX Master Trainer Deck [Blaziken]:
+    identifiers:
+      tcgplayerProductId: "125108"
+      mcmId: "526330"
+      cardtraderId: "147799"
+    proposed: [mcmId, cardtraderId]
+  EX Master Trainer Deck [Gardevoir]:
+    identifiers:
+      tcgplayerProductId: "125109"
+      mcmId: "526335"
+      cardtraderId: "147800"
+    proposed: [mcmId, cardtraderId]

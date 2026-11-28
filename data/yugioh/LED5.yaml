@@ -1,0 +1,14 @@
+code: LED5
+products:
+  'Legendary Duelists: Immortal Destiny Booster Box':
+    identifiers:
+      tcgplayerProductId: "197026"
+      mcmId: "399144"
+      cardtraderId: "104402"
+    proposed: [mcmId, cardtraderId]
+  'Legendary Duelists: Immortal Destiny Booster Pack':
+    identifiers:
+      tcgplayerProductId: "197027"
+      mcmId: "399149"
+      cardtraderId: "104401"
+    proposed: [mcmId, cardtraderId]

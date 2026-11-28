@@ -1,0 +1,26 @@
+code: WCD2016
+products:
+  '2016 World Championship Deck: Cody Walinski (Ninja Blitz)':
+    identifiers:
+      tcgplayerProductId: "170457"
+      mcmId: "294713"
+      cardtraderId: "105728"
+    proposed: [mcmId, cardtraderId]
+  '2016 World Championship Deck: Jesper Eriksen (Bebe Deck)':
+    identifiers:
+      tcgplayerProductId: "170458"
+      mcmId: "294710"
+      cardtraderId: "105731"
+    proposed: [mcmId, cardtraderId]
+  '2016 World Championship Deck: Shintaro Ito (Magical Symphony)':
+    identifiers:
+      tcgplayerProductId: "170456"
+      mcmId: "294712"
+      cardtraderId: "105729"
+    proposed: [mcmId, cardtraderId]
+  '2016 World Championship Deck: Shunto Sadahiro (Black Dragon)':
+    identifiers:
+      tcgplayerProductId: "170459"
+      mcmId: "294711"
+      cardtraderId: "105730"
+    proposed: [mcmId, cardtraderId]

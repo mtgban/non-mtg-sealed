@@ -1,0 +1,8 @@
+code: G24916
+products:
+  Outbreak Pre-release Kit:
+    identifiers:
+      tcgplayerProductId: "723455"
+      mcmId: "917391"
+      cardtraderId: "417575"
+    proposed: [mcmId, cardtraderId]

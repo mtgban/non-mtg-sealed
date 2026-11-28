@@ -1,0 +1,14 @@
+code: DP07
+products:
+  'Duelist Pack: Jesse Anderson Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213428"
+      mcmId: "611240"
+      cardtraderId: "208053"
+    proposed: [mcmId, cardtraderId]
+  'Duelist Pack: Jesse Anderson Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213427"
+  'Duelist Pack: Jesse Anderson Booster Pack [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "213429"

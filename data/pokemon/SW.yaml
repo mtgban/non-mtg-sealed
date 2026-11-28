@@ -1,0 +1,26 @@
+code: SW
+products:
+  Secret Wonders Booster Box:
+    identifiers:
+      tcgplayerProductId: "98568"
+      mcmId: "271905"
+      cardtraderId: "105373"
+    proposed: [mcmId, cardtraderId]
+  Secret Wonders Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98569"
+      mcmId: "271838"
+      cardtraderId: "105372"
+    proposed: [mcmId, cardtraderId]
+  Secret Wonders Theme Deck - Lavaflow:
+    identifiers:
+      tcgplayerProductId: "735466"
+      mcmId: "286584"
+      cardtraderId: "105375"
+    proposed: [mcmId, cardtraderId]
+  Secret Wonders Theme Deck - Powerhouse:
+    identifiers:
+      tcgplayerProductId: "735465"
+      mcmId: "286583"
+      cardtraderId: "105374"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,14 @@
+code: DPBC
+products:
+  'Duelist Pack: Battle City Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "100011"
+      mcmId: "286681"
+      cardtraderId: "104074"
+    proposed: [mcmId, cardtraderId]
+  'Duelist Pack: Battle City Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "99960"
+      mcmId: "286680"
+      cardtraderId: "104073"
+    proposed: [mcmId, cardtraderId]

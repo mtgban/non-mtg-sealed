@@ -1,0 +1,14 @@
+code: HA05
+products:
+  'Hidden Arsenal 5: Steelswarm Invasion - Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "57387"
+  'Hidden Arsenal 5: Steelswarm Invasion - Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "57386"
+  'Hidden Arsenal 5: Steelswarm Invasion - Booster Pack [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "216884"
+  'Hidden Arsenal 5: Steelswarm Invasion - Special Edition':
+    identifiers:
+      tcgplayerProductId: "216885"

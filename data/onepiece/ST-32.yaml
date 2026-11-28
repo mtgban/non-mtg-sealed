@@ -1,0 +1,12 @@
+code: ST-32
+products:
+  'Starter Deck 32: GREEN Roronoa Zoro':
+    identifiers:
+      tcgplayerProductId: "704889"
+      mcmId: "897428"
+      cardtraderId: "400454"
+      miniaturemarketId: "019cbf3b8052734085ac9d8d0a4ead87"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  'Starter Deck 32: GREEN Roronoa Zoro Display':
+    identifiers:
+      tcgplayerProductId: "704888"

@@ -1,0 +1,23 @@
+code: DLPC
+products:
+  'Disney Lorcana: Curator''s Collection: Beauty and the Beast Edition':
+    identifiers:
+      tcgplayerProductId: "712752"
+      mcmId: "915883"
+      cardtraderId: "412637"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Curator''s Collection: Heroines Edition':
+    identifiers:
+      tcgplayerProductId: "702474"
+      mcmId: "894265"
+      cardtraderId: "397686"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Portfolio Bundle':
+    identifiers:
+      tcgplayerProductId: "666352"
+      mcmId: "917429"
+      cardtraderId: "417638"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Wonder Bundle':
+    identifiers:
+      tcgplayerProductId: "721004"

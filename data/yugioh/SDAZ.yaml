@@ -1,0 +1,14 @@
+code: SDAZ
+products:
+  Albaz Strike Structure Deck Display [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "286611"
+      mcmId: "650569"
+      cardtraderId: "207404"
+    proposed: [mcmId, cardtraderId]
+  Albaz Strike Structure Deck [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "257371"
+      mcmId: "579356"
+      cardtraderId: "171546"
+    proposed: [mcmId, cardtraderId]

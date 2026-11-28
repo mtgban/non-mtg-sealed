@@ -1,0 +1,26 @@
+code: PTDN
+products:
+  Phantom Darkness - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "57155"
+  Phantom Darkness - Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "215252"
+      mcmId: "254494"
+      cardtraderId: "103539"
+    proposed: [mcmId, cardtraderId]
+  Phantom Darkness - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "27407"
+  Phantom Darkness - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "215251"
+      mcmId: "230025"
+      cardtraderId: "103538"
+    proposed: [mcmId, cardtraderId]
+  Phantom Darkness - Special Edition:
+    identifiers:
+      tcgplayerProductId: "57202"
+      mcmId: "254339"
+      cardtraderId: "103540"
+    proposed: [mcmId, cardtraderId]

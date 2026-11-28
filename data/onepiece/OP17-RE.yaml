@@ -1,0 +1,8 @@
+code: OP17-RE
+products:
+  The World's Strongest Warriors - 4th Anniversary Tournament Pack:
+    identifiers:
+      tcgplayerProductId: "712741"
+      mcmId: "904211"
+      cardtraderId: "406350"
+    proposed: [mcmId, cardtraderId]

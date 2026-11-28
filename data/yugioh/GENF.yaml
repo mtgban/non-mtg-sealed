@@ -1,0 +1,20 @@
+code: GENF
+products:
+  Generation Force - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "48165"
+  Generation Force - Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "237538"
+  Generation Force - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "48164"
+  Generation Force - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "237537"
+  'Generation Force: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "127507"
+  'Generation Force: Special Edition Display Box':
+    identifiers:
+      tcgplayerProductId: "127506"

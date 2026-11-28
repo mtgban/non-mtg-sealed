@@ -1,0 +1,29 @@
+code: SUP
+products:
+  Super Slam Booster Box:
+    identifiers:
+      tcgplayerProductId: "641710"
+      mcmId: "843762"
+      cardtraderId: "341505"
+      scgId: "SLD-FAB-BBX-SUP-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Super Slam Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "647443"
+      mcmId: "848294"
+      scgId: "SLD-FAB-BBX-SUPCASE-EN"
+    proposed: [mcmId, scgId]
+  Super Slam Booster Pack:
+    identifiers:
+      tcgplayerProductId: "651133"
+      mcmId: "849979"
+      cardtraderId: "341506"
+      scgId: "SLD-FAB-PCK-SUP-EN"
+      miniaturemarketId: "0b34216c31b43311e060b5a58d973faf"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  Super Slam Pre-release Kit:
+    identifiers:
+      tcgplayerProductId: "649648"
+      mcmId: "843974"
+      cardtraderId: "341507"
+    proposed: [mcmId, cardtraderId]

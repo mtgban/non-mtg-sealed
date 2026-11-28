@@ -1,0 +1,27 @@
+code: EB03
+products:
+  'Extra Booster: One Piece Heroines Edition Box':
+    identifiers:
+      tcgplayerProductId: "666891"
+      mcmId: "867331"
+      cardtraderId: "358325"
+      miniaturemarketId: "584f231a322964382b60d5d362e6650d"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  'Extra Booster: One Piece Heroines Edition Box Case':
+    identifiers:
+      tcgplayerProductId: "666892"
+  'Extra Booster: One Piece Heroines Edition Pack':
+    identifiers:
+      tcgplayerProductId: "666727"
+      mcmId: "867330"
+      cardtraderId: "358327"
+    proposed: [mcmId, cardtraderId]
+  'Extra Booster: One Piece Heroines Edition Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "679503"
+  One Piece Heroines Campaign - Dash Pack:
+    identifiers:
+      tcgplayerProductId: "675744"
+      mcmId: "873870"
+      cardtraderId: "374950"
+    proposed: [mcmId, cardtraderId]

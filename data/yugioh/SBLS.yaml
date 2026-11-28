@@ -1,0 +1,12 @@
+code: SBLS
+products:
+  'Speed Duel: Arena of Lost Souls Booster Box':
+    identifiers:
+      tcgplayerProductId: "184338"
+      mcmId: "369480"
+    proposed: [mcmId]
+  'Speed Duel: Arena of Lost Souls Booster Pack':
+    identifiers:
+      tcgplayerProductId: "184337"
+      mcmId: "369481"
+    proposed: [mcmId]

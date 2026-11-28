@@ -1,0 +1,14 @@
+code: ST-01-PRE
+products:
+  'Super Pre-Release Starter Deck 1: Straw Hat Crew':
+    identifiers:
+      tcgplayerProductId: "409506"
+      mcmId: "692261"
+      cardtraderId: "244413"
+    proposed: [mcmId, cardtraderId]
+  'Super Pre-Release Starter Deck 1: Straw Hat Crew Display':
+    identifiers:
+      tcgplayerProductId: "409743"
+  Super Pre-Release Starter Decks 1-4 [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "411372"

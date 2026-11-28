@@ -1,0 +1,17 @@
+code: BP03
+products:
+  'Battle Pack 3: Monster League Booster Box':
+    identifiers:
+      tcgplayerProductId: "91592"
+      mcmId: "268042"
+      cardtraderId: "103988"
+    proposed: [mcmId, cardtraderId]
+  'Battle Pack 3: Monster League Booster Pack':
+    identifiers:
+      tcgplayerProductId: "91593"
+      mcmId: "268043"
+      cardtraderId: "103987"
+    proposed: [mcmId, cardtraderId]
+  Sealed Play Battle Kit 3:
+    identifiers:
+      tcgplayerProductId: "213479"

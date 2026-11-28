@@ -1,0 +1,120 @@
+code: PBL
+products:
+  Pitch Black 3-Pack Blister Case:
+    identifiers:
+      tcgplayerProductId: "693589"
+  Pitch Black 3-Pack Blister [Binacle]:
+    identifiers:
+      tcgplayerProductId: "692938"
+      mcmId: "885533"
+      cardtraderId: "389432"
+    proposed: [mcmId, cardtraderId]
+  Pitch Black Booster Box:
+    identifiers:
+      tcgplayerProductId: "692939"
+      mcmId: "885545"
+      cardtraderId: "389419"
+    proposed: [mcmId, cardtraderId]
+  Pitch Black Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "692941"
+      mcmId: "885528"
+    proposed: [mcmId]
+  Pitch Black Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "692942"
+      mcmId: "885539"
+      cardtraderId: "389421"
+    proposed: [mcmId, cardtraderId]
+  Pitch Black Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "692943"
+  Pitch Black Booster Pack:
+    identifiers:
+      tcgplayerProductId: "692944"
+      mcmId: "885547"
+      cardtraderId: "389433"
+    proposed: [mcmId, cardtraderId]
+  Pitch Black Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "692945"
+  Pitch Black Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "692946"
+      mcmId: "885540"
+      cardtraderId: "389422"
+    proposed: [mcmId, cardtraderId]
+  Pitch Black Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "693586"
+  Pitch Black Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "692947"
+      mcmId: "885542"
+      cardtraderId: "389424"
+    proposed: [mcmId, cardtraderId]
+  Pitch Black Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "692948"
+      mcmId: "885529"
+      cardtraderId: "389436"
+    proposed: [mcmId, cardtraderId]
+  Pitch Black Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "692940"
+      mcmId: "885544"
+      cardtraderId: "389420"
+    proposed: [mcmId, cardtraderId]
+  Pitch Black Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "692949"
+      mcmId: "885543"
+      cardtraderId: "389425"
+    proposed: [mcmId, cardtraderId]
+  Pitch Black Pokemon Center Elite Trainer Box Case (Exclusive):
+    identifiers:
+      tcgplayerProductId: "692950"
+  Pitch Black Premium Checklane Blister [Amaura, Aurorus] (Target Exclusive):
+    identifiers:
+      tcgplayerProductId: "692954"
+      mcmId: "885538"
+      cardtraderId: "389431"
+    proposed: [mcmId, cardtraderId]
+  Pitch Black Premium Checklane Blister [Gengar Line]:
+    identifiers:
+      tcgplayerProductId: "692951"
+      mcmId: "885535"
+      cardtraderId: "389427"
+    proposed: [mcmId, cardtraderId]
+  Pitch Black Premium Checklane Blister [Luxray Line]:
+    identifiers:
+      tcgplayerProductId: "692952"
+      mcmId: "885536"
+      cardtraderId: "389429"
+    proposed: [mcmId, cardtraderId]
+  Pitch Black Premium Checklane Blister [Tyrunt, Tyrantrum] (Target Exclusive):
+    identifiers:
+      tcgplayerProductId: "692953"
+      mcmId: "885537"
+      cardtraderId: "389430"
+    proposed: [mcmId, cardtraderId]
+  Pitch Black Single Pack Blister [Slowpoke]:
+    identifiers:
+      tcgplayerProductId: "692955"
+      mcmId: "885534"
+      cardtraderId: "389428"
+    proposed: [mcmId, cardtraderId]
+  Pitch Black Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "692956"
+      mcmId: "885527"
+    proposed: [mcmId]
+  Pitch Black Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "692957"
+      mcmId: "885546"
+      cardtraderId: "389434"
+    proposed: [mcmId, cardtraderId]
+  Pitch Black Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "692958"

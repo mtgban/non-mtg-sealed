@@ -1,0 +1,116 @@
+code: OBF
+products:
+  Obsidian Flames 3 Pack Blister [Eevee]:
+    identifiers:
+      tcgplayerProductId: "501259"
+      mcmId: "715773"
+      cardtraderId: "248446"
+    proposed: [mcmId, cardtraderId]
+  Obsidian Flames 3 Pack Blister [Houndstone]:
+    identifiers:
+      tcgplayerProductId: "501260"
+      mcmId: "715772"
+      cardtraderId: "248445"
+    proposed: [mcmId, cardtraderId]
+  Obsidian Flames 3 Pack Blister [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "501261"
+  Obsidian Flames Booster Box:
+    identifiers:
+      tcgplayerProductId: "501257"
+      mcmId: "715465"
+    proposed: [mcmId]
+  Obsidian Flames Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "501258"
+      mcmId: "715779"
+    proposed: [mcmId]
+  Obsidian Flames Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "501263"
+      mcmId: "715781"
+      cardtraderId: "248440"
+    proposed: [mcmId, cardtraderId]
+  Obsidian Flames Booster Pack:
+    identifiers:
+      tcgplayerProductId: "501256"
+      mcmId: "715466"
+      cardtraderId: "248466"
+    proposed: [mcmId, cardtraderId]
+  Obsidian Flames Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "515079"
+  Obsidian Flames Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "501268"
+      mcmId: "715783"
+    proposed: [mcmId]
+  Obsidian Flames Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "514193"
+  Obsidian Flames Build & Battle Stadium:
+    identifiers:
+      tcgplayerProductId: "501267"
+      mcmId: "728726"
+      cardtraderId: "258587"
+    proposed: [mcmId, cardtraderId]
+  Obsidian Flames Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "501264"
+      mcmId: "715464"
+      cardtraderId: "248443"
+    proposed: [mcmId, cardtraderId]
+  Obsidian Flames Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "501265"
+      mcmId: "715778"
+    proposed: [mcmId]
+  Obsidian Flames Fun Pack:
+    identifiers:
+      tcgplayerProductId: "734558"
+      mcmId: "715771"
+    proposed: [mcmId]
+  Obsidian Flames Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "734560"
+  Obsidian Flames Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "501266"
+      mcmId: "715777"
+      cardtraderId: "248442"
+    proposed: [mcmId, cardtraderId]
+  Obsidian Flames Pokemon Center Elite Trainer Box Case (Exclusive):
+    identifiers:
+      tcgplayerProductId: "618341"
+  Obsidian Flames Single Blister Pack [Annihilape]:
+    identifiers:
+      tcgplayerProductId: "557084"
+  Obsidian Flames Single Blister Pack [Houndstone]:
+    identifiers:
+      tcgplayerProductId: "557086"
+  Obsidian Flames Single Blister Pack [Kingambit]:
+    identifiers:
+      tcgplayerProductId: "557085"
+  Obsidian Flames Single Blister Pack [Revavroom]:
+    identifiers:
+      tcgplayerProductId: "557087"
+  Obsidian Flames Single Pack Blister [Paldean Wooper]:
+    identifiers:
+      tcgplayerProductId: "512047"
+  Obsidian Flames Single Pack Blister [Pawmi]:
+    identifiers:
+      tcgplayerProductId: "501262"
+  Obsidian Flames Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "534087"
+      mcmId: "715769"
+      cardtraderId: "248468"
+    proposed: [mcmId, cardtraderId]
+  Obsidian Flames Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "513422"
+  Obsidian Flames Sleeved Booster Pack Case:
+    identifiers:
+      tcgplayerProductId: "606743"
+      mcmId: "715780"
+    proposed: [mcmId]

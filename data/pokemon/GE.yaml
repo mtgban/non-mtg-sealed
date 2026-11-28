@@ -1,0 +1,32 @@
+code: GE
+products:
+  Great Encounters Booster Box:
+    identifiers:
+      tcgplayerProductId: "98544"
+      mcmId: "271901"
+      cardtraderId: "105381"
+    proposed: [mcmId, cardtraderId]
+  Great Encounters Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98545"
+      mcmId: "271834"
+      cardtraderId: "105380"
+    proposed: [mcmId, cardtraderId]
+  Great Encounters Theme Deck - Endless Night:
+    identifiers:
+      tcgplayerProductId: "735467"
+      mcmId: "286587"
+      cardtraderId: "105384"
+    proposed: [mcmId, cardtraderId]
+  Great Encounters Theme Deck - Eternal Time:
+    identifiers:
+      tcgplayerProductId: "735463"
+      mcmId: "286586"
+      cardtraderId: "105383"
+    proposed: [mcmId, cardtraderId]
+  Great Encounters Theme Deck - Infinite Space:
+    identifiers:
+      tcgplayerProductId: "735464"
+      mcmId: "286585"
+      cardtraderId: "105382"
+    proposed: [mcmId, cardtraderId]

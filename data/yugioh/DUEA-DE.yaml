@@ -1,0 +1,8 @@
+code: DUEA-DE
+products:
+  'Duelist Alliance: Deluxe Edition':
+    identifiers:
+      tcgplayerProductId: "93465"
+      mcmId: "269421"
+      cardtraderId: "103997"
+    proposed: [mcmId, cardtraderId]

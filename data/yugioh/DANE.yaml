@@ -1,0 +1,20 @@
+code: DANE
+products:
+  Dark Neostorm - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "185722"
+  Dark Neostorm - Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "216723"
+  Dark Neostorm - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "185723"
+  Dark Neostorm - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "216724"
+  'Dark Neostorm: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "185724"
+  'Dark Neostorm: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "185725"

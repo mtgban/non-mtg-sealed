@@ -1,0 +1,26 @@
+code: UF
+products:
+  Unseen Forces Booster Box:
+    identifiers:
+      tcgplayerProductId: "98576"
+      mcmId: "271922"
+      cardtraderId: "105298"
+    proposed: [mcmId, cardtraderId]
+  Unseen Forces Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98577"
+      mcmId: "271870"
+      cardtraderId: "105297"
+    proposed: [mcmId, cardtraderId]
+  Unseen Forces Theme Deck - "Golden Sky" [Ho-Oh]:
+    identifiers:
+      tcgplayerProductId: "232865"
+      mcmId: "286528"
+      cardtraderId: "105299"
+    proposed: [mcmId, cardtraderId]
+  Unseen Forces Theme Deck - "Silvery Ocean" [Lugia]:
+    identifiers:
+      tcgplayerProductId: "232866"
+      mcmId: "286529"
+      cardtraderId: "105300"
+    proposed: [mcmId, cardtraderId]

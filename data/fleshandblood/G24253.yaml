@@ -1,0 +1,11 @@
+code: G24253
+products:
+  'Armory Deck: Maxx Nitro':
+    identifiers:
+      tcgplayerProductId: "622768"
+      mcmId: "821855"
+      cardtraderId: "339071"
+    proposed: [mcmId, cardtraderId]
+  'Armory Deck: Maxx Nitro Case':
+    identifiers:
+      tcgplayerProductId: "622769"

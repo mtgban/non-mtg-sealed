@@ -1,0 +1,14 @@
+code: EXVC
+products:
+  Extreme Victory - Booster Box:
+    identifiers:
+      tcgplayerProductId: "57191"
+      mcmId: "254507"
+      cardtraderId: "103741"
+    proposed: [mcmId, cardtraderId]
+  Extreme Victory - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "46796"
+      mcmId: "246058"
+      cardtraderId: "103740"
+    proposed: [mcmId, cardtraderId]

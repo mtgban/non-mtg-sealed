@@ -1,0 +1,9 @@
+code: DRO
+products:
+  Uprising Blitz Deck - Dromai:
+    identifiers:
+      tcgplayerProductId: "270509"
+      mcmId: "662678"
+      cardtraderId: "210030"
+      scgId: "SLD-FAB-INT-UPRBLITZ-EN-DROMAI"
+    proposed: [mcmId, cardtraderId, scgId]

@@ -1,0 +1,11 @@
+code: ST-26
+products:
+  'Starter Deck 26: PURPLE/BLACK Monkey.D.Luffy':
+    identifiers:
+      tcgplayerProductId: "627677"
+      mcmId: "826849"
+      cardtraderId: "334721"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 26: PURPLE/BLACK Monkey.D.Luffy Display':
+    identifiers:
+      tcgplayerProductId: "627676"

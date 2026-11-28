@@ -1,0 +1,14 @@
+code: CH01
+products:
+  'THE CHRONICLES DECK: The Fallen & the Virtuous (All-Foil Edition) Deck':
+    identifiers:
+      tcgplayerProductId: "653375"
+      mcmId: "852137"
+      cardtraderId: "352940"
+    proposed: [mcmId, cardtraderId]
+  'THE CHRONICLES DECK: The Fallen & the Virtuous (All-Foil Edition) Deck Display':
+    identifiers:
+      tcgplayerProductId: "653377"
+      mcmId: "852139"
+      cardtraderId: "352941"
+    proposed: [mcmId, cardtraderId]

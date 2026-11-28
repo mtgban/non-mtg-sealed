@@ -1,0 +1,132 @@
+code: SWSH06
+products:
+  Chilling Reign 2 Pack Blister [Galarian Zapdos V, Articuno V, Moltres V]:
+    identifiers:
+      tcgplayerProductId: "245856"
+  Chilling Reign 3 Pack Blister [Eevee]:
+    identifiers:
+      tcgplayerProductId: "236268"
+      mcmId: "585723"
+      cardtraderId: "158201"
+    proposed: [mcmId, cardtraderId]
+  Chilling Reign 3 Pack Blister [Snorlax]:
+    identifiers:
+      tcgplayerProductId: "236269"
+      mcmId: "585724"
+      cardtraderId: "158202"
+    proposed: [mcmId, cardtraderId]
+  Chilling Reign Booster Box:
+    identifiers:
+      tcgplayerProductId: "236258"
+      mcmId: "557968"
+    proposed: [mcmId]
+  Chilling Reign Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "236259"
+      mcmId: "668178"
+    proposed: [mcmId]
+  Chilling Reign Booster Pack:
+    identifiers:
+      tcgplayerProductId: "236257"
+      mcmId: "557969"
+      cardtraderId: "155355"
+    proposed: [mcmId, cardtraderId]
+  Chilling Reign Booster Pack Art Bundle [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "492290"
+  Chilling Reign Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "236265"
+      mcmId: "557970"
+    proposed: [mcmId]
+  Chilling Reign Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "236266"
+  Chilling Reign Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "236263"
+      mcmId: "873115"
+    proposed: [mcmId]
+  Chilling Reign Elite Trainer Box [Ice Rider Calyrex]:
+    identifiers:
+      tcgplayerProductId: "236260"
+      mcmId: "557971"
+      cardtraderId: "155359"
+    proposed: [mcmId, cardtraderId]
+  Chilling Reign Elite Trainer Box [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "244410"
+  Chilling Reign Elite Trainer Box [Shadow Rider Calyrex]:
+    identifiers:
+      tcgplayerProductId: "236261"
+      mcmId: "557972"
+      cardtraderId: "155358"
+    proposed: [mcmId, cardtraderId]
+  Chilling Reign Fun Pack:
+    identifiers:
+      tcgplayerProductId: "702296"
+      mcmId: "573878"
+    proposed: [mcmId]
+  Chilling Reign Pokemon Center Elite Trainer Box Case (Exclusive):
+    identifiers:
+      tcgplayerProductId: "657837"
+  Chilling Reign Pokemon Center Elite Trainer Box [Ice Rider Calyrex] (Exclusive):
+    identifiers:
+      tcgplayerProductId: "247281"
+      mcmId: "567355"
+      cardtraderId: "158194"
+    proposed: [mcmId, cardtraderId]
+  Chilling Reign Pokemon Center Elite Trainer Box [Shadow Rider Calyrex] (Exclusive):
+    identifiers:
+      tcgplayerProductId: "247282"
+      mcmId: "567356"
+      cardtraderId: "158193"
+    proposed: [mcmId, cardtraderId]
+  Chilling Reign Premium Checklane Blister [Blaziken]:
+    identifiers:
+      tcgplayerProductId: "236276"
+      mcmId: "585720"
+    proposed: [mcmId]
+  Chilling Reign Premium Checklane Blister [Decidueye]:
+    identifiers:
+      tcgplayerProductId: "236278"
+      mcmId: "585719"
+    proposed: [mcmId]
+  Chilling Reign Single Pack Blister [Morpeko]:
+    identifiers:
+      tcgplayerProductId: "236273"
+  Chilling Reign Single Pack Blister [Phanpy]:
+    identifiers:
+      tcgplayerProductId: "236272"
+  Chilling Reign Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "657836"
+      mcmId: "674717"
+    proposed: [mcmId]
+  Chilling Reign Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "242013"
+      mcmId: "674707"
+      cardtraderId: "424051"
+    proposed: [mcmId, cardtraderId]
+  Chilling Reign Sleeved Booster Pack Art Bundle [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "256274"
+  Chilling Reign Sleeved Booster Pack Bundle [Set of 10]:
+    identifiers:
+      tcgplayerProductId: "256275"
+  Ice Rider Calyrex V Box:
+    identifiers:
+      tcgplayerProductId: "240975"
+      mcmId: "565743"
+      cardtraderId: "200861"
+    proposed: [mcmId, cardtraderId]
+  Ice Rider/ Shadow Rider Calyrex V Box Case:
+    identifiers:
+      tcgplayerProductId: "256972"
+  Shadow Rider Calyrex V Box:
+    identifiers:
+      tcgplayerProductId: "240977"
+      mcmId: "565744"
+      cardtraderId: "200857"
+    proposed: [mcmId, cardtraderId]

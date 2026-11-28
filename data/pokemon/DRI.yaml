@@ -1,0 +1,124 @@
+code: DRI
+products:
+  Destined Rivals 3 Pack Blister [Kangaskhan]:
+    identifiers:
+      tcgplayerProductId: "625683"
+      mcmId: "818579"
+      cardtraderId: "327013"
+    proposed: [mcmId, cardtraderId]
+  Destined Rivals 3 Pack Blister [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "635328"
+  Destined Rivals 3 Pack Blister [Zebstrika]:
+    identifiers:
+      tcgplayerProductId: "625684"
+      mcmId: "818580"
+      cardtraderId: "327012"
+    proposed: [mcmId, cardtraderId]
+  Destined Rivals Booster Box:
+    identifiers:
+      tcgplayerProductId: "624679"
+      mcmId: "818574"
+      cardtraderId: "326985"
+    proposed: [mcmId, cardtraderId]
+  Destined Rivals Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "624678"
+      mcmId: "818576"
+      cardtraderId: "327020"
+    proposed: [mcmId, cardtraderId]
+  Destined Rivals Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "625670"
+      mcmId: "818578"
+      cardtraderId: "327019"
+    proposed: [mcmId, cardtraderId]
+  Destined Rivals Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "628428"
+  Destined Rivals Booster Pack:
+    identifiers:
+      tcgplayerProductId: "624683"
+      mcmId: "818570"
+      cardtraderId: "326988"
+    proposed: [mcmId, cardtraderId]
+  Destined Rivals Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "649711"
+  Destined Rivals Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "625677"
+      mcmId: "818583"
+    proposed: [mcmId]
+  Destined Rivals Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "634383"
+      cardtraderId: "335551"
+    proposed: [cardtraderId]
+  Destined Rivals Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "624676"
+      mcmId: "818585"
+      cardtraderId: "326997"
+    proposed: [mcmId, cardtraderId]
+  Destined Rivals Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "628398"
+      mcmId: "818584"
+      cardtraderId: "327021"
+    proposed: [mcmId, cardtraderId]
+  Destined Rivals Fun Pack:
+    identifiers:
+      tcgplayerProductId: "650765"
+      mcmId: "818572"
+    proposed: [mcmId]
+  Destined Rivals Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "624681"
+      mcmId: "818575"
+      cardtraderId: "326995"
+    proposed: [mcmId, cardtraderId]
+  Destined Rivals Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "624675"
+      mcmId: "818586"
+      cardtraderId: "327000"
+    proposed: [mcmId, cardtraderId]
+  Destined Rivals Premium Checklane Blister [Gastrodon]:
+    identifiers:
+      tcgplayerProductId: "628395"
+  Destined Rivals Premium Checklane Blister [Rabsca]:
+    identifiers:
+      tcgplayerProductId: "628396"
+  Destined Rivals Premium Checklane Blister [Skeledirge]:
+    identifiers:
+      tcgplayerProductId: "625687"
+      mcmId: "818581"
+      cardtraderId: "327016"
+    proposed: [mcmId, cardtraderId]
+  Destined Rivals Premium Checklane Blister [Togekiss]:
+    identifiers:
+      tcgplayerProductId: "625688"
+      mcmId: "818582"
+      cardtraderId: "327017"
+    proposed: [mcmId, cardtraderId]
+  Destined Rivals Single Pack Blister [Eevee]:
+    identifiers:
+      tcgplayerProductId: "633105"
+  Destined Rivals Single Pack Blister [Zarude]:
+    identifiers:
+      tcgplayerProductId: "633106"
+  Destined Rivals Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "628413"
+      mcmId: "818577"
+    proposed: [mcmId]
+  Destined Rivals Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "624684"
+      mcmId: "818573"
+      cardtraderId: "326992"
+    proposed: [mcmId, cardtraderId]
+  Destined Rivals Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "635053"

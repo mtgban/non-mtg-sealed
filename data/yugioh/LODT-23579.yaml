@@ -1,0 +1,17 @@
+code: LODT-23579
+products:
+  Light of Destruction (2020 Date Reprint) Mini Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "579056"
+  Light of Destruction - Booster Box (2020 Date Reprint):
+    identifiers:
+      tcgplayerProductId: "562065"
+      mcmId: "765899"
+      cardtraderId: "295748"
+    proposed: [mcmId, cardtraderId]
+  Light of Destruction - Booster Pack [2020 Date Reprint]:
+    identifiers:
+      tcgplayerProductId: "562066"
+      mcmId: "765898"
+      cardtraderId: "298679"
+    proposed: [mcmId, cardtraderId]

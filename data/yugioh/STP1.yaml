@@ -1,0 +1,8 @@
+code: STP1
+products:
+  'Speed Duel: Tournament Pack 1':
+    identifiers:
+      tcgplayerProductId: "244732"
+      mcmId: "371904"
+      cardtraderId: "104372"
+    proposed: [mcmId, cardtraderId]

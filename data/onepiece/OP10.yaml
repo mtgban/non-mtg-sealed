@@ -1,0 +1,24 @@
+code: OP10
+products:
+  Royal Blood - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "624523"
+      mcmId: "826291"
+      cardtraderId: "408547"
+    proposed: [mcmId, cardtraderId]
+  Royal Blood Booster Box:
+    identifiers:
+      tcgplayerProductId: "586671"
+      mcmId: "802153"
+    proposed: [mcmId]
+  Royal Blood Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "586673"
+      mcmId: "802155"
+      cardtraderId: "315225"
+    proposed: [mcmId, cardtraderId]
+  Royal Blood Booster Pack:
+    identifiers:
+      tcgplayerProductId: "586670"
+      mcmId: "802152"
+    proposed: [mcmId]

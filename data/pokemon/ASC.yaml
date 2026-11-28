@@ -1,0 +1,161 @@
+code: ASC
+products:
+  Ascended Heroes Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "668541"
+      mcmId: "860578"
+      cardtraderId: "359473"
+    proposed: [mcmId, cardtraderId]
+  Ascended Heroes Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "681339"
+  Ascended Heroes Booster Bundle Display:
+    identifiers:
+      tcgplayerProductId: "692362"
+      mcmId: "873607"
+      cardtraderId: "423046"
+    proposed: [mcmId, cardtraderId]
+  Ascended Heroes Booster Pack:
+    identifiers:
+      tcgplayerProductId: "672434"
+      mcmId: "860562"
+      cardtraderId: "359485"
+    proposed: [mcmId, cardtraderId]
+  Ascended Heroes Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "668496"
+      mcmId: "860574"
+      cardtraderId: "359471"
+    proposed: [mcmId, cardtraderId]
+  Ascended Heroes Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "679558"
+      mcmId: "860573"
+      cardtraderId: "377894"
+    proposed: [mcmId, cardtraderId]
+  Ascended Heroes First Partners Deluxe Pin Collection:
+    identifiers:
+      tcgplayerProductId: "672391"
+      mcmId: "864106"
+      cardtraderId: "363644"
+    proposed: [mcmId, cardtraderId]
+  Ascended Heroes First Partners Deluxe Pin Collection Case:
+    identifiers:
+      tcgplayerProductId: "672392"
+  Ascended Heroes Focused Fighters Premium Collection (Sam's Club):
+    identifiers:
+      tcgplayerProductId: "706959"
+  Ascended Heroes Mega Emboar ex Box:
+    identifiers:
+      tcgplayerProductId: "672734"
+      mcmId: "864108"
+      cardtraderId: "363647"
+    proposed: [mcmId, cardtraderId]
+  Ascended Heroes Mega Feraligatr ex Box:
+    identifiers:
+      tcgplayerProductId: "672735"
+      mcmId: "864109"
+      cardtraderId: "363648"
+    proposed: [mcmId, cardtraderId]
+  Ascended Heroes Mega Meganium ex Box:
+    identifiers:
+      tcgplayerProductId: "672733"
+      mcmId: "864107"
+      cardtraderId: "363646"
+    proposed: [mcmId, cardtraderId]
+  Ascended Heroes Mega ex Boxes Case:
+    identifiers:
+      tcgplayerProductId: "672737"
+  Ascended Heroes Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "679556"
+      mcmId: "860567"
+      cardtraderId: "359482"
+    proposed: [mcmId, cardtraderId]
+  Ascended Heroes Mini Tin Display Case:
+    identifiers:
+      tcgplayerProductId: "689031"
+  Ascended Heroes Mini Tin [Clefairy & Chikorita]:
+    identifiers:
+      tcgplayerProductId: "668535"
+  Ascended Heroes Mini Tin [Pikachu & Tepig]:
+    identifiers:
+      tcgplayerProductId: "668531"
+  Ascended Heroes Mini Tin [Riolu & Darumaka]:
+    identifiers:
+      tcgplayerProductId: "668532"
+  Ascended Heroes Mini Tin [Togepi & Totodile]:
+    identifiers:
+      tcgplayerProductId: "668534"
+  Ascended Heroes Mini Tin [Zorua & Cramorant]:
+    identifiers:
+      tcgplayerProductId: "668533"
+  Ascended Heroes Mini Tins 5-Pack:
+    identifiers:
+      tcgplayerProductId: "668530"
+  Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "668497"
+      mcmId: "860575"
+      cardtraderId: "359472"
+    proposed: [mcmId, cardtraderId]
+  Ascended Heroes Tin Case:
+    identifiers:
+      tcgplayerProductId: "702501"
+  Ascended Heroes Tin [Mega Emboar ex]:
+    identifiers:
+      tcgplayerProductId: "702496"
+  Ascended Heroes Tin [Mega Feraligatr ex]:
+    identifiers:
+      tcgplayerProductId: "702497"
+  Ascended Heroes Tin [Mega Meganium ex]:
+    identifiers:
+      tcgplayerProductId: "702498"
+  Ascended Heroes Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "702500"
+  Costco Ascended Heroes Mega ex Box Bundle:
+    identifiers:
+      tcgplayerProductId: "692541"
+  'Mega Evolution: Ascended Heroes Collection - Erika (1-Tab)':
+    identifiers:
+      tcgplayerProductId: "709095"
+  'Mega Evolution: Ascended Heroes Collection - Erika (3-Tab)':
+    identifiers:
+      tcgplayerProductId: "666906"
+  'Mega Evolution: Ascended Heroes Collection - Larry (1-Tab)':
+    identifiers:
+      tcgplayerProductId: "709097"
+  'Mega Evolution: Ascended Heroes Collection - Larry (3-Tab)':
+    identifiers:
+      tcgplayerProductId: "666907"
+  'Mega Evolution: Ascended Heroes Collection [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "691923"
+  'Mega Evolution: Ascended Heroes Collection case':
+    identifiers:
+      tcgplayerProductId: "685195"
+  'Mega Evolution: Ascended Heroes Tech Sticker Collection - Charmander':
+    identifiers:
+      tcgplayerProductId: "666908"
+  'Mega Evolution: Ascended Heroes Tech Sticker Collection - Gastly':
+    identifiers:
+      tcgplayerProductId: "666909"
+  'Mega Evolution: Ascended Heroes Tech Sticker Collection Case':
+    identifiers:
+      tcgplayerProductId: "681333"
+  Premium Poster Collection Case:
+    identifiers:
+      tcgplayerProductId: "685000"
+  'Premium Poster Collection: Mega Gardevoir':
+    identifiers:
+      tcgplayerProductId: "668537"
+      mcmId: "860577"
+      cardtraderId: "359484"
+    proposed: [mcmId, cardtraderId]
+  'Premium Poster Collection: Mega Lucario':
+    identifiers:
+      tcgplayerProductId: "668536"
+      mcmId: "860576"
+      cardtraderId: "359483"
+    proposed: [mcmId, cardtraderId]

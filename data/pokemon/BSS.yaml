@@ -1,0 +1,48 @@
+code: BSS
+products:
+  Base Set Theme Deck - "Blackout":
+    identifiers:
+      tcgplayerProductId: "107603"
+      mcmId: "286492"
+      cardtraderId: "105166"
+    proposed: [mcmId, cardtraderId]
+  Base Set Theme Deck - "Brushfire":
+    identifiers:
+      tcgplayerProductId: "107604"
+      mcmId: "286491"
+      cardtraderId: "105163"
+    proposed: [mcmId, cardtraderId]
+  Base Set Theme Deck - "Overgrowth":
+    identifiers:
+      tcgplayerProductId: "107605"
+      mcmId: "286488"
+      cardtraderId: "105164"
+    proposed: [mcmId, cardtraderId]
+  Base Set Theme Deck - "Zap!":
+    identifiers:
+      tcgplayerProductId: "107606"
+      mcmId: "286490"
+      cardtraderId: "105165"
+    proposed: [mcmId, cardtraderId]
+  Pokemon 2-Player Starter Set:
+    identifiers:
+      tcgplayerProductId: "107602"
+      mcmId: "286489"
+      cardtraderId: "105162"
+    proposed: [mcmId, cardtraderId]
+  Pokemon Base Set (Shadowless) [1st Edition] Booster Box:
+    identifiers:
+      tcgplayerProductId: "107596"
+      cardtraderId: "248427"
+    proposed: [cardtraderId]
+  Pokemon Base Set (Shadowless) [1st Edition] Booster Pack:
+    identifiers:
+      tcgplayerProductId: "138132"
+      cardtraderId: "248436"
+    proposed: [cardtraderId]
+  Pokemon Base Set (Shadowless) [Unlimited Edition] Booster Box:
+    identifiers:
+      tcgplayerProductId: "107597"
+  Pokemon Base Set (Shadowless) [Unlimited Edition] Booster Pack:
+    identifiers:
+      tcgplayerProductId: "138131"

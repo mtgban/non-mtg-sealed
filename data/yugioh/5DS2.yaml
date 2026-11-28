@@ -1,0 +1,11 @@
+code: 5DS2
+products:
+  5D's 2009 Starter Deck [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "265232"
+      mcmId: "248159"
+      cardtraderId: "103620"
+    proposed: [mcmId, cardtraderId]
+  5D's Starter Deck 2009 Display Box - 1st Edition:
+    identifiers:
+      tcgplayerProductId: "450110"

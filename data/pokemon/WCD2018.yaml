@@ -1,0 +1,29 @@
+code: WCD2018
+products:
+  2018 World Championship Collectible Coin and Damage Counter Box:
+    identifiers:
+      tcgplayerProductId: "477265"
+  '2018 World Championship Deck: Magnus Pedersen (Garbanette)':
+    identifiers:
+      tcgplayerProductId: "181130"
+      mcmId: "365494"
+      cardtraderId: "105856"
+    proposed: [mcmId, cardtraderId]
+  '2018 World Championship Deck: Naohito Inoue (Buzzroc)':
+    identifiers:
+      tcgplayerProductId: "181129"
+      mcmId: "365492"
+      cardtraderId: "105855"
+    proposed: [mcmId, cardtraderId]
+  '2018 World Championship Deck: Pedro Eugenio Torres (Dragones Y Sombras)':
+    identifiers:
+      tcgplayerProductId: "181128"
+      mcmId: "365493"
+      cardtraderId: "105857"
+    proposed: [mcmId, cardtraderId]
+  '2018 World Championship Deck: Robin Schulz (Victory Map)':
+    identifiers:
+      tcgplayerProductId: "181123"
+      mcmId: "365495"
+      cardtraderId: "105858"
+    proposed: [mcmId, cardtraderId]

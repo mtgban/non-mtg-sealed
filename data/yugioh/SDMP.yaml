@@ -1,0 +1,8 @@
+code: SDMP
+products:
+  Master of Pendulum Structure Deck:
+    identifiers:
+      tcgplayerProductId: "108780"
+      mcmId: "286754"
+      cardtraderId: "104070"
+    proposed: [mcmId, cardtraderId]

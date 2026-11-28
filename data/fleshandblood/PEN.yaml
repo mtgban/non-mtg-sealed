@@ -1,0 +1,25 @@
+code: PEN
+products:
+  Compendium of Rathe Booster Box:
+    identifiers:
+      tcgplayerProductId: "664844"
+      mcmId: "860717"
+      cardtraderId: "358670"
+      scgId: "SLD-FAB-BBX-PEN-EN"
+      miniaturemarketId: "019adc292a0e730aa126a4437d39096f"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  Compendium of Rathe Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "664846"
+      mcmId: "867335"
+      cardtraderId: "358693"
+      scgId: "SLD-FAB-BBX-PENCASE-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Compendium of Rathe Booster Pack:
+    identifiers:
+      tcgplayerProductId: "664845"
+      mcmId: "874604"
+      cardtraderId: "358671"
+      scgId: "SLD-FAB-PCK-PEN-EN"
+      miniaturemarketId: "019adc2935a7721993a4155b4fa95ec1"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]

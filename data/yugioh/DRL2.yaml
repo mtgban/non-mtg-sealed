@@ -1,0 +1,14 @@
+code: DRL2
+products:
+  Dragons of Legend 2 Booster Box:
+    identifiers:
+      tcgplayerProductId: "100012"
+      mcmId: "283523"
+      cardtraderId: "104051"
+    proposed: [mcmId, cardtraderId]
+  Dragons of Legend 2 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "100013"
+      mcmId: "283522"
+      cardtraderId: "104050"
+    proposed: [mcmId, cardtraderId]

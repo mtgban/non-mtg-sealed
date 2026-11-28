@@ -1,0 +1,8 @@
+code: GEM-24774
+products:
+  GEM Pack 6 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "719683"
+      mcmId: "920777"
+      cardtraderId: "422663"
+    proposed: [mcmId, cardtraderId]

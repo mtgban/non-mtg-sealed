@@ -1,0 +1,11 @@
+code: YS11
+products:
+  Dawn of the Xyz Starter Deck Display Box:
+    identifiers:
+      tcgplayerProductId: "164614"
+  'Starter Deck: Dawn of the Xyz':
+    identifiers:
+      tcgplayerProductId: "164613"
+      mcmId: "248157"
+      cardtraderId: "103752"
+    proposed: [mcmId, cardtraderId]

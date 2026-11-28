@@ -1,0 +1,13 @@
+code: AMO
+products:
+  'Armory Deck: Dr. Mortimer':
+    identifiers:
+      tcgplayerProductId: "711011"
+      mcmId: "922849"
+      cardtraderId: "409188"
+      scgId: "SLD-FAB-ARM-AMO-EN"
+      miniaturemarketId: "01a0f8b808c57251bcf67ed6565fd28a"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  'Armory Deck: Dr. Mortimer Case':
+    identifiers:
+      tcgplayerProductId: "711012"

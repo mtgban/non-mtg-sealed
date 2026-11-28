@@ -1,0 +1,20 @@
+code: BLAR
+products:
+  'Battles of Legend: Armageddon Blister Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "478344"
+  'Battles of Legend: Armageddon Booster Box Case [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "221138"
+  'Battles of Legend: Armageddon Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "214993"
+      mcmId: "453263"
+      cardtraderId: "109207"
+    proposed: [mcmId, cardtraderId]
+  'Battles of Legend: Armageddon Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "214983"
+      mcmId: "453268"
+      cardtraderId: "109206"
+    proposed: [mcmId, cardtraderId]

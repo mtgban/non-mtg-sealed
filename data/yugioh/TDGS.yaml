@@ -1,0 +1,17 @@
+code: TDGS
+products:
+  The Duelist Genesis - 1st Edition Booster Pack:
+    identifiers:
+      tcgplayerProductId: "131691"
+  The Duelist Genesis - Unlimited Edition Booster Pack:
+    identifiers:
+      tcgplayerProductId: "131692"
+  The Duelist Genesis Booster Box:
+    identifiers:
+      tcgplayerProductId: "57189"
+      mcmId: "254496"
+      cardtraderId: "103572"
+    proposed: [mcmId, cardtraderId]
+  'The Duelist Genesis: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "57207"

@@ -1,0 +1,17 @@
+code: NUMH
+products:
+  Number Hunters Blister Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "238711"
+  Number Hunters Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "70044"
+      mcmId: "263043"
+      cardtraderId: "103919"
+    proposed: [mcmId, cardtraderId]
+  Number Hunters Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "70045"
+      mcmId: "263042"
+      cardtraderId: "103918"
+    proposed: [mcmId, cardtraderId]

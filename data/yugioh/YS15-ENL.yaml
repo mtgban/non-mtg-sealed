@@ -1,0 +1,8 @@
+code: YS15-ENL
+products:
+  Dark Legion Starter Deck:
+    identifiers:
+      tcgplayerProductId: "98952"
+      mcmId: "320873"
+      cardtraderId: "104045"
+    proposed: [mcmId, cardtraderId]

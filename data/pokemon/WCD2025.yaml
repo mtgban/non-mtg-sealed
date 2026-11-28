@@ -1,0 +1,32 @@
+code: WCD2025
+products:
+  2025 World Championship Deck Display:
+    identifiers:
+      tcgplayerProductId: "696640"
+      mcmId: "867801"
+      cardtraderId: "368298"
+    proposed: [mcmId, cardtraderId]
+  '2025 World Championship Deck: Jose Cruz Galindo-Resendiz (Pult Bomb)':
+    identifiers:
+      tcgplayerProductId: "696639"
+      mcmId: "867800"
+      cardtraderId: "368297"
+    proposed: [mcmId, cardtraderId]
+  '2025 World Championship Deck: Liao Fu Guan (Joltdengo)':
+    identifiers:
+      tcgplayerProductId: "696637"
+      mcmId: "867798"
+      cardtraderId: "368295"
+    proposed: [mcmId, cardtraderId]
+  '2025 World Championship Deck: Riley McKay (Flutter Devo Gardevoir)':
+    identifiers:
+      tcgplayerProductId: "696636"
+      mcmId: "867797"
+      cardtraderId: "368294"
+    proposed: [mcmId, cardtraderId]
+  '2025 World Championship Deck: Yuyu Okita (JP Raging Bolt)':
+    identifiers:
+      tcgplayerProductId: "696638"
+      mcmId: "867799"
+      cardtraderId: "368296"
+    proposed: [mcmId, cardtraderId]

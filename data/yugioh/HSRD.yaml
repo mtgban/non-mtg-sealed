@@ -1,0 +1,14 @@
+code: HSRD
+products:
+  High-Speed Riders Booster Box:
+    identifiers:
+      tcgplayerProductId: "105823"
+      mcmId: "284448"
+      cardtraderId: "104062"
+    proposed: [mcmId, cardtraderId]
+  High-Speed Riders Booster Pack:
+    identifiers:
+      tcgplayerProductId: "105824"
+      mcmId: "284447"
+      cardtraderId: "104061"
+    proposed: [mcmId, cardtraderId]

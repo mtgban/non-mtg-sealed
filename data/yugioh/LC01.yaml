@@ -1,0 +1,11 @@
+code: LC01
+products:
+  Legendary Collection 1 Portfolio:
+    identifiers:
+      tcgplayerProductId: "78068"
+  'Legendary Collection: Gameboard Edition':
+    identifiers:
+      tcgplayerProductId: "95050"
+      mcmId: "265378"
+      cardtraderId: "103828"
+    proposed: [mcmId, cardtraderId]

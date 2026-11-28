@@ -1,0 +1,14 @@
+code: IOC-EN-23056
+products:
+  Invasion of Chaos Booster Box (25th Anniversary Edition):
+    identifiers:
+      tcgplayerProductId: "488583"
+      mcmId: "690520"
+      cardtraderId: "237212"
+    proposed: [mcmId, cardtraderId]
+  Invasion of Chaos Booster Pack (25th Anniversary Edition):
+    identifiers:
+      tcgplayerProductId: "478084"
+      mcmId: "690525"
+      cardtraderId: "237209"
+    proposed: [mcmId, cardtraderId]

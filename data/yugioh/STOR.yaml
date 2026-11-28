@@ -1,0 +1,23 @@
+code: STOR
+products:
+  Storm of Ragnarok - Booster Box:
+    identifiers:
+      tcgplayerProductId: "57200"
+      mcmId: "254506"
+      cardtraderId: "103727"
+    proposed: [mcmId, cardtraderId]
+  Storm of Ragnarok - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "39329"
+      mcmId: "245684"
+      cardtraderId: "103726"
+    proposed: [mcmId, cardtraderId]
+  Storm of Ragnarok - Special Edition:
+    identifiers:
+      tcgplayerProductId: "57220"
+      mcmId: "253431"
+      cardtraderId: "103728"
+    proposed: [mcmId, cardtraderId]
+  'Storm of Ragnarok: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "450107"

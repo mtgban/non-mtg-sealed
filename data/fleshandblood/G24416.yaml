@@ -1,0 +1,8 @@
+code: G24416
+products:
+  'Armory Deck: Legends Viserai':
+    identifiers:
+      tcgplayerProductId: "648133"
+      mcmId: "841950"
+      cardtraderId: "329500"
+    proposed: [mcmId, cardtraderId]

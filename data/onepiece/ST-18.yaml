@@ -1,0 +1,14 @@
+code: ST-18
+products:
+  'Starter Deck 18: PURPLE Monkey.D.Luffy':
+    identifiers:
+      tcgplayerProductId: "545042"
+      mcmId: "767021"
+      cardtraderId: "296514"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 18: PURPLE Monkey.D.Luffy Display':
+    identifiers:
+      tcgplayerProductId: "545043"
+  'Starter Deck 18: PURPLE Monkey.D.Luffy Display Case':
+    identifiers:
+      tcgplayerProductId: "545044"

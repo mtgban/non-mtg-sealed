@@ -1,0 +1,14 @@
+code: DPKB
+products:
+  'Duelist Pack: Kaiba - Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "35091"
+      mcmId: "372100"
+      cardtraderId: "103690"
+    proposed: [mcmId, cardtraderId]
+  'Duelist Pack: Kaiba - Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213400"
+  'Duelist Pack: Kaiba - Booster Pack [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "35090"

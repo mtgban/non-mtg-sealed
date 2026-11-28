@@ -1,0 +1,20 @@
+code: CRMS
+products:
+  Crimson Crisis - Booster Box:
+    identifiers:
+      tcgplayerProductId: "57180"
+      mcmId: "254498"
+      cardtraderId: "103622"
+    proposed: [mcmId, cardtraderId]
+  Crimson Crisis - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "29069"
+      mcmId: "230063"
+      cardtraderId: "103621"
+    proposed: [mcmId, cardtraderId]
+  Crimson Crisis - Special Edition:
+    identifiers:
+      tcgplayerProductId: "57205"
+      mcmId: "254343"
+      cardtraderId: "103623"
+    proposed: [mcmId, cardtraderId]

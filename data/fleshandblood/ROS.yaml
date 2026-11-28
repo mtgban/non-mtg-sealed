@@ -1,0 +1,28 @@
+code: ROS
+products:
+  Rosetta Blitz Deck Collection Box:
+    identifiers:
+      tcgplayerProductId: "555708"
+      mcmId: "776306"
+      cardtraderId: "291980"
+    proposed: [mcmId, cardtraderId]
+  Rosetta Booster Box:
+    identifiers:
+      tcgplayerProductId: "555706"
+      mcmId: "776305"
+      cardtraderId: "291977"
+      scgId: "SLD-FAB-BBX-ROS-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Rosetta Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "555707"
+      mcmId: "785238"
+      cardtraderId: "291978"
+    proposed: [mcmId, cardtraderId]
+  Rosetta Booster Pack:
+    identifiers:
+      tcgplayerProductId: "557336"
+      mcmId: "776304"
+      cardtraderId: "291979"
+      scgId: "SLD-FAB-PCK-ROS-EN"
+    proposed: [mcmId, cardtraderId, scgId]

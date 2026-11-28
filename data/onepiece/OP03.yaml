@@ -1,0 +1,24 @@
+code: OP03
+products:
+  Pillars of Strength - Booster Box:
+    identifiers:
+      tcgplayerProductId: "477176"
+      mcmId: "714443"
+    proposed: [mcmId]
+  Pillars of Strength - Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "477177"
+      mcmId: "720217"
+      cardtraderId: "296495"
+    proposed: [mcmId, cardtraderId]
+  Pillars of Strength - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "477175"
+      mcmId: "714456"
+    proposed: [mcmId]
+  Pillars of Strength - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "531776"
+      mcmId: "749905"
+      cardtraderId: "296510"
+    proposed: [mcmId, cardtraderId]

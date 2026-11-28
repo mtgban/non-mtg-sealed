@@ -1,0 +1,11 @@
+code: G23534
+products:
+  'Armory Deck: Boltyn':
+    identifiers:
+      tcgplayerProductId: "555205"
+      mcmId: "776947"
+      cardtraderId: "295124"
+    proposed: [mcmId, cardtraderId]
+  'Armory Deck: Boltyn Case':
+    identifiers:
+      tcgplayerProductId: "555206"

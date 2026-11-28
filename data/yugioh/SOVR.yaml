@@ -1,0 +1,20 @@
+code: SOVR
+products:
+  Stardust Overdrive - Booster Box:
+    identifiers:
+      tcgplayerProductId: "57198"
+      mcmId: "254501"
+      cardtraderId: "103660"
+    proposed: [mcmId, cardtraderId]
+  Stardust Overdrive - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "33738"
+      mcmId: "230069"
+      cardtraderId: "103659"
+    proposed: [mcmId, cardtraderId]
+  Stardust Overdrive - Special Edition:
+    identifiers:
+      tcgplayerProductId: "57219"
+      mcmId: "254346"
+      cardtraderId: "103661"
+    proposed: [mcmId, cardtraderId]

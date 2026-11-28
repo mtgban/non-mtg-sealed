@@ -1,0 +1,11 @@
+code: HA07
+products:
+  'Hidden Arsenal 7: Knight of Stars - Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "91362"
+  'Hidden Arsenal 7: Knight of Stars - Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "81800"
+  'Hidden Arsenal 7: Knight of Stars - Booster Pack [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "216920"

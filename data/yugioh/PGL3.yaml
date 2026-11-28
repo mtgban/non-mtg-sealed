@@ -1,0 +1,8 @@
+code: PGL3
+products:
+  'Premium Gold: Infinite Gold Display':
+    identifiers:
+      tcgplayerProductId: "115020"
+  'Premium Gold: Infinite Gold Mini-Box Set':
+    identifiers:
+      tcgplayerProductId: "115019"

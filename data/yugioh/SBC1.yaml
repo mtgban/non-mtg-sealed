@@ -1,0 +1,8 @@
+code: SBC1
+products:
+  'Speed Duel: Streets of Battle City Box':
+    identifiers:
+      tcgplayerProductId: "488605"
+      mcmId: "703088"
+      cardtraderId: "243539"
+    proposed: [mcmId, cardtraderId]

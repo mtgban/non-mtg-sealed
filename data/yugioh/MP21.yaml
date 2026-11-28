@@ -1,0 +1,19 @@
+code: MP21
+products:
+  2021 Tin of Ancient Battles:
+    identifiers:
+      tcgplayerProductId: "241346"
+      mcmId: "562135"
+    proposed: [mcmId]
+  2021 Tin of Ancient Battles Case:
+    identifiers:
+      tcgplayerProductId: "248195"
+      mcmId: "562134"
+      cardtraderId: "251353"
+    proposed: [mcmId, cardtraderId]
+  2021 Tin of Ancient Battles Mega Pack:
+    identifiers:
+      tcgplayerProductId: "243606"
+      mcmId: "562133"
+      cardtraderId: "155713"
+    proposed: [mcmId, cardtraderId]

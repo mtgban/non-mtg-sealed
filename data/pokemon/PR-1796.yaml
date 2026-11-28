@@ -1,0 +1,8 @@
+code: PR-1796
+products:
+  'XY Trainer Kit: Pikachu Libre & Suicune':
+    identifiers:
+      tcgplayerProductId: "118797"
+      mcmId: "289041"
+      cardtraderId: "105709"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,45 @@
+code: OP04
+products:
+  Double Pack Set Volume 1:
+    identifiers:
+      tcgplayerProductId: "493752"
+      mcmId: "734682"
+      cardtraderId: "259814"
+    proposed: [mcmId, cardtraderId]
+  Double Pack Set Volume 1 Display:
+    identifiers:
+      tcgplayerProductId: "514029"
+  Kingdoms of Intrigue - Booster Box:
+    identifiers:
+      tcgplayerProductId: "485833"
+      mcmId: "714444"
+    proposed: [mcmId]
+  Kingdoms of Intrigue - Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "485834"
+      mcmId: "733132"
+      cardtraderId: "296496"
+    proposed: [mcmId, cardtraderId]
+  Kingdoms of Intrigue - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "485832"
+      mcmId: "733131"
+    proposed: [mcmId]
+  Kingdoms of Intrigue - Dash Pack:
+    identifiers:
+      tcgplayerProductId: "516954"
+      mcmId: "733067"
+      cardtraderId: "264370"
+    proposed: [mcmId, cardtraderId]
+  Kingdoms of Intrigue - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "531777"
+      mcmId: "749906"
+      cardtraderId: "291132"
+    proposed: [mcmId, cardtraderId]
+  Special DON!! Card Pack DP-01:
+    identifiers:
+      tcgplayerProductId: "521201"
+      mcmId: "750073"
+      cardtraderId: "268780"
+    proposed: [mcmId, cardtraderId]

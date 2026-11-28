@@ -1,0 +1,14 @@
+code: DOCS
+products:
+  Dimension of Chaos - Booster Box:
+    identifiers:
+      tcgplayerProductId: "106105"
+      mcmId: "285573"
+      cardtraderId: "104065"
+    proposed: [mcmId, cardtraderId]
+  Dimension of Chaos - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "106106"
+      mcmId: "285572"
+      cardtraderId: "104064"
+    proposed: [mcmId, cardtraderId]

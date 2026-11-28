@@ -1,0 +1,17 @@
+code: MAZE
+products:
+  Maze of Memories - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "725258"
+  Maze of Memories Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "457028"
+      mcmId: "687404"
+      cardtraderId: "237201"
+    proposed: [mcmId, cardtraderId]
+  Maze of Memories Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "457030"
+      mcmId: "687403"
+      cardtraderId: "237200"
+    proposed: [mcmId, cardtraderId]

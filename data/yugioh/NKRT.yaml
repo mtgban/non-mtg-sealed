@@ -1,0 +1,8 @@
+code: NKRT
+products:
+  Noble Knights of the Round Table Box Set:
+    identifiers:
+      tcgplayerProductId: "93827"
+      mcmId: "270922"
+      cardtraderId: "104017"
+    proposed: [mcmId, cardtraderId]

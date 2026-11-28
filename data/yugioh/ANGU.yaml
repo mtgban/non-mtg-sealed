@@ -1,0 +1,14 @@
+code: ANGU
+products:
+  Ancient Guardians Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "229604"
+      mcmId: "527350"
+      cardtraderId: "151872"
+    proposed: [mcmId, cardtraderId]
+  Ancient Guardians Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "229603"
+      mcmId: "527355"
+      cardtraderId: "151871"
+    proposed: [mcmId, cardtraderId]

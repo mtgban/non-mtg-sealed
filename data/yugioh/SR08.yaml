@@ -1,0 +1,11 @@
+code: SR08
+products:
+  Order of the Spellcasters Structure Deck:
+    identifiers:
+      tcgplayerProductId: "184344"
+      mcmId: "370613"
+      cardtraderId: "104374"
+    proposed: [mcmId, cardtraderId]
+  Order of the Spellcasters Structure Deck Display:
+    identifiers:
+      tcgplayerProductId: "184345"

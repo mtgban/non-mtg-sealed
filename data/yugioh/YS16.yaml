@@ -1,0 +1,11 @@
+code: YS16
+products:
+  Yuya Starter Deck:
+    identifiers:
+      tcgplayerProductId: "118883"
+      mcmId: "289534"
+      cardtraderId: "104096"
+    proposed: [mcmId, cardtraderId]
+  Yuya Starter Display:
+    identifiers:
+      tcgplayerProductId: "127172"

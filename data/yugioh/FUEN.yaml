@@ -1,0 +1,14 @@
+code: FUEN
+products:
+  Fusion Enforcers Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "127521"
+      mcmId: "293972"
+      cardtraderId: "104146"
+    proposed: [mcmId, cardtraderId]
+  Fusion Enforcers Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "127522"
+  Fusion Enforcers Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "212964"

@@ -1,0 +1,17 @@
+code: ROTA
+products:
+  Rage of the Abyss Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "555696"
+      mcmId: "774289"
+      cardtraderId: "291404"
+    proposed: [mcmId, cardtraderId]
+  Rage of the Abyss Booster Box [1st Edition] Mini Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "601490"
+  Rage of the Abyss Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "555698"
+      mcmId: "774290"
+      cardtraderId: "291406"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,8 @@
+code: BRI
+products:
+  Tales of Aria Blitz Deck - Briar:
+    identifiers:
+      tcgplayerProductId: "248242"
+      mcmId: "605097"
+      scgId: "SLD-FAB-INT-TOABLITZ-EN-BRIAR"
+    proposed: [mcmId, scgId]

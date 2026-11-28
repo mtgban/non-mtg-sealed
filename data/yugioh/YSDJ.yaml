@@ -1,0 +1,8 @@
+code: YSDJ
+products:
+  Jaden Yuki Starter Deck:
+    identifiers:
+      tcgplayerProductId: "141258"
+      mcmId: "254329"
+      cardtraderId: "103504"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,20 @@
+code: CT2
+products:
+  '2005 Collectors Tin: Dark Magician Girl':
+    identifiers:
+      tcgplayerProductId: "206894"
+  '2005 Collectors Tin: Exarion Universe':
+    identifiers:
+      tcgplayerProductId: "206899"
+  '2005 Collectors Tin: Gilford the Lightning':
+    identifiers:
+      tcgplayerProductId: "206897"
+  '2005 Collectors Tin: Panther Warrior':
+    identifiers:
+      tcgplayerProductId: "206902"
+  '2005 Collectors Tin: Rocket Warrior':
+    identifiers:
+      tcgplayerProductId: "206901"
+  '2005 Collectors Tin: Vorse Raider':
+    identifiers:
+      tcgplayerProductId: "206900"

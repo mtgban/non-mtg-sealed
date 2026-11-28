@@ -1,0 +1,8 @@
+code: SDMA
+products:
+  Marik Structure Deck:
+    identifiers:
+      tcgplayerProductId: "123752"
+      mcmId: "254272"
+      cardtraderId: "103712"
+    proposed: [mcmId, cardtraderId]

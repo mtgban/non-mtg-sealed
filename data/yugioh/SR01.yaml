@@ -1,0 +1,11 @@
+code: SR01
+products:
+  Emperor of Darkness Display [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "127169"
+  Emperor of Darkness Structure Deck [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "111646"
+      mcmId: "287690"
+      cardtraderId: "104079"
+    proposed: [mcmId, cardtraderId]

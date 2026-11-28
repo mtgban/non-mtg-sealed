@@ -1,0 +1,8 @@
+code: SDCL
+products:
+  Cyberse Link Structure Deck:
+    identifiers:
+      tcgplayerProductId: "146997"
+      mcmId: "300250"
+      cardtraderId: "104201"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,17 @@
+code: RS
+products:
+  Ruby & Sapphire Single Pack Blister:
+    identifiers:
+      tcgplayerProductId: "488315"
+  Ruby and Sapphire Booster Box:
+    identifiers:
+      tcgplayerProductId: "98559"
+      mcmId: "271918"
+      cardtraderId: "105239"
+    proposed: [mcmId, cardtraderId]
+  Ruby and Sapphire Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98558"
+      mcmId: "271848"
+      cardtraderId: "105238"
+    proposed: [mcmId, cardtraderId]

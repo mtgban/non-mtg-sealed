@@ -1,0 +1,17 @@
+code: DIFO
+products:
+  Dimension Force - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "725255"
+  Dimension Force Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "265274"
+      mcmId: "587709"
+      cardtraderId: "202656"
+    proposed: [mcmId, cardtraderId]
+  Dimension Force Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "265273"
+      mcmId: "587708"
+      cardtraderId: "202655"
+    proposed: [mcmId, cardtraderId]

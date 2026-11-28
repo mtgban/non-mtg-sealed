@@ -1,0 +1,11 @@
+code: SDPD
+products:
+  Pendulum Domination Display:
+    identifiers:
+      tcgplayerProductId: "127171"
+  Pendulum Domination Structure Deck:
+    identifiers:
+      tcgplayerProductId: "127022"
+      mcmId: "293022"
+      cardtraderId: "104139"
+    proposed: [mcmId, cardtraderId]

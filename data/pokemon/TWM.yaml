@@ -1,0 +1,109 @@
+code: TWM
+products:
+  Twilight Masqueade Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "649421"
+  Twilight Masquerade 3 Pack Blister [Revavroom]:
+    identifiers:
+      tcgplayerProductId: "544172"
+      mcmId: "761223"
+      cardtraderId: "281994"
+    proposed: [mcmId, cardtraderId]
+  Twilight Masquerade 3 Pack Blister [Snorlax]:
+    identifiers:
+      tcgplayerProductId: "544171"
+      mcmId: "761224"
+      cardtraderId: "281993"
+    proposed: [mcmId, cardtraderId]
+  Twilight Masquerade Booster Box:
+    identifiers:
+      tcgplayerProductId: "543846"
+      mcmId: "761219"
+    proposed: [mcmId]
+  Twilight Masquerade Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "544384"
+      mcmId: "761232"
+      cardtraderId: "323582"
+    proposed: [mcmId, cardtraderId]
+  Twilight Masquerade Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "543852"
+      mcmId: "761221"
+      cardtraderId: "282002"
+    proposed: [mcmId, cardtraderId]
+  Twilight Masquerade Booster Pack:
+    identifiers:
+      tcgplayerProductId: "543843"
+      mcmId: "761217"
+      cardtraderId: "281991"
+    proposed: [mcmId, cardtraderId]
+  Twilight Masquerade Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "549487"
+  Twilight Masquerade Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "544386"
+      mcmId: "761222"
+    proposed: [mcmId]
+  Twilight Masquerade Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "549489"
+  Twilight Masquerade Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "543845"
+      mcmId: "761229"
+      cardtraderId: "282006"
+    proposed: [mcmId, cardtraderId]
+  Twilight Masquerade Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "544385"
+      mcmId: "761231"
+      cardtraderId: "282009"
+    proposed: [mcmId, cardtraderId]
+  Twilight Masquerade Fun Pack:
+    identifiers:
+      tcgplayerProductId: "607501"
+      mcmId: "789470"
+      cardtraderId: "301935"
+    proposed: [mcmId, cardtraderId]
+  Twilight Masquerade Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "543844"
+      mcmId: "761230"
+    proposed: [mcmId]
+  Twilight Masquerade Pokemon Center Elite Trainer Box (Exclusive) Case:
+    identifiers:
+      tcgplayerProductId: "549491"
+  Twilight Masquerade Premium Checklane Blister [Horsea]:
+    identifiers:
+      tcgplayerProductId: "544182"
+  Twilight Masquerade Premium Checklane Blister [Lokix]:
+    identifiers:
+      tcgplayerProductId: "617190"
+  Twilight Masquerade Premium Checklane Blister [Porygon]:
+    identifiers:
+      tcgplayerProductId: "544180"
+  Twilight Masquerade Premium Checklane Blister [Steelix]:
+    identifiers:
+      tcgplayerProductId: "617189"
+  Twilight Masquerade Single Pack Blister [Pupitar]:
+    identifiers:
+      tcgplayerProductId: "544177"
+  Twilight Masquerade Single Pack Blister [Toxel]:
+    identifiers:
+      tcgplayerProductId: "544179"
+  Twilight Masquerade Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "544170"
+      mcmId: "761218"
+      cardtraderId: "281992"
+    proposed: [mcmId, cardtraderId]
+  Twilight Masquerade Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "549494"
+  Twilight Masquerade Sleeved Booster Pack Case:
+    identifiers:
+      tcgplayerProductId: "593672"
+      mcmId: "761233"
+    proposed: [mcmId]

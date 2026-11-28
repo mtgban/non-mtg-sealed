@@ -1,0 +1,99 @@
+code: FLF
+products:
+  Charizard Ex Box:
+    identifiers:
+      tcgplayerProductId: "91612"
+      mcmId: "286986"
+      cardtraderId: "104841"
+    proposed: [mcmId, cardtraderId]
+  Flashfire 3 Pack Blister [Haxorus]:
+    identifiers:
+      tcgplayerProductId: "97737"
+      mcmId: "586412"
+    proposed: [mcmId]
+  Flashfire Booster Box:
+    identifiers:
+      tcgplayerProductId: "91594"
+      mcmId: "271943"
+    proposed: [mcmId]
+  Flashfire Booster Pack:
+    identifiers:
+      tcgplayerProductId: "91595"
+      mcmId: "271862"
+      cardtraderId: "105594"
+    proposed: [mcmId, cardtraderId]
+  Flashfire Collector Pin 3 Pack Blister [Mega Charizard X]:
+    identifiers:
+      tcgplayerProductId: "97744"
+  Flashfire Collector Pin 3 Pack Blister [Mega Charizard Y]:
+    identifiers:
+      tcgplayerProductId: "97745"
+  Flashfire Collector Pin 3 Pack Blister [Mega Lucario]:
+    identifiers:
+      tcgplayerProductId: "97746"
+  Flashfire Single Pack Blister [Honedge]:
+    identifiers:
+      tcgplayerProductId: "97740"
+  Flashfire Single Pack Blister [Skiddo]:
+    identifiers:
+      tcgplayerProductId: "97739"
+  Flashfire Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "524332"
+      mcmId: "926217"
+      cardtraderId: "424054"
+    proposed: [mcmId, cardtraderId]
+  Flashfire Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276590"
+  Flashfire Theme Deck - "Brilliant Thunder" [Heliolisk]:
+    identifiers:
+      tcgplayerProductId: "91596"
+      mcmId: "286619"
+      cardtraderId: "105596"
+    proposed: [mcmId, cardtraderId]
+  Flashfire Theme Deck - "Mystic Typhoon" [Meowstic]:
+    identifiers:
+      tcgplayerProductId: "91597"
+      mcmId: "286620"
+      cardtraderId: "105597"
+    proposed: [mcmId, cardtraderId]
+  Flashfire Three Pack Blister [Machamp]:
+    identifiers:
+      tcgplayerProductId: "97738"
+  Kalos Power Tin [Chesnaught EX]:
+    identifiers:
+      tcgplayerProductId: "91605"
+      mcmId: "286833"
+      cardtraderId: "104525"
+    proposed: [mcmId, cardtraderId]
+  Kalos Power Tin [Delphox Tin]:
+    identifiers:
+      tcgplayerProductId: "91606"
+      mcmId: "286834"
+      cardtraderId: "104526"
+    proposed: [mcmId, cardtraderId]
+  Kalos Power Tin [Greninja]:
+    identifiers:
+      tcgplayerProductId: "91607"
+      mcmId: "286835"
+      cardtraderId: "104527"
+    proposed: [mcmId, cardtraderId]
+  Kalos Power Tins [Bundle of 3]:
+    identifiers:
+      tcgplayerProductId: "91611"
+  Krookodile EX Box:
+    identifiers:
+      tcgplayerProductId: "97742"
+      mcmId: "286997"
+      cardtraderId: "104774"
+    proposed: [mcmId, cardtraderId]
+  Pyroar Box:
+    identifiers:
+      tcgplayerProductId: "97741"
+      mcmId: "287008"
+      cardtraderId: "104787"
+    proposed: [mcmId, cardtraderId]
+  XY Flashfire Collector Chest:
+    identifiers:
+      tcgplayerProductId: "249164"

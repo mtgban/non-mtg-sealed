@@ -1,0 +1,17 @@
+code: LEDE
+products:
+  Legacy of Destruction Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "531836"
+      mcmId: "749675"
+      cardtraderId: "279054"
+    proposed: [mcmId, cardtraderId]
+  Legacy of Destruction Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "531839"
+      mcmId: "749676"
+      cardtraderId: "279056"
+    proposed: [mcmId, cardtraderId]
+  Legacy of Destruction [1st Edition] Mini Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "554336"

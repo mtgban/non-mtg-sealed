@@ -1,0 +1,14 @@
+code: DESO
+products:
+  Destiny Soldiers Booster Box:
+    identifiers:
+      tcgplayerProductId: "125162"
+      mcmId: "293020"
+      cardtraderId: "104138"
+    proposed: [mcmId, cardtraderId]
+  Destiny Soldiers Booster Pack:
+    identifiers:
+      tcgplayerProductId: "125163"
+      mcmId: "293021"
+      cardtraderId: "104137"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,17 @@
+code: DABL
+products:
+  Darkwing Blast Blister Pack:
+    identifiers:
+      tcgplayerProductId: "540139"
+  Darkwing Blast Booster Box:
+    identifiers:
+      tcgplayerProductId: "276698"
+      mcmId: "660434"
+      cardtraderId: "221793"
+    proposed: [mcmId, cardtraderId]
+  Darkwing Blast Booster Pack:
+    identifiers:
+      tcgplayerProductId: "276699"
+      mcmId: "660433"
+      cardtraderId: "221794"
+    proposed: [mcmId, cardtraderId]

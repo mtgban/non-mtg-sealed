@@ -1,0 +1,26 @@
+code: BCR
+products:
+  Boundaries Crossed Booster Box:
+    identifiers:
+      tcgplayerProductId: "98555"
+      mcmId: "271886"
+      cardtraderId: "105527"
+    proposed: [mcmId, cardtraderId]
+  Boundaries Crossed Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98554"
+      mcmId: "271881"
+      cardtraderId: "105526"
+    proposed: [mcmId, cardtraderId]
+  Boundaries Crossed Theme Deck - "Cold Fire" [White Kyurem]:
+    identifiers:
+      tcgplayerProductId: "208574"
+      mcmId: "286557"
+      cardtraderId: "105529"
+    proposed: [mcmId, cardtraderId]
+  Boundaries Crossed Theme Deck - "Ice Shock" [Black Kyurem]:
+    identifiers:
+      tcgplayerProductId: "208573"
+      mcmId: "286556"
+      cardtraderId: "105528"
+    proposed: [mcmId, cardtraderId]

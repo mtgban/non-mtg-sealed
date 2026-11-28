@@ -1,0 +1,8 @@
+code: DPCT-DPC5
+products:
+  2011 Duelist Pack Tin:
+    identifiers:
+      tcgplayerProductId: "39396"
+      mcmId: "254413"
+      cardtraderId: "103680"
+    proposed: [mcmId, cardtraderId]

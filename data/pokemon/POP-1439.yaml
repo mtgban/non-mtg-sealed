@@ -1,0 +1,8 @@
+code: POP-1439
+products:
+  POP Series 5 Pack:
+    identifiers:
+      tcgplayerProductId: "190534"
+      mcmId: "282565"
+      cardtraderId: "105348"
+    proposed: [mcmId, cardtraderId]

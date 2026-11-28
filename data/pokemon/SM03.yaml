@@ -1,0 +1,113 @@
+code: SM03
+products:
+  Alolan Ninetales GX Challenge Box:
+    identifiers:
+      tcgplayerProductId: "218320"
+  Alolan Raichu Figure Collection:
+    identifiers:
+      tcgplayerProductId: "155504"
+  Burning Shadows 3 Pack Blister [Alolan Meowth]:
+    identifiers:
+      tcgplayerProductId: "136599"
+      mcmId: "585992"
+    proposed: [mcmId]
+  Burning Shadows 3 Pack Blister [Cosmog]:
+    identifiers:
+      tcgplayerProductId: "136600"
+      mcmId: "585991"
+    proposed: [mcmId]
+  Burning Shadows Booster Box:
+    identifiers:
+      tcgplayerProductId: "133773"
+      mcmId: "298776"
+    proposed: [mcmId]
+  Burning Shadows Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "475436"
+  Burning Shadows Booster Pack:
+    identifiers:
+      tcgplayerProductId: "133774"
+      mcmId: "298777"
+      cardtraderId: "105765"
+    proposed: [mcmId, cardtraderId]
+  Burning Shadows Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "267038"
+  Burning Shadows Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "133776"
+      mcmId: "298775"
+      cardtraderId: "105771"
+    proposed: [mcmId, cardtraderId]
+  Burning Shadows Prerelease Kit:
+    identifiers:
+      tcgplayerProductId: "139888"
+      mcmId: "319726"
+      cardtraderId: "105769"
+    proposed: [mcmId, cardtraderId]
+  Burning Shadows Single Pack Blister [Jangmo-o]:
+    identifiers:
+      tcgplayerProductId: "136597"
+  Burning Shadows Single Pack Blister [Komala]:
+    identifiers:
+      tcgplayerProductId: "136598"
+  Burning Shadows Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "550677"
+      mcmId: "926196"
+      cardtraderId: "424050"
+    proposed: [mcmId, cardtraderId]
+  Burning Shadows Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276579"
+  Burning Shadows Theme Deck - "Luminous Frost" [Alolan Ninetales]:
+    identifiers:
+      tcgplayerProductId: "133778"
+      mcmId: "298774"
+      cardtraderId: "105768"
+    proposed: [mcmId, cardtraderId]
+  Burning Shadows Theme Deck - "Rock Steady" [Lycanroc]:
+    identifiers:
+      tcgplayerProductId: "133777"
+      mcmId: "298773"
+      cardtraderId: "105767"
+    proposed: [mcmId, cardtraderId]
+  Charizard GX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "148154"
+  Kommo-o GX Box:
+    identifiers:
+      tcgplayerProductId: "153454"
+      mcmId: "299407"
+      cardtraderId: "104694"
+    proposed: [mcmId, cardtraderId]
+  Lycanroc GX Challenge Box:
+    identifiers:
+      tcgplayerProductId: "218321"
+  Mysterious Powers Tin [Ho-Oh GX]:
+    identifiers:
+      tcgplayerProductId: "148418"
+  Mysterious Powers Tin [Marshadow GX]:
+    identifiers:
+      tcgplayerProductId: "148420"
+  Mysterious Powers Tin [Necrozma GX]:
+    identifiers:
+      tcgplayerProductId: "148419"
+  Mysterious Powers Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "148421"
+  Tapu Lele Pin Collection:
+    identifiers:
+      tcgplayerProductId: "133775"
+  Team Skull Pin Collection:
+    identifiers:
+      tcgplayerProductId: "148417"
+      mcmId: "301241"
+      cardtraderId: "104717"
+    proposed: [mcmId, cardtraderId]
+  Tsareena GX Box:
+    identifiers:
+      tcgplayerProductId: "141243"
+      mcmId: "298772"
+      cardtraderId: "104773"
+    proposed: [mcmId, cardtraderId]

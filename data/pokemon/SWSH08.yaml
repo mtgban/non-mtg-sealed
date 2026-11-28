@@ -1,0 +1,154 @@
+code: SWSH08
+products:
+  Dragonite V Box:
+    identifiers:
+      tcgplayerProductId: "245876"
+      mcmId: "571387"
+      cardtraderId: "200860"
+    proposed: [mcmId, cardtraderId]
+  Fusion Strike 3 Pack Blister [Eevee]:
+    identifiers:
+      tcgplayerProductId: "247667"
+      mcmId: "585674"
+      cardtraderId: "167208"
+    proposed: [mcmId, cardtraderId]
+  Fusion Strike 3 Pack Blister [Espeon]:
+    identifiers:
+      tcgplayerProductId: "247668"
+      mcmId: "585677"
+      cardtraderId: "167207"
+    proposed: [mcmId, cardtraderId]
+  Fusion Strike 3 Pack Hanger Box:
+    identifiers:
+      tcgplayerProductId: "635742"
+  Fusion Strike 3-Pack Blister Case:
+    identifiers:
+      tcgplayerProductId: "638064"
+  Fusion Strike Booster Box:
+    identifiers:
+      tcgplayerProductId: "247654"
+      mcmId: "574592"
+    proposed: [mcmId]
+  Fusion Strike Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "247655"
+      mcmId: "668176"
+    proposed: [mcmId]
+  Fusion Strike Booster Pack:
+    identifiers:
+      tcgplayerProductId: "247646"
+      mcmId: "574591"
+      cardtraderId: "167195"
+    proposed: [mcmId, cardtraderId]
+  Fusion Strike Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "247651"
+  Fusion Strike Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "247659"
+      mcmId: "574595"
+    proposed: [mcmId]
+  Fusion Strike Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "247660"
+  Fusion Strike Build & Battle Stadium:
+    identifiers:
+      tcgplayerProductId: "247666"
+  Fusion Strike Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "247671"
+      mcmId: "574593"
+      cardtraderId: "167199"
+    proposed: [mcmId, cardtraderId]
+  Fusion Strike Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "256271"
+      mcmId: "873117"
+    proposed: [mcmId]
+  Fusion Strike Fun Pack:
+    identifiers:
+      tcgplayerProductId: "509886"
+      mcmId: "606772"
+      cardtraderId: "224202"
+    proposed: [mcmId, cardtraderId]
+  Fusion Strike Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "247673"
+      mcmId: "574594"
+      cardtraderId: "167200"
+    proposed: [mcmId, cardtraderId]
+  Fusion Strike Pokemon Center Elite Trainer Box Case (Exclusive):
+    identifiers:
+      tcgplayerProductId: "557076"
+  Fusion Strike Premium Checklane Blister [Cinderace]:
+    identifiers:
+      tcgplayerProductId: "247675"
+      mcmId: "585671"
+    proposed: [mcmId]
+  Fusion Strike Premium Checklane Blister [Rillaboom]:
+    identifiers:
+      tcgplayerProductId: "247676"
+      mcmId: "585670"
+    proposed: [mcmId]
+  Fusion Strike Single Pack Blister [Blitzle]:
+    identifiers:
+      tcgplayerProductId: "247670"
+  Fusion Strike Single Pack Blister [Tepig]:
+    identifiers:
+      tcgplayerProductId: "247669"
+  Fusion Strike Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "547703"
+      mcmId: "674719"
+    proposed: [mcmId]
+  Fusion Strike Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "247656"
+      mcmId: "674709"
+      cardtraderId: "424070"
+    proposed: [mcmId, cardtraderId]
+  Fusion Strike Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "247657"
+  Fusion Strike Sleeved Booster Pack Bundle [Set of 8]:
+    identifiers:
+      tcgplayerProductId: "247658"
+  Hisuian Electrode V Box:
+    identifiers:
+      tcgplayerProductId: "282721"
+      mcmId: "671813"
+      cardtraderId: "311088"
+    proposed: [mcmId, cardtraderId]
+  Hoopa V Box:
+    identifiers:
+      tcgplayerProductId: "247817"
+      mcmId: "574438"
+      cardtraderId: "200834"
+    proposed: [mcmId, cardtraderId]
+  Hoopa V Box / Dragonite V Box [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "249619"
+  League Battle Deck [Mew VMAX]:
+    identifiers:
+      tcgplayerProductId: "283599"
+      mcmId: "672616"
+      cardtraderId: "311235"
+    proposed: [mcmId, cardtraderId]
+  Rapid Strike Urshifu VMAX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "253454"
+      mcmId: "574439"
+      cardtraderId: "200839"
+    proposed: [mcmId, cardtraderId]
+  Single Strike Urshifu VMAX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "253455"
+      mcmId: "574440"
+      cardtraderId: "200849"
+    proposed: [mcmId, cardtraderId]
+  Unova Two Pack Blister [Forces of Nature Trio]:
+    identifiers:
+      tcgplayerProductId: "263545"
+  Urshifu VMAX Premium Collection [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "283851"

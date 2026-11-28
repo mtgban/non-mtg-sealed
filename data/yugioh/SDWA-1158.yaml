@@ -1,0 +1,8 @@
+code: SDWA-1158
+products:
+  Shadow Samurai Value Box:
+    identifiers:
+      tcgplayerProductId: "71266"
+      mcmId: "264337"
+      cardtraderId: "103858"
+    proposed: [mcmId, cardtraderId]

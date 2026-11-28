@@ -1,0 +1,14 @@
+code: ST-09
+products:
+  'Starter Deck 9: Yamato':
+    identifiers:
+      tcgplayerProductId: "502978"
+      mcmId: "714447"
+      cardtraderId: "249395"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 9: Yamato Display':
+    identifiers:
+      tcgplayerProductId: "502979"
+  'Starter Deck 9: Yamato Display Case':
+    identifiers:
+      tcgplayerProductId: "502980"

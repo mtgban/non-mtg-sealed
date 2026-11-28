@@ -1,0 +1,170 @@
+code: MEW
+products:
+  151 Binder Collection:
+    identifiers:
+      tcgplayerProductId: "502004"
+      mcmId: "719697"
+      cardtraderId: "258653"
+    proposed: [mcmId, cardtraderId]
+  151 Binder Collection Case:
+    identifiers:
+      tcgplayerProductId: "502003"
+  151 Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "502000"
+      mcmId: "719695"
+      cardtraderId: "258621"
+    proposed: [mcmId, cardtraderId]
+  151 Booster Bundle Bulk Case:
+    identifiers:
+      tcgplayerProductId: "530105"
+  151 Booster Bundle Display:
+    identifiers:
+      tcgplayerProductId: "513405"
+      mcmId: "794902"
+    proposed: [mcmId]
+  151 Booster Bundle Display Case:
+    identifiers:
+      tcgplayerProductId: "513409"
+  151 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "504467"
+  151 Collection Alakazam ex Case:
+    identifiers:
+      tcgplayerProductId: "518781"
+  151 Collection Zapdos ex Case:
+    identifiers:
+      tcgplayerProductId: "518782"
+  151 Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "503313"
+      mcmId: "719691"
+      cardtraderId: "258656"
+    proposed: [mcmId, cardtraderId]
+  151 Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "506640"
+      mcmId: "719692"
+    proposed: [mcmId]
+  151 Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "502008"
+      mcmId: "719711"
+      cardtraderId: "258628"
+    proposed: [mcmId, cardtraderId]
+  151 Mini Tin Display Case:
+    identifiers:
+      tcgplayerProductId: "668357"
+  151 Mini Tin [Arcanine & Omanyte]:
+    identifiers:
+      tcgplayerProductId: "522699"
+      mcmId: "719701"
+      cardtraderId: "258633"
+    proposed: [mcmId, cardtraderId]
+  151 Mini Tin [Dragonite & Vileplume]:
+    identifiers:
+      tcgplayerProductId: "522700"
+      mcmId: "719702"
+      cardtraderId: "258630"
+    proposed: [mcmId, cardtraderId]
+  151 Mini Tin [Electabuzz & Magnemites]:
+    identifiers:
+      tcgplayerProductId: "522701"
+      mcmId: "719703"
+      cardtraderId: "258634"
+    proposed: [mcmId, cardtraderId]
+  151 Mini Tin [Gengar & Poliwag]:
+    identifiers:
+      tcgplayerProductId: "522702"
+      mcmId: "719704"
+      cardtraderId: "258631"
+    proposed: [mcmId, cardtraderId]
+  151 Mini Tin [Hitmonchan & Meowth]:
+    identifiers:
+      tcgplayerProductId: "522706"
+      mcmId: "719708"
+      cardtraderId: "258640"
+    proposed: [mcmId, cardtraderId]
+  151 Mini Tin [Hitmonlee & Kadabra]:
+    identifiers:
+      tcgplayerProductId: "522703"
+      mcmId: "719705"
+      cardtraderId: "258635"
+    proposed: [mcmId, cardtraderId]
+  151 Mini Tin [Machamp & Cubone]:
+    identifiers:
+      tcgplayerProductId: "522704"
+      mcmId: "719706"
+      cardtraderId: "258637"
+    proposed: [mcmId, cardtraderId]
+  151 Mini Tin [Magneton & Ekans]:
+    identifiers:
+      tcgplayerProductId: "522705"
+      mcmId: "719707"
+      cardtraderId: "258638"
+    proposed: [mcmId, cardtraderId]
+  151 Mini Tin [Slowpoke & Sandshrew]:
+    identifiers:
+      tcgplayerProductId: "522708"
+      mcmId: "719710"
+      cardtraderId: "258643"
+    proposed: [mcmId, cardtraderId]
+  151 Mini Tin [Weezing & Scyther]:
+    identifiers:
+      tcgplayerProductId: "522707"
+      mcmId: "719709"
+      cardtraderId: "258641"
+    proposed: [mcmId, cardtraderId]
+  151 Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "501999"
+      mcmId: "719693"
+      cardtraderId: "258659"
+    proposed: [mcmId, cardtraderId]
+  151 Pokemon Center Elite Trainer Box (Exclusive) Case:
+    identifiers:
+      tcgplayerProductId: "528030"
+  151 Poster Collection:
+    identifiers:
+      tcgplayerProductId: "502001"
+      mcmId: "719696"
+      cardtraderId: "258650"
+    proposed: [mcmId, cardtraderId]
+  151 Poster Collection Case:
+    identifiers:
+      tcgplayerProductId: "502002"
+  151 Ultra-Premium Collection:
+    identifiers:
+      tcgplayerProductId: "502005"
+      mcmId: "719698"
+      cardtraderId: "258646"
+    proposed: [mcmId, cardtraderId]
+  151 Ultra-Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "515970"
+  '151: Alakazam ex Collection':
+    identifiers:
+      tcgplayerProductId: "502006"
+      mcmId: "719699"
+    proposed: [mcmId]
+  '151: Zapdos ex Collection':
+    identifiers:
+      tcgplayerProductId: "502007"
+      mcmId: "719700"
+      cardtraderId: "258655"
+    proposed: [mcmId, cardtraderId]
+  Blooming Waters Premium Collection:
+    identifiers:
+      tcgplayerProductId: "609597"
+      mcmId: "807118"
+      cardtraderId: "315107"
+    proposed: [mcmId, cardtraderId]
+  Costco Scarlet & Violet 151 Zapdos ex & Alakazam ex Bundle:
+    identifiers:
+      tcgplayerProductId: "692583"
+  Sam's Club 151 (4 Mini Tins + 4 Promo Cards Bundle):
+    identifiers:
+      tcgplayerProductId: "662302"
+      mcmId: "903970"
+      cardtraderId: "408237"
+    proposed: [mcmId, cardtraderId]

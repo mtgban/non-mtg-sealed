@@ -1,0 +1,38 @@
+code: G24706
+products:
+  Silver Age Chapter 3 Deck - Blaze Firemind (Wizard):
+    identifiers:
+      tcgplayerProductId: "694833"
+      miniaturemarketId: "019d01e16cd672d6bc432ed222630e77"
+    proposed: [miniaturemarketId]
+  Silver Age Chapter 3 Deck - Boltyn (Light Warrior):
+    identifiers:
+      tcgplayerProductId: "694834"
+      mcmId: "891100"
+      cardtraderId: "377953"
+      miniaturemarketId: "019d01e171fd712f97349946749d2309"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Silver Age Chapter 3 Deck - Briar (Elemental Runeblade):
+    identifiers:
+      tcgplayerProductId: "694835"
+      miniaturemarketId: "019d01e177ec72569a20e7025d697f0b"
+    proposed: [miniaturemarketId]
+  Silver Age Chapter 3 Deck - Gravy Bones (Pirate Necromancer):
+    identifiers:
+      tcgplayerProductId: "694836"
+      mcmId: "891102"
+      cardtraderId: "377955"
+      miniaturemarketId: "019d01e17e4972cf9c75f9d5b1895b59"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Silver Age Chapter 3 Deck - Lyath Goldmane (Reviled Guardian):
+    identifiers:
+      tcgplayerProductId: "694837"
+      miniaturemarketId: "019d01e183f97385a6bf15ce7a79c504"
+    proposed: [miniaturemarketId]
+  Silver Age Chapter 3 Deck Display:
+    identifiers:
+      tcgplayerProductId: "694715"
+      cardtraderId: "377950"
+      scgId: "SLD-FAB-INT-SAGE3-EN-DISPLAY"
+      miniaturemarketId: "019d01e167bf7380a8594837d5e3d176"
+    proposed: [cardtraderId, scgId, miniaturemarketId]

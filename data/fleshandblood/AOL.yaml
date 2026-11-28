@@ -1,0 +1,13 @@
+code: AOL
+products:
+  'Armory Deck: Olympia':
+    identifiers:
+      tcgplayerProductId: "690417"
+      mcmId: "895473"
+      cardtraderId: "385264"
+      scgId: "SLD-FAB-ARM-AOL-EN"
+      miniaturemarketId: "019f37fd4e427117be608ea159a7a567"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  'Armory Deck: Olympia Case':
+    identifiers:
+      tcgplayerProductId: "690419"

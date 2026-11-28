@@ -1,0 +1,13 @@
+code: SDRR
+products:
+  Rokket Revolt Structure Deck:
+    identifiers:
+      tcgplayerProductId: "191931"
+      mcmId: "389902"
+      cardtraderId: "104392"
+    proposed: [mcmId, cardtraderId]
+  Rokket Revolt Structure Deck Display Box:
+    identifiers:
+      tcgplayerProductId: "191946"
+      mcmId: "703099"
+    proposed: [mcmId]

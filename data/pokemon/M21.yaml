@@ -1,0 +1,8 @@
+code: M21
+products:
+  McDonald's 25th Anniversary Booster Pack:
+    identifiers:
+      tcgplayerProductId: "232748"
+      mcmId: "550931"
+      cardtraderId: "317641"
+    proposed: [mcmId, cardtraderId]

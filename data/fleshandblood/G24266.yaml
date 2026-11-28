@@ -1,0 +1,20 @@
+code: G24266
+products:
+  High Seas Booster Box:
+    identifiers:
+      tcgplayerProductId: "624348"
+      mcmId: "818977"
+      cardtraderId: "329508"
+    proposed: [mcmId, cardtraderId]
+  High Seas Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "626559"
+      mcmId: "820336"
+      cardtraderId: "341887"
+    proposed: [mcmId, cardtraderId]
+  High Seas Booster Pack:
+    identifiers:
+      tcgplayerProductId: "624349"
+      mcmId: "820337"
+      cardtraderId: "329511"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,84 @@
+code: AOR
+products:
+  Ancient Origins 3 Pack Blister [Malamar]:
+    identifiers:
+      tcgplayerProductId: "100493"
+      mcmId: "586376"
+    proposed: [mcmId]
+  Ancient Origins 3 Pack Blister [Salamence]:
+    identifiers:
+      tcgplayerProductId: "100494"
+      mcmId: "586377"
+    proposed: [mcmId]
+  Ancient Origins Collector Pin 3 Pack Blister [Mega Tyranitar Pin]:
+    identifiers:
+      tcgplayerProductId: "104381"
+  Ancient Origins Collector Pin 3 Pack Blister [Shiny Mega Rayquaza Pin]:
+    identifiers:
+      tcgplayerProductId: "104380"
+  Ancient Origins Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "100495"
+      mcmId: "286947"
+      cardtraderId: "105660"
+    proposed: [mcmId, cardtraderId]
+  Ancient Origins Single Pack Blister [Blissey]:
+    identifiers:
+      tcgplayerProductId: "106214"
+  Ancient Origins Single Pack Blister [Fearow]:
+    identifiers:
+      tcgplayerProductId: "106215"
+  Ancient Origins Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276595"
+  Ancient Origins Theme Deck - "Iron Tide" [Metagross]:
+    identifiers:
+      tcgplayerProductId: "100491"
+      mcmId: "286627"
+      cardtraderId: "105658"
+    proposed: [mcmId, cardtraderId]
+  Ancient Origins Theme Deck - "Stone Heart" [Regirock]:
+    identifiers:
+      tcgplayerProductId: "100492"
+      mcmId: "286628"
+      cardtraderId: "105659"
+    proposed: [mcmId, cardtraderId]
+  'Battle Arena Decks: Mewtwo EX vs Darkrai EX':
+    identifiers:
+      tcgplayerProductId: "106995"
+  Powers Beyond Tin [Hoopa EX]:
+    identifiers:
+      tcgplayerProductId: "106213"
+      mcmId: "286846"
+      cardtraderId: "104539"
+    proposed: [mcmId, cardtraderId]
+  Powers Beyond Tin [Latios EX]:
+    identifiers:
+      tcgplayerProductId: "106211"
+  Powers Beyond Tin [Rayquaza EX]:
+    identifiers:
+      tcgplayerProductId: "106212"
+      mcmId: "286845"
+      cardtraderId: "104538"
+    proposed: [mcmId, cardtraderId]
+  Shiny Rayquaza EX Box:
+    identifiers:
+      tcgplayerProductId: "103462"
+      mcmId: "287067"
+      cardtraderId: "104822"
+    proposed: [mcmId, cardtraderId]
+  Tyrantrum EX Box:
+    identifiers:
+      tcgplayerProductId: "104379"
+      mcmId: "287075"
+      cardtraderId: "104651"
+    proposed: [mcmId, cardtraderId]
+  XY Ancient Origins Booster Box:
+    identifiers:
+      tcgplayerProductId: "100489"
+      mcmId: "283943"
+      cardtraderId: "105657"
+    proposed: [mcmId, cardtraderId]
+  XY Ancient Origins Booster Pack:
+    identifiers:
+      tcgplayerProductId: "100490"

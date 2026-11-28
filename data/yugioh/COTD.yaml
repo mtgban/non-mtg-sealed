@@ -1,0 +1,20 @@
+code: COTD
+products:
+  Code of the Duelist Booster Box:
+    identifiers:
+      tcgplayerProductId: "138115"
+      mcmId: "297734"
+      cardtraderId: "104171"
+    proposed: [mcmId, cardtraderId]
+  Code of the Duelist Booster Pack:
+    identifiers:
+      tcgplayerProductId: "138116"
+      mcmId: "297735"
+      cardtraderId: "104170"
+    proposed: [mcmId, cardtraderId]
+  'Code of the Duelist: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "145609"
+  'Code of the Duelist: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "145613"

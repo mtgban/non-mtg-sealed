@@ -1,0 +1,14 @@
+code: 25LP
+products:
+  Limited Pack World Championship 2025 Box:
+    identifiers:
+      tcgplayerProductId: "646456"
+      mcmId: "834924"
+      cardtraderId: "344089"
+    proposed: [mcmId, cardtraderId]
+  Limited Pack World Championship 2025 Pack:
+    identifiers:
+      tcgplayerProductId: "646455"
+      mcmId: "834913"
+      cardtraderId: "344088"
+    proposed: [mcmId, cardtraderId]

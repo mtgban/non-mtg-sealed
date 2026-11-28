@@ -1,0 +1,185 @@
+code: PAF
+products:
+  Paldean Fates Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "528771"
+      mcmId: "745565"
+      cardtraderId: "270253"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Booster Bundle Display:
+    identifiers:
+      tcgplayerProductId: "530704"
+      mcmId: "794901"
+      cardtraderId: "325742"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Booster Bundle Display Case:
+    identifiers:
+      tcgplayerProductId: "635609"
+  Paldean Fates Booster Pack:
+    identifiers:
+      tcgplayerProductId: "528038"
+      mcmId: "745544"
+      cardtraderId: "270313"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "668624"
+  Paldean Fates Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "528040"
+      mcmId: "745548"
+      cardtraderId: "270264"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "530700"
+      mcmId: "745550"
+      cardtraderId: "270276"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Great Tusk ex & Iron Treads ex Premium Collection:
+    identifiers:
+      tcgplayerProductId: "665113"
+      cardtraderId: "363307"
+    proposed: [cardtraderId]
+  Paldean Fates International Tin [Charizard ex]:
+    identifiers:
+      tcgplayerProductId: "528063"
+      mcmId: "745555"
+      cardtraderId: "270294"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates International Tin [Great Tusk ex]:
+    identifiers:
+      tcgplayerProductId: "528060"
+      mcmId: "750587"
+      cardtraderId: "270296"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates International Tin [Iron Treads ex]:
+    identifiers:
+      tcgplayerProductId: "528059"
+      mcmId: "750590"
+      cardtraderId: "270298"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates International Tins [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "528227"
+  Paldean Fates Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "528047"
+      mcmId: "749077"
+      cardtraderId: "270283"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Mini Tin Display Case:
+    identifiers:
+      tcgplayerProductId: "693612"
+  Paldean Fates Mini Tin [Finizen]:
+    identifiers:
+      tcgplayerProductId: "528055"
+      mcmId: "745560"
+      cardtraderId: "270304"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Mini Tin [Flamigo]:
+    identifiers:
+      tcgplayerProductId: "528050"
+      mcmId: "745561"
+      cardtraderId: "270308"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Mini Tin [Maushold]:
+    identifiers:
+      tcgplayerProductId: "528051"
+      mcmId: "745557"
+      cardtraderId: "270306"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Mini Tin [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "529039"
+  Paldean Fates Mini Tin [Smoliv]:
+    identifiers:
+      tcgplayerProductId: "528049"
+      mcmId: "745558"
+      cardtraderId: "270307"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Mini Tin [Tinkatink]:
+    identifiers:
+      tcgplayerProductId: "528052"
+      mcmId: "745559"
+      cardtraderId: "270305"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "528039"
+      mcmId: "745549"
+      cardtraderId: "270266"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Pokemon Center Elite Trainer Box (Exclusive) Case:
+    identifiers:
+      tcgplayerProductId: "536266"
+  Paldean Fates Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "693569"
+  Paldean Fates Premium Collection [Meowscarada ex]:
+    identifiers:
+      tcgplayerProductId: "528079"
+      mcmId: "745562"
+      cardtraderId: "270299"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Premium Collection [Quaquaval ex]:
+    identifiers:
+      tcgplayerProductId: "528082"
+      mcmId: "745564"
+      cardtraderId: "270302"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Premium Collection [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "528324"
+  Paldean Fates Premium Collection [Skeledirge ex]:
+    identifiers:
+      tcgplayerProductId: "528080"
+      mcmId: "745563"
+      cardtraderId: "270300"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Tech Sticker Collection Case:
+    identifiers:
+      tcgplayerProductId: "654599"
+  Paldean Fates Tech Sticker Collection [Fidough]:
+    identifiers:
+      tcgplayerProductId: "528043"
+      mcmId: "745545"
+      cardtraderId: "270258"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Tech Sticker Collection [Greavard]:
+    identifiers:
+      tcgplayerProductId: "528045"
+      mcmId: "745547"
+      cardtraderId: "270256"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Tech Sticker Collection [Maschiff]:
+    identifiers:
+      tcgplayerProductId: "528044"
+      mcmId: "745546"
+      cardtraderId: "270257"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Tech Sticker Collections [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "528229"
+      cardtraderId: "270263"
+    proposed: [cardtraderId]
+  Paldean Fates Tin Case:
+    identifiers:
+      tcgplayerProductId: "688258"
+  Paldean Fates Tin [Charizard ex]:
+    identifiers:
+      tcgplayerProductId: "528056"
+      mcmId: "745556"
+      cardtraderId: "270289"
+    proposed: [mcmId, cardtraderId]
+  Paldean Fates Tin [Great Tusk ex]:
+    identifiers:
+      tcgplayerProductId: "528057"
+      cardtraderId: "270291"
+    proposed: [cardtraderId]
+  Paldean Fates Tin [Iron Treads ex]:
+    identifiers:
+      tcgplayerProductId: "528058"
+  Paldean Fates Tins [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "528228"

@@ -1,0 +1,131 @@
+code: SWSH02
+products:
+  Copperajah V Box:
+    identifiers:
+      tcgplayerProductId: "214227"
+      mcmId: "453388"
+      cardtraderId: "132734"
+    proposed: [mcmId, cardtraderId]
+  Legends of Galar Tin [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "214232"
+  Legends of Galar Tin [Set of 2] (International Version):
+    identifiers:
+      tcgplayerProductId: "279259"
+  Legends of Galar Tin [Zacian V]:
+    identifiers:
+      tcgplayerProductId: "214230"
+  Legends of Galar Tin [Zacian V] (International Version):
+    identifiers:
+      tcgplayerProductId: "279257"
+  Legends of Galar Tin [Zamazenta V]:
+    identifiers:
+      tcgplayerProductId: "214231"
+  Legends of Galar Tin [Zamazenta V] (International Version):
+    identifiers:
+      tcgplayerProductId: "279258"
+  Polteageist V Box:
+    identifiers:
+      tcgplayerProductId: "210563"
+      mcmId: "453378"
+      cardtraderId: "132736"
+    proposed: [mcmId, cardtraderId]
+  Rebel Clash 3 Pack Blister [Duraludon]:
+    identifiers:
+      tcgplayerProductId: "210567"
+      mcmId: "585890"
+    proposed: [mcmId]
+  Rebel Clash 3 Pack Blister [Rayquaza]:
+    identifiers:
+      tcgplayerProductId: "210568"
+      mcmId: "585891"
+    proposed: [mcmId]
+  Rebel Clash Booster Box:
+    identifiers:
+      tcgplayerProductId: "210561"
+      mcmId: "453273"
+    proposed: [mcmId]
+  Rebel Clash Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "240182"
+      mcmId: "668182"
+    proposed: [mcmId]
+  Rebel Clash Booster Pack:
+    identifiers:
+      tcgplayerProductId: "210562"
+      mcmId: "453278"
+      cardtraderId: "109187"
+    proposed: [mcmId, cardtraderId]
+  Rebel Clash Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "265316"
+  Rebel Clash Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "212821"
+      mcmId: "453468"
+      cardtraderId: "109192"
+    proposed: [mcmId, cardtraderId]
+  Rebel Clash Build & Battle Display:
+    identifiers:
+      tcgplayerProductId: "212820"
+  Rebel Clash Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "210572"
+      mcmId: "453283"
+      cardtraderId: "109193"
+    proposed: [mcmId, cardtraderId]
+  Rebel Clash Premium Checklane Blister [Galarian Obstagoon]:
+    identifiers:
+      tcgplayerProductId: "276576"
+      mcmId: "585889"
+    proposed: [mcmId]
+  Rebel Clash Premium Checklane Blister [Gengar]:
+    identifiers:
+      tcgplayerProductId: "276575"
+      mcmId: "585888"
+    proposed: [mcmId]
+  Rebel Clash Single Pack Blister [Mantine]:
+    identifiers:
+      tcgplayerProductId: "210564"
+  Rebel Clash Single Pack Blister [Noctowl]:
+    identifiers:
+      tcgplayerProductId: "210565"
+  Rebel Clash Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "264421"
+      mcmId: "674703"
+      cardtraderId: "424059"
+    proposed: [mcmId, cardtraderId]
+  Rebel Clash Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "487796"
+  Rebel Clash Theme Deck Display:
+    identifiers:
+      tcgplayerProductId: "210569"
+  Rebel Clash Theme Deck [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "210573"
+  Rebel Clash Theme Deck [Zacian]:
+    identifiers:
+      tcgplayerProductId: "210571"
+      mcmId: "453288"
+      cardtraderId: "109189"
+    proposed: [mcmId, cardtraderId]
+  Rebel Clash Theme Deck [Zamazenta]:
+    identifiers:
+      tcgplayerProductId: "210570"
+      mcmId: "453293"
+      cardtraderId: "109191"
+    proposed: [mcmId, cardtraderId]
+  Sword & Shield Figure Collection:
+    identifiers:
+      tcgplayerProductId: "210566"
+      mcmId: "453383"
+      cardtraderId: "132735"
+    proposed: [mcmId, cardtraderId]
+  Sword & Shield Single Blister Pack [Galarian Meowth & Galarian Perrserker]:
+    identifiers:
+      tcgplayerProductId: "668520"
+  Sword & Shield Single Blister Pack [Yamper & Boltund]:
+    identifiers:
+      tcgplayerProductId: "668516"

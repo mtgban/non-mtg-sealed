@@ -1,0 +1,225 @@
+code: CRZ
+products:
+  Crown Zenith Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "527562"
+      mcmId: "800418"
+      cardtraderId: "312742"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "609238"
+  Crown Zenith Booster Pack:
+    identifiers:
+      tcgplayerProductId: "453466"
+      mcmId: "683006"
+      cardtraderId: "230065"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Collection Case:
+    identifiers:
+      tcgplayerProductId: "490542"
+  Crown Zenith Collection [Regidrago V]:
+    identifiers:
+      tcgplayerProductId: "453468"
+      mcmId: "683011"
+      cardtraderId: "311090"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Collection [Regieleki V]:
+    identifiers:
+      tcgplayerProductId: "453467"
+      mcmId: "683010"
+      cardtraderId: "311089"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Collection [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "453474"
+  Crown Zenith Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "453470"
+      mcmId: "683009"
+      cardtraderId: "229208"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "453471"
+      mcmId: "690880"
+    proposed: [mcmId]
+  Crown Zenith Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "453493"
+      mcmId: "683017"
+      cardtraderId: "230076"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Mini Tin Display Case:
+    identifiers:
+      tcgplayerProductId: "631791"
+  Crown Zenith Mini Tin [Bede & Hatenna]:
+    identifiers:
+      tcgplayerProductId: "453491"
+      mcmId: "683016"
+    proposed: [mcmId]
+  Crown Zenith Mini Tin [Hop & Wooloo]:
+    identifiers:
+      tcgplayerProductId: "453490"
+      mcmId: "683015"
+      cardtraderId: "230073"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Mini Tin [Leon & Charizard]:
+    identifiers:
+      tcgplayerProductId: "453489"
+      mcmId: "683012"
+      cardtraderId: "230068"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Mini Tin [Marnie & Morpeko]:
+    identifiers:
+      tcgplayerProductId: "453488"
+      mcmId: "683014"
+      cardtraderId: "230070"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Mini Tin [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "453494"
+  Crown Zenith Mini Tin [Sonia & Yamper]:
+    identifiers:
+      tcgplayerProductId: "453492"
+      mcmId: "683013"
+      cardtraderId: "230072"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Pin Collection Case:
+    identifiers:
+      tcgplayerProductId: "711447"
+  Crown Zenith Pin Collection [Cinderace]:
+    identifiers:
+      tcgplayerProductId: "475617"
+      mcmId: "683023"
+      cardtraderId: "230087"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Pin Collection [Inteleon]:
+    identifiers:
+      tcgplayerProductId: "475618"
+      mcmId: "683024"
+      cardtraderId: "260700"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Pin Collection [Rillaboom]:
+    identifiers:
+      tcgplayerProductId: "475619"
+      mcmId: "683022"
+      cardtraderId: "260698"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Pin Collection [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "475620"
+      cardtraderId: "260702"
+    proposed: [cardtraderId]
+  Crown Zenith Pokemon Center Elite Trainer Box Plus:
+    identifiers:
+      tcgplayerProductId: "454246"
+      mcmId: "684355"
+      cardtraderId: "229209"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Pokemon Center Elite Trainer Box Plus Case:
+    identifiers:
+      tcgplayerProductId: "454247"
+  Crown Zenith Premium Figure Collection Case:
+    identifiers:
+      tcgplayerProductId: "664978"
+  Crown Zenith Premium Figure Collection [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "475648"
+  Crown Zenith Premium Figure Collection [Shiny Zacian]:
+    identifiers:
+      tcgplayerProductId: "475647"
+      mcmId: "683026"
+      cardtraderId: "229210"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Premium Figure Collection [Shiny Zamazenta]:
+    identifiers:
+      tcgplayerProductId: "475646"
+      mcmId: "683027"
+      cardtraderId: "229211"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Special Collection [Unown V & Lugia V]:
+    identifiers:
+      tcgplayerProductId: "505916"
+      mcmId: "719690"
+      cardtraderId: "311989"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Tin Case:
+    identifiers:
+      tcgplayerProductId: "616290"
+  Crown Zenith Tin [Galarian Articuno]:
+    identifiers:
+      tcgplayerProductId: "475628"
+      mcmId: "699801"
+      cardtraderId: "229217"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Tin [Galarian Articuno] (International Version):
+    identifiers:
+      tcgplayerProductId: "475631"
+      mcmId: "683019"
+      cardtraderId: "229215"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Tin [Galarian Moltres]:
+    identifiers:
+      tcgplayerProductId: "475629"
+      mcmId: "699808"
+      cardtraderId: "229213"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Tin [Galarian Moltres] (International Version):
+    identifiers:
+      tcgplayerProductId: "475632"
+      mcmId: "683021"
+      cardtraderId: "229214"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Tin [Galarian Zapdos]:
+    identifiers:
+      tcgplayerProductId: "475630"
+      mcmId: "699804"
+      cardtraderId: "229218"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Tin [Galarian Zapdos] (International Version):
+    identifiers:
+      tcgplayerProductId: "475633"
+      mcmId: "683020"
+      cardtraderId: "229216"
+    proposed: [mcmId, cardtraderId]
+  Crown Zenith Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "475634"
+  Crown Zenith Tin [Set of 3] (International Version):
+    identifiers:
+      tcgplayerProductId: "475635"
+  Morpeko V-UNION Playmat Premium Collection:
+    identifiers:
+      tcgplayerProductId: "475644"
+      mcmId: "683025"
+      cardtraderId: "229212"
+    proposed: [mcmId, cardtraderId]
+  Morpeko V-UNION Premium Treasures Collection:
+    identifiers:
+      tcgplayerProductId: "516939"
+      mcmId: "801883"
+    proposed: [mcmId]
+  Morpeko V-UNION Premium Treasures Collection Case:
+    identifiers:
+      tcgplayerProductId: "693210"
+  Pikachu VMAX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "527796"
+      mcmId: "757831"
+    proposed: [mcmId]
+  Pikachu VMAX Special Collection:
+    identifiers:
+      tcgplayerProductId: "454452"
+      mcmId: "683018"
+      cardtraderId: "258044"
+    proposed: [mcmId, cardtraderId]
+  Pikachu VMAX Special Collection Case:
+    identifiers:
+      tcgplayerProductId: "485423"
+  Sea & Sky Premium Collection:
+    identifiers:
+      tcgplayerProductId: "563307"
+      mcmId: "789488"
+      cardtraderId: "301937"
+    proposed: [mcmId, cardtraderId]

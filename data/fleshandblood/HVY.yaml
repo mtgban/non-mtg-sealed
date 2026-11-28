@@ -1,0 +1,29 @@
+code: HVY
+products:
+  Heavy Hitters Blitz Deck Display:
+    identifiers:
+      tcgplayerProductId: "529734"
+      mcmId: "750594"
+      cardtraderId: "272601"
+      scgId: "SLD-FAB-INT-HVYBLITZ-EN-SET6"
+    proposed: [mcmId, cardtraderId, scgId]
+  Heavy Hitters Booster Box:
+    identifiers:
+      tcgplayerProductId: "528086"
+      mcmId: "750589"
+      cardtraderId: "270688"
+      scgId: "SLD-FAB-BBX-HVY-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Heavy Hitters Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "528087"
+      mcmId: "750592"
+      scgId: "SLD-FAB-BBX-HVYCASE-EN"
+    proposed: [mcmId, scgId]
+  Heavy Hitters Booster Pack:
+    identifiers:
+      tcgplayerProductId: "528085"
+      mcmId: "750593"
+      cardtraderId: "270689"
+      scgId: "SLD-FAB-PCK-HVY-EN"
+    proposed: [mcmId, cardtraderId, scgId]

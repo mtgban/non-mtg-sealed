@@ -1,0 +1,36 @@
+code: OP02
+products:
+  Box Promotion Pack:
+    identifiers:
+      tcgplayerProductId: "488298"
+      mcmId: "701568"
+      cardtraderId: "353022"
+    proposed: [mcmId, cardtraderId]
+  Paramount War - Booster Box:
+    identifiers:
+      tcgplayerProductId: "455866"
+      mcmId: "696241"
+    proposed: [mcmId]
+  Paramount War - Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "455867"
+      mcmId: "696240"
+      cardtraderId: "296494"
+    proposed: [mcmId, cardtraderId]
+  Paramount War - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "455865"
+      mcmId: "696230"
+    proposed: [mcmId]
+  Paramount War - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "531775"
+      mcmId: "749904"
+      cardtraderId: "296508"
+    proposed: [mcmId, cardtraderId]
+  Revision Pack:
+    identifiers:
+      tcgplayerProductId: "487126"
+      mcmId: "701269"
+      cardtraderId: "268778"
+    proposed: [mcmId, cardtraderId]

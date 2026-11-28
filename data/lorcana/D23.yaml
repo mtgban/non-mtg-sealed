@@ -1,0 +1,20 @@
+code: D23
+products:
+  D23 Expo Promo Set - 2022:
+    identifiers:
+      tcgplayerProductId: "454414"
+      mcmId: "731687"
+      cardtraderId: "259505"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: D23 Collection - 2024':
+    identifiers:
+      tcgplayerProductId: "559531"
+      mcmId: "778427"
+      cardtraderId: "295905"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: D23 Collection - 2026':
+    identifiers:
+      tcgplayerProductId: "711071"
+      mcmId: "902809"
+      cardtraderId: "406306"
+    proposed: [mcmId, cardtraderId]

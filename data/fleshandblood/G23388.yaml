@@ -1,0 +1,9 @@
+code: G23388
+products:
+  Heavy Hitters Blitz Deck - Kayo:
+    identifiers:
+      tcgplayerProductId: "532117"
+      mcmId: "760075"
+      cardtraderId: "272594"
+      scgId: "SLD-FAB-INT-HVYBLITZ-EN-KAYO"
+    proposed: [mcmId, cardtraderId, scgId]

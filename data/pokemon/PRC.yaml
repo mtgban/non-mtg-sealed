@@ -1,0 +1,91 @@
+code: PRC
+products:
+  Elite Trainer Box [Groudon]:
+    identifiers:
+      tcgplayerProductId: "97762"
+      mcmId: "286953"
+      cardtraderId: "105630"
+    proposed: [mcmId, cardtraderId]
+  Elite Trainer Box [Kyogre]:
+    identifiers:
+      tcgplayerProductId: "97763"
+      mcmId: "286954"
+      cardtraderId: "105631"
+    proposed: [mcmId, cardtraderId]
+  Flygon EX Box:
+    identifiers:
+      tcgplayerProductId: "97820"
+      mcmId: "287000"
+      cardtraderId: "104777"
+    proposed: [mcmId, cardtraderId]
+  Legend of Hoenn Tin [Groudon EX]:
+    identifiers:
+      tcgplayerProductId: "97757"
+      mcmId: "286840"
+      cardtraderId: "104533"
+    proposed: [mcmId, cardtraderId]
+  Legend of Hoenn Tin [Kyogre EX]:
+    identifiers:
+      tcgplayerProductId: "97756"
+      mcmId: "286839"
+      cardtraderId: "104532"
+    proposed: [mcmId, cardtraderId]
+  Primal Clash Single Blister [Rhyperior]:
+    identifiers:
+      tcgplayerProductId: "97760"
+  Primal Clash Single Blister [Zoroark]:
+    identifiers:
+      tcgplayerProductId: "97761"
+  Primal Clash Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "656978"
+  Primal Clash Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276593"
+  Primal Clash Theme Deck - "Earth's Pulse" [Groudon]:
+    identifiers:
+      tcgplayerProductId: "97753"
+      mcmId: "286626"
+      cardtraderId: "105629"
+    proposed: [mcmId, cardtraderId]
+  Primal Clash Theme Deck - "Ocean's Core" [Kyogre]:
+    identifiers:
+      tcgplayerProductId: "97752"
+      mcmId: "286625"
+      cardtraderId: "105628"
+    proposed: [mcmId, cardtraderId]
+  Primal Clash Three Pack Blister [Ditto]:
+    identifiers:
+      tcgplayerProductId: "97758"
+  Primal Clash Three Pack Blister [Furfrou]:
+    identifiers:
+      tcgplayerProductId: "97759"
+  Primal Groudon Collection:
+    identifiers:
+      tcgplayerProductId: "97755"
+      mcmId: "469034"
+      cardtraderId: "200881"
+    proposed: [mcmId, cardtraderId]
+  Primal Kyogre Collection:
+    identifiers:
+      tcgplayerProductId: "97754"
+      mcmId: "721854"
+    proposed: [mcmId]
+  XY - Primal Clash Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "546608"
+      mcmId: "926225"
+      cardtraderId: "424063"
+    proposed: [mcmId, cardtraderId]
+  XY Primal Clash Booster Box:
+    identifiers:
+      tcgplayerProductId: "97750"
+      mcmId: "271945"
+      cardtraderId: "105627"
+    proposed: [mcmId, cardtraderId]
+  XY Primal Clash Booster Pack:
+    identifiers:
+      tcgplayerProductId: "97751"
+      mcmId: "271884"
+      cardtraderId: "105626"
+    proposed: [mcmId, cardtraderId]

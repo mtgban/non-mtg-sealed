@@ -1,0 +1,17 @@
+code: TDIL
+products:
+  The Dark Illusion Booster Box:
+    identifiers:
+      tcgplayerProductId: "120694"
+      mcmId: "290080"
+      cardtraderId: "104112"
+    proposed: [mcmId, cardtraderId]
+  The Dark Illusion Booster Pack:
+    identifiers:
+      tcgplayerProductId: "120695"
+      mcmId: "290079"
+      cardtraderId: "104111"
+    proposed: [mcmId, cardtraderId]
+  'The Dark Illusion: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "123748"

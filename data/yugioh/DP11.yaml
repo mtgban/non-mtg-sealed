@@ -1,0 +1,14 @@
+code: DP11
+products:
+  'Duelist Pack: Crow Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "57182"
+      mcmId: "272152"
+      cardtraderId: "103739"
+    proposed: [mcmId, cardtraderId]
+  'Duelist Pack: Crow Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213413"
+      mcmId: "246675"
+      cardtraderId: "103738"
+    proposed: [mcmId, cardtraderId]

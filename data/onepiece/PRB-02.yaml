@@ -1,0 +1,26 @@
+code: PRB-02
+products:
+  Premium Booster Vol. 2 - Booster Box:
+    identifiers:
+      tcgplayerProductId: "628452"
+      mcmId: "840415"
+      cardtraderId: "351217"
+    proposed: [mcmId, cardtraderId]
+  Premium Booster Vol. 2 - Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "628453"
+      mcmId: "840414"
+      cardtraderId: "341012"
+    proposed: [mcmId, cardtraderId]
+  Premium Booster Vol. 2 - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "628451"
+      mcmId: "840412"
+      cardtraderId: "345031"
+    proposed: [mcmId, cardtraderId]
+  Premium Booster Vol. 2 - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "657211"
+      mcmId: "855015"
+      cardtraderId: "374358"
+    proposed: [mcmId, cardtraderId]

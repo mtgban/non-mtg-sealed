@@ -1,0 +1,45 @@
+code: OP14-EB04
+products:
+  Double Pack Set Vol. 9:
+    identifiers:
+      tcgplayerProductId: "666578"
+      mcmId: "865598"
+      cardtraderId: "364842"
+    proposed: [mcmId, cardtraderId]
+  Double Pack Set Vol. 9 Display:
+    identifiers:
+      tcgplayerProductId: "666579"
+  Special DON!! Card Pack DP-09:
+    identifiers:
+      tcgplayerProductId: "675812"
+      mcmId: "874411"
+    proposed: [mcmId]
+  The Azure Sea's Seven - Dash Pack:
+    identifiers:
+      tcgplayerProductId: "672372"
+      mcmId: "867188"
+      cardtraderId: "372223"
+    proposed: [mcmId, cardtraderId]
+  The Azure Sea's Seven Booster Box:
+    identifiers:
+      tcgplayerProductId: "665598"
+      mcmId: "864452"
+      cardtraderId: "363143"
+    proposed: [mcmId, cardtraderId]
+  The Azure Sea's Seven Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "665599"
+      mcmId: "864453"
+      cardtraderId: "363144"
+    proposed: [mcmId, cardtraderId]
+  The Azure Sea's Seven Booster Pack:
+    identifiers:
+      tcgplayerProductId: "666577"
+      mcmId: "864451"
+    proposed: [mcmId]
+  The Azure Sea's Seven Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "666576"
+      mcmId: "874408"
+      cardtraderId: "408549"
+    proposed: [mcmId, cardtraderId]

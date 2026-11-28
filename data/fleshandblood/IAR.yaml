@@ -1,0 +1,24 @@
+code: IAR
+products:
+  Usurp the Shadow Throne Booster Box:
+    identifiers:
+      tcgplayerProductId: "705070"
+      mcmId: "900763"
+      cardtraderId: "401927"
+      scgId: "SLD-FAB-BBX-IAR-EN"
+      miniaturemarketId: "019f6be0679272fbaa87d0b026100bb6"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  Usurp the Shadow Throne Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "705071"
+      mcmId: "900766"
+      scgId: "SLD-FAB-BBX-IARCASE-EN"
+    proposed: [mcmId, scgId]
+  Usurp the Shadow Throne Booster Pack:
+    identifiers:
+      tcgplayerProductId: "705069"
+      mcmId: "900762"
+      cardtraderId: "401928"
+      scgId: "SLD-FAB-PCK-IAR-EN"
+      miniaturemarketId: "019f6be075c67114bbd1687680b20814"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]

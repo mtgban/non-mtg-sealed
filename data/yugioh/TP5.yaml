@@ -1,0 +1,8 @@
+code: TP5
+products:
+  Tournament Pack 5 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "518665"
+      mcmId: "297427"
+      cardtraderId: "102482"
+    proposed: [mcmId, cardtraderId]

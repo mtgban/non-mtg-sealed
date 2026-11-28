@@ -1,0 +1,17 @@
+code: PHNI
+products:
+  Phantom Nightmare Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "518873"
+      mcmId: "737455"
+      cardtraderId: "270683"
+    proposed: [mcmId, cardtraderId]
+  Phantom Nightmare Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "518874"
+      mcmId: "737456"
+      cardtraderId: "270684"
+    proposed: [mcmId, cardtraderId]
+  Phantom Nightmare Sleeved Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "543936"

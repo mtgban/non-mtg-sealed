@@ -1,0 +1,65 @@
+code: "8"
+products:
+  'Disney Lorcana: Reign of Jafar Booster Box':
+    identifiers:
+      tcgplayerProductId: "623064"
+      mcmId: "816985"
+      cardtraderId: "326490"
+      scgId: "SLD-LOR-BBX-008-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Reign of Jafar Booster Box Case':
+    identifiers:
+      tcgplayerProductId: "623067"
+      mcmId: "816986"
+      cardtraderId: "326505"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Reign of Jafar Booster Pack':
+    identifiers:
+      tcgplayerProductId: "623063"
+      mcmId: "816982"
+      cardtraderId: "326496"
+      scgId: "SLD-LOR-PCK-008-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Reign of Jafar Illumineer''s Trove':
+    identifiers:
+      tcgplayerProductId: "623061"
+      mcmId: "816991"
+      cardtraderId: "326491"
+      scgId: "SLD-LOR-BXS-008-EN"
+      miniaturemarketId: "e5f7d8e6aa01e73f96997a96ddf71796"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  'Disney Lorcana: Reign of Jafar Illumineer''s Trove Case':
+    identifiers:
+      tcgplayerProductId: "690743"
+  'Disney Lorcana: Reign of Jafar Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "623062"
+      mcmId: "816983"
+      cardtraderId: "326497"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Reign of Jafar Starter Deck (Amber & Amethyst)':
+    identifiers:
+      tcgplayerProductId: "623058"
+      mcmId: "816987"
+      cardtraderId: "326493"
+      scgId: "SLD-LOR-INT-008-AMBERAMETHYST"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Reign of Jafar Starter Deck (Ruby & Steel)':
+    identifiers:
+      tcgplayerProductId: "623059"
+      mcmId: "816988"
+      cardtraderId: "326494"
+      scgId: "SLD-LOR-INT-008-RUBYSTEEL"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Reign of Jafar Starter Deck Display':
+    identifiers:
+      tcgplayerProductId: "623060"
+      mcmId: "816990"
+      cardtraderId: "326495"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Reign of Jafar Starter Deck [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "630012"
+      mcmId: "816989"
+      cardtraderId: "326492"
+    proposed: [mcmId, cardtraderId]

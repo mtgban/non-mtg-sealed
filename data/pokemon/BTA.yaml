@@ -1,0 +1,8 @@
+code: BTA
+products:
+  'Pokemon TCG: Battle Academy':
+    identifiers:
+      tcgplayerProductId: "218626"
+      mcmId: "466009"
+      cardtraderId: "200863"
+    proposed: [mcmId, cardtraderId]

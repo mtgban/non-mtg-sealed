@@ -1,0 +1,11 @@
+code: LC01-22895
+products:
+  'Legendary Collection: 25th Anniversary Edition Box':
+    identifiers:
+      tcgplayerProductId: "477987"
+      mcmId: "690526"
+      cardtraderId: "237202"
+    proposed: [mcmId, cardtraderId]
+  'Legendary Collection: 25th Anniversary Edition Display':
+    identifiers:
+      tcgplayerProductId: "493464"

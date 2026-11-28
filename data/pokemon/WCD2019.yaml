@@ -1,0 +1,26 @@
+code: WCD2019
+products:
+  '2019 World Championship Deck: Haruki Miyamoto (Pikarom Judge)':
+    identifiers:
+      tcgplayerProductId: "200138"
+      mcmId: "407434"
+      cardtraderId: "105925"
+    proposed: [mcmId, cardtraderId]
+  '2019 World Championship Deck: Henry Brand (Perfection)':
+    identifiers:
+      tcgplayerProductId: "200135"
+      mcmId: "407429"
+      cardtraderId: "105928"
+    proposed: [mcmId, cardtraderId]
+  '2019 World Championship Deck: Kaya Lichtleitner (Fire Box)':
+    identifiers:
+      tcgplayerProductId: "200137"
+      mcmId: "407419"
+      cardtraderId: "105926"
+    proposed: [mcmId, cardtraderId]
+  '2019 World Championship Deck: Shintaro Ito (Mind Blown)':
+    identifiers:
+      tcgplayerProductId: "200136"
+      mcmId: "407424"
+      cardtraderId: "105927"
+    proposed: [mcmId, cardtraderId]

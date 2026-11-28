@@ -1,0 +1,8 @@
+code: L26D
+products:
+  'Legendary Modern Decks: Box Set':
+    identifiers:
+      tcgplayerProductId: "668392"
+      mcmId: "872881"
+      cardtraderId: "358712"
+    proposed: [mcmId, cardtraderId]

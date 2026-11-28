@@ -1,0 +1,8 @@
+code: BLW-1538
+products:
+  BW Trainer Kit:
+    identifiers:
+      tcgplayerProductId: "98640"
+      mcmId: "286805"
+      cardtraderId: "105493"
+    proposed: [mcmId, cardtraderId]

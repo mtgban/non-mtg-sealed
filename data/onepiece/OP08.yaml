@@ -1,0 +1,41 @@
+code: OP08
+products:
+  Double Pack Set Volume 5:
+    identifiers:
+      tcgplayerProductId: "561689"
+      mcmId: "753275"
+      cardtraderId: "299850"
+    proposed: [mcmId, cardtraderId]
+  Double Pack Set Volume 5 Display:
+    identifiers:
+      tcgplayerProductId: "561690"
+  Double Pack Set Volume 5 Display Case:
+    identifiers:
+      tcgplayerProductId: "561691"
+  Special DON!! Card Pack DP-05:
+    identifiers:
+      tcgplayerProductId: "586061"
+      mcmId: "789237"
+    proposed: [mcmId]
+  Two Legends - Booster Box:
+    identifiers:
+      tcgplayerProductId: "542504"
+      mcmId: "753001"
+    proposed: [mcmId]
+  Two Legends - Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "542505"
+      mcmId: "753277"
+      cardtraderId: "296488"
+    proposed: [mcmId, cardtraderId]
+  Two Legends - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "542502"
+      mcmId: "753002"
+    proposed: [mcmId]
+  Two Legends - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "542503"
+      mcmId: "788107"
+      cardtraderId: "408545"
+    proposed: [mcmId, cardtraderId]

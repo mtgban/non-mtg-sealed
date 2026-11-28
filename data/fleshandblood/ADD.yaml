@@ -1,0 +1,11 @@
+code: ADD
+products:
+  'Armory Deck: Dash':
+    identifiers:
+      tcgplayerProductId: "576967"
+      mcmId: "792875"
+      cardtraderId: "305358"
+    proposed: [mcmId, cardtraderId]
+  'Armory Deck: Dash Case':
+    identifiers:
+      tcgplayerProductId: "576973"

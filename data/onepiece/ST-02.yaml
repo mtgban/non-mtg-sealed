@@ -1,0 +1,11 @@
+code: ST-02
+products:
+  'Starter Deck 2: Worst Generation':
+    identifiers:
+      tcgplayerProductId: "288226"
+      mcmId: "692266"
+      cardtraderId: "244399"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 2: Worst Generation Display':
+    identifiers:
+      tcgplayerProductId: "288231"

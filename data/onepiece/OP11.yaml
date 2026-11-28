@@ -1,0 +1,38 @@
+code: OP11
+products:
+  A Fist of Divine Speed - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "636741"
+      mcmId: "850404"
+      cardtraderId: "408546"
+    proposed: [mcmId, cardtraderId]
+  A Fist of Divine Speed Booster Box:
+    identifiers:
+      tcgplayerProductId: "620180"
+      mcmId: "812462"
+    proposed: [mcmId]
+  A Fist of Divine Speed Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "620181"
+      mcmId: "812463"
+      cardtraderId: "325395"
+    proposed: [mcmId, cardtraderId]
+  A Fist of Divine Speed Booster Pack:
+    identifiers:
+      tcgplayerProductId: "620179"
+      mcmId: "812459"
+    proposed: [mcmId]
+  Double Pack Set Volume 7:
+    identifiers:
+      tcgplayerProductId: "606561"
+      mcmId: "829473"
+      cardtraderId: "337054"
+    proposed: [mcmId, cardtraderId]
+  Double Pack Set Volume 7 Display:
+    identifiers:
+      tcgplayerProductId: "606562"
+  Special DON!! Card Pack DP-07:
+    identifiers:
+      tcgplayerProductId: "636743"
+      mcmId: "858803"
+    proposed: [mcmId]

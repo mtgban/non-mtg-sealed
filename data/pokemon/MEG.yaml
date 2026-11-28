@@ -1,0 +1,175 @@
+code: MEG
+products:
+  Mega Evolution 3 Pack Blister [Golduck]:
+    identifiers:
+      tcgplayerProductId: "644356"
+      mcmId: "834820"
+      cardtraderId: "341943"
+    proposed: [mcmId, cardtraderId]
+  Mega Evolution 3 Pack Blister [Psyduck]:
+    identifiers:
+      tcgplayerProductId: "644357"
+      mcmId: "834819"
+      cardtraderId: "341942"
+    proposed: [mcmId, cardtraderId]
+  Mega Evolution Booster Box:
+    identifiers:
+      tcgplayerProductId: "644298"
+      mcmId: "834832"
+    proposed: [mcmId]
+  Mega Evolution Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "644731"
+      mcmId: "834812"
+      cardtraderId: "346553"
+    proposed: [mcmId, cardtraderId]
+  Mega Evolution Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "644362"
+      mcmId: "834826"
+      cardtraderId: "347728"
+    proposed: [mcmId, cardtraderId]
+  Mega Evolution Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "644730"
+  Mega Evolution Booster Pack:
+    identifiers:
+      tcgplayerProductId: "644352"
+      mcmId: "834829"
+      cardtraderId: "341937"
+    proposed: [mcmId, cardtraderId]
+  Mega Evolution Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "657875"
+  Mega Evolution Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "644363"
+      mcmId: "834822"
+    proposed: [mcmId]
+  Mega Evolution Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "644733"
+      cardtraderId: "341940"
+    proposed: [cardtraderId]
+  Mega Evolution Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "644727"
+      mcmId: "834810"
+      cardtraderId: "341904"
+    proposed: [mcmId, cardtraderId]
+  Mega Evolution Elite Trainer Box [Mega Gardevoir]:
+    identifiers:
+      tcgplayerProductId: "644279"
+      mcmId: "834831"
+      cardtraderId: "341898"
+    proposed: [mcmId, cardtraderId]
+  Mega Evolution Elite Trainer Box [Mega Lucario]:
+    identifiers:
+      tcgplayerProductId: "648394"
+      mcmId: "834830"
+      cardtraderId: "341896"
+    proposed: [mcmId, cardtraderId]
+  Mega Evolution Enhanced Booster Box:
+    identifiers:
+      tcgplayerProductId: "644300"
+      mcmId: "834827"
+      cardtraderId: "341934"
+    proposed: [mcmId, cardtraderId]
+  Mega Evolution Enhanced Booster Case:
+    identifiers:
+      tcgplayerProductId: "646173"
+  Mega Evolution Fun Pack:
+    identifiers:
+      tcgplayerProductId: "715706"
+      mcmId: "850981"
+      cardtraderId: "368016"
+    proposed: [mcmId, cardtraderId]
+  Mega Evolution Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "644351"
+  Mega Evolution Pokemon Center Elite Trainer Box (Exclusive) [Mega Gardevoir]:
+    identifiers:
+      tcgplayerProductId: "648415"
+      mcmId: "834824"
+      cardtraderId: "341895"
+    proposed: [mcmId, cardtraderId]
+  Mega Evolution Pokemon Center Elite Trainer Box (Exclusive) [Mega Lucario]:
+    identifiers:
+      tcgplayerProductId: "644282"
+      mcmId: "834823"
+      cardtraderId: "341894"
+    proposed: [mcmId, cardtraderId]
+  Mega Evolution Premium Checklane Blister [Meowscarada]:
+    identifiers:
+      tcgplayerProductId: "644361"
+      mcmId: "834815"
+      cardtraderId: "341946"
+    proposed: [mcmId, cardtraderId]
+  Mega Evolution Premium Checklane Blister [Tyranitar]:
+    identifiers:
+      tcgplayerProductId: "644360"
+      mcmId: "834816"
+      cardtraderId: "341947"
+    proposed: [mcmId, cardtraderId]
+  Mega Evolution Single Pack Blister [Drifblim:
+    identifiers:
+      tcgplayerProductId: "644359"
+  Mega Evolution Single Pack Blister [Drifloon]:
+    identifiers:
+      tcgplayerProductId: "644358"
+  Mega Evolution Single Pack Blister [Lycanroc]:
+    identifiers:
+      tcgplayerProductId: "657490"
+  Mega Evolution Single Pack Blister [Wailord]:
+    identifiers:
+      tcgplayerProductId: "657489"
+  Mega Evolution Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "650766"
+      mcmId: "834811"
+    proposed: [mcmId]
+  Mega Evolution Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "644354"
+      mcmId: "834828"
+      cardtraderId: "341938"
+    proposed: [mcmId, cardtraderId]
+  Mega Evolution Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "644355"
+  Mega Heroes Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "649392"
+      mcmId: "834809"
+      cardtraderId: "344929"
+    proposed: [mcmId, cardtraderId]
+  Mega Heroes Mini Tin [Mega Gardevoir]:
+    identifiers:
+      tcgplayerProductId: "649394"
+      mcmId: "834806"
+      cardtraderId: "344938"
+    proposed: [mcmId, cardtraderId]
+  Mega Heroes Mini Tin [Mega Kangaskhan]:
+    identifiers:
+      tcgplayerProductId: "649395"
+      mcmId: "834805"
+      cardtraderId: "344942"
+    proposed: [mcmId, cardtraderId]
+  Mega Heroes Mini Tin [Mega Latias]:
+    identifiers:
+      tcgplayerProductId: "649397"
+      mcmId: "834807"
+      cardtraderId: "344943"
+    proposed: [mcmId, cardtraderId]
+  Mega Heroes Mini Tin [Mega Lucario]:
+    identifiers:
+      tcgplayerProductId: "649400"
+      mcmId: "834808"
+      cardtraderId: "344941"
+    proposed: [mcmId, cardtraderId]
+  Mega Heroes Mini Tin [Mega Venusaur]:
+    identifiers:
+      tcgplayerProductId: "649401"
+      mcmId: "834804"
+      cardtraderId: "344934"
+    proposed: [mcmId, cardtraderId]

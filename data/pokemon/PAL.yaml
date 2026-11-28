@@ -1,0 +1,124 @@
+code: PAL
+products:
+  Paldea Evolved 3 Pack Blister [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "496908"
+  Paldea Evolved 3 Pack Blister [Tinkatink]:
+    identifiers:
+      tcgplayerProductId: "493997"
+      mcmId: "703170"
+      cardtraderId: "243561"
+    proposed: [mcmId, cardtraderId]
+  Paldea Evolved 3 Pack Blister [Varoom]:
+    identifiers:
+      tcgplayerProductId: "493998"
+      mcmId: "703169"
+      cardtraderId: "243560"
+    proposed: [mcmId, cardtraderId]
+  Paldea Evolved Booster Box:
+    identifiers:
+      tcgplayerProductId: "493975"
+      mcmId: "703156"
+    proposed: [mcmId]
+  Paldea Evolved Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "496905"
+      mcmId: "703162"
+      cardtraderId: "323581"
+    proposed: [mcmId, cardtraderId]
+  Paldea Evolved Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "496914"
+      mcmId: "703164"
+      cardtraderId: "243553"
+    proposed: [mcmId, cardtraderId]
+  Paldea Evolved Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "656928"
+  Paldea Evolved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "493976"
+      mcmId: "703155"
+      cardtraderId: "243554"
+    proposed: [mcmId, cardtraderId]
+  Paldea Evolved Booster Pack Art Bundle [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "496913"
+  Paldea Evolved Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "496929"
+      mcmId: "703173"
+    proposed: [mcmId]
+  Paldea Evolved Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "496931"
+  Paldea Evolved Build & Battle Stadium:
+    identifiers:
+      tcgplayerProductId: "496935"
+  Paldea Evolved Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "493974"
+      mcmId: "703175"
+      cardtraderId: "243562"
+    proposed: [mcmId, cardtraderId]
+  Paldea Evolved Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "496911"
+      mcmId: "703177"
+    proposed: [mcmId]
+  Paldea Evolved Fun Pack:
+    identifiers:
+      tcgplayerProductId: "530106"
+      mcmId: "703161"
+      cardtraderId: "291134"
+    proposed: [mcmId, cardtraderId]
+  Paldea Evolved Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "649413"
+  Paldea Evolved Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "493973"
+      mcmId: "703176"
+      cardtraderId: "243563"
+    proposed: [mcmId, cardtraderId]
+  Paldea Evolved Pokemon Center Elite Trainer Box (Exclusive) Case:
+    identifiers:
+      tcgplayerProductId: "537410"
+  Paldea Evolved Premium Checklane Blister [Arboliva]:
+    identifiers:
+      tcgplayerProductId: "622968"
+      mcmId: "703172"
+      cardtraderId: "243559"
+    proposed: [mcmId, cardtraderId]
+  Paldea Evolved Premium Checklane Blister [Pawmot]:
+    identifiers:
+      tcgplayerProductId: "622967"
+      mcmId: "703171"
+      cardtraderId: "243558"
+    proposed: [mcmId, cardtraderId]
+  Paldea Evolved Single Pack Blister [Armarouge]:
+    identifiers:
+      tcgplayerProductId: "618829"
+  Paldea Evolved Single Pack Blister [Dondonzo]:
+    identifiers:
+      tcgplayerProductId: "617015"
+  Paldea Evolved Single Pack Blister [Growlithe]:
+    identifiers:
+      tcgplayerProductId: "494001"
+  Paldea Evolved Single Pack Blister [Smoliv]:
+    identifiers:
+      tcgplayerProductId: "493999"
+  Paldea Evolved Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "609027"
+      mcmId: "703163"
+    proposed: [mcmId]
+  Paldea Evolved Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "496927"
+      mcmId: "703159"
+      cardtraderId: "243555"
+    proposed: [mcmId, cardtraderId]
+  Paldea Evolved Sleeved Booster Pack Art Bundle [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "502480"

@@ -1,0 +1,17 @@
+code: AMDE
+products:
+  Amazing Defenders - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "725257"
+  Amazing Defenders Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "448631"
+      mcmId: "673384"
+      cardtraderId: "224136"
+    proposed: [mcmId, cardtraderId]
+  Amazing Defenders Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "448632"
+      mcmId: "673383"
+      cardtraderId: "224138"
+    proposed: [mcmId, cardtraderId]

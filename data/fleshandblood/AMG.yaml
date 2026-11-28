@@ -1,0 +1,11 @@
+code: AMG
+products:
+  'Armory Deck: Min':
+    identifiers:
+      tcgplayerProductId: "723443"
+      mcmId: "923927"
+      cardtraderId: "424322"
+    proposed: [mcmId, cardtraderId]
+  'Armory Deck: Min Case':
+    identifiers:
+      tcgplayerProductId: "723445"

@@ -1,0 +1,20 @@
+code: MP22
+products:
+  2022 Tin of the Pharaoh's Gods:
+    identifiers:
+      tcgplayerProductId: "275402"
+      mcmId: "610446"
+      cardtraderId: "208064"
+    proposed: [mcmId, cardtraderId]
+  2022 Tin of the Pharaoh's Gods Case:
+    identifiers:
+      tcgplayerProductId: "275400"
+      mcmId: "610447"
+      cardtraderId: "251350"
+    proposed: [mcmId, cardtraderId]
+  2022 Tin of the Pharaoh's Gods Mega Pack:
+    identifiers:
+      tcgplayerProductId: "275401"
+      mcmId: "673373"
+      cardtraderId: "220410"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,62 @@
+code: "14"
+products:
+  'Disney Lorcana: Hyperia City 2-Player Starter Set':
+    identifiers:
+      tcgplayerProductId: "717854"
+      mcmId: "916346"
+      cardtraderId: "415367"
+      scgId: "SLD-LOR-STD-014-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Hyperia City 2-Player Starter Set Case':
+    identifiers:
+      tcgplayerProductId: "717855"
+  'Disney Lorcana: Hyperia City Booster Box':
+    identifiers:
+      tcgplayerProductId: "706239"
+      mcmId: "902471"
+      cardtraderId: "401052"
+      scgId: "SLD-LOR-BBX-014-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Hyperia City Booster Box Case':
+    identifiers:
+      tcgplayerProductId: "706240"
+      mcmId: "902475"
+      cardtraderId: "401055"
+      scgId: "SLD-LOR-BBX-014CASE-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Hyperia City Booster Pack':
+    identifiers:
+      tcgplayerProductId: "706241"
+      mcmId: "902468"
+      cardtraderId: "401053"
+      miniaturemarketId: "019fd2f125e1707d8be0130107f7910e"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  'Disney Lorcana: Hyperia City Gift Box - Beast':
+    identifiers:
+      tcgplayerProductId: "719729"
+  'Disney Lorcana: Hyperia City Illumineer''s Trove':
+    identifiers:
+      tcgplayerProductId: "706243"
+      mcmId: "902482"
+      cardtraderId: "406653"
+      scgId: "SLD-LOR-TRV-014-EN"
+      miniaturemarketId: "019fd2f130df728996e5274ee98fa0e9"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  'Disney Lorcana: Hyperia City Illumineer''s Trove Case':
+    identifiers:
+      tcgplayerProductId: "706244"
+  'Disney Lorcana: Hyperia City Prerelease Box':
+    identifiers:
+      tcgplayerProductId: "706245"
+      mcmId: "902484"
+      cardtraderId: "406654"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Hyperia City Prerelease Box Case':
+    identifiers:
+      tcgplayerProductId: "706246"
+  'Disney Lorcana: Hyperia City Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "706242"
+      mcmId: "902469"
+      cardtraderId: "406651"
+    proposed: [mcmId, cardtraderId]

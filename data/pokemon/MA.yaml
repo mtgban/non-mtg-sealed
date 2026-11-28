@@ -1,0 +1,32 @@
+code: MA
+products:
+  EX Ruby & Sapphire Theme Deck - "Ruby" [Blaziken]:
+    identifiers:
+      tcgplayerProductId: "488309"
+      mcmId: "286512"
+      cardtraderId: "105240"
+    proposed: [mcmId, cardtraderId]
+  EX Ruby & Sapphire Theme Deck - "Sapphire" [Swampert]:
+    identifiers:
+      tcgplayerProductId: "488310"
+      mcmId: "286513"
+      cardtraderId: "105241"
+    proposed: [mcmId, cardtraderId]
+  Team Magma Theme Deck - "EX Team Magma" [Groudon]:
+    identifiers:
+      tcgplayerProductId: "488301"
+      mcmId: "286518"
+      cardtraderId: "105258"
+    proposed: [mcmId, cardtraderId]
+  Team Magma vs Team Aqua Booster Box:
+    identifiers:
+      tcgplayerProductId: "98551"
+      mcmId: "271920"
+      cardtraderId: "105257"
+    proposed: [mcmId, cardtraderId]
+  Team Magma vs Team Aqua Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98550"
+      mcmId: "271877"
+      cardtraderId: "105256"
+    proposed: [mcmId, cardtraderId]

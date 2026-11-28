@@ -1,0 +1,17 @@
+code: BLMR
+products:
+  'Battles of Legend: Monstrous Revenge Booster Box':
+    identifiers:
+      tcgplayerProductId: "485796"
+      mcmId: "699660"
+      cardtraderId: "243535"
+    proposed: [mcmId, cardtraderId]
+  'Battles of Legend: Monstrous Revenge Booster Pack':
+    identifiers:
+      tcgplayerProductId: "485800"
+      mcmId: "699659"
+      cardtraderId: "243536"
+    proposed: [mcmId, cardtraderId]
+  'Battles of Legend: Monstrous revenge Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "725285"

@@ -1,0 +1,14 @@
+code: ST-19
+products:
+  'Starter Deck 19: BLACK Smoker':
+    identifiers:
+      tcgplayerProductId: "545045"
+      mcmId: "767024"
+      cardtraderId: "296515"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 19: BLACK Smoker Display':
+    identifiers:
+      tcgplayerProductId: "545046"
+  'Starter Deck 19: BLACK Smoker Display Case':
+    identifiers:
+      tcgplayerProductId: "545047"

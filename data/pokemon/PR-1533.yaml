@@ -1,0 +1,8 @@
+code: PR-1533
+products:
+  'XY Trainer Kit: Bisharp & Wigglytuff':
+    identifiers:
+      tcgplayerProductId: "97792"
+      mcmId: "286804"
+      cardtraderId: "105616"
+    proposed: [mcmId, cardtraderId]

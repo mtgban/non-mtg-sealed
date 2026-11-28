@@ -1,0 +1,107 @@
+code: FCO
+products:
+  Ash-Greninja EX Box:
+    identifiers:
+      tcgplayerProductId: "118336"
+      mcmId: "289035"
+      cardtraderId: "105682"
+    proposed: [mcmId, cardtraderId]
+  BREAK Evolution Box [Ho-oh and Lugia]:
+    identifiers:
+      tcgplayerProductId: "121392"
+      mcmId: "289581"
+      cardtraderId: "104798"
+    proposed: [mcmId, cardtraderId]
+  Fates Collide Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "118331"
+      mcmId: "289044"
+      cardtraderId: "105717"
+    proposed: [mcmId, cardtraderId]
+  Fates Collide Prerelease Kit:
+    identifiers:
+      tcgplayerProductId: "118334"
+      mcmId: "319728"
+      cardtraderId: "105716"
+    proposed: [mcmId, cardtraderId]
+  Fates Collide Single Pack Blister [Gastly]:
+    identifiers:
+      tcgplayerProductId: "118338"
+  Fates Collide Single Pack Blister [Pansear]:
+    identifiers:
+      tcgplayerProductId: "118337"
+  Fates Collide Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "656708"
+  Fates Collide Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276598"
+  Fates Collide Theme Deck - "Battle Ruler" [Zygarde]:
+    identifiers:
+      tcgplayerProductId: "117480"
+      mcmId: "289043"
+      cardtraderId: "105714"
+    proposed: [mcmId, cardtraderId]
+  Fates Collide Theme Deck - "Sky Guardian" [Lugia]:
+    identifiers:
+      tcgplayerProductId: "117479"
+      mcmId: "289042"
+      cardtraderId: "105713"
+    proposed: [mcmId, cardtraderId]
+  Fates Collide Three Pack Blister [Froakie]:
+    identifiers:
+      tcgplayerProductId: "118339"
+  Fates Collide Three Pack Blister [Vivillon]:
+    identifiers:
+      tcgplayerProductId: "118340"
+  Fates Collide Three Pack Pin Blisters [Mega Alakazam]:
+    identifiers:
+      tcgplayerProductId: "118332"
+  Fates Collide Three Pack Pin Blisters [Zygarde]:
+    identifiers:
+      tcgplayerProductId: "118333"
+  Mega Mawile EX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "118335"
+      mcmId: "293297"
+      cardtraderId: "104711"
+    proposed: [mcmId, cardtraderId]
+  Shiny Kalos Tin [Xerneas EX]:
+    identifiers:
+      tcgplayerProductId: "121394"
+  Shiny Kalos Tin [Yveltal EX]:
+    identifiers:
+      tcgplayerProductId: "121395"
+  Shiny Kalos Tin [Zygarde EX]:
+    identifiers:
+      tcgplayerProductId: "121396"
+  XY - Fates Collide Sleeved Booster Pack [Delphox BREAK]:
+    identifiers:
+      tcgplayerProductId: "504698"
+  XY - Fates Collide Sleeved Booster Pack [Lugia BREAK]:
+    identifiers:
+      tcgplayerProductId: "504699"
+  XY - Fates Collide Sleeved Booster Pack [Mega Alakazam]:
+    identifiers:
+      tcgplayerProductId: "504697"
+      mcmId: "926218"
+      cardtraderId: "424065"
+    proposed: [mcmId, cardtraderId]
+  XY - Fates Collide Sleeved Booster Pack [Zygarde]:
+    identifiers:
+      tcgplayerProductId: "504700"
+  XY Fates Collide Booster Box:
+    identifiers:
+      tcgplayerProductId: "117478"
+      mcmId: "289045"
+      cardtraderId: "105712"
+    proposed: [mcmId, cardtraderId]
+  XY Fates Collide Booster Pack:
+    identifiers:
+      tcgplayerProductId: "168114"
+      mcmId: "289046"
+      cardtraderId: "105711"
+    proposed: [mcmId, cardtraderId]
+  Zygarde Collection Box:
+    identifiers:
+      tcgplayerProductId: "121391"

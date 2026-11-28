@@ -1,0 +1,8 @@
+code: SS05
+products:
+  'Speed Duel: Twisted Nightmares Starter Deck [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "210861"
+      mcmId: "439154"
+      cardtraderId: "109198"
+    proposed: [mcmId, cardtraderId]

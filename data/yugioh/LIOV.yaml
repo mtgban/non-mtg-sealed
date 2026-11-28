@@ -1,0 +1,17 @@
+code: LIOV
+products:
+  Lightning Overdrive Blister Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "272527"
+  Lightning Overdrive Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "231515"
+      mcmId: "548746"
+      cardtraderId: "155361"
+    proposed: [mcmId, cardtraderId]
+  Lightning Overdrive Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "231514"
+      mcmId: "548751"
+      cardtraderId: "155360"
+    proposed: [mcmId, cardtraderId]

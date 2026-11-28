@@ -1,0 +1,76 @@
+code: "7"
+products:
+  'Disney Lorcana: Archazia''s Island Booster Box':
+    identifiers:
+      tcgplayerProductId: "607758"
+      mcmId: "807385"
+      cardtraderId: "319810"
+      scgId: "SLD-LOR-BBX-007-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Archazia''s Island Booster Box Case':
+    identifiers:
+      tcgplayerProductId: "607759"
+      mcmId: "807386"
+      cardtraderId: "415516"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Archazia''s Island Booster Pack':
+    identifiers:
+      tcgplayerProductId: "607760"
+      mcmId: "814266"
+      cardtraderId: "319821"
+      scgId: "SLD-LOR-PCK-007-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Archazia''s Island Gift Box':
+    identifiers:
+      tcgplayerProductId: "607765"
+      cardtraderId: "317171"
+    proposed: [cardtraderId]
+  'Disney Lorcana: Archazia''s Island Gift Box Case':
+    identifiers:
+      tcgplayerProductId: "689032"
+  'Disney Lorcana: Archazia''s Island Illumineer''s Trove':
+    identifiers:
+      tcgplayerProductId: "607761"
+      mcmId: "807397"
+      cardtraderId: "319818"
+      scgId: "SLD-LOR-TRV-007-EN"
+      miniaturemarketId: "109bba8f9608bf40529a4e30e3cbb68f"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  'Disney Lorcana: Archazia''s Island Illumineer''s Trove Case':
+    identifiers:
+      tcgplayerProductId: "690742"
+  'Disney Lorcana: Archazia''s Island Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "607762"
+      mcmId: "814267"
+      cardtraderId: "325524"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Archazia''s Island Sleeved Booster Pack Art Bundle':
+    identifiers:
+      tcgplayerProductId: "607763"
+  'Disney Lorcana: Archazia''s Island Starter Deck (Amethyst & Steel)':
+    identifiers:
+      tcgplayerProductId: "607803"
+      mcmId: "807388"
+      cardtraderId: "319816"
+      scgId: "SLD-LOR-INT-007-EN-AMETHYSTSTEEL"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Archazia''s Island Starter Deck (Ruby & Sapphire)':
+    identifiers:
+      tcgplayerProductId: "607802"
+      mcmId: "807387"
+      cardtraderId: "319813"
+      scgId: "SLD-LOR-INT-007-EN-RUBYSAPPHIRE"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Archazia''s Island Starter Deck Display':
+    identifiers:
+      tcgplayerProductId: "607804"
+      mcmId: "814268"
+      cardtraderId: "325525"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Archazia''s Island Starter Deck [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "614851"
+      mcmId: "807389"
+      cardtraderId: "319812"
+    proposed: [mcmId, cardtraderId]

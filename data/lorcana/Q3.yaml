@@ -1,0 +1,10 @@
+code: Q3
+products:
+  'Illumineer''s Quest: The Great Hunny Rescue':
+    identifiers:
+      tcgplayerProductId: "701135"
+      mcmId: "902462"
+      cardtraderId: "400797"
+      scgId: "SLD-LOR-BXS-013QUEST-EN"
+      miniaturemarketId: "019fd36d38707387bb3e527d86962f28"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]

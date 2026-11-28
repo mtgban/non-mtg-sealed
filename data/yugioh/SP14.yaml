@@ -1,0 +1,14 @@
+code: SP14
+products:
+  Star Pack 2014 Booster Box:
+    identifiers:
+      tcgplayerProductId: "91358"
+      mcmId: "266312"
+      cardtraderId: "103968"
+    proposed: [mcmId, cardtraderId]
+  Star Pack 2014 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98954"
+      mcmId: "266311"
+      cardtraderId: "103967"
+    proposed: [mcmId, cardtraderId]

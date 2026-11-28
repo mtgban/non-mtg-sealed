@@ -1,0 +1,9 @@
+code: G23391
+products:
+  Heavy Hitters Blitz Deck - Olympia:
+    identifiers:
+      tcgplayerProductId: "532120"
+      mcmId: "760076"
+      cardtraderId: "272595"
+      scgId: "SLD-FAB-INT-HVYBLITZ-EN-OLYMPIA"
+    proposed: [mcmId, cardtraderId, scgId]

@@ -1,0 +1,19 @@
+code: BPRO
+products:
+  Burst Protocol Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "668601"
+      mcmId: "864327"
+      cardtraderId: "358705"
+    proposed: [mcmId, cardtraderId]
+  Burst Protocol Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "668602"
+      mcmId: "864326"
+      cardtraderId: "358706"
+    proposed: [mcmId, cardtraderId]
+  Burst Protocol Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "680960"
+      cardtraderId: "380927"
+    proposed: [cardtraderId]

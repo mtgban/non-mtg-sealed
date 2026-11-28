@@ -1,0 +1,14 @@
+code: ST-11
+products:
+  'Starter Deck 11: Uta':
+    identifiers:
+      tcgplayerProductId: "515294"
+      mcmId: "732332"
+      cardtraderId: "275345"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 11: Uta Display':
+    identifiers:
+      tcgplayerProductId: "515296"
+  'Starter Deck 11: Uta Display Case':
+    identifiers:
+      tcgplayerProductId: "515297"

@@ -1,0 +1,8 @@
+code: SDRE-1155
+products:
+  Poseidra Value Box:
+    identifiers:
+      tcgplayerProductId: "71186"
+      mcmId: "264338"
+      cardtraderId: "103879"
+    proposed: [mcmId, cardtraderId]

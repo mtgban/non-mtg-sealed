@@ -1,0 +1,8 @@
+code: TP8
+products:
+  Tournament Pack 8 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "518668"
+      mcmId: "297430"
+      cardtraderId: "103462"
+    proposed: [mcmId, cardtraderId]

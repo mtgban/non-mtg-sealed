@@ -1,0 +1,8 @@
+code: OP11-RE
+products:
+  A Fist of Divine Speed - Release Event Pack:
+    identifiers:
+      tcgplayerProductId: "634527"
+      mcmId: "828441"
+      cardtraderId: "335963"
+    proposed: [mcmId, cardtraderId]

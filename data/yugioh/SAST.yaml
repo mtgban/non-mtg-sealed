@@ -1,0 +1,20 @@
+code: SAST
+products:
+  Savage Strike Booster Box:
+    identifiers:
+      tcgplayerProductId: "182465"
+      mcmId: "366879"
+      cardtraderId: "104358"
+    proposed: [mcmId, cardtraderId]
+  Savage Strike Booster Pack:
+    identifiers:
+      tcgplayerProductId: "182464"
+      mcmId: "366880"
+      cardtraderId: "104357"
+    proposed: [mcmId, cardtraderId]
+  'Savage Strike: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "183537"
+  'Savage Strike: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "183536"

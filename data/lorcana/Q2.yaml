@@ -1,0 +1,9 @@
+code: Q2
+products:
+  'Disney Lorcana: Illumineer''s Quest: Palace Heist':
+    identifiers:
+      tcgplayerProductId: "623065"
+      mcmId: "816998"
+      cardtraderId: "326498"
+      scgId: "SLD-LOR-BXS-008QUEST-EN"
+    proposed: [mcmId, cardtraderId, scgId]

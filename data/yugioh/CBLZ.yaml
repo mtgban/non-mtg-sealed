@@ -1,0 +1,23 @@
+code: CBLZ
+products:
+  Cosmo Blazer - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "228988"
+  Cosmo Blazer - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "228989"
+  Cosmo Blazer Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "91363"
+      mcmId: "259890"
+      cardtraderId: "103891"
+    proposed: [mcmId, cardtraderId]
+  'Cosmo Blazer: Special Edition':
+    identifiers:
+      tcgplayerProductId: "450100"
+      mcmId: "261006"
+      cardtraderId: "103892"
+    proposed: [mcmId, cardtraderId]
+  'Cosmo Blazer: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "450104"

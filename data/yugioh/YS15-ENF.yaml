@@ -1,0 +1,8 @@
+code: YS15-ENF
+products:
+  Saber Force Starter Deck:
+    identifiers:
+      tcgplayerProductId: "98953"
+      mcmId: "320874"
+      cardtraderId: "104046"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,11 @@
+code: G24315
+products:
+  'Armory Deck: Ira':
+    identifiers:
+      tcgplayerProductId: "629763"
+      mcmId: "823418"
+      cardtraderId: "331612"
+    proposed: [mcmId, cardtraderId]
+  'Armory Deck: Ira Case':
+    identifiers:
+      tcgplayerProductId: "629764"

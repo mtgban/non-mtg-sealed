@@ -1,0 +1,20 @@
+code: TTBB24
+products:
+  Trick or Trade BOOster Bundle 2024 (120 ct):
+    identifiers:
+      tcgplayerProductId: "591211"
+      mcmId: "793692"
+      cardtraderId: "424085"
+    proposed: [mcmId, cardtraderId]
+  Trick or Trade BOOster Bundle 2024 (35 mini packs):
+    identifiers:
+      tcgplayerProductId: "558713"
+  Trick or Trade BOOster Bundle 2024 (80 mini packs):
+    identifiers:
+      tcgplayerProductId: "566954"
+  Trick or Trade BOOster Bundle 2024 - Mini Booster Pack:
+    identifiers:
+      tcgplayerProductId: "579930"
+  Trick or Trade BOOster Bundle 2024 Case:
+    identifiers:
+      tcgplayerProductId: "558714"

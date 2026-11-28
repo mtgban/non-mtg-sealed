@@ -1,0 +1,14 @@
+code: MRL
+products:
+  Magic Ruler Booster Box [1st Edition North American English]:
+    identifiers:
+      tcgplayerProductId: "57165"
+  Magic Ruler Booster Box [Unlimited Edition North American English]:
+    identifiers:
+      tcgplayerProductId: "57173"
+  Magic Ruler Booster Pack [1st Edition North American English]:
+    identifiers:
+      tcgplayerProductId: "131075"
+  Magic Ruler Booster Pack [Unlimited Edition North American English]:
+    identifiers:
+      tcgplayerProductId: "131076"

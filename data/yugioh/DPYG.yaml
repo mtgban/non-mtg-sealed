@@ -1,0 +1,19 @@
+code: DPYG
+products:
+  'Duelist Pack: Yugi Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213410"
+      mcmId: "611238"
+      cardtraderId: "208055"
+    proposed: [mcmId, cardtraderId]
+  'Duelist Pack: Yugi Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "148265"
+      mcmId: "230061"
+    proposed: [mcmId]
+  'Duelist Pack: Yugi Booster Pack [Unlimited]':
+    identifiers:
+      tcgplayerProductId: "213409"
+  'Duelist Pack: Yugi and Kaiba Booster Box [Special Edition]':
+    identifiers:
+      tcgplayerProductId: "213411"

@@ -1,0 +1,8 @@
+code: SI
+products:
+  Southern Islands Collection:
+    identifiers:
+      tcgplayerProductId: "610709"
+      mcmId: "369560"
+      cardtraderId: "105215"
+    proposed: [mcmId, cardtraderId]

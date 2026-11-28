@@ -1,0 +1,8 @@
+code: G24162
+products:
+  'Armory Deck: Aurora':
+    identifiers:
+      tcgplayerProductId: "614361"
+      mcmId: "813832"
+      cardtraderId: "326302"
+    proposed: [mcmId, cardtraderId]

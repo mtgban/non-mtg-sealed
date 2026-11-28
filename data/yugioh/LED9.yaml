@@ -1,0 +1,17 @@
+code: LED9
+products:
+  'Legendary Deulists: Duels From the Deep - Blister Pack':
+    identifiers:
+      tcgplayerProductId: "725268"
+  'Legendary Duelists: Duels From the Deep Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "260859"
+      mcmId: "587500"
+      cardtraderId: "210094"
+    proposed: [mcmId, cardtraderId]
+  'Legendary Duelists: Duels From the Deep Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "260858"
+      mcmId: "587501"
+      cardtraderId: "202727"
+    proposed: [mcmId, cardtraderId]

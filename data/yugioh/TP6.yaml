@@ -1,0 +1,8 @@
+code: TP6
+products:
+  Tournament Pack 6 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "518666"
+      mcmId: "297428"
+      cardtraderId: "103424"
+    proposed: [mcmId, cardtraderId]

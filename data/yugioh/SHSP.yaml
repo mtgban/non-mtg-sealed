@@ -1,0 +1,23 @@
+code: SHSP
+products:
+  Shadow Specters Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "71187"
+  Shadow Specters Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "77974"
+  Shadow Specters Special Edition:
+    identifiers:
+      tcgplayerProductId: "72461"
+      mcmId: "265398"
+      cardtraderId: "103947"
+    proposed: [mcmId, cardtraderId]
+  Shadow Specters Special Edition Display:
+    identifiers:
+      tcgplayerProductId: "82368"
+  Shadow Specters [1st Edition] - Booster Box:
+    identifiers:
+      tcgplayerProductId: "71188"
+      mcmId: "264707"
+      cardtraderId: "103946"
+    proposed: [mcmId, cardtraderId]

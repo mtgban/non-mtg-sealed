@@ -1,0 +1,20 @@
+code: ORCS
+products:
+  Order of Chaos - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "57897"
+  Order of Chaos - Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "215267"
+  Order of Chaos - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "215268"
+  Order of Chaos - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "215269"
+  Order of Chaos Special Edition Box:
+    identifiers:
+      tcgplayerProductId: "670282"
+  Order of Chaos Special Edition Display:
+    identifiers:
+      tcgplayerProductId: "670285"

@@ -1,0 +1,17 @@
+code: CT12
+products:
+  2015 Mega-Tin [Dark Rebellion Xyz Dragon]:
+    identifiers:
+      tcgplayerProductId: "104384"
+      mcmId: "284727"
+      cardtraderId: "199825"
+    proposed: [mcmId, cardtraderId]
+  2015 Mega-Tin [Odd-Eyes Pendulum Dragon]:
+    identifiers:
+      tcgplayerProductId: "104383"
+      mcmId: "284726"
+      cardtraderId: "199826"
+    proposed: [mcmId, cardtraderId]
+  2015 Mega-Tin [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "104385"

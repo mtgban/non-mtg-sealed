@@ -1,0 +1,38 @@
+code: OP09
+products:
+  Double Pack Set Volume 6:
+    identifiers:
+      tcgplayerProductId: "563842"
+      mcmId: "802850"
+      cardtraderId: "322840"
+    proposed: [mcmId, cardtraderId]
+  Double Pack Set Volume 6 Display:
+    identifiers:
+      tcgplayerProductId: "563843"
+  Emperors in the New World - Booster Box:
+    identifiers:
+      tcgplayerProductId: "563834"
+      mcmId: "768727"
+    proposed: [mcmId]
+  Emperors in the New World - Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "563835"
+      mcmId: "768728"
+      cardtraderId: "296502"
+    proposed: [mcmId, cardtraderId]
+  Emperors in the New World - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "563833"
+      mcmId: "768726"
+    proposed: [mcmId]
+  Emperors in the New World - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "606604"
+      mcmId: "804897"
+      cardtraderId: "408550"
+    proposed: [mcmId, cardtraderId]
+  Special DON!! Card Pack DP-06:
+    identifiers:
+      tcgplayerProductId: "617844"
+      mcmId: "858805"
+    proposed: [mcmId]

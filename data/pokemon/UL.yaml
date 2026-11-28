@@ -1,0 +1,14 @@
+code: UL
+products:
+  Unleashed Booster Box:
+    identifiers:
+      tcgplayerProductId: "98583"
+      mcmId: "271929"
+      cardtraderId: "105450"
+    proposed: [mcmId, cardtraderId]
+  Unleashed Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98582"
+      mcmId: "271852"
+      cardtraderId: "105449"
+    proposed: [mcmId, cardtraderId]

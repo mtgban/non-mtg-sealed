@@ -1,0 +1,14 @@
+code: MYFI
+products:
+  Mystic Fighters Booster Box:
+    identifiers:
+      tcgplayerProductId: "198516"
+      mcmId: "406949"
+      cardtraderId: "104428"
+    proposed: [mcmId, cardtraderId]
+  Mystic Fighters Booster Pack:
+    identifiers:
+      tcgplayerProductId: "198517"
+      mcmId: "406954"
+      cardtraderId: "104427"
+    proposed: [mcmId, cardtraderId]

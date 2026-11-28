@@ -1,0 +1,32 @@
+code: DP
+products:
+  Diamond & Pearl Theme Deck - "Inferno Zone":
+    identifiers:
+      tcgplayerProductId: "228805"
+      mcmId: "286579"
+      cardtraderId: "105352"
+    proposed: [mcmId, cardtraderId]
+  Diamond & Pearl Theme Deck - "Royal Frost":
+    identifiers:
+      tcgplayerProductId: "228806"
+      mcmId: "286580"
+      cardtraderId: "105353"
+    proposed: [mcmId, cardtraderId]
+  Diamond & Pearl Theme Deck - "Terra Firma":
+    identifiers:
+      tcgplayerProductId: "228804"
+      mcmId: "286578"
+      cardtraderId: "105351"
+    proposed: [mcmId, cardtraderId]
+  Diamond and Pearl Booster Box:
+    identifiers:
+      tcgplayerProductId: "98524"
+      mcmId: "271900"
+      cardtraderId: "105350"
+    proposed: [mcmId, cardtraderId]
+  Diamond and Pearl Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98525"
+      mcmId: "271833"
+      cardtraderId: "105349"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,23 @@
+code: BP01
+products:
+  'Battle Pack: Epic Dawn - Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "215271"
+      mcmId: "254951"
+      cardtraderId: "103848"
+    proposed: [mcmId, cardtraderId]
+  'Battle Pack: Epic Dawn - Booster Box [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "215272"
+  'Battle Pack: Epic Dawn - Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "215270"
+      mcmId: "254950"
+      cardtraderId: "103847"
+    proposed: [mcmId, cardtraderId]
+  'Battle Pack: Epic Dawn - Booster Pack [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "215273"
+  Sealed Play Battle Kit:
+    identifiers:
+      tcgplayerProductId: "170302"

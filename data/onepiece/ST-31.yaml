@@ -1,0 +1,13 @@
+code: ST-31
+products:
+  'Starter Deck 31: RED Monkey.D.Luffy':
+    identifiers:
+      tcgplayerProductId: "704885"
+      miniaturemarketId: "019cc4c1288172a1b882b4557b5593b2"
+    proposed: [miniaturemarketId]
+  'Starter Deck 31: RED Monkey.D.Luffy Display':
+    identifiers:
+      tcgplayerProductId: "704886"
+  Starter Decks 31-36 [Set of 6]:
+    identifiers:
+      tcgplayerProductId: "712853"

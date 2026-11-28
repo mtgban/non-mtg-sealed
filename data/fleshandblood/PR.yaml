@@ -1,0 +1,74 @@
+code: PR
+products:
+  Faith & Torment Collector Series Set:
+    identifiers:
+      tcgplayerProductId: "707207"
+  Judge Pack Season 1:
+    identifiers:
+      tcgplayerProductId: "502046"
+      mcmId: "722687"
+      cardtraderId: "272403"
+    proposed: [mcmId, cardtraderId]
+  Judge Pack Season 10:
+    identifiers:
+      tcgplayerProductId: "709897"
+      mcmId: "906838"
+      cardtraderId: "412600"
+    proposed: [mcmId, cardtraderId]
+  Judge Pack Season 2:
+    identifiers:
+      tcgplayerProductId: "524398"
+      mcmId: "747201"
+      cardtraderId: "272406"
+    proposed: [mcmId, cardtraderId]
+  Judge Pack Season 3:
+    identifiers:
+      tcgplayerProductId: "538691"
+      mcmId: "757257"
+    proposed: [mcmId]
+  Judge Pack Season 4:
+    identifiers:
+      tcgplayerProductId: "538692"
+      mcmId: "757258"
+    proposed: [mcmId]
+  Judge Pack Season 5:
+    identifiers:
+      tcgplayerProductId: "578945"
+      mcmId: "793541"
+    proposed: [mcmId]
+  Judge Pack Season 6:
+    identifiers:
+      tcgplayerProductId: "617822"
+      mcmId: "811086"
+    proposed: [mcmId]
+  Judge Pack Season 7:
+    identifiers:
+      tcgplayerProductId: "637631"
+      mcmId: "832246"
+    proposed: [mcmId]
+  Judge Pack Season 8:
+    identifiers:
+      tcgplayerProductId: "657485"
+      mcmId: "853871"
+    proposed: [mcmId]
+  Judge Pack Season 9:
+    identifiers:
+      tcgplayerProductId: "686436"
+      mcmId: "873193"
+      cardtraderId: "374731"
+    proposed: [mcmId, cardtraderId]
+  Light & Shadow Convention Exclusive Set:
+    identifiers:
+      tcgplayerProductId: "648064"
+      mcmId: "845586"
+      cardtraderId: "356701"
+    proposed: [mcmId, cardtraderId]
+  Second Anniversary Kit - Alpha Investments:
+    identifiers:
+      tcgplayerProductId: "252744"
+  Tournament Pack:
+    identifiers:
+      tcgplayerProductId: "686494"
+      mcmId: "873196"
+      cardtraderId: "374732"
+    proposed: [mcmId, cardtraderId]

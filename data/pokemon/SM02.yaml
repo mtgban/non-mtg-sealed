@@ -1,0 +1,179 @@
+code: SM02
+products:
+  'Battle Arena Decks: Black Kyurem EX vs White Kyurem EX':
+    identifiers:
+      tcgplayerProductId: "133810"
+  Bewear GX Box:
+    identifiers:
+      tcgplayerProductId: "132238"
+      mcmId: "296839"
+      cardtraderId: "104688"
+    proposed: [mcmId, cardtraderId]
+  Decidueye GX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "133806"
+      mcmId: "297721"
+      cardtraderId: "104754"
+    proposed: [mcmId, cardtraderId]
+  Espeon GX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "137523"
+      mcmId: "298768"
+      cardtraderId: "104765"
+    proposed: [mcmId, cardtraderId]
+  Guardians Rising 3 Pack Blister [Turtonator]:
+    identifiers:
+      tcgplayerProductId: "184340"
+      mcmId: "586007"
+    proposed: [mcmId]
+  Guardians Rising 3 Pack Blister [Vikavolt]:
+    identifiers:
+      tcgplayerProductId: "184339"
+      mcmId: "586008"
+    proposed: [mcmId]
+  Guardians Rising Booster Box:
+    identifiers:
+      tcgplayerProductId: "129888"
+      mcmId: "296850"
+    proposed: [mcmId]
+  Guardians Rising Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "618840"
+  Guardians Rising Booster Pack:
+    identifiers:
+      tcgplayerProductId: "129889"
+      mcmId: "296851"
+      cardtraderId: "105756"
+    proposed: [mcmId, cardtraderId]
+  Guardians Rising Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "267037"
+  Guardians Rising Booster Pack Art Bundle [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "276577"
+  Guardians Rising Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "129890"
+      mcmId: "296849"
+      cardtraderId: "105761"
+    proposed: [mcmId, cardtraderId]
+  Guardians Rising Prerelease Kit:
+    identifiers:
+      tcgplayerProductId: "131273"
+  Guardians Rising Single Pack Blister [Alolan Persian]:
+    identifiers:
+      tcgplayerProductId: "242964"
+  Guardians Rising Single Pack Blister [Crobat]:
+    identifiers:
+      tcgplayerProductId: "242963"
+  Guardians Rising Single Pack Blister [Lurantis]:
+    identifiers:
+      tcgplayerProductId: "184341"
+  Guardians Rising Single Pack Blister [Tsareena]:
+    identifiers:
+      tcgplayerProductId: "184342"
+  Guardians Rising Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "616825"
+      mcmId: "926195"
+      cardtraderId: "424069"
+    proposed: [mcmId, cardtraderId]
+  Guardians Rising Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276578"
+  Guardians Rising Theme Deck - "Hidden Moon" [Lunala]:
+    identifiers:
+      tcgplayerProductId: "129891"
+      mcmId: "296948"
+      cardtraderId: "105758"
+    proposed: [mcmId, cardtraderId]
+  Guardians Rising Theme Deck - "Steel Sun" [Solgaleo]:
+    identifiers:
+      tcgplayerProductId: "129892"
+      mcmId: "296949"
+      cardtraderId: "105759"
+    proposed: [mcmId, cardtraderId]
+  Incineroar GX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "133807"
+  Island Guardians Tin [Tapu Bulu GX]:
+    identifiers:
+      tcgplayerProductId: "131726"
+      mcmId: "296841"
+      cardtraderId: "104515"
+    proposed: [mcmId, cardtraderId]
+  Island Guardians Tin [Tapu Koko GX]:
+    identifiers:
+      tcgplayerProductId: "131725"
+      mcmId: "296840"
+      cardtraderId: "104507"
+    proposed: [mcmId, cardtraderId]
+  Legendary Battle Decks [Ho-Oh]:
+    identifiers:
+      tcgplayerProductId: "133811"
+      mcmId: "299103"
+      cardtraderId: "104493"
+    proposed: [mcmId, cardtraderId]
+  Legendary Battle Decks [Lugia]:
+    identifiers:
+      tcgplayerProductId: "133812"
+      mcmId: "299104"
+      cardtraderId: "104494"
+    proposed: [mcmId, cardtraderId]
+  Lunala GX Challenge Box:
+    identifiers:
+      tcgplayerProductId: "218328"
+  Mega Powers Collection:
+    identifiers:
+      tcgplayerProductId: "131693"
+      mcmId: "296836"
+      cardtraderId: "104684"
+    proposed: [mcmId, cardtraderId]
+  Mega Tyranitar EX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "133808"
+      mcmId: "296838"
+      cardtraderId: "104687"
+    proposed: [mcmId, cardtraderId]
+  Premium Collection [Set of 3] Decidueye GX, Primarina GX, & Incineroar GX:
+    identifiers:
+      tcgplayerProductId: "133809"
+  Primarina GX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "133805"
+      mcmId: "297723"
+      cardtraderId: "104758"
+    proposed: [mcmId, cardtraderId]
+  Shiny Tapu Koko GX Box:
+    identifiers:
+      tcgplayerProductId: "137872"
+  Solgaleo GX Challenge Box:
+    identifiers:
+      tcgplayerProductId: "218327"
+  Tapu Koko Figure Collection:
+    identifiers:
+      tcgplayerProductId: "131734"
+  Tapu Koko Pin Collection:
+    identifiers:
+      tcgplayerProductId: "132237"
+      mcmId: "296837"
+      cardtraderId: "104685"
+    proposed: [mcmId, cardtraderId]
+  Triple Effect Tin [Flareon]:
+    identifiers:
+      tcgplayerProductId: "177868"
+  Triple Effect Tin [Jolteon]:
+    identifiers:
+      tcgplayerProductId: "177869"
+  Triple Effect Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "177871"
+  Triple Effect Tin [Vaporeon]:
+    identifiers:
+      tcgplayerProductId: "177870"
+  Umbreon GX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "137524"
+      mcmId: "298769"
+      cardtraderId: "104768"
+    proposed: [mcmId, cardtraderId]

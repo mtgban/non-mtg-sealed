@@ -1,0 +1,17 @@
+code: RA05
+products:
+  Rarity Collection 5 Booster Box:
+    identifiers:
+      tcgplayerProductId: "668522"
+      mcmId: "863266"
+      cardtraderId: "364431"
+    proposed: [mcmId, cardtraderId]
+  Rarity Collection 5 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "668523"
+      mcmId: "863265"
+      cardtraderId: "364432"
+    proposed: [mcmId, cardtraderId]
+  Rarity Collection 5 Mini Booster Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "694075"

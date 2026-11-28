@@ -1,0 +1,14 @@
+code: DP2
+products:
+  'Duelist Pack: Chazz Princeton Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213404"
+  'Duelist Pack: Chazz Princeton Booster Box [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "213405"
+  'Duelist Pack: Chazz Princeton Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213402"
+  'Duelist Pack: Chazz Princeton Booster Pack [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "213403"

@@ -1,0 +1,14 @@
+code: LOB-EN-23050
+products:
+  Legend of Blue Eyes White Dragon Booster Box (25th Anniversary Edition):
+    identifiers:
+      tcgplayerProductId: "488581"
+      mcmId: "690516"
+      cardtraderId: "237211"
+    proposed: [mcmId, cardtraderId]
+  Legend of Blue Eyes White Dragon Booster Pack (25th Anniversary Edition):
+    identifiers:
+      tcgplayerProductId: "478122"
+      mcmId: "690521"
+      cardtraderId: "237205"
+    proposed: [mcmId, cardtraderId]

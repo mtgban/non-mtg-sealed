@@ -1,0 +1,20 @@
+code: KSS
+products:
+  Deluxe Kalos Starter Deck [Chespin]:
+    identifiers:
+      tcgplayerProductId: "97721"
+  Deluxe Kalos Starter Deck [Fennekin]:
+    identifiers:
+      tcgplayerProductId: "97720"
+  Deluxe Kalos Starter Deck [Froakie]:
+    identifiers:
+      tcgplayerProductId: "97719"
+  Kalos Starter Deck [Chespin]:
+    identifiers:
+      tcgplayerProductId: "97716"
+  Kalos Starter Deck [Fennekin]:
+    identifiers:
+      tcgplayerProductId: "97717"
+  Kalos Starter Deck [Froakie]:
+    identifiers:
+      tcgplayerProductId: "97718"

@@ -1,0 +1,11 @@
+code: YMP1
+products:
+  Yu-Gi-Oh! 3D Bonds Beyond Time Movie Booster Box:
+    identifiers:
+      tcgplayerProductId: "240201"
+  Yu-Gi-Oh! 3D Bonds Beyond Time Movie Booster Pack:
+    identifiers:
+      tcgplayerProductId: "240200"
+      mcmId: "245724"
+      cardtraderId: "103725"
+    proposed: [mcmId, cardtraderId]

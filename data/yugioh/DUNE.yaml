@@ -1,0 +1,14 @@
+code: DUNE
+products:
+  Duelist Nexus Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "490047"
+      mcmId: "703219"
+      cardtraderId: "243537"
+    proposed: [mcmId, cardtraderId]
+  Duelist Nexus Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "490050"
+      mcmId: "703220"
+      cardtraderId: "243538"
+    proposed: [mcmId, cardtraderId]

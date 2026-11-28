@@ -1,0 +1,100 @@
+code: ROS
+products:
+  Dragonite Collector's Pin 3 Pack Blister:
+    identifiers:
+      tcgplayerProductId: "100501"
+      mcmId: "586378"
+    proposed: [mcmId]
+  Hoenn Power Tin [Blaziken]:
+    identifiers:
+      tcgplayerProductId: "100497"
+      mcmId: "286842"
+      cardtraderId: "104535"
+    proposed: [mcmId, cardtraderId]
+  Hoenn Power Tin [Sceptile]:
+    identifiers:
+      tcgplayerProductId: "100496"
+      mcmId: "286841"
+      cardtraderId: "104534"
+    proposed: [mcmId, cardtraderId]
+  Hoenn Power Tin [Swampert]:
+    identifiers:
+      tcgplayerProductId: "100498"
+      mcmId: "286843"
+      cardtraderId: "104536"
+    proposed: [mcmId, cardtraderId]
+  Mega Absol EX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "99151"
+      mcmId: "679536"
+    proposed: [mcmId]
+  Mega Evolution Collector's Pin Blisters [Latios]:
+    identifiers:
+      tcgplayerProductId: "99150"
+  Mega Evolution Collector's Pin Blisters [Rayquaza]:
+    identifiers:
+      tcgplayerProductId: "99149"
+  Mega Latios Collection:
+    identifiers:
+      tcgplayerProductId: "100502"
+      mcmId: "286965"
+      cardtraderId: "104748"
+    proposed: [mcmId, cardtraderId]
+  Mega Rayquaza Collection:
+    identifiers:
+      tcgplayerProductId: "100500"
+  Rayquaza EX Box:
+    identifiers:
+      tcgplayerProductId: "100499"
+      mcmId: "287066"
+      cardtraderId: "104821"
+    proposed: [mcmId, cardtraderId]
+  Roaring Skies 3 Pack Blister [Pangoro]:
+    identifiers:
+      tcgplayerProductId: "98031"
+      mcmId: "586384"
+    proposed: [mcmId]
+  Roaring Skies 3 Pack Blister [Regirock]:
+    identifiers:
+      tcgplayerProductId: "98032"
+      mcmId: "586383"
+    proposed: [mcmId]
+  Roaring Skies Booster Pack:
+    identifiers:
+      tcgplayerProductId: "129906"
+      mcmId: "282787"
+      cardtraderId: "105647"
+    proposed: [mcmId, cardtraderId]
+  Roaring Skies Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "697502"
+      mcmId: "926227"
+      cardtraderId: "424067"
+    proposed: [mcmId, cardtraderId]
+  Roaring Skies Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276594"
+  Roaring Skies Theme Deck - "Aurora Blast" [Articuno]:
+    identifiers:
+      tcgplayerProductId: "98029"
+      mcmId: "282799"
+      cardtraderId: "105650"
+    proposed: [mcmId, cardtraderId]
+  Roaring Skies Theme Deck - "Storm Rider" [Zapdos]:
+    identifiers:
+      tcgplayerProductId: "98030"
+      mcmId: "282798"
+      cardtraderId: "105649"
+    proposed: [mcmId, cardtraderId]
+  XY Roaring Skies Booster Box:
+    identifiers:
+      tcgplayerProductId: "98026"
+      mcmId: "282788"
+      cardtraderId: "105648"
+    proposed: [mcmId, cardtraderId]
+  XY Roaring Skies Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "98028"
+      mcmId: "286952"
+      cardtraderId: "105651"
+    proposed: [mcmId, cardtraderId]

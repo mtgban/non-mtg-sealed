@@ -1,0 +1,8 @@
+code: POP-1447
+products:
+  POP Series 2 Pack:
+    identifiers:
+      tcgplayerProductId: "141228"
+      mcmId: "282562"
+      cardtraderId: "105296"
+    proposed: [mcmId, cardtraderId]

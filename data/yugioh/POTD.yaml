@@ -1,0 +1,23 @@
+code: POTD
+products:
+  Power of the Duelist - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "57161"
+  Power of the Duelist - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "57228"
+      mcmId: "254488"
+      cardtraderId: "103470"
+    proposed: [mcmId, cardtraderId]
+  Power of the Duelist - Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "216739"
+  Power of the Duelist - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "27413"
+      mcmId: "230029"
+      cardtraderId: "103469"
+    proposed: [mcmId, cardtraderId]
+  Power of the Duelist - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "216740"

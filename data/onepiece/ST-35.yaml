@@ -1,0 +1,12 @@
+code: ST-35
+products:
+  'Starter Deck 35: RED/BLACK Sabo':
+    identifiers:
+      tcgplayerProductId: "704894"
+      mcmId: "897434"
+      cardtraderId: "400457"
+      miniaturemarketId: "019cbf3b9cb3716ba27a9d4fd4b0ac5e"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  'Starter Deck 35: RED/BLACK Sabo Display':
+    identifiers:
+      tcgplayerProductId: "704895"

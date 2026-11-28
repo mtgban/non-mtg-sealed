@@ -1,0 +1,17 @@
+code: LED6
+products:
+  'Legendary Duelists: Magical Hero Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "202295"
+  'Legendary Duelists: Magical Hero Booster Box [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "213399"
+  'Legendary Duelists: Magical Hero Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "202296"
+  'Legendary Duelists: Magical Hero Booster Pack [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "213398"
+  'Legendary duelists: Magical Hero - Blister Pack':
+    identifiers:
+      tcgplayerProductId: "725292"

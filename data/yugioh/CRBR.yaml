@@ -1,0 +1,14 @@
+code: CRBR
+products:
+  Crossover Breakers  - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "580776"
+      mcmId: "782522"
+      cardtraderId: "302344"
+    proposed: [mcmId, cardtraderId]
+  Crossover Breakers - Booster Box:
+    identifiers:
+      tcgplayerProductId: "580777"
+      mcmId: "782523"
+      cardtraderId: "302338"
+    proposed: [mcmId, cardtraderId]

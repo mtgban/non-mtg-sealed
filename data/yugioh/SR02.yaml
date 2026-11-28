@@ -1,0 +1,11 @@
+code: SR02
+products:
+  Rise of the True Dragons Display:
+    identifiers:
+      tcgplayerProductId: "127170"
+  Rise of the True Dragons Structure Deck:
+    identifiers:
+      tcgplayerProductId: "119119"
+      mcmId: "289533"
+      cardtraderId: "104097"
+    proposed: [mcmId, cardtraderId]

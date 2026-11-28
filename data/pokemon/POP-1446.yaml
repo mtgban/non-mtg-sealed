@@ -1,0 +1,8 @@
+code: POP-1446
+products:
+  POP Series 9 Pack:
+    identifiers:
+      tcgplayerProductId: "190537"
+      mcmId: "282569"
+      cardtraderId: "105417"
+    proposed: [mcmId, cardtraderId]

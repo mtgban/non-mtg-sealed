@@ -1,0 +1,20 @@
+code: RP01-23592
+products:
+  Retro Pack (2020 Date Reprint) Booster Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "565623"
+      mcmId: "786592"
+      cardtraderId: "298563"
+    proposed: [mcmId, cardtraderId]
+  Retro Pack (2020 Date Reprint) Booster Pack:
+    identifiers:
+      tcgplayerProductId: "564135"
+      mcmId: "782526"
+      cardtraderId: "298562"
+    proposed: [mcmId, cardtraderId]
+  Retro Pack Box (4-Pack):
+    identifiers:
+      tcgplayerProductId: "564136"
+      mcmId: "782525"
+      cardtraderId: "298773"
+    proposed: [mcmId, cardtraderId]

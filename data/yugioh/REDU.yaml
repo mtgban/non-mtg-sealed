@@ -1,0 +1,20 @@
+code: REDU
+products:
+  Return of the Duelist - Booster Box:
+    identifiers:
+      tcgplayerProductId: "60114"
+      mcmId: "257766"
+      cardtraderId: "103864"
+    proposed: [mcmId, cardtraderId]
+  Return of the Duelist - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "60115"
+      mcmId: "257765"
+      cardtraderId: "103863"
+    proposed: [mcmId, cardtraderId]
+  'Return of the Duelist: Special Edition':
+    identifiers:
+      tcgplayerProductId: "549615"
+      mcmId: "257767"
+      cardtraderId: "103865"
+    proposed: [mcmId, cardtraderId]

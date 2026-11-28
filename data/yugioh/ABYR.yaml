@@ -1,0 +1,26 @@
+code: ABYR
+products:
+  Abyss Rising - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "250030"
+  Abyss Rising - Booster Box:
+    identifiers:
+      tcgplayerProductId: "67306"
+      mcmId: "259345"
+      cardtraderId: "103886"
+    proposed: [mcmId, cardtraderId]
+  Abyss Rising - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "67303"
+      mcmId: "259344"
+      cardtraderId: "103885"
+    proposed: [mcmId, cardtraderId]
+  Abyss Rising - Special Edition:
+    identifiers:
+      tcgplayerProductId: "67305"
+      mcmId: "260927"
+      cardtraderId: "103887"
+    proposed: [mcmId, cardtraderId]
+  Abyss Rising - Special Edition Pack:
+    identifiers:
+      tcgplayerProductId: "67304"

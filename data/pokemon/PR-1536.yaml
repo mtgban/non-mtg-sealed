@@ -1,0 +1,8 @@
+code: PR-1536
+products:
+  'XY Trainer Kit: Latias & Latios':
+    identifiers:
+      tcgplayerProductId: "98317"
+      mcmId: "286957"
+      cardtraderId: "105644"
+    proposed: [mcmId, cardtraderId]

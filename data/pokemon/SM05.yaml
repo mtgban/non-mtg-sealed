@@ -1,0 +1,105 @@
+code: SM05
+products:
+  Charmander Sidekick Collection:
+    identifiers:
+      tcgplayerProductId: "186105"
+      mcmId: "367772"
+      cardtraderId: "104700"
+    proposed: [mcmId, cardtraderId]
+  Legends of Johto GX Collection Box:
+    identifiers:
+      tcgplayerProductId: "246416"
+  Legends of Johto GX Premium Collection Box:
+    identifiers:
+      tcgplayerProductId: "164232"
+  Lucario GX Box:
+    identifiers:
+      tcgplayerProductId: "161256"
+      mcmId: "315111"
+      cardtraderId: "104739"
+    proposed: [mcmId, cardtraderId]
+  Necrozma Prism Tin [Dawn Wings Necrozma GX]:
+    identifiers:
+      tcgplayerProductId: "162046"
+      mcmId: "316116"
+      cardtraderId: "104516"
+    proposed: [mcmId, cardtraderId]
+  Necrozma Prism Tin [Dusk Mane Necrozma GX]:
+    identifiers:
+      tcgplayerProductId: "162045"
+      mcmId: "316115"
+      cardtraderId: "104508"
+    proposed: [mcmId, cardtraderId]
+  Spring 2018 Collector's Chest Tin:
+    identifiers:
+      tcgplayerProductId: "162044"
+  Ultra Prism 3 Pack Blister [Alolan Vulpix]:
+    identifiers:
+      tcgplayerProductId: "162037"
+      mcmId: "585982"
+    proposed: [mcmId]
+  Ultra Prism 3 Pack Blister [Porygon-Z]:
+    identifiers:
+      tcgplayerProductId: "162038"
+      mcmId: "585983"
+    proposed: [mcmId]
+  Ultra Prism 3 Pack Hanger Box:
+    identifiers:
+      tcgplayerProductId: "232314"
+  Ultra Prism Booster Box:
+    identifiers:
+      tcgplayerProductId: "155661"
+      mcmId: "315121"
+      cardtraderId: "105800"
+    proposed: [mcmId, cardtraderId]
+  Ultra Prism Booster Pack:
+    identifiers:
+      tcgplayerProductId: "155662"
+      mcmId: "315122"
+      cardtraderId: "105799"
+    proposed: [mcmId, cardtraderId]
+  Ultra Prism Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "267040"
+  Ultra Prism Elite Trainer Box [Dawn Wings Necrozma]:
+    identifiers:
+      tcgplayerProductId: "155663"
+      mcmId: "315120"
+      cardtraderId: "105805"
+    proposed: [mcmId, cardtraderId]
+  Ultra Prism Elite Trainer Box [Dusk Mane Necrozma]:
+    identifiers:
+      tcgplayerProductId: "155664"
+      mcmId: "315119"
+      cardtraderId: "105804"
+    proposed: [mcmId, cardtraderId]
+  Ultra Prism Prerelease Kit:
+    identifiers:
+      tcgplayerProductId: "158254"
+      mcmId: "316241"
+      cardtraderId: "105803"
+    proposed: [mcmId, cardtraderId]
+  Ultra Prism Single Pack Blister [Alolan Sandshrew]:
+    identifiers:
+      tcgplayerProductId: "162039"
+  Ultra Prism Single Pack Blister [Kirlia]:
+    identifiers:
+      tcgplayerProductId: "162040"
+  Ultra Prism Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276581"
+  Ultra Prism Theme Deck - "Imperial Command" [Empoleon]:
+    identifiers:
+      tcgplayerProductId: "155666"
+      mcmId: "315117"
+      cardtraderId: "105801"
+    proposed: [mcmId, cardtraderId]
+  Ultra Prism Theme Deck - "Mach Strike" [Garchomp]:
+    identifiers:
+      tcgplayerProductId: "155665"
+      mcmId: "315118"
+      cardtraderId: "105802"
+    proposed: [mcmId, cardtraderId]
+  Ultra Prism Theme Deck Display:
+    identifiers:
+      tcgplayerProductId: "450311"

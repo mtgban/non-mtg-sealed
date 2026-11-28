@@ -1,0 +1,11 @@
+code: ST-24
+products:
+  'Starter Deck 24: GREEN Jewelry Bonney':
+    identifiers:
+      tcgplayerProductId: "627672"
+      mcmId: "826847"
+      cardtraderId: "334719"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 24: GREEN Jewelry Bonney Display':
+    identifiers:
+      tcgplayerProductId: "627671"

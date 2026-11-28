@@ -1,0 +1,8 @@
+code: 5DS1
+products:
+  5D's 2008 Starter Deck:
+    identifiers:
+      tcgplayerProductId: "250492"
+      mcmId: "248162"
+      cardtraderId: "103568"
+    proposed: [mcmId, cardtraderId]

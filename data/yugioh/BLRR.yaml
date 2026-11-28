@@ -1,0 +1,17 @@
+code: BLRR
+products:
+  'Battles of Legend: Relentless Revenge - Blister Pack':
+    identifiers:
+      tcgplayerProductId: "169505"
+  'Battles of Legend: Relentless Revenge - Booster Box':
+    identifiers:
+      tcgplayerProductId: "166599"
+      mcmId: "327194"
+      cardtraderId: "104324"
+    proposed: [mcmId, cardtraderId]
+  'Battles of Legend: Relentless Revenge - Booster Pack':
+    identifiers:
+      tcgplayerProductId: "166600"
+      mcmId: "327195"
+      cardtraderId: "104323"
+    proposed: [mcmId, cardtraderId]

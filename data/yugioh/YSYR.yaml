@@ -1,0 +1,8 @@
+code: YSYR
+products:
+  Yugi Reloaded Starter Deck:
+    identifiers:
+      tcgplayerProductId: "77737"
+      mcmId: "265405"
+      cardtraderId: "103949"
+    proposed: [mcmId, cardtraderId]

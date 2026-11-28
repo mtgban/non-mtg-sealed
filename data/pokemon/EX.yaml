@@ -1,0 +1,20 @@
+code: EX
+products:
+  Expedition Booster Pack:
+    identifiers:
+      tcgplayerProductId: "138151"
+      mcmId: "271871"
+      cardtraderId: "105226"
+    proposed: [mcmId, cardtraderId]
+  Expedition Theme Deck - "Echo":
+    identifiers:
+      tcgplayerProductId: "451096"
+      mcmId: "286572"
+      cardtraderId: "105228"
+    proposed: [mcmId, cardtraderId]
+  Expedition Theme Deck - "Electric Garden":
+    identifiers:
+      tcgplayerProductId: "234504"
+      mcmId: "286573"
+      cardtraderId: "105229"
+    proposed: [mcmId, cardtraderId]

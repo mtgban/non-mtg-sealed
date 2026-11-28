@@ -1,0 +1,141 @@
+code: TEF
+products:
+  Temporal Forces 3 Pack Blister Display:
+    identifiers:
+      tcgplayerProductId: "680963"
+  Temporal Forces 3 Pack Blister [Cleffa]:
+    identifiers:
+      tcgplayerProductId: "536229"
+      mcmId: "750415"
+      cardtraderId: "275769"
+    proposed: [mcmId, cardtraderId]
+  Temporal Forces 3 Pack Blister [Cyclizar]:
+    identifiers:
+      tcgplayerProductId: "536227"
+      mcmId: "750416"
+      cardtraderId: "275770"
+    proposed: [mcmId, cardtraderId]
+  Temporal Forces Booster Box:
+    identifiers:
+      tcgplayerProductId: "536225"
+      mcmId: "750403"
+    proposed: [mcmId]
+  Temporal Forces Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "537417"
+      mcmId: "750407"
+    proposed: [mcmId]
+  Temporal Forces Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "541017"
+      mcmId: "750406"
+    proposed: [mcmId]
+  Temporal Forces Booster Pack:
+    identifiers:
+      tcgplayerProductId: "532841"
+      mcmId: "750399"
+      cardtraderId: "275763"
+    proposed: [mcmId, cardtraderId]
+  Temporal Forces Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "538786"
+  Temporal Forces Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "537411"
+      mcmId: "750408"
+    proposed: [mcmId]
+  Temporal Forces Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "537409"
+  Temporal Forces Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "537418"
+      mcmId: "750414"
+      cardtraderId: "275775"
+    proposed: [mcmId, cardtraderId]
+  Temporal Forces Elite Trainer Box [Iron Leaves ex]:
+    identifiers:
+      tcgplayerProductId: "532848"
+      mcmId: "750410"
+      cardtraderId: "275774"
+    proposed: [mcmId, cardtraderId]
+  Temporal Forces Elite Trainer Box [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "532849"
+  Temporal Forces Elite Trainer Box [Walking Wake]:
+    identifiers:
+      tcgplayerProductId: "532845"
+      mcmId: "750412"
+      cardtraderId: "275772"
+    proposed: [mcmId, cardtraderId]
+  Temporal Forces Fun Pack:
+    identifiers:
+      tcgplayerProductId: "607502"
+      mcmId: "750401"
+      cardtraderId: "375530"
+    proposed: [mcmId, cardtraderId]
+  Temporal Forces Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "649416"
+  Temporal Forces Pokemon Center Elite Trainer Box (Exclusive) [Iron Leaves]:
+    identifiers:
+      tcgplayerProductId: "532853"
+      mcmId: "750411"
+      cardtraderId: "275773"
+    proposed: [mcmId, cardtraderId]
+  Temporal Forces Pokemon Center Elite Trainer Box (Exclusive) [Walking Wake]:
+    identifiers:
+      tcgplayerProductId: "538775"
+      mcmId: "750413"
+      cardtraderId: "275771"
+    proposed: [mcmId, cardtraderId]
+  Temporal Forces Pokemon Center Elite Trainer Box Case (Exclusive) [Iron Leaves]:
+    identifiers:
+      tcgplayerProductId: "550822"
+  Temporal Forces Pokemon Center Elite Trainer Box Case (Exclusive) [Walking Wake]:
+    identifiers:
+      tcgplayerProductId: "550823"
+  Temporal Forces Premium Checklane Blister [Baxcalibur]:
+    identifiers:
+      tcgplayerProductId: "544679"
+      mcmId: "750420"
+      cardtraderId: "275765"
+    proposed: [mcmId, cardtraderId]
+  Temporal Forces Premium Checklane Blister [Togekiss]:
+    identifiers:
+      tcgplayerProductId: "544687"
+      mcmId: "750419"
+      cardtraderId: "275766"
+    proposed: [mcmId, cardtraderId]
+  Temporal Forces Single Pack Blister [Bellibolt]:
+    identifiers:
+      tcgplayerProductId: "536594"
+  Temporal Forces Single Pack Blister [Carvanha]:
+    identifiers:
+      tcgplayerProductId: "536284"
+  Temporal Forces Single Pack Blister [Palafin]:
+    identifiers:
+      tcgplayerProductId: "617012"
+  Temporal Forces Single Pack Blister [Scovillain]:
+    identifiers:
+      tcgplayerProductId: "617011"
+  Temporal Forces Single Pack Blister [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "670916"
+  Temporal Forces Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "604248"
+      mcmId: "750405"
+    proposed: [mcmId]
+  Temporal Forces Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "538787"
+      mcmId: "750400"
+      cardtraderId: "275764"
+    proposed: [mcmId, cardtraderId]
+  Temporal Forces Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "538789"
+  Temporal Forces Sleeved Booster Pack Bundle [Set of 8]:
+    identifiers:
+      tcgplayerProductId: "538807"

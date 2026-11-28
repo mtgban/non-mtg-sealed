@@ -1,0 +1,8 @@
+code: SS02
+products:
+  Duelists of Tomorrow Speed Duel Deck:
+    identifiers:
+      tcgplayerProductId: "180838"
+      mcmId: "365214"
+      cardtraderId: "104356"
+    proposed: [mcmId, cardtraderId]

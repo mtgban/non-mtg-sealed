@@ -1,0 +1,20 @@
+code: DREV
+products:
+  Duelist Revolution - Booster Box:
+    identifiers:
+      tcgplayerProductId: "57190"
+      mcmId: "254504"
+      cardtraderId: "103709"
+    proposed: [mcmId, cardtraderId]
+  Duelist Revolution - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "35854"
+      mcmId: "242299"
+      cardtraderId: "103708"
+    proposed: [mcmId, cardtraderId]
+  Duelist Revolution - Special Edition:
+    identifiers:
+      tcgplayerProductId: "57208"
+      mcmId: "251526"
+      cardtraderId: "103710"
+    proposed: [mcmId, cardtraderId]

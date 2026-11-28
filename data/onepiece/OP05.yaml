@@ -1,0 +1,42 @@
+code: OP05
+products:
+  Awakening of the New Era - Booster Box:
+    identifiers:
+      tcgplayerProductId: "498734"
+      mcmId: "725745"
+    proposed: [mcmId]
+  Awakening of the New Era - Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "498735"
+      mcmId: "733135"
+      cardtraderId: "296490"
+    proposed: [mcmId, cardtraderId]
+  Awakening of the New Era - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "498733"
+      mcmId: "725748"
+    proposed: [mcmId]
+  Awakening of the New Era - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "531575"
+      mcmId: "749907"
+      cardtraderId: "296506"
+    proposed: [mcmId, cardtraderId]
+  Double Pack Set Volume 2:
+    identifiers:
+      tcgplayerProductId: "527060"
+      mcmId: "748063"
+      cardtraderId: "268770"
+    proposed: [mcmId, cardtraderId]
+  Double Pack Set Volume 2 Display:
+    identifiers:
+      tcgplayerProductId: "527062"
+  Double Pack Set Volume 2 Display Case:
+    identifiers:
+      tcgplayerProductId: "527063"
+  Special DON!! Card Pack DP-02:
+    identifiers:
+      tcgplayerProductId: "531974"
+      mcmId: "750074"
+      cardtraderId: "275753"
+    proposed: [mcmId, cardtraderId]

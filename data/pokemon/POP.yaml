@@ -1,0 +1,8 @@
+code: POP
+products:
+  POP Series 7 Pack:
+    identifiers:
+      tcgplayerProductId: "190535"
+      mcmId: "282567"
+      cardtraderId: "105389"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,11 @@
+code: WCJPP
+products:
+  World Championship 2018 Pack:
+    identifiers:
+      tcgplayerProductId: "178084"
+  World Championship 2019 Pack:
+    identifiers:
+      tcgplayerProductId: "196864"
+  World Championship 2023 Pack:
+    identifiers:
+      tcgplayerProductId: "721860"

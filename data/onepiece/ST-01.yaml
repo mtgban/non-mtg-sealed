@@ -1,0 +1,17 @@
+code: ST-01
+products:
+  'Starter Deck 1: Straw Hat Crew':
+    identifiers:
+      tcgplayerProductId: "288221"
+      mcmId: "692262"
+      cardtraderId: "244401"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 1: Straw Hat Crew Display':
+    identifiers:
+      tcgplayerProductId: "288222"
+  Starter Decks 1-4 [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "288225"
+      mcmId: "696390"
+      cardtraderId: "244441"
+    proposed: [mcmId, cardtraderId]

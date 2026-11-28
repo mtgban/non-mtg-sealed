@@ -1,0 +1,55 @@
+code: "13"
+products:
+  'Disney Lorcana: Attack of the Vine! Booster Box':
+    identifiers:
+      tcgplayerProductId: "690384"
+      mcmId: "888292"
+      cardtraderId: "394860"
+      scgId: "SLD-LOR-BBX-013-EN"
+      miniaturemarketId: "019e0885f592731a94cd05ca4f3ebd18"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  'Disney Lorcana: Attack of the Vine! Booster Box Case':
+    identifiers:
+      tcgplayerProductId: "690385"
+      mcmId: "889384"
+      cardtraderId: "394865"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Attack of the Vine! Booster Pack':
+    identifiers:
+      tcgplayerProductId: "690386"
+      mcmId: "888294"
+      cardtraderId: "394863"
+      miniaturemarketId: "019e0886055b70cc99c9ee5b8d4a2273"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  'Disney Lorcana: Attack of the Vine! Collection Starter Set - Rapunzel Edition':
+    identifiers:
+      tcgplayerProductId: "696136"
+      mcmId: "898817"
+      cardtraderId: "394866"
+      scgId: "SLD-LOR-BUN-013-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Attack of the Vine! Illumineer''s Trove':
+    identifiers:
+      tcgplayerProductId: "690388"
+      mcmId: "888293"
+      cardtraderId: "394861"
+      scgId: "SLD-LOR-TRV-013-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Attack of the Vine! Illumineer''s Trove Case':
+    identifiers:
+      tcgplayerProductId: "693924"
+  'Disney Lorcana: Attack of the Vine! Prerelease Box':
+    identifiers:
+      tcgplayerProductId: "690389"
+      mcmId: "888296"
+      cardtraderId: "394862"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Attack of the Vine! Prerelease Box Case':
+    identifiers:
+      tcgplayerProductId: "705926"
+  'Disney Lorcana: Attack of the Vine! Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "690387"
+      mcmId: "888295"
+      cardtraderId: "394864"
+    proposed: [mcmId, cardtraderId]

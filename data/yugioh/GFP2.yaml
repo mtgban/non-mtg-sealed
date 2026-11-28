@@ -1,0 +1,16 @@
+code: GFP2
+products:
+  'Ghosts From the Past: The 2nd Haunting Display [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "260911"
+      mcmId: "582939"
+    proposed: [mcmId]
+  'Ghosts From the Past: The 2nd Haunting Mini Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "260854"
+  'Ghosts From the Past: The 2nd Haunting Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "260853"
+      mcmId: "582938"
+      cardtraderId: "202549"
+    proposed: [mcmId, cardtraderId]

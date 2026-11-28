@@ -1,0 +1,8 @@
+code: OSC
+products:
+  Rosetta Blitz Deck - Oscilio:
+    identifiers:
+      tcgplayerProductId: "586042"
+      mcmId: "811994"
+      cardtraderId: "291985"
+    proposed: [mcmId, cardtraderId]

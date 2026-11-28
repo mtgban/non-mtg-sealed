@@ -1,0 +1,17 @@
+code: RGBT
+products:
+  Raging Battle - Booster Box:
+    identifiers:
+      tcgplayerProductId: "57239"
+      mcmId: "254499"
+      cardtraderId: "103625"
+    proposed: [mcmId, cardtraderId]
+  Raging Battle - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "31945"
+      mcmId: "230062"
+      cardtraderId: "103624"
+    proposed: [mcmId, cardtraderId]
+  Raging Battle - Special Edition Display Box:
+    identifiers:
+      tcgplayerProductId: "57215"

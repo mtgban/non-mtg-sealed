@@ -1,0 +1,14 @@
+code: ST-17
+products:
+  'Starter Deck 17: BLUE Donquixote Doflamingo':
+    identifiers:
+      tcgplayerProductId: "545039"
+      mcmId: "767018"
+      cardtraderId: "296513"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 17: BLUE Donquixote Doflamingo Display':
+    identifiers:
+      tcgplayerProductId: "545040"
+  'Starter Deck 17: BLUE Donquixote Doflamingo Display Case':
+    identifiers:
+      tcgplayerProductId: "545041"

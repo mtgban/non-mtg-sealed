@@ -1,0 +1,8 @@
+code: OP10-RE
+products:
+  Royal Blood - Release Event Pack:
+    identifiers:
+      tcgplayerProductId: "620841"
+      mcmId: "817580"
+      cardtraderId: "331914"
+    proposed: [mcmId, cardtraderId]

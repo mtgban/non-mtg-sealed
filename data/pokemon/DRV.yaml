@@ -1,0 +1,11 @@
+code: DRV
+products:
+  Dragon Vault 3 Pack Blister:
+    identifiers:
+      tcgplayerProductId: "98947"
+  Dragon Vault Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98948"
+      mcmId: "463754"
+      cardtraderId: "244881"
+    proposed: [mcmId, cardtraderId]

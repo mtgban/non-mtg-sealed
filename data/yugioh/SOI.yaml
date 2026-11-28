@@ -1,0 +1,23 @@
+code: SOI
+products:
+  Shadow of Infinity Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "173403"
+  Shadow of Infinity Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "173404"
+  Shadow of Infinity Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "173406"
+  Shadow of Infinity Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "173405"
+  'Shadow of Infinity: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "173402"
+  'Shadow of Infinity: Special Edition Box (EU)':
+    identifiers:
+      tcgplayerProductId: "245383"
+  'Shadow of Infinity: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "173408"

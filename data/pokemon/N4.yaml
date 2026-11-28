@@ -1,0 +1,29 @@
+code: N4
+products:
+  Neo Destiny Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "563754"
+  Neo Destiny Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "563755"
+  Neo Destiny Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "138148"
+      mcmId: "271854"
+      cardtraderId: "105218"
+    proposed: [mcmId, cardtraderId]
+  Neo Destiny Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "138147"
+  Neo Destiny Theme Deck - "Dark":
+    identifiers:
+      tcgplayerProductId: "232872"
+      mcmId: "286569"
+      cardtraderId: "105221"
+    proposed: [mcmId, cardtraderId]
+  Neo Destiny Theme Deck - "Light":
+    identifiers:
+      tcgplayerProductId: "232869"
+      mcmId: "286568"
+      cardtraderId: "105220"
+    proposed: [mcmId, cardtraderId]

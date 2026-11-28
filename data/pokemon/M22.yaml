@@ -1,0 +1,8 @@
+code: M22
+products:
+  McDonald's 2022 Match & Battle Pack:
+    identifiers:
+      tcgplayerProductId: "282530"
+      mcmId: "670465"
+      cardtraderId: "319987"
+    proposed: [mcmId, cardtraderId]

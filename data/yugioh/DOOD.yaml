@@ -1,0 +1,20 @@
+code: DOOD
+products:
+  Doom of Dimensions Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "637643"
+      mcmId: "834874"
+      cardtraderId: "344074"
+    proposed: [mcmId, cardtraderId]
+  Doom of Dimensions Booster Box [1st Edition] Mini Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "656636"
+  Doom of Dimensions Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "637642"
+      mcmId: "834873"
+      cardtraderId: "344075"
+    proposed: [mcmId, cardtraderId]
+  Doom of Dimensions Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "680959"

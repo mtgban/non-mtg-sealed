@@ -1,0 +1,14 @@
+code: DRL3
+products:
+  'Dragons of Legend: Unleashed Booster Box':
+    identifiers:
+      tcgplayerProductId: "121241"
+      mcmId: "290083"
+      cardtraderId: "104116"
+    proposed: [mcmId, cardtraderId]
+  'Dragons of Legend: Unleashed Booster Pack':
+    identifiers:
+      tcgplayerProductId: "121242"
+      mcmId: "290082"
+      cardtraderId: "104115"
+    proposed: [mcmId, cardtraderId]

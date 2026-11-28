@@ -1,0 +1,17 @@
+code: ROTD
+products:
+  Rise of the Duelist Booster Box Case [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "221142"
+  Rise of the Duelist Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "216848"
+      mcmId: "457223"
+      cardtraderId: "133592"
+    proposed: [mcmId, cardtraderId]
+  Rise of the Duelist Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "216849"
+      mcmId: "457228"
+      cardtraderId: "133593"
+    proposed: [mcmId, cardtraderId]

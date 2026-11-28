@@ -1,0 +1,17 @@
+code: SD09
+products:
+  Dinosaur's Rage Structure Deck:
+    identifiers:
+      tcgplayerProductId: "163780"
+      mcmId: "254264"
+      cardtraderId: "103483"
+    proposed: [mcmId, cardtraderId]
+  Dinosaur's Rage Structure Deck - Special Set:
+    identifiers:
+      tcgplayerProductId: "164628"
+  Dinosaur's Rage Structure Deck - Special Set Display Box:
+    identifiers:
+      tcgplayerProductId: "164636"
+  Dinosaur's Rage Structure Deck Display Box:
+    identifiers:
+      tcgplayerProductId: "164639"

@@ -1,0 +1,126 @@
+code: SWSH04
+products:
+  Alakazam V Box:
+    identifiers:
+      tcgplayerProductId: "228979"
+      mcmId: "523115"
+      cardtraderId: "200865"
+    proposed: [mcmId, cardtraderId]
+  Alakazam V Box Case:
+    identifiers:
+      tcgplayerProductId: "683003"
+  Fall 2020 Collector's Chest Tin:
+    identifiers:
+      tcgplayerProductId: "222985"
+  Galar Sidekicks Premium Collection:
+    identifiers:
+      tcgplayerProductId: "228978"
+  Orbeetle V Box:
+    identifiers:
+      tcgplayerProductId: "226137"
+      mcmId: "522985"
+      cardtraderId: "200903"
+    proposed: [mcmId, cardtraderId]
+  Sword & Shield Elite Trainer Box Plus [Zacian]:
+    identifiers:
+      tcgplayerProductId: "222987"
+      mcmId: "523000"
+      cardtraderId: "149514"
+    proposed: [mcmId, cardtraderId]
+  Sword & Shield Elite Trainer Box Plus [Zamazenta]:
+    identifiers:
+      tcgplayerProductId: "222986"
+      mcmId: "523005"
+      cardtraderId: "149515"
+    proposed: [mcmId, cardtraderId]
+  Vivid Voltage 3 Pack Blister [Sobble]:
+    identifiers:
+      tcgplayerProductId: "221744"
+      mcmId: "585833"
+      cardtraderId: "149526"
+    proposed: [mcmId, cardtraderId]
+  Vivid Voltage 3 Pack Blister [Vaporeon]:
+    identifiers:
+      tcgplayerProductId: "221745"
+      mcmId: "585831"
+      cardtraderId: "149525"
+    proposed: [mcmId, cardtraderId]
+  Vivid Voltage Booster Box:
+    identifiers:
+      tcgplayerProductId: "221313"
+      mcmId: "494509"
+    proposed: [mcmId]
+  Vivid Voltage Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "243051"
+      mcmId: "668180"
+    proposed: [mcmId]
+  Vivid Voltage Booster Pack:
+    identifiers:
+      tcgplayerProductId: "221312"
+      mcmId: "494514"
+      cardtraderId: "149522"
+    proposed: [mcmId, cardtraderId]
+  Vivid Voltage Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "265319"
+  Vivid Voltage Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "221748"
+      mcmId: "512730"
+    proposed: [mcmId]
+  Vivid Voltage Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "221749"
+  Vivid Voltage Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "221752"
+      mcmId: "494499"
+      cardtraderId: "149518"
+    proposed: [mcmId, cardtraderId]
+  Vivid Voltage Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "278642"
+      mcmId: "873113"
+    proposed: [mcmId]
+  Vivid Voltage Premium Checklane Blister [Appletun]:
+    identifiers:
+      tcgplayerProductId: "230087"
+  Vivid Voltage Premium Checklane Blister [Weezing]:
+    identifiers:
+      tcgplayerProductId: "230088"
+  Vivid Voltage Single Pack Blister [Grookey]:
+    identifiers:
+      tcgplayerProductId: "221746"
+  Vivid Voltage Single Pack Blister [Scorbunny]:
+    identifiers:
+      tcgplayerProductId: "221747"
+  Vivid Voltage Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "653200"
+      mcmId: "674715"
+    proposed: [mcmId]
+  Vivid Voltage Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "245143"
+      mcmId: "674705"
+      cardtraderId: "424061"
+    proposed: [mcmId, cardtraderId]
+  Vivid Voltage Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "487798"
+  Vivid Voltage Theme Deck Display:
+    identifiers:
+      tcgplayerProductId: "231693"
+  Vivid Voltage Theme Deck [Charizard]:
+    identifiers:
+      tcgplayerProductId: "221750"
+      mcmId: "494489"
+      cardtraderId: "149520"
+    proposed: [mcmId, cardtraderId]
+  Vivid Voltage Theme Deck [Drednaw]:
+    identifiers:
+      tcgplayerProductId: "221751"
+      mcmId: "494494"
+      cardtraderId: "149521"
+    proposed: [mcmId, cardtraderId]

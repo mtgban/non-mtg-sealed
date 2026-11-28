@@ -1,0 +1,8 @@
+code: SDBE
+products:
+  'Structure Deck: Saga of Blue-Eyes White Dragon [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "71184"
+  'Structure Deck: Saga of Blue-Eyes White Dragon [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "245542"

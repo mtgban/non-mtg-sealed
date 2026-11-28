@@ -1,0 +1,13 @@
+code: AZS
+products:
+  'Armory Deck: Zyggy':
+    identifiers:
+      tcgplayerProductId: "682782"
+      mcmId: "884692"
+      cardtraderId: "377944"
+      scgId: "SLD-FAB-ARM-AZS-EN"
+      miniaturemarketId: "019d01e162d970d1a7ccc30b83be75f8"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  'Armory Deck: Zyggy Case':
+    identifiers:
+      tcgplayerProductId: "682788"

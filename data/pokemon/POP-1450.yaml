@@ -1,0 +1,8 @@
+code: POP-1450
+products:
+  POP Series 8 Pack:
+    identifiers:
+      tcgplayerProductId: "190536"
+      mcmId: "282568"
+      cardtraderId: "105404"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,14 @@
+code: MRD-EN-23052
+products:
+  Metal Raiders Booster Box (25th Anniversary Edition):
+    identifiers:
+      tcgplayerProductId: "488576"
+      mcmId: "690517"
+      cardtraderId: "237213"
+    proposed: [mcmId, cardtraderId]
+  Metal Raiders Booster Pack (25th Anniversary Edition):
+    identifiers:
+      tcgplayerProductId: "478110"
+      mcmId: "690522"
+      cardtraderId: "237206"
+    proposed: [mcmId, cardtraderId]

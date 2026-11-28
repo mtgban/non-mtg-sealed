@@ -1,0 +1,10 @@
+code: Q1
+products:
+  'Disney Lorcana: Illumineer''s Quest: Deep Trouble':
+    identifiers:
+      tcgplayerProductId: "543862"
+      mcmId: "761839"
+      cardtraderId: "282804"
+      scgId: "SLD-LOR-BXS-004QUEST-EN"
+      miniaturemarketId: "0190f59c6c67708e8626740d408fc875"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]

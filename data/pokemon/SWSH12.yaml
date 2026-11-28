@@ -1,0 +1,131 @@
+code: SWSH12
+products:
+  Fall 2022 Collector Chest:
+    identifiers:
+      tcgplayerProductId: "284930"
+      mcmId: "673492"
+    proposed: [mcmId]
+  Fall 2022 Collector Chest Case:
+    identifiers:
+      tcgplayerProductId: "285280"
+  Silver Tempest 3 Pack Blister [Manaphy]:
+    identifiers:
+      tcgplayerProductId: "283394"
+      mcmId: "672336"
+      cardtraderId: "224193"
+    proposed: [mcmId, cardtraderId]
+  Silver Tempest 3 Pack Blister [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "285779"
+  Silver Tempest 3 Pack Blister [Togetic]:
+    identifiers:
+      tcgplayerProductId: "283393"
+      mcmId: "672337"
+      cardtraderId: "224194"
+    proposed: [mcmId, cardtraderId]
+  Silver Tempest Booster Box:
+    identifiers:
+      tcgplayerProductId: "283389"
+      mcmId: "672333"
+    proposed: [mcmId]
+  Silver Tempest Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "283391"
+      mcmId: "672310"
+    proposed: [mcmId]
+  Silver Tempest Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "283396"
+      mcmId: "672334"
+      cardtraderId: "224189"
+    proposed: [mcmId, cardtraderId]
+  Silver Tempest Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "562366"
+  Silver Tempest Booster Pack:
+    identifiers:
+      tcgplayerProductId: "283388"
+      mcmId: "672323"
+      cardtraderId: "224199"
+    proposed: [mcmId, cardtraderId]
+  Silver Tempest Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "285778"
+  Silver Tempest Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "285776"
+      mcmId: "672606"
+    proposed: [mcmId]
+  Silver Tempest Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "285775"
+  Silver Tempest Build & Battle Stadium:
+    identifiers:
+      tcgplayerProductId: "285042"
+  Silver Tempest Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "283401"
+      mcmId: "672338"
+      cardtraderId: "224156"
+    proposed: [mcmId, cardtraderId]
+  Silver Tempest Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "285777"
+      mcmId: "873121"
+    proposed: [mcmId]
+  Silver Tempest Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "285860"
+      mcmId: "672611"
+      cardtraderId: "224159"
+    proposed: [mcmId, cardtraderId]
+  Silver Tempest Premium Checklane Blister [Gallade]:
+    identifiers:
+      tcgplayerProductId: "285784"
+      mcmId: "683487"
+      cardtraderId: "224198"
+    proposed: [mcmId, cardtraderId]
+  Silver Tempest Premium Checklane Blister [Hisuian Lilligant]:
+    identifiers:
+      tcgplayerProductId: "486327"
+  Silver Tempest Premium Checklane Blister [Hisuian Sneasler]:
+    identifiers:
+      tcgplayerProductId: "486325"
+  Silver Tempest Premium Checklane Blister [Magnezone]:
+    identifiers:
+      tcgplayerProductId: "285783"
+      mcmId: "683488"
+      cardtraderId: "224197"
+    proposed: [mcmId, cardtraderId]
+  Silver Tempest Single Pack Blister [Basculin]:
+    identifiers:
+      tcgplayerProductId: "285780"
+      mcmId: "672604"
+      cardtraderId: "224195"
+    proposed: [mcmId, cardtraderId]
+  Silver Tempest Single Pack Blister [Cranidos]:
+    identifiers:
+      tcgplayerProductId: "285781"
+      mcmId: "672605"
+      cardtraderId: "224196"
+    proposed: [mcmId, cardtraderId]
+  Silver Tempest Single Pack Blister [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "285782"
+  Silver Tempest Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "283397"
+      mcmId: "674699"
+      cardtraderId: "224200"
+    proposed: [mcmId, cardtraderId]
+  Silver Tempest Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "283400"
+  Silver Tempest Sleeved Booster Pack Bundle [Set of 8]:
+    identifiers:
+      tcgplayerProductId: "454484"
+  Silver Tempest Sleeved Booster Pack Case:
+    identifiers:
+      tcgplayerProductId: "550837"
+      mcmId: "674701"
+    proposed: [mcmId]

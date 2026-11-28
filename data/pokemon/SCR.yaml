@@ -1,0 +1,110 @@
+code: SCR
+products:
+  Stellar Crown 3 Pack Blisters [Latias]:
+    identifiers:
+      tcgplayerProductId: "557334"
+      mcmId: "776334"
+      cardtraderId: "292097"
+    proposed: [mcmId, cardtraderId]
+  Stellar Crown 3 Pack Blisters [Tinkaton]:
+    identifiers:
+      tcgplayerProductId: "557337"
+      mcmId: "776333"
+      cardtraderId: "292096"
+    proposed: [mcmId, cardtraderId]
+  Stellar Crown Booster Box:
+    identifiers:
+      tcgplayerProductId: "557354"
+      mcmId: "776325"
+    proposed: [mcmId]
+  Stellar Crown Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "557365"
+      mcmId: "776327"
+    proposed: [mcmId]
+  Stellar Crown Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "557345"
+      mcmId: "776329"
+    proposed: [mcmId]
+  Stellar Crown Booster Bundle (Retail):
+    identifiers:
+      tcgplayerProductId: "732728"
+  Stellar Crown Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "609235"
+  Stellar Crown Booster Pack:
+    identifiers:
+      tcgplayerProductId: "557331"
+      mcmId: "776321"
+      cardtraderId: "292092"
+    proposed: [mcmId, cardtraderId]
+  Stellar Crown Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "557357"
+  Stellar Crown Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "557330"
+      cardtraderId: "292098"
+    proposed: [cardtraderId]
+  Stellar Crown Build & Battle Box [Set of 10]:
+    identifiers:
+      tcgplayerProductId: "557366"
+  Stellar Crown Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "557350"
+      mcmId: "776336"
+      cardtraderId: "292101"
+    proposed: [mcmId, cardtraderId]
+  Stellar Crown Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "559102"
+      mcmId: "776338"
+      cardtraderId: "292103"
+    proposed: [mcmId, cardtraderId]
+  Stellar Crown Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "649420"
+  Stellar Crown Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "557340"
+      mcmId: "776337"
+      cardtraderId: "292102"
+    proposed: [mcmId, cardtraderId]
+  Stellar Crown Pokemon Center Elite Trainer Box (Exclusive) Case:
+    identifiers:
+      tcgplayerProductId: "557363"
+  Stellar Crown Premium Checklane Blister [Iron Thorns]:
+    identifiers:
+      tcgplayerProductId: "599943"
+  Stellar Crown Premium Checklane Blister [Koraidon]:
+    identifiers:
+      tcgplayerProductId: "616948"
+      mcmId: "804339"
+    proposed: [mcmId]
+  Stellar Crown Premium Checklane Blister [Miraidon]:
+    identifiers:
+      tcgplayerProductId: "616947"
+      mcmId: "804340"
+    proposed: [mcmId]
+  Stellar Crown Premium Checklane Blister [Roaring Moon]:
+    identifiers:
+      tcgplayerProductId: "599942"
+  Stellar Crown Single Pack Blister [Horsea]:
+    identifiers:
+      tcgplayerProductId: "557338"
+  Stellar Crown Single Pack Blister [Porygon2]:
+    identifiers:
+      tcgplayerProductId: "557341"
+  Stellar Crown Sleeved Booster Master Carton:
+    identifiers:
+      tcgplayerProductId: "559530"
+  Stellar Crown Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "557352"
+      mcmId: "776322"
+      cardtraderId: "292093"
+    proposed: [mcmId, cardtraderId]
+  Stellar Crown Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "557361"

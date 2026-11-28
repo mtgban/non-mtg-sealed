@@ -1,0 +1,17 @@
+code: CT14
+products:
+  2017 Mega-Tin [Kaiba]:
+    identifiers:
+      tcgplayerProductId: "138117"
+      mcmId: "297737"
+      cardtraderId: "104186"
+    proposed: [mcmId, cardtraderId]
+  2017 Mega-Tin [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "138119"
+  2017 Mega-Tin [Yugi]:
+    identifiers:
+      tcgplayerProductId: "138118"
+      mcmId: "297738"
+      cardtraderId: "104187"
+    proposed: [mcmId, cardtraderId]

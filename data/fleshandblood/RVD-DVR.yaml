@@ -1,0 +1,11 @@
+code: RVD-DVR
+products:
+  'Classic Battles: Rhinar vs. Dorinthea Box Set':
+    identifiers:
+      tcgplayerProductId: "270492"
+      mcmId: "654281"
+      cardtraderId: "210033"
+    proposed: [mcmId, cardtraderId]
+  'Classic Battles: Rhinar vs. Dorinthea Box Set Case':
+    identifiers:
+      tcgplayerProductId: "270493"

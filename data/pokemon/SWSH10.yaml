@@ -1,0 +1,134 @@
+code: SWSH10
+products:
+  Astral Radiance 3 Pack Blister Case:
+    identifiers:
+      tcgplayerProductId: "679043"
+  Astral Radiance 3 Pack Blister [Eevee]:
+    identifiers:
+      tcgplayerProductId: "265524"
+      mcmId: "611353"
+    proposed: [mcmId]
+  Astral Radiance 3 Pack Blister [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "265546"
+  Astral Radiance 3 Pack Blister [Sylveon]:
+    identifiers:
+      tcgplayerProductId: "265525"
+      mcmId: "611354"
+    proposed: [mcmId]
+  Astral Radiance 3 Pack Hanger Box:
+    identifiers:
+      tcgplayerProductId: "523959"
+  Astral Radiance Booster Box:
+    identifiers:
+      tcgplayerProductId: "265519"
+      mcmId: "611352"
+      cardtraderId: "208131"
+    proposed: [mcmId, cardtraderId]
+  Astral Radiance Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "265520"
+      mcmId: "668174"
+    proposed: [mcmId]
+  Astral Radiance Booster Pack:
+    identifiers:
+      tcgplayerProductId: "265521"
+      mcmId: "611350"
+      cardtraderId: "208133"
+    proposed: [mcmId, cardtraderId]
+  Astral Radiance Booster Pack Art Bundle [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "265542"
+  Astral Radiance Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "265529"
+      mcmId: "611357"
+      cardtraderId: "208132"
+    proposed: [mcmId, cardtraderId]
+  Astral Radiance Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "272137"
+  Astral Radiance Build & Battle Stadium:
+    identifiers:
+      tcgplayerProductId: "265515"
+      mcmId: "611358"
+      cardtraderId: "208142"
+    proposed: [mcmId, cardtraderId]
+  Astral Radiance Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "265527"
+      mcmId: "611359"
+      cardtraderId: "222480"
+    proposed: [mcmId, cardtraderId]
+  Astral Radiance Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "265545"
+      mcmId: "873119"
+    proposed: [mcmId]
+  Astral Radiance Fun Pack:
+    identifiers:
+      tcgplayerProductId: "509895"
+      mcmId: "611348"
+    proposed: [mcmId]
+  Astral Radiance Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "704916"
+  Astral Radiance Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "265528"
+      mcmId: "611360"
+      cardtraderId: "208163"
+    proposed: [mcmId, cardtraderId]
+  Astral Radiance Pokemon Center Elite Trainer Box Case (Exclusive):
+    identifiers:
+      tcgplayerProductId: "279424"
+  Astral Radiance Premium Checklane Blister Case:
+    identifiers:
+      tcgplayerProductId: "696160"
+  Astral Radiance Premium Checklane Blister [Feraligatr]:
+    identifiers:
+      tcgplayerProductId: "489340"
+      mcmId: "661277"
+    proposed: [mcmId]
+  Astral Radiance Premium Checklane Blister [Melmetal]:
+    identifiers:
+      tcgplayerProductId: "489342"
+  Astral Radiance Premium Checklane Blister [Steelix]:
+    identifiers:
+      tcgplayerProductId: "489341"
+  Astral Radiance Premium Checklane Blister [Swampert]:
+    identifiers:
+      tcgplayerProductId: "489339"
+      mcmId: "661276"
+    proposed: [mcmId]
+  Astral Radiance Single Pack Blister [Oricorio]:
+    identifiers:
+      tcgplayerProductId: "265523"
+  Astral Radiance Single Pack Blister [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "265558"
+  Astral Radiance Single Pack Blister [Toxel]:
+    identifiers:
+      tcgplayerProductId: "265522"
+  Astral Radiance Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "265526"
+      mcmId: "674711"
+      cardtraderId: "424031"
+    proposed: [mcmId, cardtraderId]
+  Astral Radiance Sleeved Booster Pack Art Bundle [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "265543"
+  Astral Radiance Sleeved Booster Pack Bundle [Set of 8]:
+    identifiers:
+      tcgplayerProductId: "265544"
+  Astral Radiance Sleeved Booster Pack Case:
+    identifiers:
+      tcgplayerProductId: "496130"
+      mcmId: "674721"
+    proposed: [mcmId]
+  Heavy Hitters Premium Collection:
+    identifiers:
+      tcgplayerProductId: "279598"
+      mcmId: "668997"
+    proposed: [mcmId]

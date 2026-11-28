@@ -1,0 +1,15 @@
+code: ST-21
+products:
+  'Starter Deck EX: Gear 5':
+    identifiers:
+      tcgplayerProductId: "606575"
+      mcmId: "804909"
+    proposed: [mcmId]
+  'Starter Deck EX: Gear 5 Bonus Pack':
+    identifiers:
+      tcgplayerProductId: "628485"
+      mcmId: "817932"
+    proposed: [mcmId]
+  'Starter Deck EX: Gear 5 Display':
+    identifiers:
+      tcgplayerProductId: "606576"

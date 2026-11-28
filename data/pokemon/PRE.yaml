@@ -1,0 +1,205 @@
+code: PRE
+products:
+  Prismatic Evolution Booster Bundle Display Case:
+    identifiers:
+      tcgplayerProductId: "635011"
+  Prismatic Evolutions  Binder Collection Case:
+    identifiers:
+      tcgplayerProductId: "598488"
+  Prismatic Evolutions 2-Pack Blister Case:
+    identifiers:
+      tcgplayerProductId: "620024"
+  Prismatic Evolutions 2-Pack Blister [Eevee]:
+    identifiers:
+      tcgplayerProductId: "609716"
+      cardtraderId: "315103"
+    proposed: [cardtraderId]
+  Prismatic Evolutions Accessory Pouch Special Collection:
+    identifiers:
+      tcgplayerProductId: "606881"
+      mcmId: "798948"
+      cardtraderId: "310236"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Accessory Pouch Special Collection Case:
+    identifiers:
+      tcgplayerProductId: "629828"
+  Prismatic Evolutions Binder Collection:
+    identifiers:
+      tcgplayerProductId: "593356"
+      mcmId: "798945"
+      cardtraderId: "310237"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "600518"
+      mcmId: "798924"
+      cardtraderId: "310225"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Booster Bundle + Surprise Box Bundle (Sam's Club):
+    identifiers:
+      tcgplayerProductId: "678555"
+  Prismatic Evolutions Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "615027"
+  Prismatic Evolutions Booster Bundle Display:
+    identifiers:
+      tcgplayerProductId: "610317"
+      mcmId: "798925"
+      cardtraderId: "310226"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Booster Pack:
+    identifiers:
+      tcgplayerProductId: "593294"
+      mcmId: "798923"
+      cardtraderId: "310240"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "617823"
+  Prismatic Evolutions Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "593355"
+      mcmId: "798930"
+      cardtraderId: "310247"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Elite Trainer Box (Dollar General Exclusive):
+    identifiers:
+      tcgplayerProductId: "670607"
+  Prismatic Evolutions Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "598487"
+      mcmId: "798932"
+      cardtraderId: "317908"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Elite Trainer Box Case (Dollar General Exclusive):
+    identifiers:
+      tcgplayerProductId: "670608"
+  Prismatic Evolutions Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "593463"
+      mcmId: "798944"
+      cardtraderId: "310227"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Mini Tin Display Case:
+    identifiers:
+      tcgplayerProductId: "614356"
+  Prismatic Evolutions Mini Tin [Espeon]:
+    identifiers:
+      tcgplayerProductId: "593458"
+      mcmId: "798939"
+      cardtraderId: "310232"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Mini Tin [Flareon]:
+    identifiers:
+      tcgplayerProductId: "593457"
+      mcmId: "798938"
+      cardtraderId: "310231"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Mini Tin [Glaceon]:
+    identifiers:
+      tcgplayerProductId: "593461"
+      mcmId: "798942"
+      cardtraderId: "310234"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Mini Tin [Jolteon]:
+    identifiers:
+      tcgplayerProductId: "593456"
+      mcmId: "798936"
+      cardtraderId: "310230"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Mini Tin [Leafeon]:
+    identifiers:
+      tcgplayerProductId: "593460"
+      mcmId: "798941"
+      cardtraderId: "310228"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Mini Tin [Sylveon]:
+    identifiers:
+      tcgplayerProductId: "593462"
+      mcmId: "798943"
+      cardtraderId: "310235"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Mini Tin [Umbreon]:
+    identifiers:
+      tcgplayerProductId: "593459"
+      mcmId: "798940"
+      cardtraderId: "310233"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Mini Tin [Vaporeon]:
+    identifiers:
+      tcgplayerProductId: "593455"
+      mcmId: "798935"
+      cardtraderId: "310229"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "593324"
+      mcmId: "798931"
+      cardtraderId: "310248"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Pokemon Center Elite Trainer Box (Exclusive) Case:
+    identifiers:
+      tcgplayerProductId: "600697"
+  Prismatic Evolutions Poster Collection:
+    identifiers:
+      tcgplayerProductId: "593359"
+      mcmId: "798946"
+      cardtraderId: "310238"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Poster Collection Case:
+    identifiers:
+      tcgplayerProductId: "598486"
+  Prismatic Evolutions Premium Figure Collection:
+    identifiers:
+      tcgplayerProductId: "650799"
+      mcmId: "834800"
+      cardtraderId: "352632"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Premium Figure Collection Case:
+    identifiers:
+      tcgplayerProductId: "650804"
+  Prismatic Evolutions Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "617807"
+  Prismatic Evolutions Super-Premium Collection:
+    identifiers:
+      tcgplayerProductId: "622770"
+      mcmId: "813966"
+      cardtraderId: "323060"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Super-Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "638058"
+  Prismatic Evolutions Surprise Box:
+    identifiers:
+      tcgplayerProductId: "593466"
+      mcmId: "798947"
+      cardtraderId: "310239"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Surprise Box Case:
+    identifiers:
+      tcgplayerProductId: "598470"
+  Prismatic Evolutions Tech Sticker Collection Case:
+    identifiers:
+      tcgplayerProductId: "598489"
+  Prismatic Evolutions Tech Sticker Collection [Glaceon]:
+    identifiers:
+      tcgplayerProductId: "593451"
+      mcmId: "798927"
+      cardtraderId: "310245"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Tech Sticker Collection [Leafeon]:
+    identifiers:
+      tcgplayerProductId: "593453"
+      mcmId: "798926"
+      cardtraderId: "310244"
+    proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Tech Sticker Collection [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "598490"
+  Prismatic Evolutions Tech Sticker Collection [Sylveon]:
+    identifiers:
+      tcgplayerProductId: "593450"
+      mcmId: "798928"
+      cardtraderId: "310243"
+    proposed: [mcmId, cardtraderId]

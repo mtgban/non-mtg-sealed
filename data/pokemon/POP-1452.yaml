@@ -1,0 +1,8 @@
+code: POP-1452
+products:
+  POP Series 4 Pack:
+    identifiers:
+      tcgplayerProductId: "190533"
+      mcmId: "282564"
+      cardtraderId: "105324"
+    proposed: [mcmId, cardtraderId]

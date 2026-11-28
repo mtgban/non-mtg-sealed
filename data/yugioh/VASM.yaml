@@ -1,0 +1,19 @@
+code: VASM
+products:
+  Valiant Smashers Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "512533"
+      mcmId: "727615"
+      cardtraderId: "269103"
+    proposed: [mcmId, cardtraderId]
+  Valiant Smashers Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "512537"
+      mcmId: "727617"
+      cardtraderId: "269105"
+    proposed: [mcmId, cardtraderId]
+  Valiant Smashers Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "725281"
+      cardtraderId: "380922"
+    proposed: [cardtraderId]

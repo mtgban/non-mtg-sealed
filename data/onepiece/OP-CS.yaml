@@ -1,0 +1,57 @@
+code: OP-CS
+products:
+  Devil Fruits Collection Vol. 1:
+    identifiers:
+      tcgplayerProductId: "516299"
+      mcmId: "722719"
+      cardtraderId: "266546"
+    proposed: [mcmId, cardtraderId]
+  Devil Fruits Collection Vol. 1 Case:
+    identifiers:
+      tcgplayerProductId: "516301"
+  Devil Fruits Collection Vol. 2:
+    identifiers:
+      tcgplayerProductId: "593446"
+      mcmId: "795444"
+      cardtraderId: "297927"
+    proposed: [mcmId, cardtraderId]
+  Devil Fruits Collection Vol. 2 Case:
+    identifiers:
+      tcgplayerProductId: "593447"
+  Devil Fruits Collection Vol. 3:
+    identifiers:
+      tcgplayerProductId: "649748"
+      mcmId: "837879"
+      cardtraderId: "357949"
+    proposed: [mcmId, cardtraderId]
+  Devil Fruits Collection Vol. 3 (Retail Box Version):
+    identifiers:
+      tcgplayerProductId: "714385"
+  Devil Fruits Collection Vol. 3 Case:
+    identifiers:
+      tcgplayerProductId: "649749"
+  'One Piece Card Game: English Version 1st Anniversary Set (Sealed Promotional Bundle)':
+    identifiers:
+      tcgplayerProductId: "536588"
+      cardtraderId: "282190"
+    proposed: [cardtraderId]
+  'One Piece Card Game: Japanese 1st Anniversary Set (Sealed Promotional Bundle)':
+    identifiers:
+      tcgplayerProductId: "536154"
+      cardtraderId: "282193"
+    proposed: [cardtraderId]
+  One Piece English Version 2nd Anniversary Set (Sealed Promotional Bundle):
+    identifiers:
+      tcgplayerProductId: "635482"
+  One Piece English Version 3rd Anniversary Set (Sealed Promotional Bundle):
+    identifiers:
+      tcgplayerProductId: "710691"
+  One Piece Heroines Special Set (Sealed Promotional Bundle):
+    identifiers:
+      tcgplayerProductId: "717554"
+  One Piece Japanese Version 2nd Anniversary Set (Sealed Promotional Bundle):
+    identifiers:
+      tcgplayerProductId: "617585"
+  One Piece Japanese Version 3rd Anniversary Set (Sealed Promotional Bundle):
+    identifiers:
+      tcgplayerProductId: "680488"

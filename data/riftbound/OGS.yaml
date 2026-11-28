@@ -1,0 +1,11 @@
+code: OGS
+products:
+  Origins - Proving Grounds Box Set:
+    identifiers:
+      tcgplayerProductId: "635460"
+      mcmId: "845793"
+      cardtraderId: "330887"
+    proposed: [mcmId, cardtraderId]
+  Origins - Proving Grounds Box Set Case:
+    identifiers:
+      tcgplayerProductId: "663920"

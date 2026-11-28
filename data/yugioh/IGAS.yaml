@@ -1,0 +1,20 @@
+code: IGAS
+products:
+  Ignition Assault Booster Box:
+    identifiers:
+      tcgplayerProductId: "205305"
+      mcmId: "413599"
+      cardtraderId: "198488"
+    proposed: [mcmId, cardtraderId]
+  Ignition Assault Booster Pack:
+    identifiers:
+      tcgplayerProductId: "205306"
+      mcmId: "413604"
+      cardtraderId: "169294"
+    proposed: [mcmId, cardtraderId]
+  'Ignition Assault: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "209413"
+  'Ignition Assault: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "209412"

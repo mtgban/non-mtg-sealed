@@ -1,0 +1,8 @@
+code: TP7
+products:
+  Tournament Pack 7 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "518667"
+      mcmId: "297429"
+      cardtraderId: "104314"
+    proposed: [mcmId, cardtraderId]

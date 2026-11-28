@@ -1,0 +1,14 @@
+code: MZTM
+products:
+  Maze of the Master Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "594707"
+      mcmId: "800168"
+      cardtraderId: "317236"
+    proposed: [mcmId, cardtraderId]
+  Maze of the Master Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "594711"
+      mcmId: "800167"
+      cardtraderId: "317237"
+    proposed: [mcmId, cardtraderId]

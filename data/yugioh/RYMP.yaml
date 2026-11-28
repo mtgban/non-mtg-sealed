@@ -1,0 +1,23 @@
+code: RYMP
+products:
+  'Ra Yellow Mega Pack: Special Edition Blister':
+    identifiers:
+      tcgplayerProductId: "116353"
+  'Ra Yellow Mega Pack: Special Edition Pack':
+    identifiers:
+      tcgplayerProductId: "116354"
+      mcmId: "264354"
+      cardtraderId: "103840"
+    proposed: [mcmId, cardtraderId]
+  Ra Yellow Mega-Pack Booster Box:
+    identifiers:
+      tcgplayerProductId: "116356"
+      mcmId: "272151"
+      cardtraderId: "103839"
+    proposed: [mcmId, cardtraderId]
+  Ra Yellow Mega-Pack Booster Pack:
+    identifiers:
+      tcgplayerProductId: "116355"
+      mcmId: "253167"
+      cardtraderId: "103838"
+    proposed: [mcmId, cardtraderId]

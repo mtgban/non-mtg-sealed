@@ -1,0 +1,14 @@
+code: SDY
+products:
+  'Starter Deck: Yugi [1st Edition North American English]':
+    identifiers:
+      tcgplayerProductId: "153326"
+  'Starter Deck: Yugi [Unlimited Edition North American English]':
+    identifiers:
+      tcgplayerProductId: "153327"
+  Yugi/Kaiba Starter Deck Display [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "259585"
+  Yugi/Kaiba Starter Deck Display [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "259586"

@@ -1,0 +1,20 @@
+code: RG
+products:
+  FireRed & LeafGreen Booster Box:
+    identifiers:
+      tcgplayerProductId: "98945"
+      mcmId: "271913"
+      cardtraderId: "105271"
+    proposed: [mcmId, cardtraderId]
+  FireRed & LeafGreen Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98946"
+      mcmId: "271844"
+      cardtraderId: "105270"
+    proposed: [mcmId, cardtraderId]
+  FireRed & LeafGreen Single Pack Blister:
+    identifiers:
+      tcgplayerProductId: "488312"
+  FireRed & LeafGreen Theme Deck - "LeafGreen" [Ivysaur]:
+    identifiers:
+      tcgplayerProductId: "488299"

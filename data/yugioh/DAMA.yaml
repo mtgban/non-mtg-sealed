@@ -1,0 +1,17 @@
+code: DAMA
+products:
+  Dawn of Majesty Blister Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "272526"
+  Dawn of Majesty Booster Box:
+    identifiers:
+      tcgplayerProductId: "241145"
+      mcmId: "562131"
+      cardtraderId: "155797"
+    proposed: [mcmId, cardtraderId]
+  Dawn of Majesty Booster Pack:
+    identifiers:
+      tcgplayerProductId: "241143"
+      mcmId: "562132"
+      cardtraderId: "155796"
+    proposed: [mcmId, cardtraderId]

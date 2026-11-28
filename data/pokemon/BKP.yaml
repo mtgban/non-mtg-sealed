@@ -1,0 +1,77 @@
+code: BKP
+products:
+  BREAKpoint 3 Pack Blister [Pyroar]:
+    identifiers:
+      tcgplayerProductId: "117272"
+      mcmId: "586357"
+    proposed: [mcmId]
+  BREAKpoint 3 Pack Blister [Umbreon]:
+    identifiers:
+      tcgplayerProductId: "117273"
+      mcmId: "586356"
+    proposed: [mcmId]
+  BREAKpoint Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "531444"
+  BREAKpoint Collector Pin 3 Pack Blister [Mega Scizor]:
+    identifiers:
+      tcgplayerProductId: "117269"
+  BREAKpoint Collector Pin 3 Pack Blister [Shiny Mega Gyarados]:
+    identifiers:
+      tcgplayerProductId: "117268"
+  BREAKpoint Single Pack Blister [Hydreigon]:
+    identifiers:
+      tcgplayerProductId: "117270"
+  BREAKpoint Single Pack Blister [Pikachu]:
+    identifiers:
+      tcgplayerProductId: "117271"
+  BREAKpoint Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276597"
+  BREAKpoint Theme Deck - "Electric Eye" [Luxray]:
+    identifiers:
+      tcgplayerProductId: "113531"
+      mcmId: "287835"
+      cardtraderId: "105681"
+    proposed: [mcmId, cardtraderId]
+  BREAKpoint Theme Deck - "Wave Slasher" [Greninja]:
+    identifiers:
+      tcgplayerProductId: "113530"
+      mcmId: "287834"
+      cardtraderId: "105680"
+    proposed: [mcmId, cardtraderId]
+  Shiny Mega Gyarados Collection:
+    identifiers:
+      tcgplayerProductId: "117279"
+      mcmId: "701657"
+    proposed: [mcmId]
+  Triple Power Tin [Machamp EX]:
+    identifiers:
+      tcgplayerProductId: "117699"
+  Triple Power Tin [Mewtwo EX]:
+    identifiers:
+      tcgplayerProductId: "117698"
+  Triple Power Tin [Shiny Gyarados EX]:
+    identifiers:
+      tcgplayerProductId: "117700"
+  XY - BREAKpoint Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "542096"
+      mcmId: "926214"
+      cardtraderId: "424062"
+    proposed: [mcmId, cardtraderId]
+  XY BREAKpoint Booster Box:
+    identifiers:
+      tcgplayerProductId: "111278"
+      mcmId: "287244"
+      cardtraderId: "105679"
+    proposed: [mcmId, cardtraderId]
+  XY BREAKpoint Booster Pack:
+    identifiers:
+      tcgplayerProductId: "111279"
+  XY BREAKpoint Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "111280"
+      mcmId: "287836"
+      cardtraderId: "105683"
+    proposed: [mcmId, cardtraderId]

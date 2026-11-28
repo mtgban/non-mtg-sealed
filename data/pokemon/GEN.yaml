@@ -1,0 +1,64 @@
+code: GEN
+products:
+  Generations Booster Pack:
+    identifiers:
+      tcgplayerProductId: "187238"
+      mcmId: "293301"
+      cardtraderId: "105692"
+    proposed: [mcmId, cardtraderId]
+  Generations Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "123741"
+      mcmId: "293302"
+      cardtraderId: "105708"
+    proposed: [mcmId, cardtraderId]
+  Mythical Pokemon Collection Box [Arceus]:
+    identifiers:
+      tcgplayerProductId: "121363"
+  Mythical Pokemon Collection Box [Celebi]:
+    identifiers:
+      tcgplayerProductId: "114525"
+  Mythical Pokemon Collection Box [Darkrai]:
+    identifiers:
+      tcgplayerProductId: "118342"
+  Mythical Pokemon Collection Box [Genesect]:
+    identifiers:
+      tcgplayerProductId: "126569"
+  Mythical Pokemon Collection Box [Jirachi]:
+    identifiers:
+      tcgplayerProductId: "116999"
+  Mythical Pokemon Collection Box [Keldeo]:
+    identifiers:
+      tcgplayerProductId: "123740"
+  Mythical Pokemon Collection Box [Manaphy]:
+    identifiers:
+      tcgplayerProductId: "118796"
+  Mythical Pokemon Collection Box [Meloetta]:
+    identifiers:
+      tcgplayerProductId: "126568"
+  Mythical Pokemon Collection Box [Mew]:
+    identifiers:
+      tcgplayerProductId: "113774"
+  Mythical Pokemon Collection Box [Shaymin]:
+    identifiers:
+      tcgplayerProductId: "120114"
+  Mythical Pokemon Collection Box [Victini]:
+    identifiers:
+      tcgplayerProductId: "123433"
+  Red & Blue Collection [Blastoise EX]:
+    identifiers:
+      tcgplayerProductId: "118795"
+  Red & Blue Collection [Charizard EX]:
+    identifiers:
+      tcgplayerProductId: "115598"
+  Red & Blue Collection [Pikachu EX]:
+    identifiers:
+      tcgplayerProductId: "123432"
+  Red & Blue Collection [Venusaur EX]:
+    identifiers:
+      tcgplayerProductId: "120700"
+  Super-Premium Collection [Mew & Mewtwo]:
+    identifiers:
+      tcgplayerProductId: "147223"
+      mcmId: "574337"
+    proposed: [mcmId]

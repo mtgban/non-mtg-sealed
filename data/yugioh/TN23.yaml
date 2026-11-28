@@ -1,0 +1,20 @@
+code: TN23
+products:
+  '25th Anniversary Tin: Dueling Heroes':
+    identifiers:
+      tcgplayerProductId: "493308"
+      mcmId: "706045"
+      cardtraderId: "258516"
+    proposed: [mcmId, cardtraderId]
+  '25th Anniversary Tin: Dueling Heroes Case':
+    identifiers:
+      tcgplayerProductId: "493309"
+      mcmId: "706046"
+      cardtraderId: "258518"
+    proposed: [mcmId, cardtraderId]
+  '25th Anniversary Tin: Dueling Heroes Mega Pack':
+    identifiers:
+      tcgplayerProductId: "493310"
+      mcmId: "706048"
+      cardtraderId: "270612"
+    proposed: [mcmId, cardtraderId]

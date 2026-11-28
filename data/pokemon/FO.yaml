@@ -1,0 +1,32 @@
+code: FO
+products:
+  Fossil Blister Pack:
+    identifiers:
+      tcgplayerProductId: "692399"
+  Fossil Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "138133"
+      mcmId: "271849"
+      cardtraderId: "105173"
+    proposed: [mcmId, cardtraderId]
+  Fossil Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "138134"
+  Fossil Theme Deck - "BodyGuard":
+    identifiers:
+      tcgplayerProductId: "107607"
+      mcmId: "286496"
+      cardtraderId: "105176"
+    proposed: [mcmId, cardtraderId]
+  Fossil Theme Deck - "LockDown":
+    identifiers:
+      tcgplayerProductId: "107608"
+      mcmId: "286495"
+      cardtraderId: "105175"
+    proposed: [mcmId, cardtraderId]
+  Pokemon Fossil [1st Edition] Booster Box:
+    identifiers:
+      tcgplayerProductId: "107601"
+  Pokemon Fossil [Unlimited Edition] Booster Box:
+    identifiers:
+      tcgplayerProductId: "107600"

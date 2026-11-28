@@ -1,0 +1,20 @@
+code: PSV
+products:
+  Pharaoh's Servant Booster Box [1st Edition North American English]:
+    identifiers:
+      tcgplayerProductId: "57175"
+  Pharaoh's Servant Booster Box [Unlimited Edition North American English]:
+    identifiers:
+      tcgplayerProductId: "57168"
+  Pharaoh's Servant Booster Box [Unlimited Edition Worldwide English]:
+    identifiers:
+      tcgplayerProductId: "131077"
+  Pharaoh's Servant Booster Pack [1st Edition North American English]:
+    identifiers:
+      tcgplayerProductId: "131073"
+  Pharaoh's Servant Booster Pack [Unlimited Edition North American English]:
+    identifiers:
+      tcgplayerProductId: "131074"
+  Pharaoh's Servant Booster Pack [Unlimited Edition Worldwide English]:
+    identifiers:
+      tcgplayerProductId: "131078"

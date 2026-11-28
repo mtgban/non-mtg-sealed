@@ -1,0 +1,8 @@
+code: SGX1
+products:
+  'Speed Duel GX: Duel Academy Box':
+    identifiers:
+      tcgplayerProductId: "257391"
+      mcmId: "577285"
+      cardtraderId: "202551"
+    proposed: [mcmId, cardtraderId]

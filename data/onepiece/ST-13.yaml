@@ -1,0 +1,14 @@
+code: ST-13
+products:
+  'Ultra Deck: The Three Brothers':
+    identifiers:
+      tcgplayerProductId: "543595"
+      mcmId: "750525"
+      cardtraderId: "283719"
+    proposed: [mcmId, cardtraderId]
+  'Ultra Deck: The Three Brothers Display':
+    identifiers:
+      tcgplayerProductId: "543596"
+  'Ultra Deck: The Three Brothers Display Case':
+    identifiers:
+      tcgplayerProductId: "543597"

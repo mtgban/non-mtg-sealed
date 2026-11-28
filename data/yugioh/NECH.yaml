@@ -1,0 +1,26 @@
+code: NECH
+products:
+  The New Challengers - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "725265"
+  The New Challengers Booster Box:
+    identifiers:
+      tcgplayerProductId: "94105"
+      mcmId: "269772"
+      cardtraderId: "104014"
+    proposed: [mcmId, cardtraderId]
+  The New Challengers Booster Box Case [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "94107"
+  The New Challengers Booster Pack:
+    identifiers:
+      tcgplayerProductId: "94106"
+      mcmId: "269770"
+      cardtraderId: "104013"
+    proposed: [mcmId, cardtraderId]
+  'The New Challengers: Super Edition Box':
+    identifiers:
+      tcgplayerProductId: "95040"
+  'The New Challengers: Super Edition Display':
+    identifiers:
+      tcgplayerProductId: "129387"

@@ -1,0 +1,14 @@
+code: SDBT
+products:
+  Beware of Traptrix Structure Deck Display [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "451589"
+      mcmId: "681220"
+      cardtraderId: "229475"
+    proposed: [mcmId, cardtraderId]
+  Beware of Traptrix Structure Deck [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "451588"
+      mcmId: "681221"
+      cardtraderId: "229474"
+    proposed: [mcmId, cardtraderId]

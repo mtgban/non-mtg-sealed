@@ -1,0 +1,54 @@
+code: "11"
+products:
+  'Disney Lorcana: Winterspell Booster Box':
+    identifiers:
+      tcgplayerProductId: "664819"
+      mcmId: "861848"
+      cardtraderId: "360545"
+      scgId: "SLD-LOR-BBX-011-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Winterspell Booster Box Case':
+    identifiers:
+      tcgplayerProductId: "664820"
+      mcmId: "861849"
+      cardtraderId: "415518"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Winterspell Booster Pack':
+    identifiers:
+      tcgplayerProductId: "664821"
+      mcmId: "861850"
+      cardtraderId: "360546"
+      scgId: "SLD-LOR-PCK-011-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Winterspell Collection Starter Set - Stitch Edition':
+    identifiers:
+      tcgplayerProductId: "668330"
+      mcmId: "870101"
+      cardtraderId: "363135"
+      scgId: "SLD-LOR-BUN-011-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Winterspell Gift Box - Scrooge McDuck':
+    identifiers:
+      tcgplayerProductId: "668328"
+      mcmId: "870100"
+      cardtraderId: "372429"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Winterspell Illumineer''s Trove':
+    identifiers:
+      tcgplayerProductId: "664826"
+      mcmId: "861861"
+      cardtraderId: "360578"
+      scgId: "SLD-LOR-TRV-011-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Winterspell Illumineer''s Trove Case':
+    identifiers:
+      tcgplayerProductId: "690745"
+  'Disney Lorcana: Winterspell Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "664822"
+      mcmId: "861852"
+      cardtraderId: "360588"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Winterspell Sleeved Booster Pack Art Bundle [Set of 3]':
+    identifiers:
+      tcgplayerProductId: "664823"

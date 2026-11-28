@@ -1,0 +1,14 @@
+code: DPRP
+products:
+  'Duelist Pack: Rivals of the Pharaoh Booster Box':
+    identifiers:
+      tcgplayerProductId: "122869"
+      mcmId: "290530"
+      cardtraderId: "104123"
+    proposed: [mcmId, cardtraderId]
+  'Duelist Pack: Rivals of the Pharaoh Booster Pack':
+    identifiers:
+      tcgplayerProductId: "122870"
+      mcmId: "290531"
+      cardtraderId: "104122"
+    proposed: [mcmId, cardtraderId]

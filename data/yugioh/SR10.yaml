@@ -1,0 +1,11 @@
+code: SR10
+products:
+  Mechanized Madness Structure Deck Display [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "209434"
+  Mechanized Madness Structure Deck [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "209433"
+      mcmId: "435984"
+      cardtraderId: "108577"
+    proposed: [mcmId, cardtraderId]

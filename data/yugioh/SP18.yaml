@@ -1,0 +1,14 @@
+code: SP18
+products:
+  Star Pack VRAINS Booster Box:
+    identifiers:
+      tcgplayerProductId: "158173"
+      mcmId: "316220"
+      cardtraderId: "104313"
+    proposed: [mcmId, cardtraderId]
+  Star Pack VRAINS Booster Pack:
+    identifiers:
+      tcgplayerProductId: "158174"
+      mcmId: "316221"
+      cardtraderId: "104312"
+    proposed: [mcmId, cardtraderId]

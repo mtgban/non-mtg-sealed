@@ -1,0 +1,880 @@
+code: OP-PR
+products:
+  1st Anniversary DON!! Card Pack:
+    identifiers:
+      tcgplayerProductId: "545700"
+      mcmId: "749447"
+    proposed: [mcmId]
+  3rd Anniversary One Piece Card Game Treasure Campaign Pack:
+    identifiers:
+      tcgplayerProductId: "661447"
+      cardtraderId: "354997"
+    proposed: [cardtraderId]
+  4th Anniversary One Piece Card Game Treasure Campaign Pack:
+    identifiers:
+      tcgplayerProductId: "714348"
+      mcmId: "909793"
+      cardtraderId: "406351"
+    proposed: [mcmId, cardtraderId]
+  Beginners Deck Party [ST-23] - [ST-28] Participation Pack:
+    identifiers:
+      tcgplayerProductId: "636531"
+      mcmId: "828443"
+      cardtraderId: "335961"
+    proposed: [mcmId, cardtraderId]
+  Beginners Deck Party [ST-23] - [ST-28] Winner Pack:
+    identifiers:
+      tcgplayerProductId: "636532"
+      mcmId: "828444"
+      cardtraderId: "335962"
+    proposed: [mcmId, cardtraderId]
+  Beginners Deck Party [ST-31] - [ST-36] Participation Pack:
+    identifiers:
+      tcgplayerProductId: "722701"
+      mcmId: "901339"
+      cardtraderId: "402320"
+    proposed: [mcmId, cardtraderId]
+  Beginners Deck Party [ST-31] - [ST-36] Winner Pack:
+    identifiers:
+      tcgplayerProductId: "722702"
+      mcmId: "901340"
+      cardtraderId: "402321"
+    proposed: [mcmId, cardtraderId]
+  CS 2023 Celebration Pack:
+    identifiers:
+      tcgplayerProductId: "731742"
+      mcmId: "749437"
+    proposed: [mcmId]
+  CS 2024 Celebration Pack:
+    identifiers:
+      tcgplayerProductId: "580054"
+      mcmId: "787243"
+      cardtraderId: "390263"
+    proposed: [mcmId, cardtraderId]
+  CS 2024 Event Pack:
+    identifiers:
+      tcgplayerProductId: "579991"
+      mcmId: "787247"
+      cardtraderId: "390265"
+    proposed: [mcmId, cardtraderId]
+  CS 2024 Event Pack Finalist Ver.:
+    identifiers:
+      tcgplayerProductId: "580041"
+      mcmId: "787248"
+      cardtraderId: "390264"
+    proposed: [mcmId, cardtraderId]
+  CS 25-26 Celebration Pack:
+    identifiers:
+      tcgplayerProductId: "649629"
+      mcmId: "842370"
+      cardtraderId: "345983"
+    proposed: [mcmId, cardtraderId]
+  CS 25-26 Event Pack:
+    identifiers:
+      tcgplayerProductId: "649617"
+      mcmId: "842372"
+      cardtraderId: "345980"
+    proposed: [mcmId, cardtraderId]
+  CS 25-26 Event Pack Finalist Ver.:
+    identifiers:
+      tcgplayerProductId: "649662"
+      mcmId: "842371"
+      cardtraderId: "345978"
+    proposed: [mcmId, cardtraderId]
+  CS 25-26 Top Player Pack:
+    identifiers:
+      tcgplayerProductId: "649671"
+      mcmId: "842373"
+      cardtraderId: "345976"
+    proposed: [mcmId, cardtraderId]
+  CS 25-26 Top Player Pack Vol. 2:
+    identifiers:
+      tcgplayerProductId: "666910"
+      mcmId: "874409"
+    proposed: [mcmId]
+  CS 26-27 Celebration Pack:
+    identifiers:
+      tcgplayerProductId: "710246"
+      mcmId: "911882"
+      cardtraderId: "414653"
+    proposed: [mcmId, cardtraderId]
+  CS 26-27 Event Pack:
+    identifiers:
+      tcgplayerProductId: "710211"
+      mcmId: "911887"
+      cardtraderId: "414655"
+    proposed: [mcmId, cardtraderId]
+  CS 26-27 Event Pack Finalist Ver.:
+    identifiers:
+      tcgplayerProductId: "710256"
+      mcmId: "911885"
+      cardtraderId: "414652"
+    proposed: [mcmId, cardtraderId]
+  CS 26-27 Top Player Pack Vol. 1:
+    identifiers:
+      tcgplayerProductId: "710247"
+      mcmId: "911889"
+      cardtraderId: "414654"
+    proposed: [mcmId, cardtraderId]
+  Championship 2024 Top Player Pack:
+    identifiers:
+      tcgplayerProductId: "579379"
+  Championship 2024 Top Player Pack Vol. 2:
+    identifiers:
+      tcgplayerProductId: "622717"
+  DON!! Card Pack Vol. 1:
+    identifiers:
+      tcgplayerProductId: "493339"
+      mcmId: "696674"
+    proposed: [mcmId]
+  DON!! Card Pack Vol. 2:
+    identifiers:
+      tcgplayerProductId: "483165"
+      mcmId: "696696"
+      cardtraderId: "268783"
+    proposed: [mcmId, cardtraderId]
+  Dash Pack 2025:
+    identifiers:
+      tcgplayerProductId: "660407"
+      mcmId: "821469"
+      cardtraderId: "328149"
+    proposed: [mcmId, cardtraderId]
+  Event Pack Vol. 1:
+    identifiers:
+      tcgplayerProductId: "483166"
+      mcmId: "696725"
+      cardtraderId: "255443"
+    proposed: [mcmId, cardtraderId]
+  Event Pack Vol. 2:
+    identifiers:
+      tcgplayerProductId: "509458"
+      mcmId: "708385"
+      cardtraderId: "255444"
+    proposed: [mcmId, cardtraderId]
+  Event Pack Vol. 3:
+    identifiers:
+      tcgplayerProductId: "539179"
+      mcmId: "762661"
+      cardtraderId: "282247"
+    proposed: [mcmId, cardtraderId]
+  Event Pack Vol. 4:
+    identifiers:
+      tcgplayerProductId: "544798"
+      mcmId: "773436"
+      cardtraderId: "290997"
+    proposed: [mcmId, cardtraderId]
+  Event Pack Vol. 5:
+    identifiers:
+      tcgplayerProductId: "583733"
+      mcmId: "794127"
+      cardtraderId: "398973"
+    proposed: [mcmId, cardtraderId]
+  Event Pack Vol. 6:
+    identifiers:
+      tcgplayerProductId: "619193"
+      mcmId: "808722"
+      cardtraderId: "335976"
+    proposed: [mcmId, cardtraderId]
+  Event Pack Vol. 7:
+    identifiers:
+      tcgplayerProductId: "646736"
+      mcmId: "840837"
+      cardtraderId: "337366"
+    proposed: [mcmId, cardtraderId]
+  Event Pack Vol. 8:
+    identifiers:
+      tcgplayerProductId: "675734"
+      mcmId: "878023"
+      cardtraderId: "375650"
+    proposed: [mcmId, cardtraderId]
+  Event Pack Vol. 9:
+    identifiers:
+      tcgplayerProductId: "709534"
+      mcmId: "911359"
+      cardtraderId: "403144"
+    proposed: [mcmId, cardtraderId]
+  Gift Collection -ONE PIECE Heroines- Set:
+    identifiers:
+      tcgplayerProductId: "727129"
+  Gift Collection -ONE PIECE Heroines- Set Display:
+    identifiers:
+      tcgplayerProductId: "727130"
+  Gift Collection 2023:
+    identifiers:
+      tcgplayerProductId: "484943"
+      mcmId: "740381"
+      cardtraderId: "266504"
+    proposed: [mcmId, cardtraderId]
+  Gift Collection 2023 Display:
+    identifiers:
+      tcgplayerProductId: "493744"
+  Gift Collection 2023 Promotion Pack:
+    identifiers:
+      tcgplayerProductId: "547692"
+  Heroines Battle Pack:
+    identifiers:
+      tcgplayerProductId: "676678"
+      mcmId: "875034"
+      cardtraderId: "379644"
+    proposed: [mcmId, cardtraderId]
+  Judge Pack Vol. 1:
+    identifiers:
+      tcgplayerProductId: "502570"
+      mcmId: "701998"
+      cardtraderId: "268772"
+    proposed: [mcmId, cardtraderId]
+  Judge Pack Vol. 2:
+    identifiers:
+      tcgplayerProductId: "536257"
+      mcmId: "729846"
+      cardtraderId: "337354"
+    proposed: [mcmId, cardtraderId]
+  Judge Pack Vol. 3:
+    identifiers:
+      tcgplayerProductId: "544799"
+      mcmId: "780227"
+      cardtraderId: "290996"
+    proposed: [mcmId, cardtraderId]
+  Judge Pack Vol. 4:
+    identifiers:
+      tcgplayerProductId: "583744"
+      mcmId: "794731"
+      cardtraderId: "337363"
+    proposed: [mcmId, cardtraderId]
+  Judge Pack Vol. 5:
+    identifiers:
+      tcgplayerProductId: "619194"
+      mcmId: "808732"
+      cardtraderId: "337365"
+    proposed: [mcmId, cardtraderId]
+  Judge Pack Vol. 6:
+    identifiers:
+      tcgplayerProductId: "641217"
+      mcmId: "830567"
+      cardtraderId: "337352"
+    proposed: [mcmId, cardtraderId]
+  Judge Pack Vol. 7:
+    identifiers:
+      tcgplayerProductId: "668191"
+      mcmId: "870124"
+      cardtraderId: "375652"
+    proposed: [mcmId, cardtraderId]
+  Judge Pack Vol. 8:
+    identifiers:
+      tcgplayerProductId: "717406"
+      mcmId: "914238"
+      cardtraderId: "415927"
+    proposed: [mcmId, cardtraderId]
+  Official 9 Pocket Binder Vol.1 (Sealed Promotional Bundle):
+    identifiers:
+      tcgplayerProductId: "717458"
+  Offline Regional Participation Pack 2024 Vol. 1:
+    identifiers:
+      tcgplayerProductId: "539204"
+      mcmId: "764459"
+    proposed: [mcmId]
+  Offline Regional Participation Pack 2024 Vol. 2:
+    identifiers:
+      tcgplayerProductId: "544801"
+      mcmId: "780226"
+    proposed: [mcmId]
+  Offline Regional Participation Pack 2024 Vol. 3:
+    identifiers:
+      tcgplayerProductId: "586031"
+      mcmId: "794125"
+    proposed: [mcmId]
+  Offline Regional Participation Pack 2025 Vol. 1:
+    identifiers:
+      tcgplayerProductId: "619192"
+      mcmId: "808723"
+      cardtraderId: "335977"
+    proposed: [mcmId, cardtraderId]
+  Offline Regional Participation Pack 2025 Vol. 2:
+    identifiers:
+      tcgplayerProductId: "646715"
+      mcmId: "840838"
+      cardtraderId: "337367"
+    proposed: [mcmId, cardtraderId]
+  Offline Regional Participation Pack Vol. 2:
+    identifiers:
+      tcgplayerProductId: "514200"
+      mcmId: "729845"
+      cardtraderId: "268775"
+    proposed: [mcmId, cardtraderId]
+  One Piece Card Game Illustration Box EX:
+    identifiers:
+      tcgplayerProductId: "610118"
+      mcmId: "820963"
+    proposed: [mcmId]
+  One Piece Card Game Illustration Box Vol. 1:
+    identifiers:
+      tcgplayerProductId: "610116"
+      mcmId: "820961"
+      cardtraderId: "345856"
+    proposed: [mcmId, cardtraderId]
+  One Piece Card Game Illustration Box Vol. 10:
+    identifiers:
+      tcgplayerProductId: "733414"
+      mcmId: "926610"
+      cardtraderId: "423268"
+    proposed: [mcmId, cardtraderId]
+  One Piece Card Game Illustration Box Vol. 10 Case:
+    identifiers:
+      tcgplayerProductId: "733413"
+  One Piece Card Game Illustration Box Vol. 2:
+    identifiers:
+      tcgplayerProductId: "610117"
+      mcmId: "820962"
+      cardtraderId: "345858"
+    proposed: [mcmId, cardtraderId]
+  One Piece Card Game Illustration Box Vol. 3:
+    identifiers:
+      tcgplayerProductId: "646591"
+      mcmId: "841980"
+      cardtraderId: "345859"
+    proposed: [mcmId, cardtraderId]
+  One Piece Card Game Illustration Box Vol. 4:
+    identifiers:
+      tcgplayerProductId: "646592"
+      mcmId: "841981"
+      cardtraderId: "345860"
+    proposed: [mcmId, cardtraderId]
+  One Piece Card Game Illustration Box Vol. 5:
+    identifiers:
+      tcgplayerProductId: "669241"
+      mcmId: "866426"
+      cardtraderId: "364833"
+    proposed: [mcmId, cardtraderId]
+  One Piece Card Game Illustration Box Vol. 5 Case:
+    identifiers:
+      tcgplayerProductId: "672601"
+  One Piece Card Game Illustration Box Vol. 6:
+    identifiers:
+      tcgplayerProductId: "669242"
+      mcmId: "866427"
+      cardtraderId: "364834"
+    proposed: [mcmId, cardtraderId]
+  One Piece Card Game Illustration Box Vol. 6 Case:
+    identifiers:
+      tcgplayerProductId: "672604"
+  One Piece Card Game Illustration Box Vol. 7:
+    identifiers:
+      tcgplayerProductId: "694721"
+      mcmId: "897417"
+      cardtraderId: "395089"
+    proposed: [mcmId, cardtraderId]
+  One Piece Card Game Illustration Box Vol. 7 Case:
+    identifiers:
+      tcgplayerProductId: "711511"
+  One Piece Card Game Illustration Box Vol. 8:
+    identifiers:
+      tcgplayerProductId: "694722"
+      mcmId: "897418"
+      cardtraderId: "395090"
+    proposed: [mcmId, cardtraderId]
+  One Piece Card Game Illustration Box Vol. 8 Case:
+    identifiers:
+      tcgplayerProductId: "711512"
+  One Piece Card Game Illustration Box Vol. 9:
+    identifiers:
+      tcgplayerProductId: "733411"
+      mcmId: "926609"
+      cardtraderId: "423266"
+    proposed: [mcmId, cardtraderId]
+  One Piece Card Game Illustration Box Vol. 9 Case:
+    identifiers:
+      tcgplayerProductId: "733412"
+  One Piece Film Red Uta Promo Pack:
+    identifiers:
+      tcgplayerProductId: "488903"
+      cardtraderId: "244191"
+    proposed: [cardtraderId]
+  One Piece Mini Case Set Vol. 3 -Boa Hancock- (Sunohara Artwork):
+    identifiers:
+      tcgplayerProductId: "725382"
+  One Piece Mini Case Set Vol. 3 -Monkey.D.Luffy- (Ryuda Artwork):
+    identifiers:
+      tcgplayerProductId: "725385"
+  One Piece Mini Case Set Vol. 3 -Monkey.D.Luffy- (Sunohara Artwork):
+    identifiers:
+      tcgplayerProductId: "725381"
+  One Piece Mini Case Set Vol. 3 -Shanks- (Ryuda Artwork):
+    identifiers:
+      tcgplayerProductId: "725384"
+  One Piece Mini Case Set Vol. 3 -Shanks- (Sunohara Artwork):
+    identifiers:
+      tcgplayerProductId: "725380"
+  One Piece Mini Case Set Vol. 3 Boa Hancock (Ryuda Artwork):
+    identifiers:
+      tcgplayerProductId: "725386"
+  One Piece Mini Case Set Vol. 3 Display:
+    identifiers:
+      tcgplayerProductId: "725379"
+  One Piece Mini Case Set Vol. 3 Display Case:
+    identifiers:
+      tcgplayerProductId: "725378"
+  One Piece Tin Pack Set Vol. 1 -Gol.D.Roger-:
+    identifiers:
+      tcgplayerProductId: "620278"
+      mcmId: "821348"
+      cardtraderId: "325390"
+    proposed: [mcmId, cardtraderId]
+  One Piece Tin Pack Set Vol. 1 -Monkey.D.Luffy-:
+    identifiers:
+      tcgplayerProductId: "620279"
+      mcmId: "821349"
+      cardtraderId: "325389"
+    proposed: [mcmId, cardtraderId]
+  One Piece Tin Pack Set Vol. 1 Display:
+    identifiers:
+      tcgplayerProductId: "620280"
+      cardtraderId: "376517"
+    proposed: [cardtraderId]
+  One Piece Tin Pack Set Vol. 1 Display Case:
+    identifiers:
+      tcgplayerProductId: "620281"
+  One Piece Tin Pack Set Vol. 1 [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "629815"
+  One Piece Tin Pack Set Vol. 2 -Monkey.D.Luffy-:
+    identifiers:
+      tcgplayerProductId: "669273"
+      mcmId: "869488"
+    proposed: [mcmId]
+  One Piece Tin Pack Set Vol. 2 -Portgas.D.Ace-:
+    identifiers:
+      tcgplayerProductId: "669277"
+      mcmId: "869487"
+    proposed: [mcmId]
+  One Piece Tin Pack Set Vol. 2 -Sabo-:
+    identifiers:
+      tcgplayerProductId: "669278"
+      mcmId: "869489"
+    proposed: [mcmId]
+  One Piece Tin Pack Set Vol. 2 Display:
+    identifiers:
+      tcgplayerProductId: "657218"
+      cardtraderId: "376518"
+    proposed: [cardtraderId]
+  One Piece Tin Pack Set Vol. 2 Display Case:
+    identifiers:
+      tcgplayerProductId: "657219"
+  One Piece Tin Pack Set Vol. 2 [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "669298"
+  Online Regional Participation Pack 2024 Vol. 1:
+    identifiers:
+      tcgplayerProductId: "539178"
+      mcmId: "762660"
+      cardtraderId: "290999"
+    proposed: [mcmId, cardtraderId]
+  Online Regional Participation Pack 2024 Vol. 2:
+    identifiers:
+      tcgplayerProductId: "544800"
+      mcmId: "780225"
+      cardtraderId: "290998"
+    proposed: [mcmId, cardtraderId]
+  Online Regional Participation Pack 2024 Vol. 3:
+    identifiers:
+      tcgplayerProductId: "585580"
+      mcmId: "794126"
+    proposed: [mcmId]
+  Online Regional Participation Pack 2025 Vol. 1:
+    identifiers:
+      tcgplayerProductId: "666567"
+      mcmId: "829731"
+    proposed: [mcmId]
+  Online Regional Participation Pack 2025 Vol.2:
+    identifiers:
+      tcgplayerProductId: "649735"
+      mcmId: "874412"
+    proposed: [mcmId]
+  Online Regional Participation Pack Vol. 2:
+    identifiers:
+      tcgplayerProductId: "514054"
+      mcmId: "749908"
+      cardtraderId: "282238"
+    proposed: [mcmId, cardtraderId]
+  Premium Card Collection -6 assort vol.1-:
+    identifiers:
+      tcgplayerProductId: "649694"
+      cardtraderId: "354270"
+    proposed: [cardtraderId]
+  Premium Card Collection -BANDAI CARD GAMES Fest. 23-24 Edition-:
+    identifiers:
+      tcgplayerProductId: "536278"
+      mcmId: "750599"
+      cardtraderId: "277390"
+    proposed: [mcmId, cardtraderId]
+  Premium Card Collection -Best Selection Vol. 1-:
+    identifiers:
+      tcgplayerProductId: "525294"
+      mcmId: "740378"
+      cardtraderId: "266509"
+    proposed: [mcmId, cardtraderId]
+  Premium Card Collection -Best Selection Vol. 2-:
+    identifiers:
+      tcgplayerProductId: "587220"
+      mcmId: "765986"
+      cardtraderId: "297922"
+    proposed: [mcmId, cardtraderId]
+  Premium Card Collection -Best Selection Vol. 3-:
+    identifiers:
+      tcgplayerProductId: "606589"
+      mcmId: "823239"
+      cardtraderId: "315244"
+    proposed: [mcmId, cardtraderId]
+  Premium Card Collection -Best Selection Vol. 4-:
+    identifiers:
+      tcgplayerProductId: "649681"
+      mcmId: "850918"
+    proposed: [mcmId]
+  Premium Card Collection -Best Selection Vol. 5-:
+    identifiers:
+      tcgplayerProductId: "657215"
+      mcmId: "873744"
+      cardtraderId: "374943"
+    proposed: [mcmId, cardtraderId]
+  Premium Card Collection -Best Selection Vol. 6-:
+    identifiers:
+      tcgplayerProductId: "694874"
+      mcmId: "897457"
+      cardtraderId: "374940"
+    proposed: [mcmId, cardtraderId]
+  Premium Card Collection -Flame-Flame Fruit Coliseum Edition-:
+    identifiers:
+      tcgplayerProductId: "717026"
+      mcmId: "906853"
+      cardtraderId: "402310"
+    proposed: [mcmId, cardtraderId]
+  Premium Card Collection -Leader Collection-:
+    identifiers:
+      tcgplayerProductId: "566951"
+      mcmId: "787251"
+    proposed: [mcmId]
+  Premium Card Collection -Live Action Edition Vol.2 Baroque Works-:
+    identifiers:
+      tcgplayerProductId: "690659"
+      mcmId: "912144"
+      cardtraderId: "388155"
+    proposed: [mcmId, cardtraderId]
+  Premium Card Collection -Live Action Edition Vol.2 Straw Hat Crew-:
+    identifiers:
+      tcgplayerProductId: "690658"
+      mcmId: "912142"
+      cardtraderId: "388163"
+    proposed: [mcmId, cardtraderId]
+  Premium Card Collection -Live Action Edition-:
+    identifiers:
+      tcgplayerProductId: "527128"
+      mcmId: "750523"
+      cardtraderId: "272156"
+    proposed: [mcmId, cardtraderId]
+  Premium Card Collection -ONE PIECE FILM RED Edition-:
+    identifiers:
+      tcgplayerProductId: "504466"
+      mcmId: "703017"
+      cardtraderId: "265130"
+    proposed: [mcmId, cardtraderId]
+  Premium Card Collection -Uta-:
+    identifiers:
+      tcgplayerProductId: "538837"
+      mcmId: "756232"
+      cardtraderId: "266510"
+    proposed: [mcmId, cardtraderId]
+  Premium Card Collection 25th Edition:
+    identifiers:
+      tcgplayerProductId: "485271"
+      mcmId: "698058"
+      cardtraderId: "255413"
+    proposed: [mcmId, cardtraderId]
+  Promotion Pack 2022:
+    identifiers:
+      tcgplayerProductId: "457043"
+      mcmId: "693903"
+    proposed: [mcmId]
+  Promotion Pack 2023 Vol. 1:
+    identifiers:
+      tcgplayerProductId: "483109"
+      mcmId: "696704"
+      cardtraderId: "244190"
+    proposed: [mcmId, cardtraderId]
+  Regional Participation Pack 2026 Vol. 1:
+    identifiers:
+      tcgplayerProductId: "732640"
+      mcmId: "888268"
+      cardtraderId: "391167"
+    proposed: [mcmId, cardtraderId]
+  Round 1 Promotion Pack:
+    identifiers:
+      tcgplayerProductId: "708202"
+  ST15 - ST20 Release Event Pack:
+    identifiers:
+      tcgplayerProductId: "588184"
+      mcmId: "794695"
+      cardtraderId: "406507"
+    proposed: [mcmId, cardtraderId]
+  ST15 - ST20 Release Event Winner Pack:
+    identifiers:
+      tcgplayerProductId: "588183"
+      mcmId: "794694"
+      cardtraderId: "406508"
+    proposed: [mcmId, cardtraderId]
+  Sealed Battle Kit Vol. 1:
+    identifiers:
+      tcgplayerProductId: "518704"
+      mcmId: "749442"
+      cardtraderId: "285523"
+    proposed: [mcmId, cardtraderId]
+  Seven Warlords of the Sea Binder Set (Bundle):
+    identifiers:
+      tcgplayerProductId: "700808"
+  Special DON!! Set Vol. 1 -Luffy-:
+    identifiers:
+      tcgplayerProductId: "620141"
+      mcmId: "821337"
+      cardtraderId: "325382"
+    proposed: [mcmId, cardtraderId]
+  Special DON!! Set Vol. 1-3 [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "620144"
+      cardtraderId: "325385"
+    proposed: [cardtraderId]
+  Special DON!! Set Vol. 2 -Ace-:
+    identifiers:
+      tcgplayerProductId: "620142"
+      mcmId: "821338"
+      cardtraderId: "325383"
+    proposed: [mcmId, cardtraderId]
+  Special DON!! Set Vol. 3 -Sabo-:
+    identifiers:
+      tcgplayerProductId: "620143"
+      mcmId: "821339"
+      cardtraderId: "325384"
+    proposed: [mcmId, cardtraderId]
+  Store Championship 2023 Participation Pack Vol.1:
+    identifiers:
+      tcgplayerProductId: "696826"
+      mcmId: "723442"
+      cardtraderId: "265108"
+    proposed: [mcmId, cardtraderId]
+  Tournament Pack 2024 Oct.-Dec.:
+    identifiers:
+      tcgplayerProductId: "583731"
+      mcmId: "794732"
+      cardtraderId: "317160"
+    proposed: [mcmId, cardtraderId]
+  Tournament Pack 2025 Vol. 1:
+    identifiers:
+      tcgplayerProductId: "609714"
+      mcmId: "804908"
+      cardtraderId: "325898"
+    proposed: [mcmId, cardtraderId]
+  Tournament Pack 2025 Vol. 2:
+    identifiers:
+      tcgplayerProductId: "622589"
+      mcmId: "817589"
+      cardtraderId: "325899"
+    proposed: [mcmId, cardtraderId]
+  Tournament Pack 2025 Vol. 3:
+    identifiers:
+      tcgplayerProductId: "641169"
+      mcmId: "828447"
+      cardtraderId: "335994"
+    proposed: [mcmId, cardtraderId]
+  Tournament Pack 2025 Vol. 4:
+    identifiers:
+      tcgplayerProductId: "655958"
+      mcmId: "858541"
+      cardtraderId: "367708"
+    proposed: [mcmId, cardtraderId]
+  Tournament Pack 2026 Vol. 1:
+    identifiers:
+      tcgplayerProductId: "668163"
+      mcmId: "870123"
+    proposed: [mcmId]
+  Tournament Pack 2026 Vol. 2:
+    identifiers:
+      tcgplayerProductId: "684308"
+      mcmId: "884257"
+      cardtraderId: "385289"
+    proposed: [mcmId, cardtraderId]
+  Tournament Pack 2026 Vol. 3:
+    identifiers:
+      tcgplayerProductId: "708460"
+      mcmId: "901329"
+      cardtraderId: "400446"
+    proposed: [mcmId, cardtraderId]
+  Tournament Pack 2026 Vol. 4:
+    identifiers:
+      tcgplayerProductId: "722628"
+      mcmId: "925862"
+      cardtraderId: "415392"
+    proposed: [mcmId, cardtraderId]
+  Tournament Pack Vol. 1:
+    identifiers:
+      tcgplayerProductId: "457013"
+      mcmId: "693373"
+      cardtraderId: "244186"
+    proposed: [mcmId, cardtraderId]
+  Tournament Pack Vol. 2:
+    identifiers:
+      tcgplayerProductId: "483112"
+      mcmId: "696646"
+      cardtraderId: "244187"
+    proposed: [mcmId, cardtraderId]
+  Tournament Pack Vol. 3:
+    identifiers:
+      tcgplayerProductId: "497007"
+      mcmId: "716605"
+      cardtraderId: "265106"
+    proposed: [mcmId, cardtraderId]
+  Tournament Pack Vol. 4:
+    identifiers:
+      tcgplayerProductId: "503251"
+      mcmId: "723443"
+      cardtraderId: "265110"
+    proposed: [mcmId, cardtraderId]
+  Tournament Pack Vol. 5:
+    identifiers:
+      tcgplayerProductId: "519829"
+      mcmId: "749443"
+      cardtraderId: "284023"
+    proposed: [mcmId, cardtraderId]
+  Tournament Pack Vol. 6:
+    identifiers:
+      tcgplayerProductId: "537448"
+      mcmId: "764458"
+      cardtraderId: "284024"
+    proposed: [mcmId, cardtraderId]
+  Tournament Pack Vol. 7:
+    identifiers:
+      tcgplayerProductId: "548440"
+      mcmId: "777156"
+      cardtraderId: "304784"
+    proposed: [mcmId, cardtraderId]
+  Treasure Booster Set:
+    identifiers:
+      tcgplayerProductId: "565285"
+      mcmId: "786092"
+      cardtraderId: "297923"
+    proposed: [mcmId, cardtraderId]
+  Treasure Booster Set Display Case:
+    identifiers:
+      tcgplayerProductId: "646249"
+  Uta Deck Battle Participation Pack (8 Cards):
+    identifiers:
+      tcgplayerProductId: "546889"
+  Welcome Pack 2026 Vol.1:
+    identifiers:
+      tcgplayerProductId: "683970"
+      mcmId: "882479"
+      cardtraderId: "377915"
+    proposed: [mcmId, cardtraderId]
+  Welcome Pack Vol. 1:
+    identifiers:
+      tcgplayerProductId: "558742"
+      mcmId: "804766"
+      cardtraderId: "327840"
+    proposed: [mcmId, cardtraderId]
+  Welcome Pack Vol. 2:
+    identifiers:
+      tcgplayerProductId: "653799"
+      mcmId: "847941"
+      cardtraderId: "367714"
+    proposed: [mcmId, cardtraderId]
+  Winner Pack 2024 Oct.-Dec.:
+    identifiers:
+      tcgplayerProductId: "583732"
+      mcmId: "794733"
+      cardtraderId: "317161"
+    proposed: [mcmId, cardtraderId]
+  Winner Pack 2025 Vol. 1:
+    identifiers:
+      tcgplayerProductId: "609715"
+      mcmId: "804907"
+      cardtraderId: "325900"
+    proposed: [mcmId, cardtraderId]
+  Winner Pack 2025 Vol. 2:
+    identifiers:
+      tcgplayerProductId: "622590"
+      mcmId: "817590"
+      cardtraderId: "325901"
+    proposed: [mcmId, cardtraderId]
+  Winner Pack 2025 Vol. 3:
+    identifiers:
+      tcgplayerProductId: "641167"
+      cardtraderId: "365874"
+    proposed: [cardtraderId]
+  Winner Pack 2025 Vol. 4:
+    identifiers:
+      tcgplayerProductId: "655959"
+      mcmId: "858542"
+      cardtraderId: "365875"
+    proposed: [mcmId, cardtraderId]
+  Winner Pack 2026 Vol. 1:
+    identifiers:
+      tcgplayerProductId: "668184"
+      mcmId: "870122"
+      cardtraderId: "385291"
+    proposed: [mcmId, cardtraderId]
+  Winner Pack 2026 Vol. 2:
+    identifiers:
+      tcgplayerProductId: "684301"
+      mcmId: "884258"
+      cardtraderId: "385290"
+    proposed: [mcmId, cardtraderId]
+  Winner Pack 2026 Vol. 3:
+    identifiers:
+      tcgplayerProductId: "708461"
+      mcmId: "901330"
+      cardtraderId: "400447"
+    proposed: [mcmId, cardtraderId]
+  Winner Pack 2026 Vol. 4:
+    identifiers:
+      tcgplayerProductId: "722629"
+      mcmId: "925863"
+      cardtraderId: "415391"
+    proposed: [mcmId, cardtraderId]
+  Winner Pack Vol. 1:
+    identifiers:
+      tcgplayerProductId: "457017"
+      mcmId: "693374"
+      cardtraderId: "244188"
+    proposed: [mcmId, cardtraderId]
+  Winner Pack Vol. 2:
+    identifiers:
+      tcgplayerProductId: "483164"
+      mcmId: "696648"
+      cardtraderId: "244189"
+    proposed: [mcmId, cardtraderId]
+  Winner Pack Vol. 3:
+    identifiers:
+      tcgplayerProductId: "497008"
+      mcmId: "716606"
+      cardtraderId: "268781"
+    proposed: [mcmId, cardtraderId]
+  Winner Pack Vol. 4:
+    identifiers:
+      tcgplayerProductId: "503252"
+      mcmId: "723445"
+      cardtraderId: "268782"
+    proposed: [mcmId, cardtraderId]
+  Winner Pack Vol. 5:
+    identifiers:
+      tcgplayerProductId: "519831"
+      mcmId: "749444"
+      cardtraderId: "274430"
+    proposed: [mcmId, cardtraderId]
+  Winner Pack Vol. 6:
+    identifiers:
+      tcgplayerProductId: "537449"
+      mcmId: "764461"
+      cardtraderId: "284025"
+    proposed: [mcmId, cardtraderId]
+  Winner Pack Vol. 7:
+    identifiers:
+      tcgplayerProductId: "548441"
+      mcmId: "777157"
+      cardtraderId: "304783"
+    proposed: [mcmId, cardtraderId]

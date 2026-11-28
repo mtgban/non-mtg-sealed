@@ -1,0 +1,12 @@
+code: G24474
+products:
+  'Armory Deck: Rhinar':
+    identifiers:
+      tcgplayerProductId: "656946"
+      mcmId: "853992"
+      cardtraderId: "356843"
+      miniaturemarketId: "b56cc465b748f46d0a8b587f76ee8f84"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  'Armory Deck: Rhinar Case':
+    identifiers:
+      tcgplayerProductId: "656947"

@@ -1,0 +1,11 @@
+code: GLD4
+products:
+  'Gold Series 4: Pyramids Edition - Booster Pack':
+    identifiers:
+      tcgplayerProductId: "47604"
+      mcmId: "247430"
+      cardtraderId: "103743"
+    proposed: [mcmId, cardtraderId]
+  'Gold Series 4: Pyramids Edition - Collector Set':
+    identifiers:
+      tcgplayerProductId: "47605"

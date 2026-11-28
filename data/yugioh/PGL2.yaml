@@ -1,0 +1,11 @@
+code: PGL2
+products:
+  'Premium Gold: Return of the Bling Display':
+    identifiers:
+      tcgplayerProductId: "98398"
+  'Premium Gold: Return of the Bling Mini-Booster Pack':
+    identifiers:
+      tcgplayerProductId: "98399"
+  'Premium Gold: Return of the Bling Mini-Box Set':
+    identifiers:
+      tcgplayerProductId: "98397"

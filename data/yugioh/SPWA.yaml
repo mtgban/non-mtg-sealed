@@ -1,0 +1,14 @@
+code: SPWA
+products:
+  Spirit Warriors Booster Box:
+    identifiers:
+      tcgplayerProductId: "147004"
+      mcmId: "300252"
+      cardtraderId: "104204"
+    proposed: [mcmId, cardtraderId]
+  Spirit Warriors Booster Pack:
+    identifiers:
+      tcgplayerProductId: "147005"
+      mcmId: "300253"
+      cardtraderId: "104203"
+    proposed: [mcmId, cardtraderId]

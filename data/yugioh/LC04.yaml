@@ -1,0 +1,11 @@
+code: LC04
+products:
+  Legendary Collection 4 - Joey's World Collector's Set:
+    identifiers:
+      tcgplayerProductId: "71189"
+  Legendary Collection 4 - Mega-Pack Booster Pack:
+    identifiers:
+      tcgplayerProductId: "77310"
+      mcmId: "264003"
+      cardtraderId: "103939"
+    proposed: [mcmId, cardtraderId]

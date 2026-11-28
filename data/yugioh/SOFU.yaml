@@ -1,0 +1,20 @@
+code: SOFU
+products:
+  Soul Fusion Booster Box:
+    identifiers:
+      tcgplayerProductId: "175259"
+      mcmId: "363264"
+      cardtraderId: "104345"
+    proposed: [mcmId, cardtraderId]
+  Soul Fusion Booster Pack:
+    identifiers:
+      tcgplayerProductId: "175260"
+      mcmId: "363265"
+      cardtraderId: "104344"
+    proposed: [mcmId, cardtraderId]
+  'Soul Fusion: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "175262"
+  'Soul Fusion: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "175261"

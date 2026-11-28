@@ -1,0 +1,94 @@
+code: CHP
+products:
+  Champion's Path Booster Pack:
+    identifiers:
+      tcgplayerProductId: "218789"
+      mcmId: "488309"
+      cardtraderId: "145682"
+    proposed: [mcmId, cardtraderId]
+  Champion's Path Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "265318"
+  Champion's Path Collection [Dubwool V]:
+    identifiers:
+      tcgplayerProductId: "218806"
+      mcmId: "488259"
+      cardtraderId: "145692"
+    proposed: [mcmId, cardtraderId]
+  Champion's Path Collection [Hatterene V]:
+    identifiers:
+      tcgplayerProductId: "218804"
+      mcmId: "488254"
+      cardtraderId: "145693"
+    proposed: [mcmId, cardtraderId]
+  Champion's Path Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "218791"
+      mcmId: "488304"
+      cardtraderId: "145683"
+    proposed: [mcmId, cardtraderId]
+  Champion's Path Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "247385"
+      mcmId: "690876"
+    proposed: [mcmId]
+  'Champion''s Path Pin Collection Display: Ballonlea, Spikemuth, & Hammerlocke Gyms':
+    identifiers:
+      tcgplayerProductId: "218852"
+  'Champion''s Path Pin Collection Display: Turffield, Hulbury, & Motostoke Gyms':
+    identifiers:
+      tcgplayerProductId: "218792"
+  Champion's Path Pin Collection [Ballonlea Gym]:
+    identifiers:
+      tcgplayerProductId: "218799"
+      mcmId: "488274"
+      cardtraderId: "145689"
+    proposed: [mcmId, cardtraderId]
+  Champion's Path Pin Collection [Hammerlocke Gym]:
+    identifiers:
+      tcgplayerProductId: "218798"
+      mcmId: "488284"
+      cardtraderId: "145687"
+    proposed: [mcmId, cardtraderId]
+  Champion's Path Pin Collection [Hulbury Gym]:
+    identifiers:
+      tcgplayerProductId: "218794"
+      mcmId: "488294"
+      cardtraderId: "145685"
+    proposed: [mcmId, cardtraderId]
+  Champion's Path Pin Collection [Motostoke Gym]:
+    identifiers:
+      tcgplayerProductId: "218796"
+      mcmId: "488299"
+      cardtraderId: "145684"
+    proposed: [mcmId, cardtraderId]
+  Champion's Path Pin Collection [Spikemuth Gym]:
+    identifiers:
+      tcgplayerProductId: "218800"
+      mcmId: "488279"
+      cardtraderId: "145688"
+    proposed: [mcmId, cardtraderId]
+  Champion's Path Pin Collection [Turffield Gym]:
+    identifiers:
+      tcgplayerProductId: "218797"
+      mcmId: "488289"
+      cardtraderId: "145686"
+    proposed: [mcmId, cardtraderId]
+  Champion's Path Premium Collection [Marnie]:
+    identifiers:
+      tcgplayerProductId: "218807"
+      mcmId: "519701"
+      cardtraderId: "200809"
+    proposed: [mcmId, cardtraderId]
+  Champion's Path Special Pin Collection [Circhester]:
+    identifiers:
+      tcgplayerProductId: "218803"
+      mcmId: "488269"
+      cardtraderId: "145690"
+    proposed: [mcmId, cardtraderId]
+  Champion's Path Special Pin Collection [Stow-on-Side]:
+    identifiers:
+      tcgplayerProductId: "218802"
+      mcmId: "488264"
+      cardtraderId: "145691"
+    proposed: [mcmId, cardtraderId]

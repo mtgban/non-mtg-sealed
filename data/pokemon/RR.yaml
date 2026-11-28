@@ -1,0 +1,14 @@
+code: RR
+products:
+  Rising Rivals Booster Box:
+    identifiers:
+      tcgplayerProductId: "98543"
+      mcmId: "271938"
+      cardtraderId: "105419"
+    proposed: [mcmId, cardtraderId]
+  Rising Rivals Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98542"
+      mcmId: "271879"
+      cardtraderId: "105418"
+    proposed: [mcmId, cardtraderId]

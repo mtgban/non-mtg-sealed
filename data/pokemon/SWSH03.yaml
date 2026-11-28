@@ -1,0 +1,128 @@
+code: SWSH03
+products:
+  Darkness Ablaze 3 Pack Blister [Eevee]:
+    identifiers:
+      tcgplayerProductId: "216857"
+      mcmId: "585878"
+    proposed: [mcmId]
+  Darkness Ablaze 3 Pack Blister [Flareon]:
+    identifiers:
+      tcgplayerProductId: "216858"
+      mcmId: "585879"
+    proposed: [mcmId]
+  Darkness Ablaze Booster Box:
+    identifiers:
+      tcgplayerProductId: "216853"
+      mcmId: "462239"
+    proposed: [mcmId]
+  Darkness Ablaze Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "256971"
+      mcmId: "668181"
+    proposed: [mcmId]
+  Darkness Ablaze Booster Pack:
+    identifiers:
+      tcgplayerProductId: "216852"
+      mcmId: "462244"
+      cardtraderId: "144699"
+    proposed: [mcmId, cardtraderId]
+  Darkness Ablaze Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "265317"
+  Darkness Ablaze Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "216861"
+      mcmId: "487089"
+    proposed: [mcmId]
+  Darkness Ablaze Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "216862"
+  Darkness Ablaze Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "216856"
+      mcmId: "462229"
+      cardtraderId: "144703"
+    proposed: [mcmId, cardtraderId]
+  Darkness Ablaze Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "266951"
+      mcmId: "873112"
+    proposed: [mcmId]
+  Darkness Ablaze Fun Pack:
+    identifiers:
+      tcgplayerProductId: "653206"
+      mcmId: "563316"
+    proposed: [mcmId]
+  Darkness Ablaze Premium Checklane Blister:
+    identifiers:
+      tcgplayerProductId: "216863"
+  Darkness Ablaze Premium Checklane Blister [Dragapult]:
+    identifiers:
+      tcgplayerProductId: "220108"
+      mcmId: "585876"
+    proposed: [mcmId]
+  Darkness Ablaze Premium Checklane Blister [Grimmsnarl]:
+    identifiers:
+      tcgplayerProductId: "220109"
+      mcmId: "585877"
+    proposed: [mcmId]
+  Darkness Ablaze Single Pack Blister [Hatenna]:
+    identifiers:
+      tcgplayerProductId: "216859"
+  Darkness Ablaze Single Pack Blister [Pikachu]:
+    identifiers:
+      tcgplayerProductId: "216860"
+  Darkness Ablaze Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "257320"
+      mcmId: "674704"
+      cardtraderId: "424052"
+    proposed: [mcmId, cardtraderId]
+  Darkness Ablaze Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "487797"
+  Darkness Ablaze Theme Deck Display:
+    identifiers:
+      tcgplayerProductId: "216864"
+  Darkness Ablaze Theme Deck [Galarian Darmanitan]:
+    identifiers:
+      tcgplayerProductId: "216865"
+      mcmId: "462219"
+    proposed: [mcmId]
+  Darkness Ablaze Theme Deck [Galarian Sirfetch'd]:
+    identifiers:
+      tcgplayerProductId: "216866"
+      mcmId: "462224"
+      cardtraderId: "144702"
+    proposed: [mcmId, cardtraderId]
+  Eternatus VMAX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "220277"
+      mcmId: "496280"
+      cardtraderId: "200896"
+    proposed: [mcmId, cardtraderId]
+  Eternatus VMAX Premium Collection [International]:
+    identifiers:
+      tcgplayerProductId: "712959"
+  Galarian Sirfetch'd V Box:
+    identifiers:
+      tcgplayerProductId: "220272"
+      mcmId: "496285"
+      cardtraderId: "200833"
+    proposed: [mcmId, cardtraderId]
+  Sword & Shield Single Blister Pack [Cufant & Copperajah]:
+    identifiers:
+      tcgplayerProductId: "668526"
+  Sword & Shield Single Blister Pack [Silicobra & Sandaconda]:
+    identifiers:
+      tcgplayerProductId: "668524"
+  True Steel Premium Collection [Zacian]:
+    identifiers:
+      tcgplayerProductId: "218839"
+      mcmId: "465999"
+    proposed: [mcmId]
+  True Steel Premium Collection [Zamazenta]:
+    identifiers:
+      tcgplayerProductId: "218840"
+      mcmId: "466004"
+    proposed: [mcmId]

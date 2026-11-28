@@ -1,0 +1,9 @@
+code: G23390
+products:
+  Heavy Hitters Blitz Deck - Betsy:
+    identifiers:
+      tcgplayerProductId: "532119"
+      mcmId: "760073"
+      cardtraderId: "272592"
+      scgId: "SLD-FAB-INT-HVYBLITZ-EN-BETSY"
+    proposed: [mcmId, cardtraderId, scgId]

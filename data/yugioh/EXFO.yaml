@@ -1,0 +1,20 @@
+code: EXFO
+products:
+  Extreme Force Booster Box:
+    identifiers:
+      tcgplayerProductId: "154682"
+      mcmId: "312198"
+      cardtraderId: "104303"
+    proposed: [mcmId, cardtraderId]
+  Extreme Force Booster Pack:
+    identifiers:
+      tcgplayerProductId: "154683"
+      mcmId: "312199"
+      cardtraderId: "104302"
+    proposed: [mcmId, cardtraderId]
+  'Extreme Force: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "162380"
+  'Extreme Force: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "162379"

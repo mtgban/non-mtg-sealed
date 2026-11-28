@@ -1,0 +1,8 @@
+code: PR
+products:
+  'Riftbound: League of Legends Arcane Box Set':
+    identifiers:
+      tcgplayerProductId: "655495"
+      mcmId: "858985"
+      cardtraderId: "349090"
+    proposed: [mcmId, cardtraderId]

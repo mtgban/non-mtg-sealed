@@ -1,0 +1,47 @@
+code: G24584
+products:
+  First Partner Collection 2026 Series 1 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "694977"
+      mcmId: "875198"
+      cardtraderId: "389939"
+    proposed: [mcmId, cardtraderId]
+  First Partner Collection 2026 Series 2 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "701484"
+      mcmId: "882853"
+      cardtraderId: "389940"
+    proposed: [mcmId, cardtraderId]
+  First Partner Collection 2026 Series 3 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "701485"
+      mcmId: "895778"
+      cardtraderId: "399558"
+    proposed: [mcmId, cardtraderId]
+  First Partner Illustration Collection (Series 1):
+    identifiers:
+      tcgplayerProductId: "673436"
+      mcmId: "865393"
+      cardtraderId: "368299"
+    proposed: [mcmId, cardtraderId]
+  First Partner Illustration Collection (Series 2):
+    identifiers:
+      tcgplayerProductId: "688712"
+      mcmId: "882852"
+      cardtraderId: "389938"
+    proposed: [mcmId, cardtraderId]
+  First Partner Illustration Collection (Series 3):
+    identifiers:
+      tcgplayerProductId: "695400"
+      mcmId: "888922"
+      cardtraderId: "399561"
+    proposed: [mcmId, cardtraderId]
+  First Partner Illustration Collection Case (Series 1):
+    identifiers:
+      tcgplayerProductId: "673439"
+  First Partner Illustration Collection Case (Series 2):
+    identifiers:
+      tcgplayerProductId: "688716"
+  First Partner Illustration Collection Case (Series 3):
+    identifiers:
+      tcgplayerProductId: "695402"

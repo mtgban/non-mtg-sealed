@@ -1,0 +1,52 @@
+code: ELE
+products:
+  Tales of Aria Blitz Deck Display:
+    identifiers:
+      tcgplayerProductId: "245207"
+      scgId: "SLD-FAB-INT-TOABLITZ-EN-DISPLAY"
+    proposed: [scgId]
+  Tales of Aria Blitz Deck Display Case:
+    identifiers:
+      tcgplayerProductId: "245211"
+  Tales of Aria Blitz Deck [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "245214"
+  Tales of Aria Booster Box Case [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "245202"
+      scgId: "SLD-FAB-BBX-TOACASE-EN-1ST"
+    proposed: [scgId]
+  Tales of Aria Booster Box Case [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "253573"
+      mcmId: "656169"
+      scgId: "SLD-FAB-BBX-TOACASE-EN-UNL"
+    proposed: [mcmId, scgId]
+  Tales of Aria Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "245203"
+      mcmId: "605089"
+      cardtraderId: "216224"
+      scgId: "SLD-FAB-BBX-TOA-EN-1ST"
+    proposed: [mcmId, cardtraderId, scgId]
+  Tales of Aria Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "253572"
+      mcmId: "605090"
+      cardtraderId: "162269"
+      scgId: "SLD-FAB-BBX-TOA-EN-UNL"
+    proposed: [mcmId, cardtraderId, scgId]
+  Tales of Aria Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "245204"
+      mcmId: "605079"
+      cardtraderId: "216225"
+      scgId: "SLD-FAB-PCK-TOA-EN-1ST"
+    proposed: [mcmId, cardtraderId, scgId]
+  Tales of Aria Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "253571"
+      mcmId: "605080"
+      cardtraderId: "162287"
+      scgId: "SLD-FAB-PCK-TOA-EN-UNL"
+    proposed: [mcmId, cardtraderId, scgId]

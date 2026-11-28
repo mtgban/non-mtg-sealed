@@ -1,0 +1,26 @@
+code: WCD2017
+products:
+  '2017 World Championship Deck: Diego Cassiraga (Infinite Force)':
+    identifiers:
+      tcgplayerProductId: "175267"
+      mcmId: "312299"
+      cardtraderId: "105798"
+    proposed: [mcmId, cardtraderId]
+  '2017 World Championship Deck: Kabu Fukase (Samurai Sniper)':
+    identifiers:
+      tcgplayerProductId: "175268"
+      mcmId: "312300"
+      cardtraderId: "105795"
+    proposed: [mcmId, cardtraderId]
+  '2017 World Championship Deck: Naoto Suzuki (Golisodor)':
+    identifiers:
+      tcgplayerProductId: "175265"
+      mcmId: "312297"
+      cardtraderId: "105797"
+    proposed: [mcmId, cardtraderId]
+  '2017 World Championship Deck: Zachary Bokhari (Ice Path FTW)':
+    identifiers:
+      tcgplayerProductId: "175266"
+      mcmId: "312298"
+      cardtraderId: "105796"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,8 @@
+code: ANQ
+products:
+  Compendium of Rathe - Antiquity Pack:
+    identifiers:
+      tcgplayerProductId: "664848"
+      mcmId: "868271"
+      cardtraderId: "358672"
+    proposed: [mcmId, cardtraderId]

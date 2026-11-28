@@ -1,0 +1,8 @@
+code: POP-1442
+products:
+  POP Series 3 Pack:
+    identifiers:
+      tcgplayerProductId: "190532"
+      mcmId: "282563"
+      cardtraderId: "105317"
+    proposed: [mcmId, cardtraderId]

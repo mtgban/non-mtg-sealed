@@ -1,0 +1,14 @@
+code: PR
+products:
+  PR Card Pack Vol.1:
+    identifiers:
+      tcgplayerProductId: "722750"
+  PR Card Pack Vol.1.5:
+    identifiers:
+      tcgplayerProductId: "724539"
+  PR Card Pack Vol.2:
+    identifiers:
+      tcgplayerProductId: "730003"
+  Special PR Card Pack Vol.1:
+    identifiers:
+      tcgplayerProductId: "723018"

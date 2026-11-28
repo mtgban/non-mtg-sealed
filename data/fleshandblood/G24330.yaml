@@ -1,0 +1,24 @@
+code: G24330
+products:
+  Mastery Pack Guardian Booster Box:
+    identifiers:
+      tcgplayerProductId: "631084"
+      mcmId: "832209"
+      cardtraderId: "341878"
+      scgId: "SLD-FAB-BBX-MPG-EN"
+      miniaturemarketId: "0a1c064b05ace5b278bdd777a887fb65"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  Mastery Pack Guardian Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "631085"
+      mcmId: "872882"
+      cardtraderId: "341882"
+    proposed: [mcmId, cardtraderId]
+  Mastery Pack Guardian Booster Pack:
+    identifiers:
+      tcgplayerProductId: "631086"
+      mcmId: "832210"
+      cardtraderId: "329495"
+      scgId: "SLD-FAB-PCK-MPG-EN"
+      miniaturemarketId: "521e8b67cb3ced5ebaebb634de83da85"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]

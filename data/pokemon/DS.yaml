@@ -1,0 +1,26 @@
+code: DS
+products:
+  Delta Species Booster Box:
+    identifiers:
+      tcgplayerProductId: "98943"
+      mcmId: "271908"
+      cardtraderId: "105306"
+    proposed: [mcmId, cardtraderId]
+  Delta Species Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98944"
+      mcmId: "271840"
+      cardtraderId: "105305"
+    proposed: [mcmId, cardtraderId]
+  Delta Species Theme Deck - "Breakthrough":
+    identifiers:
+      tcgplayerProductId: "232863"
+      mcmId: "286530"
+      cardtraderId: "105307"
+    proposed: [mcmId, cardtraderId]
+  Delta Species Theme Deck - "Steeplechase":
+    identifiers:
+      tcgplayerProductId: "232864"
+      mcmId: "286531"
+      cardtraderId: "105308"
+    proposed: [mcmId, cardtraderId]

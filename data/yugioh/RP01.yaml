@@ -1,0 +1,14 @@
+code: RP01
+products:
+  Retro Pack Booster Pack:
+    identifiers:
+      tcgplayerProductId: "166469"
+      mcmId: "230067"
+      cardtraderId: "103549"
+    proposed: [mcmId, cardtraderId]
+  Retro Pack Box (3-Pack):
+    identifiers:
+      tcgplayerProductId: "166463"
+      mcmId: "263685"
+      cardtraderId: "103551"
+    proposed: [mcmId, cardtraderId]

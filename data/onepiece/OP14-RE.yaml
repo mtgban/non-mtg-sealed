@@ -1,0 +1,8 @@
+code: OP14-RE
+products:
+  The Azure Sea's Seven - Release Event Pack:
+    identifiers:
+      tcgplayerProductId: "671882"
+      mcmId: "866030"
+      cardtraderId: "367008"
+    proposed: [mcmId, cardtraderId]

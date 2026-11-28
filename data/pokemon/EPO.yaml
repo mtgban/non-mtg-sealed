@@ -1,0 +1,80 @@
+code: EPO
+products:
+  Emerging Powers Booster Box:
+    identifiers:
+      tcgplayerProductId: "98548"
+      mcmId: "271894"
+      cardtraderId: "105487"
+    proposed: [mcmId, cardtraderId]
+  Emerging Powers Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98549"
+      mcmId: "271828"
+      cardtraderId: "105486"
+    proposed: [mcmId, cardtraderId]
+  Emerging Powers Collector's Album Box:
+    identifiers:
+      tcgplayerProductId: "98619"
+      mcmId: "287096"
+      cardtraderId: "104680"
+    proposed: [mcmId, cardtraderId]
+  Emerging Powers Theme Deck - "Power Play" [Krookodile]:
+    identifiers:
+      tcgplayerProductId: "98618"
+      mcmId: "286546"
+      cardtraderId: "105488"
+    proposed: [mcmId, cardtraderId]
+  Emerging Powers Theme Deck - "Toxic Tricks" [Scolipede]:
+    identifiers:
+      tcgplayerProductId: "98617"
+      mcmId: "286547"
+      cardtraderId: "105489"
+    proposed: [mcmId, cardtraderId]
+  Evolved Battle Action Tin [Emboar]:
+    identifiers:
+      tcgplayerProductId: "98624"
+      mcmId: "286853"
+      cardtraderId: "104546"
+    proposed: [mcmId, cardtraderId]
+  Evolved Battle Action Tin [Samurott]:
+    identifiers:
+      tcgplayerProductId: "98625"
+      mcmId: "286854"
+      cardtraderId: "104547"
+    proposed: [mcmId, cardtraderId]
+  Evolved Battle Action Tin [Serperior]:
+    identifiers:
+      tcgplayerProductId: "98623"
+      mcmId: "286852"
+      cardtraderId: "104545"
+    proposed: [mcmId, cardtraderId]
+  Reshiram Box:
+    identifiers:
+      tcgplayerProductId: "98621"
+      mcmId: "287010"
+      cardtraderId: "104789"
+    proposed: [mcmId, cardtraderId]
+  'Starter Figure Boxes: Outstanding Oshawott Box':
+    identifiers:
+      tcgplayerProductId: "177532"
+  'Starter Figure Boxes: Super Snivy Box':
+    identifiers:
+      tcgplayerProductId: "177530"
+      mcmId: "287070"
+      cardtraderId: "104825"
+    proposed: [mcmId, cardtraderId]
+  'Starter Figure Boxes: Terrific Tepig Box':
+    identifiers:
+      tcgplayerProductId: "177531"
+  Zekrom Box:
+    identifiers:
+      tcgplayerProductId: "98622"
+      mcmId: "287076"
+      cardtraderId: "104652"
+    proposed: [mcmId, cardtraderId]
+  Zoroark-Illusions Collection:
+    identifiers:
+      tcgplayerProductId: "98620"
+      mcmId: "287016"
+      cardtraderId: "104797"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,14 @@
+code: ST-08
+products:
+  'Starter Deck 8: Monkey.D.Luffy':
+    identifiers:
+      tcgplayerProductId: "502975"
+      mcmId: "714446"
+      cardtraderId: "249396"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 8: Monkey.D.Luffy Display':
+    identifiers:
+      tcgplayerProductId: "502976"
+  'Starter Deck 8: Monkey.D.Luffy Display Case':
+    identifiers:
+      tcgplayerProductId: "502977"

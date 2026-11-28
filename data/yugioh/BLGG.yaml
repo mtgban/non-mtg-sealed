@@ -1,0 +1,14 @@
+code: BLGG
+products:
+  'Battles of Legend: Glorious Gallery Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "678649"
+      mcmId: "880079"
+      cardtraderId: "380907"
+    proposed: [mcmId, cardtraderId]
+  'Battles of Legend: Glorious Gallery Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "678648"
+      mcmId: "880076"
+      cardtraderId: "380908"
+    proposed: [mcmId, cardtraderId]

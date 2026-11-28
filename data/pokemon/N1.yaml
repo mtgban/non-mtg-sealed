@@ -1,0 +1,32 @@
+code: N1
+products:
+  Neo Genesis Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "193334"
+      mcmId: "271934"
+      cardtraderId: "105208"
+    proposed: [mcmId, cardtraderId]
+  Neo Genesis Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "193335"
+  Neo Genesis Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "138141"
+      mcmId: "271855"
+      cardtraderId: "105207"
+    proposed: [mcmId, cardtraderId]
+  Neo Genesis Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "138142"
+  Neo Genesis Theme Deck - "Cold Fusion":
+    identifiers:
+      tcgplayerProductId: "234505"
+      mcmId: "286565"
+      cardtraderId: "105209"
+    proposed: [mcmId, cardtraderId]
+  Neo Genesis Theme Deck - "Hotfoot":
+    identifiers:
+      tcgplayerProductId: "451098"
+      mcmId: "286564"
+      cardtraderId: "105210"
+    proposed: [mcmId, cardtraderId]

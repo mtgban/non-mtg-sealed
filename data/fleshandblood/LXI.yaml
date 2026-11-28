@@ -1,0 +1,8 @@
+code: LXI
+products:
+  Tales of Aria Blitz Deck - Lexi:
+    identifiers:
+      tcgplayerProductId: "245209"
+      mcmId: "605098"
+      scgId: "SLD-FAB-INT-TOABLITZ-EN-LEXI"
+    proposed: [mcmId, scgId]

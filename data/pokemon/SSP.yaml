@@ -1,0 +1,132 @@
+code: SSP
+products:
+  Surging Sparks 3 Pack Blisters Case:
+    identifiers:
+      tcgplayerProductId: "711388"
+  Surging Sparks 3 Pack Blisters [Quagsire]:
+    identifiers:
+      tcgplayerProductId: "565635"
+      mcmId: "784957"
+      cardtraderId: "299919"
+    proposed: [mcmId, cardtraderId]
+  Surging Sparks 3 Pack Blisters [Zapdos]:
+    identifiers:
+      tcgplayerProductId: "565634"
+      mcmId: "784958"
+      cardtraderId: "299918"
+    proposed: [mcmId, cardtraderId]
+  Surging Sparks Booster Box:
+    identifiers:
+      tcgplayerProductId: "565606"
+      mcmId: "784949"
+    proposed: [mcmId]
+  Surging Sparks Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "580708"
+      mcmId: "784950"
+      cardtraderId: "344307"
+    proposed: [mcmId, cardtraderId]
+  Surging Sparks Booster Bundle (LGS):
+    identifiers:
+      tcgplayerProductId: "565629"
+      mcmId: "784953"
+      cardtraderId: "299928"
+    proposed: [mcmId, cardtraderId]
+  Surging Sparks Booster Bundle (Retail):
+    identifiers:
+      tcgplayerProductId: "679564"
+  Surging Sparks Booster Bundle Case (LGS):
+    identifiers:
+      tcgplayerProductId: "594269"
+  Surging Sparks Booster Pack:
+    identifiers:
+      tcgplayerProductId: "565604"
+      mcmId: "784945"
+      cardtraderId: "299915"
+    proposed: [mcmId, cardtraderId]
+  Surging Sparks Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "565605"
+  Surging Sparks Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "565599"
+      mcmId: "784966"
+      cardtraderId: "299922"
+    proposed: [mcmId, cardtraderId]
+  Surging Sparks Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "565600"
+      mcmId: "784967"
+      cardtraderId: "299923"
+    proposed: [mcmId, cardtraderId]
+  Surging Sparks Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "565630"
+      mcmId: "784963"
+      cardtraderId: "299925"
+    proposed: [mcmId, cardtraderId]
+  Surging Sparks Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "565631"
+      mcmId: "784965"
+      cardtraderId: "299926"
+    proposed: [mcmId, cardtraderId]
+  Surging Sparks Fun Pack:
+    identifiers:
+      tcgplayerProductId: "628641"
+      mcmId: "784948"
+    proposed: [mcmId]
+  Surging Sparks Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "646039"
+  Surging Sparks Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "565632"
+      mcmId: "784964"
+      cardtraderId: "299924"
+    proposed: [mcmId, cardtraderId]
+  Surging Sparks Pokemon Center Elite Trainer Box (Exclusive) Case:
+    identifiers:
+      tcgplayerProductId: "565633"
+  Surging Sparks Premium Checklane Blister [Alakazam]:
+    identifiers:
+      tcgplayerProductId: "565638"
+      mcmId: "784959"
+    proposed: [mcmId]
+  Surging Sparks Premium Checklane Blister [Chandelure]:
+    identifiers:
+      tcgplayerProductId: "565639"
+      mcmId: "784960"
+    proposed: [mcmId]
+  Surging Sparks Single Pack Blister [Hisuian Arcanine]:
+    identifiers:
+      tcgplayerProductId: "606613"
+  Surging Sparks Single Pack Blister [Pachirisu]:
+    identifiers:
+      tcgplayerProductId: "565637"
+      mcmId: "784956"
+      cardtraderId: "299921"
+    proposed: [mcmId, cardtraderId]
+  Surging Sparks Single Pack Blister [Sinistcha]:
+    identifiers:
+      tcgplayerProductId: "606614"
+  Surging Sparks Single Pack Blister [Wooper]:
+    identifiers:
+      tcgplayerProductId: "565636"
+      mcmId: "784955"
+      cardtraderId: "299920"
+    proposed: [mcmId, cardtraderId]
+  Surging Sparks Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "565602"
+      mcmId: "784946"
+      cardtraderId: "299917"
+    proposed: [mcmId, cardtraderId]
+  Surging Sparks Sleeved Booster Pack Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "565603"
+  Surging Sparks Sleeved Booster Pack Case:
+    identifiers:
+      tcgplayerProductId: "593687"
+      mcmId: "784952"
+    proposed: [mcmId]

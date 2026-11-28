@@ -1,0 +1,16 @@
+code: GLD3
+products:
+  Gold Series 3 - Booster Box:
+    identifiers:
+      tcgplayerProductId: "57196"
+      mcmId: "701487"
+    proposed: [mcmId]
+  Gold Series 3 - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "35507"
+      mcmId: "242298"
+      cardtraderId: "103695"
+    proposed: [mcmId, cardtraderId]
+  Gold Series 3 - Collector Set:
+    identifiers:
+      tcgplayerProductId: "35506"

@@ -1,0 +1,148 @@
+code: SWSH07
+products:
+  Evolving Skies 3 Pack Blister [Eiscue]:
+    identifiers:
+      tcgplayerProductId: "242435"
+      mcmId: "585715"
+      cardtraderId: "202614"
+    proposed: [mcmId, cardtraderId]
+  Evolving Skies 3 Pack Blister [Umbreon]:
+    identifiers:
+      tcgplayerProductId: "242444"
+      mcmId: "585716"
+      cardtraderId: "202613"
+    proposed: [mcmId, cardtraderId]
+  Evolving Skies 3 Pack Hanger Box:
+    identifiers:
+      tcgplayerProductId: "650863"
+  Evolving Skies Booster Box:
+    identifiers:
+      tcgplayerProductId: "242436"
+      mcmId: "568765"
+    proposed: [mcmId]
+  Evolving Skies Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "248124"
+      mcmId: "668177"
+    proposed: [mcmId]
+  Evolving Skies Booster Pack:
+    identifiers:
+      tcgplayerProductId: "244337"
+      mcmId: "568764"
+      cardtraderId: "161014"
+    proposed: [mcmId, cardtraderId]
+  Evolving Skies Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "247497"
+  Evolving Skies Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "242449"
+      mcmId: "568793"
+    proposed: [mcmId]
+  Evolving Skies Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "242450"
+  Evolving Skies Build & Battle Stadium:
+    identifiers:
+      tcgplayerProductId: "243425"
+  Evolving Skies Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "243722"
+      mcmId: "873116"
+    proposed: [mcmId]
+  Evolving Skies Elite Trainer Box [Flareon/Jolteon/Umbreon/Leafeon]:
+    identifiers:
+      tcgplayerProductId: "242434"
+      mcmId: "568794"
+      cardtraderId: "161025"
+    proposed: [mcmId, cardtraderId]
+  Evolving Skies Elite Trainer Box [Glaceon/Vaporeon/Sylveon/Espeon]:
+    identifiers:
+      tcgplayerProductId: "242443"
+      mcmId: "568795"
+      cardtraderId: "161029"
+    proposed: [mcmId, cardtraderId]
+  Evolving Skies Elite Trainer Box [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "243721"
+  Evolving Skies Fun Pack:
+    identifiers:
+      tcgplayerProductId: "662620"
+      mcmId: "606771"
+    proposed: [mcmId]
+  Evolving Skies Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "641794"
+  Evolving Skies Pokemon Center Elite Trainer Box Case [Glaceon/Vaporeon/Sylveon/Espeon] (Exclusive):
+    identifiers:
+      tcgplayerProductId: "628319"
+  Evolving Skies Pokemon Center Elite Trainer Box [Glaceon/Vaporeon/Sylveon/Espeon] (Exclusive):
+    identifiers:
+      tcgplayerProductId: "245352"
+      mcmId: "568797"
+      cardtraderId: "161035"
+    proposed: [mcmId, cardtraderId]
+  Evolving Skies Pokemon Center Elite Trainer Box [Jolteon/Flareon/Umbreon/Leafeon] (Exclusive):
+    identifiers:
+      tcgplayerProductId: "245376"
+      mcmId: "568796"
+      cardtraderId: "161033"
+    proposed: [mcmId, cardtraderId]
+  Evolving Skies Pokemon Center Elite Trainer Box [Set of 2] (Exclusive):
+    identifiers:
+      tcgplayerProductId: "245855"
+  Evolving Skies Premium Checklane Blister [Emboar]:
+    identifiers:
+      tcgplayerProductId: "242445"
+      mcmId: "585713"
+    proposed: [mcmId]
+  Evolving Skies Premium Checklane Blister [Houndoom]:
+    identifiers:
+      tcgplayerProductId: "247603"
+  Evolving Skies Premium Checklane Blister [Luxray]:
+    identifiers:
+      tcgplayerProductId: "242437"
+      mcmId: "585714"
+    proposed: [mcmId]
+  Evolving Skies Single Pack Blister [Eevee]:
+    identifiers:
+      tcgplayerProductId: "242447"
+  Evolving Skies Single Pack Blister [Galarian Slowpoke]:
+    identifiers:
+      tcgplayerProductId: "242448"
+  Evolving Skies Single Pack Blister [Octillery]:
+    identifiers:
+      tcgplayerProductId: "247604"
+  Evolving Skies Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "242438"
+      mcmId: "674708"
+      cardtraderId: "424053"
+    proposed: [mcmId, cardtraderId]
+  Evolving Skies Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "247498"
+  Evolving Skies Sleeved Booster Pack Bundle [Set of 8]:
+    identifiers:
+      tcgplayerProductId: "246274"
+  Greninja V-UNION Special Collection:
+    identifiers:
+      tcgplayerProductId: "245878"
+      mcmId: "572150"
+      cardtraderId: "200859"
+    proposed: [mcmId, cardtraderId]
+  Mewtwo V-UNION Special Collection:
+    identifiers:
+      tcgplayerProductId: "245877"
+      mcmId: "572149"
+      cardtraderId: "200862"
+    proposed: [mcmId, cardtraderId]
+  V-UNION Special Collection [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "245880"
+  Zacian V-UNION Special Collection:
+    identifiers:
+      tcgplayerProductId: "245879"
+      mcmId: "572151"
+      cardtraderId: "200856"
+    proposed: [mcmId, cardtraderId]

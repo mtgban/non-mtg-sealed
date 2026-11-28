@@ -1,0 +1,19 @@
+code: MZMI
+products:
+  Maze of Millennia Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "517371"
+      mcmId: "737448"
+      cardtraderId: "272040"
+    proposed: [mcmId, cardtraderId]
+  Maze of Millennia Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "517377"
+      mcmId: "737447"
+      cardtraderId: "272041"
+    proposed: [mcmId, cardtraderId]
+  Maze of Millennia Sleeved Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "543933"
+      cardtraderId: "380925"
+    proposed: [cardtraderId]

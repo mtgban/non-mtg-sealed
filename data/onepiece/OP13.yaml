@@ -1,0 +1,24 @@
+code: OP13
+products:
+  Carrying On His Will Booster Box:
+    identifiers:
+      tcgplayerProductId: "628352"
+      mcmId: "830651"
+    proposed: [mcmId]
+  Carrying On His Will Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "628353"
+      mcmId: "830652"
+      cardtraderId: "339327"
+    proposed: [mcmId, cardtraderId]
+  Carrying On His Will Booster Pack:
+    identifiers:
+      tcgplayerProductId: "628351"
+      mcmId: "830650"
+    proposed: [mcmId]
+  Carrying On His Will Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "652643"
+      mcmId: "865139"
+      cardtraderId: "408548"
+    proposed: [mcmId, cardtraderId]

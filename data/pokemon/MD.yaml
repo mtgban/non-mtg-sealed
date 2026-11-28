@@ -1,0 +1,26 @@
+code: MD
+products:
+  Majestic Dawn Booster Box:
+    identifiers:
+      tcgplayerProductId: "98584"
+      mcmId: "271903"
+      cardtraderId: "105391"
+    proposed: [mcmId, cardtraderId]
+  Majestic Dawn Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98585"
+      mcmId: "271836"
+      cardtraderId: "105390"
+    proposed: [mcmId, cardtraderId]
+  Majestic Dawn Theme Deck - "Forest Force":
+    identifiers:
+      tcgplayerProductId: "229134"
+      mcmId: "286588"
+      cardtraderId: "105392"
+    proposed: [mcmId, cardtraderId]
+  Majestic Dawn Theme Deck - "Polar Frost":
+    identifiers:
+      tcgplayerProductId: "229132"
+      mcmId: "286589"
+      cardtraderId: "105393"
+    proposed: [mcmId, cardtraderId]

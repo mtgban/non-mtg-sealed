@@ -1,0 +1,11 @@
+code: ST-02-PRE
+products:
+  'Super Pre-Release Starter Deck 2: Worst Generation':
+    identifiers:
+      tcgplayerProductId: "408197"
+      mcmId: "692265"
+      cardtraderId: "244438"
+    proposed: [mcmId, cardtraderId]
+  'Super Pre-Release Starter Deck 2: Worst Generation Display':
+    identifiers:
+      tcgplayerProductId: "408957"

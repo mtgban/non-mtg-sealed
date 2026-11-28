@@ -1,0 +1,20 @@
+code: MACR
+products:
+  Maximum Crisis Booster Box:
+    identifiers:
+      tcgplayerProductId: "130610"
+      mcmId: "295537"
+      cardtraderId: "104159"
+    proposed: [mcmId, cardtraderId]
+  Maximum Crisis Booster Pack:
+    identifiers:
+      tcgplayerProductId: "130611"
+      mcmId: "295538"
+      cardtraderId: "104157"
+    proposed: [mcmId, cardtraderId]
+  'Maximum Crisis: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "133441"
+  'Maximum Crisis: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "133440"

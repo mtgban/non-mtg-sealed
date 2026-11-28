@@ -1,0 +1,36 @@
+code: TCC
+products:
+  Round the Table Blitz Deck - Brevant:
+    identifiers:
+      tcgplayerProductId: "516506"
+      mcmId: "732175"
+      cardtraderId: "262300"
+      scgId: "SLD-FAB-INT-TCCBLITZ-EN-BREVANT"
+    proposed: [mcmId, cardtraderId, scgId]
+  Round the Table Blitz Deck - Ira:
+    identifiers:
+      tcgplayerProductId: "516507"
+      mcmId: "732176"
+      cardtraderId: "262301"
+      scgId: "SLD-FAB-INT-TCCBLITZ-EN-IRA"
+    proposed: [mcmId, cardtraderId, scgId]
+  Round the Table Blitz Deck - Melody:
+    identifiers:
+      tcgplayerProductId: "516505"
+      mcmId: "732174"
+      cardtraderId: "262298"
+      scgId: "SLD-FAB-INT-TCCBLITZ-EN-MELODY"
+    proposed: [mcmId, cardtraderId, scgId]
+  Round the Table Blitz Deck - The Professor:
+    identifiers:
+      tcgplayerProductId: "516504"
+      mcmId: "732173"
+      cardtraderId: "262299"
+      scgId: "SLD-FAB-INT-TCCBLITZ-EN-PROF"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Round the Table: TCCxLSS Deck Set':
+    identifiers:
+      tcgplayerProductId: "516503"
+      mcmId: "732172"
+      cardtraderId: "262297"
+    proposed: [mcmId, cardtraderId]

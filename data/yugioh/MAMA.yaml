@@ -1,0 +1,19 @@
+code: MAMA
+products:
+  Magnificent Mavens Booster Pack:
+    identifiers:
+      tcgplayerProductId: "282045"
+      mcmId: "662999"
+    proposed: [mcmId]
+  Magnificent Mavens Box:
+    identifiers:
+      tcgplayerProductId: "282048"
+      mcmId: "662996"
+      cardtraderId: "221796"
+    proposed: [mcmId, cardtraderId]
+  Magnificent Mavens Box Display:
+    identifiers:
+      tcgplayerProductId: "282050"
+      mcmId: "662997"
+      cardtraderId: "221795"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,45 @@
+code: FPP
+products:
+  First Partner Pack (Alola):
+    identifiers:
+      tcgplayerProductId: "231300"
+      cardtraderId: "280437"
+    proposed: [cardtraderId]
+  First Partner Pack (Galar):
+    identifiers:
+      tcgplayerProductId: "231299"
+      cardtraderId: "280439"
+    proposed: [cardtraderId]
+  First Partner Pack (Hoenn):
+    identifiers:
+      tcgplayerProductId: "231304"
+      cardtraderId: "280434"
+    proposed: [cardtraderId]
+  First Partner Pack (Johto):
+    identifiers:
+      tcgplayerProductId: "231305"
+      cardtraderId: "280433"
+    proposed: [cardtraderId]
+  First Partner Pack (Kalos):
+    identifiers:
+      tcgplayerProductId: "231301"
+      cardtraderId: "280438"
+    proposed: [cardtraderId]
+  First Partner Pack (Kanto):
+    identifiers:
+      tcgplayerProductId: "231306"
+      cardtraderId: "280432"
+    proposed: [cardtraderId]
+  First Partner Pack (Sinnoh):
+    identifiers:
+      tcgplayerProductId: "231303"
+      cardtraderId: "280435"
+    proposed: [cardtraderId]
+  First Partner Pack (Unova):
+    identifiers:
+      tcgplayerProductId: "231302"
+      cardtraderId: "280436"
+    proposed: [cardtraderId]
+  First Partner Packs [Set of 8] + Binder:
+    identifiers:
+      tcgplayerProductId: "261803"

@@ -1,0 +1,8 @@
+code: YS17
+products:
+  Link Strike Starter Deck:
+    identifiers:
+      tcgplayerProductId: "133769"
+      mcmId: "297731"
+      cardtraderId: "104168"
+    proposed: [mcmId, cardtraderId]

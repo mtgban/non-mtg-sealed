@@ -1,0 +1,8 @@
+code: TP2
+products:
+  Tournament Pack 2 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "518662"
+      mcmId: "297424"
+      cardtraderId: "102403"
+    proposed: [mcmId, cardtraderId]

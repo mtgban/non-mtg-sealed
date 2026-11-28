@@ -1,0 +1,14 @@
+code: BLLR
+products:
+  'Battles of Legend: Light''s Revenge Booster Box':
+    identifiers:
+      tcgplayerProductId: "133736"
+      mcmId: "297732"
+      cardtraderId: "104167"
+    proposed: [mcmId, cardtraderId]
+  'Battles of Legend: Light''s Revenge Booster Pack':
+    identifiers:
+      tcgplayerProductId: "133738"
+      mcmId: "297733"
+      cardtraderId: "104166"
+    proposed: [mcmId, cardtraderId]

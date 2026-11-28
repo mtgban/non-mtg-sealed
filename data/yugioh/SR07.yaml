@@ -1,0 +1,11 @@
+code: SR07
+products:
+  Zombie Horde Structure Deck:
+    identifiers:
+      tcgplayerProductId: "176951"
+      mcmId: "363255"
+      cardtraderId: "104349"
+    proposed: [mcmId, cardtraderId]
+  Zombie Horde Structure Deck Display:
+    identifiers:
+      tcgplayerProductId: "176952"

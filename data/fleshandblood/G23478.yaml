@@ -1,0 +1,8 @@
+code: G23478
+products:
+  Part the Mistveil Blitz Deck - Nuu:
+    identifiers:
+      tcgplayerProductId: "543926"
+      mcmId: "773478"
+      cardtraderId: "283389"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,14 @@
+code: LDS1
+products:
+  'Legendary Duelists: Season 1 Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "214984"
+      mcmId: "453233"
+      cardtraderId: "109202"
+    proposed: [mcmId, cardtraderId]
+  'Legendary Duelists: Season 1 Box Display [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "214981"
+  'Legendary Duelists: Season 1 Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "214980"

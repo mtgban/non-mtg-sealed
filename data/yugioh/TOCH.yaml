@@ -1,0 +1,14 @@
+code: TOCH
+products:
+  Toon Chaos Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "214403"
+  Toon Chaos Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "220520"
+  Toon Chaos Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "214404"
+  Toon Chaos Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "220521"

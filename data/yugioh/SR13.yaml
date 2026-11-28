@@ -1,0 +1,13 @@
+code: SR13
+products:
+  Dark World Structure Deck Display [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "283526"
+      mcmId: "669460"
+    proposed: [mcmId]
+  Dark World Structure Deck [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "283525"
+      mcmId: "669459"
+      cardtraderId: "230628"
+    proposed: [mcmId, cardtraderId]

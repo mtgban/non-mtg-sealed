@@ -1,0 +1,14 @@
+code: SHVA
+products:
+  Shadows in Valhalla Booster Box:
+    identifiers:
+      tcgplayerProductId: "173374"
+      mcmId: "361210"
+      cardtraderId: "104335"
+    proposed: [mcmId, cardtraderId]
+  Shadows in Valhalla Booster Pack:
+    identifiers:
+      tcgplayerProductId: "173375"
+      mcmId: "361211"
+      cardtraderId: "169297"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,8 @@
+code: CHN
+products:
+  Monarch Blitz Deck - Chane:
+    identifiers:
+      tcgplayerProductId: "237750"
+      mcmId: "605094"
+      scgId: "SLD-FAB-INT-MONBLITZ-EN-CHANE"
+    proposed: [mcmId, scgId]

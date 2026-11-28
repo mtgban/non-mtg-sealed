@@ -1,0 +1,14 @@
+code: PP01
+products:
+  Premium Pack 1 Booster Box:
+    identifiers:
+      tcgplayerProductId: "57237"
+      mcmId: "263228"
+      cardtraderId: "103526"
+    proposed: [mcmId, cardtraderId]
+  Premium Pack 1 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "177539"
+      mcmId: "263227"
+      cardtraderId: "103525"
+    proposed: [mcmId, cardtraderId]

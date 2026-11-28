@@ -1,0 +1,67 @@
+code: OGN
+products:
+  Origins - Booster Display:
+    identifiers:
+      tcgplayerProductId: "635368"
+      mcmId: "845721"
+      cardtraderId: "330791"
+      scgId: "SLD-RIFT-BBX-OGN-EN"
+      miniaturemarketId: "5989105374e36f3a63ad1129befe23a5"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  Origins - Booster Display Case:
+    identifiers:
+      tcgplayerProductId: "635369"
+      mcmId: "848377"
+      cardtraderId: "330886"
+    proposed: [mcmId, cardtraderId]
+  Origins - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "635366"
+      mcmId: "845728"
+      cardtraderId: "330949"
+    proposed: [mcmId, cardtraderId]
+  Origins - Champion Deck (Jinx):
+    identifiers:
+      tcgplayerProductId: "635371"
+      mcmId: "845733"
+      cardtraderId: "330793"
+      scgId: "SLD-RIFT-INT-OGN-EN-JINX"
+    proposed: [mcmId, cardtraderId, scgId]
+  Origins - Champion Deck (Jinx) Display:
+    identifiers:
+      tcgplayerProductId: "635372"
+  Origins - Champion Deck (Lee Sin):
+    identifiers:
+      tcgplayerProductId: "635375"
+      mcmId: "845734"
+      cardtraderId: "330795"
+      scgId: "SLD-RIFT-INT-OGN-EN-LEE"
+    proposed: [mcmId, cardtraderId, scgId]
+  Origins - Champion Deck (Lee Sin) Display:
+    identifiers:
+      tcgplayerProductId: "635458"
+  Origins - Champion Deck (Viktor):
+    identifiers:
+      tcgplayerProductId: "635374"
+      mcmId: "845735"
+      cardtraderId: "330794"
+      scgId: "SLD-RIFT-INT-OGN-EN-VIKTOR"
+    proposed: [mcmId, cardtraderId, scgId]
+  Origins - Champion Deck (Viktor) Display:
+    identifiers:
+      tcgplayerProductId: "635373"
+  Origins - Nexus Night Promo Pack:
+    identifiers:
+      tcgplayerProductId: "675404"
+      mcmId: "856097"
+      cardtraderId: "357554"
+    proposed: [mcmId, cardtraderId]
+  Origins - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "635459"
+      mcmId: "847069"
+      cardtraderId: "330792"
+    proposed: [mcmId, cardtraderId]
+  Origins - Sleeved Booster Pack Art Bundle [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "690173"

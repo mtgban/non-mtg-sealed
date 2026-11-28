@@ -1,0 +1,14 @@
+code: SP15
+products:
+  Star Pack ARC-V Booster Box:
+    identifiers:
+      tcgplayerProductId: "99781"
+      mcmId: "283159"
+      cardtraderId: "104049"
+    proposed: [mcmId, cardtraderId]
+  Star Pack ARC-V Booster Pack:
+    identifiers:
+      tcgplayerProductId: "99782"
+      mcmId: "283079"
+      cardtraderId: "104048"
+    proposed: [mcmId, cardtraderId]

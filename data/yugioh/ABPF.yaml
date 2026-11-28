@@ -1,0 +1,20 @@
+code: ABPF
+products:
+  Absolute Powerforce - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "57178"
+  Absolute Powerforce - Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "34604"
+  Absolute Powerforce - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "34605"
+  Absolute Powerforce - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "189801"
+  Absolute Powerforce - Special Edition:
+    identifiers:
+      tcgplayerProductId: "57203"
+      mcmId: "254347"
+      cardtraderId: "103671"
+    proposed: [mcmId, cardtraderId]

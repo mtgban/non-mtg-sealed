@@ -1,0 +1,8 @@
+code: YAP1
+products:
+  Anniversary Pack:
+    identifiers:
+      tcgplayerProductId: "272187"
+      mcmId: "287687"
+      cardtraderId: "103581"
+    proposed: [mcmId, cardtraderId]

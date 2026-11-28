@@ -1,0 +1,26 @@
+code: JU
+products:
+  Jungle Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "107598"
+  Jungle Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "107599"
+  Jungle Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "138128"
+  Jungle Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "138129"
+  Jungle Theme Deck - "Power Reserve":
+    identifiers:
+      tcgplayerProductId: "234498"
+      mcmId: "286494"
+      cardtraderId: "105170"
+    proposed: [mcmId, cardtraderId]
+  Jungle Theme Deck - "Water Blast":
+    identifiers:
+      tcgplayerProductId: "234499"
+      mcmId: "286493"
+      cardtraderId: "105171"
+    proposed: [mcmId, cardtraderId]

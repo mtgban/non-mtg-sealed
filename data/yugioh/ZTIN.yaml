@@ -1,0 +1,8 @@
+code: ZTIN
+products:
+  2013 Zexal Collection Tin:
+    identifiers:
+      tcgplayerProductId: "67749"
+      mcmId: "260926"
+      cardtraderId: "103901"
+    proposed: [mcmId, cardtraderId]

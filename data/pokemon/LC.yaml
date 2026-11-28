@@ -1,0 +1,26 @@
+code: LC
+products:
+  Legendary Collection Booster Box:
+    identifiers:
+      tcgplayerProductId: "691155"
+      mcmId: "271888"
+      cardtraderId: "105223"
+    proposed: [mcmId, cardtraderId]
+  Legendary Collection Booster Pack:
+    identifiers:
+      tcgplayerProductId: "138150"
+      mcmId: "271853"
+      cardtraderId: "105222"
+    proposed: [mcmId, cardtraderId]
+  Legendary Collection Theme Deck - "Lava":
+    identifiers:
+      tcgplayerProductId: "450748"
+      mcmId: "286571"
+      cardtraderId: "105225"
+    proposed: [mcmId, cardtraderId]
+  Legendary Collection Theme Deck - "Turmoil":
+    identifiers:
+      tcgplayerProductId: "451094"
+      mcmId: "286570"
+      cardtraderId: "105224"
+    proposed: [mcmId, cardtraderId]

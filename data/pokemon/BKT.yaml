@@ -1,0 +1,157 @@
+code: BKT
+products:
+  Aurorus EX Box:
+    identifiers:
+      tcgplayerProductId: "117278"
+      mcmId: "288907"
+      cardtraderId: "104691"
+    proposed: [mcmId, cardtraderId]
+  BREAKthrough 3 Pack Blister [Celebi]:
+    identifiers:
+      tcgplayerProductId: "108636"
+      mcmId: "586370"
+    proposed: [mcmId]
+  BREAKthrough 3 Pack Blister [Sableye]:
+    identifiers:
+      tcgplayerProductId: "108635"
+      mcmId: "586369"
+    proposed: [mcmId]
+  BREAKthrough Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "531445"
+  BREAKthrough Collector Pin 3 Pack Blister [Mega Blaziken]:
+    identifiers:
+      tcgplayerProductId: "117275"
+  BREAKthrough Collector Pin 3 Pack Blister [Mega Swampert]:
+    identifiers:
+      tcgplayerProductId: "117276"
+  BREAKthrough Legendary Collection (Set of 2):
+    identifiers:
+      tcgplayerProductId: "107117"
+  BREAKthrough Mega Evolution 3 Pin Blister:
+    identifiers:
+      tcgplayerProductId: "107111"
+  BREAKthrough Pin Blisters [Mega Mewtwo] (Set of 2):
+    identifiers:
+      tcgplayerProductId: "107110"
+  BREAKthrough Single Pack Blister [Hawlucha]:
+    identifiers:
+      tcgplayerProductId: "108638"
+  BREAKthrough Single Pack Blister [Jirachi]:
+    identifiers:
+      tcgplayerProductId: "108637"
+  BREAKthrough Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "550675"
+      mcmId: "926215"
+      cardtraderId: "424035"
+    proposed: [mcmId, cardtraderId]
+  BREAKthrough Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276596"
+  BREAKthrough Theme Deck - "Burning Spark" [Raichu]:
+    identifiers:
+      tcgplayerProductId: "107102"
+      mcmId: "285624"
+      cardtraderId: "105669"
+    proposed: [mcmId, cardtraderId]
+  BREAKthrough Theme Deck - "Night Striker" [Noivern]:
+    identifiers:
+      tcgplayerProductId: "107103"
+      mcmId: "285623"
+      cardtraderId: "105670"
+    proposed: [mcmId, cardtraderId]
+  BREAKthrough Three Pack Pin Blisters [Mega Mewtwo X]:
+    identifiers:
+      tcgplayerProductId: "107112"
+  BREAKthrough Three Pack Pin Blisters [Mega Mewtwo Y]:
+    identifiers:
+      tcgplayerProductId: "107113"
+  Break Evolution Box [Empoleon]:
+    identifiers:
+      tcgplayerProductId: "117274"
+      mcmId: "288908"
+      cardtraderId: "104692"
+    proposed: [mcmId, cardtraderId]
+  Elite Trainer Box [Mewtwo X]:
+    identifiers:
+      tcgplayerProductId: "107106"
+      mcmId: "286942"
+      cardtraderId: "105671"
+    proposed: [mcmId, cardtraderId]
+  Elite Trainer Box [Mewtwo Y]:
+    identifiers:
+      tcgplayerProductId: "107107"
+      mcmId: "286946"
+      cardtraderId: "105672"
+    proposed: [mcmId, cardtraderId]
+  Hoopa EX Legendary Collection:
+    identifiers:
+      tcgplayerProductId: "107115"
+      mcmId: "286968"
+      cardtraderId: "104751"
+    proposed: [mcmId, cardtraderId]
+  Mega Aerodactyl EX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "117277"
+      mcmId: "288906"
+      cardtraderId: "104689"
+    proposed: [mcmId, cardtraderId]
+  Mega Blaziken EX & Mega Swampert EX Premium Collection (Set of 2):
+    identifiers:
+      tcgplayerProductId: "107108"
+  Mega Blaziken EX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "107104"
+  Mega Mewtwo Collection (Set of 2):
+    identifiers:
+      tcgplayerProductId: "107116"
+  Mega Mewtwo Collection [Mega Mewtwo X]:
+    identifiers:
+      tcgplayerProductId: "107118"
+      mcmId: "867612"
+      cardtraderId: "367449"
+    proposed: [mcmId, cardtraderId]
+  Mega Mewtwo Collection [Mega Mewtwo Y]:
+    identifiers:
+      tcgplayerProductId: "107119"
+      mcmId: "867613"
+      cardtraderId: "367448"
+    proposed: [mcmId, cardtraderId]
+  Mega Swampert EX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "107105"
+  Pikachu EX Legendary Collection:
+    identifiers:
+      tcgplayerProductId: "107114"
+      mcmId: "286967"
+      cardtraderId: "104750"
+    proposed: [mcmId, cardtraderId]
+  XY 3 Pack Blister [Xerneas]:
+    identifiers:
+      tcgplayerProductId: "228155"
+      mcmId: "716234"
+    proposed: [mcmId]
+  XY 3 Pack Blister [Yveltal]:
+    identifiers:
+      tcgplayerProductId: "228154"
+      mcmId: "716235"
+    proposed: [mcmId]
+  XY BREAKthrough Booster Box:
+    identifiers:
+      tcgplayerProductId: "107101"
+      mcmId: "285575"
+      cardtraderId: "105668"
+    proposed: [mcmId, cardtraderId]
+  XY BREAKthrough Booster Pack:
+    identifiers:
+      tcgplayerProductId: "107666"
+      mcmId: "285574"
+      cardtraderId: "105667"
+    proposed: [mcmId, cardtraderId]
+  XY BREAKthrough Collector Chest:
+    identifiers:
+      tcgplayerProductId: "107109"
+  XY BREAKthrough Pin Collection [Zoroark]:
+    identifiers:
+      tcgplayerProductId: "229477"

@@ -1,0 +1,10 @@
+code: SDLI
+products:
+  Realm of Light Structure Deck:
+    identifiers:
+      tcgplayerProductId: "91027"
+      mcmId: "267620"
+    proposed: [mcmId]
+  Realm of Light Structure Deck Display Box:
+    identifiers:
+      tcgplayerProductId: "91028"

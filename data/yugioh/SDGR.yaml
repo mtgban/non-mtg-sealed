@@ -1,0 +1,8 @@
+code: SDGR
+products:
+  Geargia Rampage Structure Deck:
+    identifiers:
+      tcgplayerProductId: "93523"
+      mcmId: "269777"
+      cardtraderId: "104006"
+    proposed: [mcmId, cardtraderId]

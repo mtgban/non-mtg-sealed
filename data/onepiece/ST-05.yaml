@@ -1,0 +1,14 @@
+code: ST-05
+products:
+  'Starter Deck 5: Film Edition':
+    identifiers:
+      tcgplayerProductId: "455859"
+      mcmId: "695261"
+      cardtraderId: "244439"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 5: Film Edition Display':
+    identifiers:
+      tcgplayerProductId: "455860"
+  'Starter Deck 5: Film Edition Display Case':
+    identifiers:
+      tcgplayerProductId: "477332"

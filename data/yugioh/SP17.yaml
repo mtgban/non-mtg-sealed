@@ -1,0 +1,14 @@
+code: SP17
+products:
+  Star Pack - Battle Royal Booster Box:
+    identifiers:
+      tcgplayerProductId: "163861"
+      mcmId: "295535"
+      cardtraderId: "104148"
+    proposed: [mcmId, cardtraderId]
+  Star Pack - Battle Royal Booster Pack:
+    identifiers:
+      tcgplayerProductId: "163860"
+      mcmId: "295536"
+      cardtraderId: "104147"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,20 @@
+code: SS
+products:
+  Sandstorm Booster Box:
+    identifiers:
+      tcgplayerProductId: "98564"
+      mcmId: "271919"
+      cardtraderId: "105245"
+    proposed: [mcmId, cardtraderId]
+  Sandstorm Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98565"
+      mcmId: "271885"
+      cardtraderId: "105244"
+    proposed: [mcmId, cardtraderId]
+  Sandstorm Theme Deck - "Caravan":
+    identifiers:
+      tcgplayerProductId: "234511"
+      mcmId: "286515"
+      cardtraderId: "105247"
+    proposed: [mcmId, cardtraderId]

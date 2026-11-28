@@ -1,0 +1,93 @@
+code: PHF
+products:
+  Collector Chest:
+    identifiers:
+      tcgplayerProductId: "97788"
+      mcmId: "709528"
+      cardtraderId: "255243"
+    proposed: [mcmId, cardtraderId]
+  Gallade EX Box:
+    identifiers:
+      tcgplayerProductId: "97794"
+      mcmId: "286999"
+      cardtraderId: "104776"
+    proposed: [mcmId, cardtraderId]
+  Hoenn Collection [Primal Groudon EX]:
+    identifiers:
+      tcgplayerProductId: "97789"
+      mcmId: "286969"
+      cardtraderId: "104753"
+    proposed: [mcmId, cardtraderId]
+  Hoenn Collection [Primal Kyogre EX]:
+    identifiers:
+      tcgplayerProductId: "97790"
+      mcmId: "286970"
+      cardtraderId: "104755"
+    proposed: [mcmId, cardtraderId]
+  Mega Diancie EX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "97793"
+  Mega Metagross EX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "97791"
+  Phantom Forces 3 Pack Blister [Darkrai]:
+    identifiers:
+      tcgplayerProductId: "97785"
+      mcmId: "586399"
+    proposed: [mcmId]
+  Phantom Forces 3 Pack Blister [Shiftry]:
+    identifiers:
+      tcgplayerProductId: "97784"
+      mcmId: "586398"
+    proposed: [mcmId]
+  Phantom Forces Collector's Pin 3 Pack Blister [Mega Gengar]:
+    identifiers:
+      tcgplayerProductId: "97795"
+  Phantom Forces Collector's Pin 3 Pack Blister [Mega Kangaskhan]:
+    identifiers:
+      tcgplayerProductId: "97796"
+  Phantom Forces Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "97786"
+      mcmId: "286949"
+      cardtraderId: "105621"
+    proposed: [mcmId, cardtraderId]
+  Phantom Forces Single Pack Blister [Greninja]:
+    identifiers:
+      tcgplayerProductId: "97787"
+  Phantom Forces Single Pack Blister [Talonflame]:
+    identifiers:
+      tcgplayerProductId: "177867"
+  Phantom Forces Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "550676"
+      mcmId: "926219"
+      cardtraderId: "424068"
+    proposed: [mcmId, cardtraderId]
+  Phantom Forces Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276592"
+  Phantom Forces Theme Deck - "Bolt Twister" [Galvantula]:
+    identifiers:
+      tcgplayerProductId: "94625"
+      mcmId: "286624"
+      cardtraderId: "105620"
+    proposed: [mcmId, cardtraderId]
+  Phantom Forces Theme Deck - "Burning Winds" [Talonflame]:
+    identifiers:
+      tcgplayerProductId: "94624"
+      mcmId: "286623"
+      cardtraderId: "105619"
+    proposed: [mcmId, cardtraderId]
+  XY Phantom Forces Booster Box:
+    identifiers:
+      tcgplayerProductId: "94623"
+      mcmId: "271440"
+      cardtraderId: "105618"
+    proposed: [mcmId, cardtraderId]
+  XY Phantom Forces Booster Pack:
+    identifiers:
+      tcgplayerProductId: "94622"
+      mcmId: "271439"
+      cardtraderId: "105617"
+    proposed: [mcmId, cardtraderId]

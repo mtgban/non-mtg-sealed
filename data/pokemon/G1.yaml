@@ -1,0 +1,44 @@
+code: G1
+products:
+  Gym Heroes Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "208707"
+      mcmId: "271926"
+      cardtraderId: "105194"
+    proposed: [mcmId, cardtraderId]
+  Gym Heroes Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "208708"
+  Gym Heroes Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "138137"
+      mcmId: "271872"
+      cardtraderId: "105193"
+    proposed: [mcmId, cardtraderId]
+  Gym Heroes Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "138138"
+  Gym Heroes Theme Deck - "Brock":
+    identifiers:
+      tcgplayerProductId: "234502"
+      mcmId: "286504"
+      cardtraderId: "105195"
+    proposed: [mcmId, cardtraderId]
+  Gym Heroes Theme Deck - "Erika":
+    identifiers:
+      tcgplayerProductId: "234503"
+      mcmId: "286507"
+      cardtraderId: "105198"
+    proposed: [mcmId, cardtraderId]
+  Gym Heroes Theme Deck - "Lt. Surge":
+    identifiers:
+      tcgplayerProductId: "451095"
+      mcmId: "286506"
+      cardtraderId: "105197"
+    proposed: [mcmId, cardtraderId]
+  Gym Heroes Theme Deck - "Misty":
+    identifiers:
+      tcgplayerProductId: "234501"
+      mcmId: "286505"
+      cardtraderId: "105196"
+    proposed: [mcmId, cardtraderId]

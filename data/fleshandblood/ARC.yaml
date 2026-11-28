@@ -1,0 +1,39 @@
+code: ARC
+products:
+  Arcane Rising Booster Box Case [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "224720"
+      scgId: "SLD-FAB-BBX-ARCCASE-EN-1ST"
+    proposed: [scgId]
+  Arcane Rising Booster Box Case [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "224729"
+      mcmId: "656175"
+    proposed: [mcmId]
+  Arcane Rising Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "224721"
+      mcmId: "605083"
+      cardtraderId: "215626"
+      scgId: "SLD-FAB-BBX-ARC-EN-1ST"
+    proposed: [mcmId, cardtraderId, scgId]
+  Arcane Rising Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "224730"
+      mcmId: "605084"
+      cardtraderId: "157310"
+    proposed: [mcmId, cardtraderId]
+  Arcane Rising Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "224722"
+      mcmId: "605073"
+      cardtraderId: "215627"
+      scgId: "SLD-FAB-PCK-ARC-EN-1ST"
+    proposed: [mcmId, cardtraderId, scgId]
+  Arcane Rising Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "224731"
+      mcmId: "605074"
+      cardtraderId: "157311"
+      scgId: "SLD-FAB-PCK-ARC-EN-UNL"
+    proposed: [mcmId, cardtraderId, scgId]

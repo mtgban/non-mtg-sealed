@@ -1,0 +1,14 @@
+code: AST
+products:
+  Ancient Sanctuary - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "57223"
+  Ancient Sanctuary - Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "216725"
+  Ancient Sanctuary - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "216726"
+  Ancient Sanctuary - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "216727"

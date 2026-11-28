@@ -1,0 +1,9 @@
+code: G23392
+products:
+  Heavy Hitters Blitz Deck - Victor:
+    identifiers:
+      tcgplayerProductId: "532121"
+      mcmId: "760077"
+      cardtraderId: "272597"
+      scgId: "SLD-FAB-INT-HVYBLITZ-EN-VICTOR"
+    proposed: [mcmId, cardtraderId, scgId]

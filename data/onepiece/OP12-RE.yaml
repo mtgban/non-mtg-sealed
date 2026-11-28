@@ -1,0 +1,8 @@
+code: OP12-RE
+products:
+  Legacy of the Master - Release Event Pack:
+    identifiers:
+      tcgplayerProductId: "649244"
+      mcmId: "843121"
+      cardtraderId: "388515"
+    proposed: [mcmId, cardtraderId]

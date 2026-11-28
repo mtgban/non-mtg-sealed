@@ -1,0 +1,8 @@
+code: OP03-PRE
+products:
+  Pillars of Strength - Pre-Release Pack:
+    identifiers:
+      tcgplayerProductId: "502624"
+      mcmId: "719923"
+      cardtraderId: "268777"
+    proposed: [mcmId, cardtraderId]

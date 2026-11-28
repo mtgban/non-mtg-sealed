@@ -1,0 +1,8 @@
+code: YS18
+products:
+  Codebreaker Starter Deck:
+    identifiers:
+      tcgplayerProductId: "169427"
+      mcmId: "327193"
+      cardtraderId: "104325"
+    proposed: [mcmId, cardtraderId]

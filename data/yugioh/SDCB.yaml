@@ -1,0 +1,14 @@
+code: SDCB
+products:
+  Legend of the Crystal Beasts Structure Deck Display:
+    identifiers:
+      tcgplayerProductId: "275361"
+      mcmId: "652786"
+      cardtraderId: "221798"
+    proposed: [mcmId, cardtraderId]
+  Legend of the Crystal Beasts Structure Deck [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "275360"
+      mcmId: "652778"
+      cardtraderId: "221797"
+    proposed: [mcmId, cardtraderId]

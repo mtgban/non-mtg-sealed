@@ -1,0 +1,11 @@
+code: DR04
+products:
+  Dark Revelation 4 - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "133798"
+      mcmId: "230028"
+      cardtraderId: "103529"
+    proposed: [mcmId, cardtraderId]
+  Dark Revelation 4 box - Light & Darkness Power Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "133799"

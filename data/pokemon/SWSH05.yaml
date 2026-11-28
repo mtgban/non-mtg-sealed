@@ -1,0 +1,157 @@
+code: SWSH05
+products:
+  Battle Styles 3 Pack Blister [Eevee]:
+    identifiers:
+      tcgplayerProductId: "229283"
+      mcmId: "585749"
+      cardtraderId: "311098"
+    proposed: [mcmId, cardtraderId]
+  Battle Styles 3 Pack Blister [Jolteon]:
+    identifiers:
+      tcgplayerProductId: "229282"
+      mcmId: "585751"
+      cardtraderId: "311097"
+    proposed: [mcmId, cardtraderId]
+  Battle Styles Booster Box:
+    identifiers:
+      tcgplayerProductId: "229277"
+      mcmId: "527430"
+    proposed: [mcmId]
+  Battle Styles Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "233335"
+      mcmId: "668179"
+    proposed: [mcmId]
+  Battle Styles Booster Pack:
+    identifiers:
+      tcgplayerProductId: "229276"
+      mcmId: "527435"
+      cardtraderId: "151640"
+    proposed: [mcmId, cardtraderId]
+  Battle Styles Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "265321"
+  Battle Styles Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "229278"
+      mcmId: "544801"
+    proposed: [mcmId]
+  Battle Styles Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "229279"
+  Battle Styles Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "235284"
+      mcmId: "873114"
+    proposed: [mcmId]
+  Battle Styles Elite Trainer Box [Rapid Strike Urshifu] (Blue):
+    identifiers:
+      tcgplayerProductId: "229285"
+      mcmId: "527685"
+      cardtraderId: "151643"
+    proposed: [mcmId, cardtraderId]
+  Battle Styles Elite Trainer Box [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "244414"
+  Battle Styles Elite Trainer Box [Single Strike Urshifu] (Red):
+    identifiers:
+      tcgplayerProductId: "229284"
+      mcmId: "527425"
+      cardtraderId: "151642"
+    proposed: [mcmId, cardtraderId]
+  Battle Styles Premium Checklane Blister [Corviknight]:
+    identifiers:
+      tcgplayerProductId: "230192"
+      mcmId: "585732"
+      cardtraderId: "311096"
+    proposed: [mcmId, cardtraderId]
+  Battle Styles Premium Checklane Blister [Golisopod]:
+    identifiers:
+      tcgplayerProductId: "236457"
+      mcmId: "585733"
+      cardtraderId: "311092"
+    proposed: [mcmId, cardtraderId]
+  Battle Styles Premium Checklane Blister [Toxtricity]:
+    identifiers:
+      tcgplayerProductId: "236458"
+      mcmId: "585746"
+      cardtraderId: "311094"
+    proposed: [mcmId, cardtraderId]
+  Battle Styles Premium Checklane Blister [Tyranitar]:
+    identifiers:
+      tcgplayerProductId: "230191"
+      mcmId: "585731"
+      cardtraderId: "311091"
+    proposed: [mcmId, cardtraderId]
+  Battle Styles Single Pack Blister [Arrokuda]:
+    identifiers:
+      tcgplayerProductId: "229281"
+      mcmId: "585730"
+      cardtraderId: "311093"
+    proposed: [mcmId, cardtraderId]
+  Battle Styles Single Pack Blister [Charmander]:
+    identifiers:
+      tcgplayerProductId: "229280"
+      mcmId: "585729"
+      cardtraderId: "311095"
+    proposed: [mcmId, cardtraderId]
+  Battle Styles Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "680964"
+      mcmId: "674716"
+    proposed: [mcmId]
+  Battle Styles Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "251879"
+      mcmId: "674706"
+      cardtraderId: "424039"
+    proposed: [mcmId, cardtraderId]
+  Battle Styles Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "487794"
+  Galarian Rapidash V Box:
+    identifiers:
+      tcgplayerProductId: "233359"
+      mcmId: "546821"
+      cardtraderId: "200858"
+    proposed: [mcmId, cardtraderId]
+  Rapid Strike Urshifu V Box:
+    identifiers:
+      tcgplayerProductId: "231296"
+      mcmId: "546831"
+      cardtraderId: "200855"
+    proposed: [mcmId, cardtraderId]
+  Single Strike Urshifu V Box:
+    identifiers:
+      tcgplayerProductId: "231297"
+      mcmId: "546826"
+      cardtraderId: "200864"
+    proposed: [mcmId, cardtraderId]
+  Spring 2021 Collector's Chest Tin:
+    identifiers:
+      tcgplayerProductId: "231293"
+  V Strikers Tin [Empoleon V]:
+    identifiers:
+      tcgplayerProductId: "236378"
+      cardtraderId: "311105"
+    proposed: [cardtraderId]
+  V Strikers Tin [Empoleon V] (International Version):
+    identifiers:
+      tcgplayerProductId: "238637"
+      mcmId: "547841"
+      cardtraderId: "311104"
+    proposed: [mcmId, cardtraderId]
+  V Strikers Tin [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "257189"
+  V Strikers Tin [Tyranitar V]:
+    identifiers:
+      tcgplayerProductId: "236377"
+      cardtraderId: "311107"
+    proposed: [cardtraderId]
+  V Strikers Tin [Tyranitar V] (International Version):
+    identifiers:
+      tcgplayerProductId: "238638"
+      mcmId: "547846"
+      cardtraderId: "311106"
+    proposed: [mcmId, cardtraderId]

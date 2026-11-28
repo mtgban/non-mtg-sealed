@@ -1,0 +1,74 @@
+code: "6"
+products:
+  'Disney Lorcana: Azurite Sea Booster Box':
+    identifiers:
+      tcgplayerProductId: "578093"
+      mcmId: "787719"
+      cardtraderId: "302010"
+      scgId: "SLD-LOR-BBX-006-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Azurite Sea Booster Box Case':
+    identifiers:
+      tcgplayerProductId: "578094"
+      mcmId: "787720"
+      cardtraderId: "302019"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Azurite Sea Booster Pack':
+    identifiers:
+      tcgplayerProductId: "578095"
+      mcmId: "787717"
+      cardtraderId: "302011"
+      scgId: "SLD-LOR-PCK-006-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Azurite Sea Illumineer''s Trove':
+    identifiers:
+      tcgplayerProductId: "578121"
+      mcmId: "787733"
+      cardtraderId: "302017"
+      scgId: "SLD-LOR-TRV-006-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Azurite Sea Illumineer''s Trove Case':
+    identifiers:
+      tcgplayerProductId: "690741"
+  'Disney Lorcana: Azurite Sea Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "593831"
+      mcmId: "787718"
+      cardtraderId: "302012"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Azurite Sea Sleeved Booster Pack Art Bundle [Set of 3]':
+    identifiers:
+      tcgplayerProductId: "593832"
+  'Disney Lorcana: Azurite Sea Starter Deck (Amber & Ruby)':
+    identifiers:
+      tcgplayerProductId: "578123"
+      mcmId: "787721"
+      cardtraderId: "302014"
+      scgId: "SLD-LOR-INT-006-AMBERRUBY"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Azurite Sea Starter Deck (Emerald & Sapphire)':
+    identifiers:
+      tcgplayerProductId: "578124"
+      mcmId: "787722"
+      cardtraderId: "302015"
+      scgId: "SLD-LOR-INT-006-EMERALDSAPPHIRE"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Azurite Sea Starter Deck Display':
+    identifiers:
+      tcgplayerProductId: "578128"
+      mcmId: "787724"
+      cardtraderId: "302013"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Azurite Sea Starter Deck [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "578125"
+      mcmId: "787723"
+      cardtraderId: "302016"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Stitch Collector''s Gift Set':
+    identifiers:
+      tcgplayerProductId: "578122"
+      mcmId: "787736"
+      cardtraderId: "302018"
+      scgId: "SLD-LOR-BXS-006COLLECTORS-EN"
+    proposed: [mcmId, cardtraderId, scgId]

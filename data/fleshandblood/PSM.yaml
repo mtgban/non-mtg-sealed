@@ -1,0 +1,8 @@
+code: PSM
+products:
+  Monarch Blitz Deck - Prism:
+    identifiers:
+      tcgplayerProductId: "237758"
+      mcmId: "605096"
+      scgId: "SLD-FAB-INT-MONBLITZ-EN-PRISM"
+    proposed: [mcmId, scgId]

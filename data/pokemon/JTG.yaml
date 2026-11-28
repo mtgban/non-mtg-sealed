@@ -1,0 +1,131 @@
+code: JTG
+products:
+  Journey Together 3 Pack Blister [Scrafty]:
+    identifiers:
+      tcgplayerProductId: "610948"
+      mcmId: "805586"
+      cardtraderId: "316526"
+    proposed: [mcmId, cardtraderId]
+  Journey Together 3 Pack Blister [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "631972"
+  Journey Together 3 Pack Blister [Yanmega]:
+    identifiers:
+      tcgplayerProductId: "610940"
+      mcmId: "805585"
+      cardtraderId: "316525"
+    proposed: [mcmId, cardtraderId]
+  Journey Together Booster Box:
+    identifiers:
+      tcgplayerProductId: "610931"
+      mcmId: "805579"
+    proposed: [mcmId]
+  Journey Together Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "614449"
+      mcmId: "805582"
+      cardtraderId: "328127"
+    proposed: [mcmId, cardtraderId]
+  Journey Together Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "610953"
+      mcmId: "805584"
+      cardtraderId: "316518"
+    proposed: [mcmId, cardtraderId]
+  Journey Together Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "625584"
+  Journey Together Booster Pack:
+    identifiers:
+      tcgplayerProductId: "610935"
+      mcmId: "805575"
+      cardtraderId: "316519"
+    proposed: [mcmId, cardtraderId]
+  Journey Together Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "626660"
+  Journey Together Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "610954"
+      mcmId: "805591"
+    proposed: [mcmId]
+  Journey Together Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "629568"
+      cardtraderId: "316524"
+    proposed: [cardtraderId]
+  Journey Together Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "610930"
+      mcmId: "805593"
+      cardtraderId: "316521"
+    proposed: [mcmId, cardtraderId]
+  Journey Together Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "614450"
+      mcmId: "805595"
+    proposed: [mcmId]
+  Journey Together Enhanced Booster Box:
+    identifiers:
+      tcgplayerProductId: "623628"
+      mcmId: "805580"
+      cardtraderId: "316517"
+    proposed: [mcmId, cardtraderId]
+  Journey Together Enhanced Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "625583"
+      mcmId: "835599"
+      cardtraderId: "328128"
+    proposed: [mcmId, cardtraderId]
+  Journey Together Fun Pack:
+    identifiers:
+      tcgplayerProductId: "647762"
+      mcmId: "805578"
+    proposed: [mcmId]
+  Journey Together Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "649492"
+  Journey Together Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "610929"
+      mcmId: "805594"
+      cardtraderId: "316522"
+    proposed: [mcmId, cardtraderId]
+  Journey Together Premium Checklane Blister [Klinklang]:
+    identifiers:
+      tcgplayerProductId: "610952"
+      mcmId: "805590"
+      cardtraderId: "316530"
+    proposed: [mcmId, cardtraderId]
+  Journey Together Premium Checklane Blister [Rhyperior]:
+    identifiers:
+      tcgplayerProductId: "610951"
+      mcmId: "805589"
+      cardtraderId: "316529"
+    proposed: [mcmId, cardtraderId]
+  Journey Together Single Pack Blister [Archaludon]:
+    identifiers:
+      tcgplayerProductId: "626562"
+  Journey Together Single Pack Blister [Melmetal]:
+    identifiers:
+      tcgplayerProductId: "626630"
+  Journey Together Single Pack Blister [Scraggy]:
+    identifiers:
+      tcgplayerProductId: "610949"
+  Journey Together Single Pack Blister [Yanma]:
+    identifiers:
+      tcgplayerProductId: "610950"
+  Journey Together Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "624925"
+      mcmId: "805583"
+    proposed: [mcmId]
+  Journey Together Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "610934"
+      mcmId: "805576"
+      cardtraderId: "316520"
+    proposed: [mcmId, cardtraderId]
+  Journey Together Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "626659"

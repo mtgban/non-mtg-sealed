@@ -1,0 +1,12 @@
+code: ST-36
+products:
+  'Starter Deck 36: YELLOW Eustass"Captain"Kid':
+    identifiers:
+      tcgplayerProductId: "704897"
+      mcmId: "897435"
+      cardtraderId: "400458"
+      miniaturemarketId: "019cbf3ba52470a88308a1f68cf0ad58"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  'Starter Deck 36: YELLOW Eustass"Captain"Kid Display':
+    identifiers:
+      tcgplayerProductId: "704896"

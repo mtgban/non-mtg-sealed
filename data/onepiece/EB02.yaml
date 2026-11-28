@@ -1,0 +1,14 @@
+code: EB02
+products:
+  'Extra Booster: Anime 25th Collection Box':
+    identifiers:
+      tcgplayerProductId: "594069"
+      mcmId: "809496"
+      cardtraderId: "323575"
+    proposed: [mcmId, cardtraderId]
+  'Extra Booster: Anime 25th Collection Box Case':
+    identifiers:
+      tcgplayerProductId: "594070"
+  'Extra Booster: Anime 25th Collection Pack':
+    identifiers:
+      tcgplayerProductId: "594068"

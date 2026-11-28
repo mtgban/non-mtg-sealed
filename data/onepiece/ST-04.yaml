@@ -1,0 +1,11 @@
+code: ST-04
+products:
+  'Starter Deck 4: Animal Kingdom Pirates':
+    identifiers:
+      tcgplayerProductId: "288224"
+      mcmId: "692259"
+      cardtraderId: "244395"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 4: Animal Kingdom Pirates Display':
+    identifiers:
+      tcgplayerProductId: "288223"

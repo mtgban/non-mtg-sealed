@@ -1,0 +1,130 @@
+code: SHF
+products:
+  Shining Fates Booster Pack:
+    identifiers:
+      tcgplayerProductId: "232636"
+      mcmId: "526125"
+      cardtraderId: "151476"
+    proposed: [mcmId, cardtraderId]
+  Shining Fates Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "265320"
+  Shining Fates Collection Pikachu V Case:
+    identifiers:
+      tcgplayerProductId: "268484"
+  Shining Fates Collection [Pikachu V]:
+    identifiers:
+      tcgplayerProductId: "228825"
+      mcmId: "526080"
+      cardtraderId: "151489"
+    proposed: [mcmId, cardtraderId]
+  Shining Fates Collection [Shiny Boltund V]:
+    identifiers:
+      tcgplayerProductId: "240191"
+  Shining Fates Collection [Shiny Cramorant V]:
+    identifiers:
+      tcgplayerProductId: "240190"
+  Shining Fates Collection [Shiny Eldegoss V]:
+    identifiers:
+      tcgplayerProductId: "240192"
+  Shining Fates Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "228821"
+      mcmId: "526120"
+      cardtraderId: "151477"
+    proposed: [mcmId, cardtraderId]
+  Shining Fates Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "266962"
+      mcmId: "690877"
+    proposed: [mcmId]
+  Shining Fates Mad Party Pin Collection Display:
+    identifiers:
+      tcgplayerProductId: "233315"
+      mcmId: "580607"
+      cardtraderId: "200816"
+    proposed: [mcmId, cardtraderId]
+  Shining Fates Mad Party Pin Collection [Bunnelby]:
+    identifiers:
+      tcgplayerProductId: "228826"
+      mcmId: "526100"
+      cardtraderId: "151486"
+    proposed: [mcmId, cardtraderId]
+  Shining Fates Mad Party Pin Collection [Dedenne]:
+    identifiers:
+      tcgplayerProductId: "228827"
+      mcmId: "526105"
+      cardtraderId: "151487"
+    proposed: [mcmId, cardtraderId]
+  Shining Fates Mad Party Pin Collection [Galarian Mr. Rime]:
+    identifiers:
+      tcgplayerProductId: "228828"
+      mcmId: "526110"
+      cardtraderId: "151490"
+    proposed: [mcmId, cardtraderId]
+  Shining Fates Mad Party Pin Collection [Polteageist]:
+    identifiers:
+      tcgplayerProductId: "228829"
+      mcmId: "526115"
+      cardtraderId: "151491"
+    proposed: [mcmId, cardtraderId]
+  Shining Fates Mad Party Pin Collection [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "238606"
+  Shining Fates Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "230961"
+      mcmId: "765076"
+      cardtraderId: "297684"
+    proposed: [mcmId, cardtraderId]
+  Shining Fates Mini Tin [Celebi]:
+    identifiers:
+      tcgplayerProductId: "230958"
+  Shining Fates Mini Tin [Kyogre]:
+    identifiers:
+      tcgplayerProductId: "230960"
+  Shining Fates Mini Tin [Manaphy]:
+    identifiers:
+      tcgplayerProductId: "230959"
+  Shining Fates Mini Tin [Reshiram]:
+    identifiers:
+      tcgplayerProductId: "230956"
+  Shining Fates Mini Tin [Zarude]:
+    identifiers:
+      tcgplayerProductId: "230957"
+  Shining Fates Premium Collection [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "284772"
+  Shining Fates Premium Collection [Shiny Crobat]:
+    identifiers:
+      tcgplayerProductId: "230391"
+      mcmId: "526075"
+      cardtraderId: "151488"
+    proposed: [mcmId, cardtraderId]
+  Shining Fates Premium Collection [Shiny Dragapult]:
+    identifiers:
+      tcgplayerProductId: "230392"
+      mcmId: "526070"
+      cardtraderId: "151492"
+    proposed: [mcmId, cardtraderId]
+  Shining Fates V Tin Case:
+    identifiers:
+      tcgplayerProductId: "268482"
+  Shining Fates V Tin [Boltund V]:
+    identifiers:
+      tcgplayerProductId: "228823"
+      mcmId: "526090"
+      cardtraderId: "151478"
+    proposed: [mcmId, cardtraderId]
+  Shining Fates V Tin [Cramorant V]:
+    identifiers:
+      tcgplayerProductId: "228824"
+      mcmId: "526095"
+      cardtraderId: "151479"
+    proposed: [mcmId, cardtraderId]
+  Shining Fates V Tin [Eldegoss V]:
+    identifiers:
+      tcgplayerProductId: "228822"
+      mcmId: "526085"
+      cardtraderId: "151480"
+    proposed: [mcmId, cardtraderId]

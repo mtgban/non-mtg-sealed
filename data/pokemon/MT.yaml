@@ -1,0 +1,26 @@
+code: MT
+products:
+  Mysterious Treasures Booster Box:
+    identifiers:
+      tcgplayerProductId: "98560"
+      mcmId: "271904"
+      cardtraderId: "105362"
+    proposed: [mcmId, cardtraderId]
+  Mysterious Treasures Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98561"
+      mcmId: "271837"
+      cardtraderId: "105361"
+    proposed: [mcmId, cardtraderId]
+  Mysterious Treasures Theme Deck - "Armor Fortress":
+    identifiers:
+      tcgplayerProductId: "229177"
+      mcmId: "286581"
+      cardtraderId: "105363"
+    proposed: [mcmId, cardtraderId]
+  Mysterious Treasures Theme Deck - "Skull Charge":
+    identifiers:
+      tcgplayerProductId: "229176"
+      mcmId: "286582"
+      cardtraderId: "105364"
+    proposed: [mcmId, cardtraderId]

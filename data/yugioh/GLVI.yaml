@@ -1,0 +1,14 @@
+code: GLVI
+products:
+  Glorious Victors Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "713238"
+      mcmId: "922479"
+      cardtraderId: "418955"
+    proposed: [mcmId, cardtraderId]
+  Glorious Victors Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "713237"
+      mcmId: "922478"
+      cardtraderId: "418954"
+    proposed: [mcmId, cardtraderId]

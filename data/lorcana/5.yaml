@@ -1,0 +1,77 @@
+code: "5"
+products:
+  'Disney Lorcana: Gateway':
+    identifiers:
+      tcgplayerProductId: "555143"
+      mcmId: "767755"
+      cardtraderId: "291178"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Gateway Case':
+    identifiers:
+      tcgplayerProductId: "564487"
+  'Disney Lorcana: Shimmering Skies Booster Box':
+    identifiers:
+      tcgplayerProductId: "555130"
+      mcmId: "774471"
+      cardtraderId: "291169"
+      scgId: "SLD-LOR-BBX-005-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Shimmering Skies Booster Box Case':
+    identifiers:
+      tcgplayerProductId: "555131"
+      mcmId: "774472"
+      cardtraderId: "291170"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Shimmering Skies Booster Pack':
+    identifiers:
+      tcgplayerProductId: "555142"
+      mcmId: "774469"
+      cardtraderId: "291171"
+      scgId: "SLD-LOR-PCK-005-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Shimmering Skies Illumineer''s Trove':
+    identifiers:
+      tcgplayerProductId: "555148"
+      mcmId: "774473"
+      cardtraderId: "291177"
+      scgId: "SLD-LOR-TRV-005-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Shimmering Skies Illumineer''s Trove Case':
+    identifiers:
+      tcgplayerProductId: "690740"
+  'Disney Lorcana: Shimmering Skies Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "565133"
+      mcmId: "774470"
+      cardtraderId: "291172"
+      miniaturemarketId: "01a001b937727337884665caa7993adb"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  'Disney Lorcana: Shimmering Skies Sleeved Booster Pack Art Bundle [Set of 3]':
+    identifiers:
+      tcgplayerProductId: "565134"
+  'Disney Lorcana: Shimmering Skies Starter Deck (Amethyst & Ruby)':
+    identifiers:
+      tcgplayerProductId: "555144"
+      mcmId: "774474"
+      cardtraderId: "291176"
+      scgId: "SLD-LOR-INT-005-AMETHYSTRUBY"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Shimmering Skies Starter Deck (Emerald & Steel)':
+    identifiers:
+      tcgplayerProductId: "555145"
+      mcmId: "774475"
+      cardtraderId: "291175"
+      scgId: "SLD-LOR-INT-005-EMERALDSTEEL"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Shimmering Skies Starter Deck Display':
+    identifiers:
+      tcgplayerProductId: "555146"
+      mcmId: "774482"
+      cardtraderId: "291173"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Shimmering Skies Starter Deck [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "555147"
+      mcmId: "774479"
+      cardtraderId: "291174"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,17 @@
+code: RA04
+products:
+  Quarter Century Stampede Booster Box:
+    identifiers:
+      tcgplayerProductId: "605103"
+      mcmId: "804152"
+      cardtraderId: "314263"
+    proposed: [mcmId, cardtraderId]
+  Quarter Century Stampede Booster Pack:
+    identifiers:
+      tcgplayerProductId: "605104"
+      mcmId: "804151"
+      cardtraderId: "314261"
+    proposed: [mcmId, cardtraderId]
+  Quarter Century Stampede Tuck Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "628279"

@@ -1,0 +1,11 @@
+code: VBX
+products:
+  Machine Madness Value Box:
+    identifiers:
+      tcgplayerProductId: "180999"
+  Silver Dragon Value Box:
+    identifiers:
+      tcgplayerProductId: "71185"
+      mcmId: "264001"
+      cardtraderId: "103936"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,20 @@
+code: BPT-1341
+products:
+  '2002 Collectors Tin: Joey Wheeler & B. Skull Dragon':
+    identifiers:
+      tcgplayerProductId: "206881"
+  '2002 Collectors Tin: Joey Wheeler & Red-Eyes B. Dragon':
+    identifiers:
+      tcgplayerProductId: "206880"
+  '2002 Collectors Tin: Seto Kaiba & Blue-Eyes White Dragon':
+    identifiers:
+      tcgplayerProductId: "206878"
+  '2002 Collectors Tin: Seto Kaiba & Lord of D.':
+    identifiers:
+      tcgplayerProductId: "206879"
+  '2002 Collectors Tin: Yami Yugi & Dark Magician':
+    identifiers:
+      tcgplayerProductId: "206876"
+  '2002 Collectors Tin: Yami Yugi & Summoned Skull':
+    identifiers:
+      tcgplayerProductId: "206877"

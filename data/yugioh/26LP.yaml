@@ -1,0 +1,13 @@
+code: 26LP
+products:
+  Limited Pack World Championship 2026 Box:
+    identifiers:
+      tcgplayerProductId: "702321"
+      mcmId: "904082"
+      cardtraderId: "401043"
+    proposed: [mcmId, cardtraderId]
+  Limited Pack World Championship 2026 Pack:
+    identifiers:
+      tcgplayerProductId: "702319"
+      mcmId: "904081"
+    proposed: [mcmId]

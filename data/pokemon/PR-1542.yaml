@@ -1,0 +1,8 @@
+code: PR-1542
+products:
+  EX Trainer Kit 2 [Plusle & Minun]:
+    identifiers:
+      tcgplayerProductId: "98951"
+      mcmId: "286801"
+      cardtraderId: "105289"
+    proposed: [mcmId, cardtraderId]

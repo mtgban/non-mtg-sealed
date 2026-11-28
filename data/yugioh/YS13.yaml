@@ -1,0 +1,11 @@
+code: YS13
+products:
+  'Super Starter: Power Box':
+    identifiers:
+      tcgplayerProductId: "170291"
+  V for Victory Super Starter Deck:
+    identifiers:
+      tcgplayerProductId: "69029"
+      mcmId: "262173"
+      cardtraderId: "103916"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,14 @@
+code: DP08
+products:
+  'Duelist Pack: Yusei Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213441"
+      mcmId: "611239"
+      cardtraderId: "208054"
+    proposed: [mcmId, cardtraderId]
+  'Duelist Pack: Yusei Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213438"
+      mcmId: "230064"
+      cardtraderId: "103615"
+    proposed: [mcmId, cardtraderId]

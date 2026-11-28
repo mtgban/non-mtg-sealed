@@ -1,0 +1,14 @@
+code: SGX2
+products:
+  'Speed Duel GX: Midterm Paradox Mini Box':
+    identifiers:
+      tcgplayerProductId: "279461"
+      mcmId: "650563"
+      cardtraderId: "207402"
+    proposed: [mcmId, cardtraderId]
+  'Speed Duel GX: Midterm Paradox Mini Box Display':
+    identifiers:
+      tcgplayerProductId: "448704"
+      mcmId: "650564"
+      cardtraderId: "208977"
+    proposed: [mcmId, cardtraderId]

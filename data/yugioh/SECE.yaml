@@ -1,0 +1,26 @@
+code: SECE
+products:
+  Secrets of Eternity - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "725263"
+  Secrets of Eternity Booster Box Case [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "95326"
+  Secrets of Eternity Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "95325"
+      mcmId: "271434"
+      cardtraderId: "104021"
+    proposed: [mcmId, cardtraderId]
+  Secrets of Eternity Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "95324"
+      mcmId: "271433"
+      cardtraderId: "104020"
+    proposed: [mcmId, cardtraderId]
+  'Secrets of Eternity: Super Edition Box':
+    identifiers:
+      tcgplayerProductId: "96141"
+  'Secrets of Eternity: Super Edition Display':
+    identifiers:
+      tcgplayerProductId: "129386"

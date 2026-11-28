@@ -1,0 +1,37 @@
+code: G24524
+products:
+  Silver Age Chapter 1 Deck - Bravo, Flattering Showman (Guardian):
+    identifiers:
+      tcgplayerProductId: "662583"
+      mcmId: "868311"
+      cardtraderId: "359427"
+    proposed: [mcmId, cardtraderId]
+  Silver Age Chapter 1 Deck - Dash (Mechanologist):
+    identifiers:
+      tcgplayerProductId: "662582"
+      mcmId: "868550"
+      cardtraderId: "359428"
+    proposed: [mcmId, cardtraderId]
+  Silver Age Chapter 1 Deck - Iyslander (Elemental Wizard):
+    identifiers:
+      tcgplayerProductId: "662579"
+      cardtraderId: "359432"
+    proposed: [cardtraderId]
+  Silver Age Chapter 1 Deck - Kayo (Brute):
+    identifiers:
+      tcgplayerProductId: "662578"
+      mcmId: "868421"
+      cardtraderId: "359433"
+    proposed: [mcmId, cardtraderId]
+  Silver Age Chapter 1 Deck - Viserai (Runeblade):
+    identifiers:
+      tcgplayerProductId: "662580"
+      cardtraderId: "359434"
+      miniaturemarketId: "019ac224608971268fa75bd35be427e5"
+    proposed: [cardtraderId, miniaturemarketId]
+  Silver Age Chapter 1 Deck Display:
+    identifiers:
+      tcgplayerProductId: "662575"
+      cardtraderId: "359435"
+      scgId: "SLD-FAB-INT-SAGE1-EN-DISPLAY"
+    proposed: [cardtraderId, scgId]

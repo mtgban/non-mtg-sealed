@@ -1,0 +1,108 @@
+code: DLR
+products:
+  Delta Reign 3 Pack Blister [Seel]:
+    identifiers:
+      tcgplayerProductId: "712093"
+      mcmId: "903948"
+      cardtraderId: "408231"
+    proposed: [mcmId, cardtraderId]
+  Delta Reign Booster Box:
+    identifiers:
+      tcgplayerProductId: "712094"
+      mcmId: "903956"
+      cardtraderId: "408224"
+    proposed: [mcmId, cardtraderId]
+  Delta Reign Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "712096"
+      mcmId: "903943"
+    proposed: [mcmId]
+  Delta Reign Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "712097"
+      mcmId: "903945"
+      cardtraderId: "408228"
+    proposed: [mcmId, cardtraderId]
+  Delta Reign Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "712098"
+  Delta Reign Booster Pack:
+    identifiers:
+      tcgplayerProductId: "712099"
+      mcmId: "903958"
+      cardtraderId: "408225"
+    proposed: [mcmId, cardtraderId]
+  Delta Reign Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "712100"
+  Delta Reign Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "712101"
+  Delta Reign Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "712102"
+      mcmId: "903955"
+      cardtraderId: "403158"
+    proposed: [mcmId, cardtraderId]
+  Delta Reign Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "712103"
+      mcmId: "903941"
+      cardtraderId: "403159"
+    proposed: [mcmId, cardtraderId]
+  Delta Reign Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "712095"
+      mcmId: "903944"
+      cardtraderId: "408227"
+    proposed: [mcmId, cardtraderId]
+  Delta Reign Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "712104"
+      mcmId: "903954"
+      cardtraderId: "408223"
+    proposed: [mcmId, cardtraderId]
+  Delta Reign Pokemon Center Elite Trainer Box Case (Exclusive):
+    identifiers:
+      tcgplayerProductId: "712105"
+  Delta Reign Premium Checklane Blister [Ampharos Line]:
+    identifiers:
+      tcgplayerProductId: "712106"
+      mcmId: "903950"
+      cardtraderId: "408233"
+    proposed: [mcmId, cardtraderId]
+  Delta Reign Premium Checklane Blister [Delphox Line]:
+    identifiers:
+      tcgplayerProductId: "712107"
+      mcmId: "903951"
+      cardtraderId: "408234"
+    proposed: [mcmId, cardtraderId]
+  Delta Reign Single Pack Blister (Target Exclusive) [Keldeo]:
+    identifiers:
+      tcgplayerProductId: "712109"
+  Delta Reign Single Pack Blister (Target Exclusive) [Xerneas]:
+    identifiers:
+      tcgplayerProductId: "712110"
+      mcmId: "903953"
+      cardtraderId: "408236"
+    proposed: [mcmId, cardtraderId]
+  Delta Reign Single Pack Blister [Spritzee]:
+    identifiers:
+      tcgplayerProductId: "712108"
+      mcmId: "903949"
+      cardtraderId: "408232"
+    proposed: [mcmId, cardtraderId]
+  Delta Reign Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "712111"
+      mcmId: "903942"
+    proposed: [mcmId]
+  Delta Reign Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "712112"
+      mcmId: "903957"
+      cardtraderId: "408226"
+    proposed: [mcmId, cardtraderId]
+  Delta Reign Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "712113"

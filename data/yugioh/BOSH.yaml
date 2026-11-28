@@ -1,0 +1,20 @@
+code: BOSH
+products:
+  Breakers of Shadow Booster Box:
+    identifiers:
+      tcgplayerProductId: "110897"
+      mcmId: "287160"
+      cardtraderId: "104076"
+    proposed: [mcmId, cardtraderId]
+  Breakers of Shadow Booster Pack:
+    identifiers:
+      tcgplayerProductId: "110898"
+      mcmId: "287159"
+      cardtraderId: "104075"
+    proposed: [mcmId, cardtraderId]
+  'Breakers of Shadow: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "114445"
+  'Breakers of Shadow: Special Edition Box Case':
+    identifiers:
+      tcgplayerProductId: "118341"

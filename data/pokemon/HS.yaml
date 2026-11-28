@@ -1,0 +1,14 @@
+code: HS
+products:
+  HeartGold SoulSilver Booster Box:
+    identifiers:
+      tcgplayerProductId: "98531"
+      mcmId: "271930"
+      cardtraderId: "105439"
+    proposed: [mcmId, cardtraderId]
+  HeartGold SoulSilver Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98530"
+      mcmId: "271878"
+      cardtraderId: "105438"
+    proposed: [mcmId, cardtraderId]

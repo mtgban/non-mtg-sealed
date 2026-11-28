@@ -1,0 +1,22 @@
+code: SAT
+products:
+  'Silver Age: Usurp the Shadow Throne Deck - Prism Advent of Thrones':
+    identifiers:
+      tcgplayerProductId: "706588"
+      scgId: "SLD-FAB-SAD-SAT-EN"
+      miniaturemarketId: "019f6be0521a70ada39fafc8dfeff8b0"
+    proposed: [scgId, miniaturemarketId]
+  'Silver Age: Usurp the Shadow Throne Deck - Viserai Between Worlds':
+    identifiers:
+      tcgplayerProductId: "706589"
+      scgId: "SLD-FAB-SAD-SBW-EN"
+      miniaturemarketId: "019f6be05d1f736292081b90523a22e5"
+    proposed: [scgId, miniaturemarketId]
+  'Silver Age: Usurp the Shadow Throne Deck Display':
+    identifiers:
+      tcgplayerProductId: "706591"
+      scgId: "SLD-FAB-SAD-SAGEUSURP-EN-DISPLAY"
+    proposed: [scgId]
+  'Silver Age: Usurp the Shadow Throne Deck Display Case':
+    identifiers:
+      tcgplayerProductId: "706592"

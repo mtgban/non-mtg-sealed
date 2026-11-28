@@ -1,0 +1,17 @@
+code: DF
+products:
+  Dragon Frontiers Booster Box:
+    identifiers:
+      tcgplayerProductId: "98532"
+      mcmId: "271911"
+      cardtraderId: "105335"
+    proposed: [mcmId, cardtraderId]
+  Dragon Frontiers Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98533"
+      mcmId: "271883"
+      cardtraderId: "105334"
+    proposed: [mcmId, cardtraderId]
+  EX Dragon Frontiers Single Blister Pack:
+    identifiers:
+      tcgplayerProductId: "616216"

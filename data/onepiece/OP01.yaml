@@ -1,0 +1,40 @@
+code: OP01
+products:
+  Box Promotion Pack:
+    identifiers:
+      tcgplayerProductId: "532645"
+      mcmId: "696451"
+    proposed: [mcmId]
+  Romance Dawn - Booster Box (Wave 1 - Blue):
+    identifiers:
+      tcgplayerProductId: "450086"
+      mcmId: "755369"
+      cardtraderId: "244177"
+    proposed: [mcmId, cardtraderId]
+  Romance Dawn - Booster Box (Wave 2 - White):
+    identifiers:
+      tcgplayerProductId: "557280"
+      mcmId: "691244"
+    proposed: [mcmId]
+  Romance Dawn - Booster Box Case (Wave 1 - Blue):
+    identifiers:
+      tcgplayerProductId: "650853"
+      mcmId: "755371"
+    proposed: [mcmId]
+  Romance Dawn - Booster Box Case (Wave 2 - White):
+    identifiers:
+      tcgplayerProductId: "450087"
+      mcmId: "696228"
+      cardtraderId: "296491"
+    proposed: [mcmId, cardtraderId]
+  Romance Dawn - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "450085"
+      mcmId: "691243"
+    proposed: [mcmId]
+  Romance Dawn - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "531774"
+      mcmId: "749903"
+      cardtraderId: "296509"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,47 @@
+code: "15"
+products:
+  'Disney Lorcana: Into the Inkdark Booster Box':
+    identifiers:
+      tcgplayerProductId: "723336"
+      mcmId: "922980"
+      cardtraderId: "418952"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Into the Inkdark Booster Box Case':
+    identifiers:
+      tcgplayerProductId: "723337"
+      mcmId: "922982"
+      cardtraderId: "415515"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Into the Inkdark Booster Pack':
+    identifiers:
+      tcgplayerProductId: "723341"
+      mcmId: "922977"
+      cardtraderId: "418947"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Into the Inkdark Collector Booster Display':
+    identifiers:
+      tcgplayerProductId: "723333"
+      mcmId: "922981"
+      cardtraderId: "412604"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Into the Inkdark Collector Booster Pack':
+    identifiers:
+      tcgplayerProductId: "723335"
+      mcmId: "922979"
+      cardtraderId: "412603"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Into the Inkdark Illumineer''s Trove':
+    identifiers:
+      tcgplayerProductId: "723343"
+      mcmId: "922984"
+      cardtraderId: "418948"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Into the Inkdark Illumineer''s Trove Case':
+    identifiers:
+      tcgplayerProductId: "723345"
+  'Disney Lorcana: Into the Inkdark Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "723342"
+      mcmId: "922978"
+      cardtraderId: "418946"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,8 @@
+code: G23771
+products:
+  'Armory Deck: Jarl Vetreidi':
+    identifiers:
+      tcgplayerProductId: "587210"
+      mcmId: "794819"
+      cardtraderId: "312654"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,101 @@
+code: SM04
+products:
+  'Battle Arena Decks: Landorus vs. Genesect':
+    identifiers:
+      tcgplayerProductId: "158064"
+      mcmId: "561404"
+      cardtraderId: "200875"
+    proposed: [mcmId, cardtraderId]
+  Crimson Invasion 3 Pack Blister [Decidueye]:
+    identifiers:
+      tcgplayerProductId: "177872"
+      mcmId: "585987"
+    proposed: [mcmId]
+  Crimson Invasion 3 Pack Blister [Lucario]:
+    identifiers:
+      tcgplayerProductId: "177873"
+      mcmId: "585986"
+    proposed: [mcmId]
+  Crimson Invasion Booster Box:
+    identifiers:
+      tcgplayerProductId: "146995"
+      mcmId: "301169"
+    proposed: [mcmId]
+  Crimson Invasion Booster Pack:
+    identifiers:
+      tcgplayerProductId: "146996"
+      mcmId: "301170"
+      cardtraderId: "105786"
+    proposed: [mcmId, cardtraderId]
+  Crimson Invasion Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "267039"
+  Crimson Invasion Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "149377"
+      mcmId: "301168"
+      cardtraderId: "105791"
+    proposed: [mcmId, cardtraderId]
+  Crimson Invasion Prerelease Kit:
+    identifiers:
+      tcgplayerProductId: "153081"
+      mcmId: "312301"
+      cardtraderId: "105790"
+    proposed: [mcmId, cardtraderId]
+  Crimson Invasion Single Pack Blister [Dhelmise]:
+    identifiers:
+      tcgplayerProductId: "177875"
+  Crimson Invasion Single Pack Blister [Golisopod]:
+    identifiers:
+      tcgplayerProductId: "177874"
+  Crimson Invasion Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276580"
+  Crimson Invasion Theme Deck - "Clanging Thunder" [Kommo-o]:
+    identifiers:
+      tcgplayerProductId: "149379"
+      mcmId: "301981"
+      cardtraderId: "105788"
+    proposed: [mcmId, cardtraderId]
+  Crimson Invasion Theme Deck - "Destruction Fang" [Hydreigon]:
+    identifiers:
+      tcgplayerProductId: "149380"
+      mcmId: "301982"
+      cardtraderId: "105789"
+    proposed: [mcmId, cardtraderId]
+  Guzzlord GX Box:
+    identifiers:
+      tcgplayerProductId: "155061"
+      mcmId: "314375"
+      cardtraderId: "104838"
+    proposed: [mcmId, cardtraderId]
+  Marshadow Figure Collection:
+    identifiers:
+      tcgplayerProductId: "152602"
+  Mimikyu Sidekick Collection:
+    identifiers:
+      tcgplayerProductId: "166410"
+      mcmId: "586319"
+      cardtraderId: "200802"
+    proposed: [mcmId, cardtraderId]
+  Pikachu Sidekick Collection:
+    identifiers:
+      tcgplayerProductId: "166409"
+      mcmId: "586320"
+      cardtraderId: "200801"
+    proposed: [mcmId, cardtraderId]
+  Shiny Silvally GX Box:
+    identifiers:
+      tcgplayerProductId: "152598"
+      mcmId: "302138"
+      cardtraderId: "104807"
+    proposed: [mcmId, cardtraderId]
+  Silvally Figure Collection:
+    identifiers:
+      tcgplayerProductId: "152601"
+  Ultra Beasts GX Premium Collection [Buzzwole GX & Xurkitree GX]:
+    identifiers:
+      tcgplayerProductId: "149376"
+  Ultra Beasts GX Premium Collection [Pheromosa GX & Celesteela GX]:
+    identifiers:
+      tcgplayerProductId: "149375"

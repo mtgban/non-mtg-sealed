@@ -1,0 +1,11 @@
+code: G23506
+products:
+  'Armory Deck: Kayo':
+    identifiers:
+      tcgplayerProductId: "547761"
+      mcmId: "764103"
+      cardtraderId: "287550"
+    proposed: [mcmId, cardtraderId]
+  'Armory Deck: Kayo Case':
+    identifiers:
+      tcgplayerProductId: "547762"

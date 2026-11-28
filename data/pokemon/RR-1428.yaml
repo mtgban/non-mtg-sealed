@@ -1,0 +1,14 @@
+code: RR-1428
+products:
+  Team Rocket Returns Booster Box:
+    identifiers:
+      tcgplayerProductId: "98579"
+      mcmId: "271921"
+      cardtraderId: "105278"
+    proposed: [mcmId, cardtraderId]
+  Team Rocket Returns Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98578"
+      mcmId: "271869"
+      cardtraderId: "105277"
+    proposed: [mcmId, cardtraderId]

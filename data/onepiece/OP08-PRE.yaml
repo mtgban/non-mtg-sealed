@@ -1,0 +1,8 @@
+code: OP08-PRE
+products:
+  Two Legends - Pre-Release Pack:
+    identifiers:
+      tcgplayerProductId: "577144"
+      mcmId: "788388"
+      cardtraderId: "304782"
+    proposed: [mcmId, cardtraderId]

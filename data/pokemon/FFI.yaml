@@ -1,0 +1,125 @@
+code: FFI
+products:
+  Ancient Power Box:
+    identifiers:
+      tcgplayerProductId: "97774"
+      mcmId: "286984"
+      cardtraderId: "104839"
+    proposed: [mcmId, cardtraderId]
+  'Battle Arena Decks: Xerneas vs Yveltal':
+    identifiers:
+      tcgplayerProductId: "97779"
+      mcmId: "299105"
+      cardtraderId: "104495"
+    proposed: [mcmId, cardtraderId]
+  EX Power Trio Tin [Blastoise EX]:
+    identifiers:
+      tcgplayerProductId: "97778"
+      mcmId: "286838"
+      cardtraderId: "104531"
+    proposed: [mcmId, cardtraderId]
+  EX Power Trio Tin [Charizard EX]:
+    identifiers:
+      tcgplayerProductId: "97777"
+      mcmId: "286837"
+      cardtraderId: "104530"
+    proposed: [mcmId, cardtraderId]
+  EX Power Trio Tin [Venusaur EX]:
+    identifiers:
+      tcgplayerProductId: "97776"
+      mcmId: "286836"
+      cardtraderId: "104529"
+    proposed: [mcmId, cardtraderId]
+  Furious Fists 2 Pack Blister [Dusknoir]:
+    identifiers:
+      tcgplayerProductId: "97773"
+  Furious Fists 2 Pack Blister [Unova Trio]:
+    identifiers:
+      tcgplayerProductId: "97772"
+  Furious Fists 3 Pack Blister [Slurpuff]:
+    identifiers:
+      tcgplayerProductId: "97768"
+      mcmId: "586405"
+    proposed: [mcmId]
+  Furious Fists 3 Pack Blister [Trevenant]:
+    identifiers:
+      tcgplayerProductId: "97769"
+      mcmId: "586406"
+    proposed: [mcmId]
+  Furious Fists Booster Box:
+    identifiers:
+      tcgplayerProductId: "92168"
+      mcmId: "271944"
+      cardtraderId: "105606"
+    proposed: [mcmId, cardtraderId]
+  Furious Fists Booster Pack:
+    identifiers:
+      tcgplayerProductId: "92169"
+      mcmId: "271863"
+      cardtraderId: "105605"
+    proposed: [mcmId, cardtraderId]
+  Furious Fists Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "95284"
+      mcmId: "286948"
+      cardtraderId: "105609"
+    proposed: [mcmId, cardtraderId]
+  Furious Fists Single Pack Blister [Gogoat]:
+    identifiers:
+      tcgplayerProductId: "97770"
+  Furious Fists Single Pack Blister [Zoroark]:
+    identifiers:
+      tcgplayerProductId: "97771"
+  Furious Fists Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "550673"
+      mcmId: "926220"
+      cardtraderId: "424057"
+    proposed: [mcmId, cardtraderId]
+  Furious Fists Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276591"
+  Furious Fists Theme Deck - "Dark Hammer" [Pangoro]:
+    identifiers:
+      tcgplayerProductId: "92217"
+      mcmId: "286622"
+      cardtraderId: "105608"
+    proposed: [mcmId, cardtraderId]
+  Furious Fists Theme Deck - "Enchanted Echo" [Sylveon]:
+    identifiers:
+      tcgplayerProductId: "92218"
+      mcmId: "286621"
+      cardtraderId: "105607"
+    proposed: [mcmId, cardtraderId]
+  Gengar Spirit Link 2-pack:
+    identifiers:
+      tcgplayerProductId: "97783"
+      mcmId: "586400"
+    proposed: [mcmId]
+  Mega Charizard X Collection:
+    identifiers:
+      tcgplayerProductId: "97766"
+  Mega Charizard Y Collection:
+    identifiers:
+      tcgplayerProductId: "97767"
+  Mega Lucario Collection:
+    identifiers:
+      tcgplayerProductId: "97775"
+      mcmId: "286966"
+      cardtraderId: "104749"
+    proposed: [mcmId, cardtraderId]
+  XY Knock Out Collection [Dragons]:
+    identifiers:
+      tcgplayerProductId: "97781"
+      mcmId: "286983"
+      cardtraderId: "104837"
+    proposed: [mcmId, cardtraderId]
+  XY Knock Out Collection [Kanto]:
+    identifiers:
+      tcgplayerProductId: "97780"
+      mcmId: "286982"
+      cardtraderId: "104836"
+    proposed: [mcmId, cardtraderId]
+  XY Variety Blister:
+    identifiers:
+      tcgplayerProductId: "97782"

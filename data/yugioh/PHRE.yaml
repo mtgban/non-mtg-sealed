@@ -1,0 +1,17 @@
+code: PHRE
+products:
+  Phantom Revenge Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "656958"
+      mcmId: "857554"
+      cardtraderId: "357348"
+    proposed: [mcmId, cardtraderId]
+  Phantom Revenge Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "656957"
+      mcmId: "857555"
+      cardtraderId: "357344"
+    proposed: [mcmId, cardtraderId]
+  Phantom Revenge Tuck Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "672360"

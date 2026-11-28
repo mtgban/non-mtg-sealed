@@ -1,0 +1,8 @@
+code: PR-1543
+products:
+  EX Trainer Kit [Latias & Latios]:
+    identifiers:
+      tcgplayerProductId: "98950"
+      mcmId: "286800"
+      cardtraderId: "105262"
+    proposed: [mcmId, cardtraderId]

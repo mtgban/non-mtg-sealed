@@ -1,0 +1,8 @@
+code: OP09-ANN
+products:
+  Emperors in the New World - 2nd Anniversary Tournament Pack:
+    identifiers:
+      tcgplayerProductId: "600705"
+      mcmId: "803085"
+      cardtraderId: "317162"
+    proposed: [mcmId, cardtraderId]

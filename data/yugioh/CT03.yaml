@@ -1,0 +1,20 @@
+code: CT03
+products:
+  '2006 Collectors Tin: Wave 1 - "Cyber Dragon"':
+    identifiers:
+      tcgplayerProductId: "206871"
+  '2006 Collectors Tin: Wave 1 - "Elemental HERO Neos"':
+    identifiers:
+      tcgplayerProductId: "206870"
+  '2006 Collectors Tin: Wave 1 - "Raviel, Lord of Phantasms"':
+    identifiers:
+      tcgplayerProductId: "206872"
+  '2006 Collectors Tin: Wave 2 - "Elemental HERO Shining Flare Wingman"':
+    identifiers:
+      tcgplayerProductId: "206873"
+  '2006 Collectors Tin: Wave 2 - "Hamon, Lord of Striking Thunder"':
+    identifiers:
+      tcgplayerProductId: "206875"
+  '2006 Collectors Tin: Wave 2 - "Uria, Lord of Searing Flames"':
+    identifiers:
+      tcgplayerProductId: "206874"

@@ -1,0 +1,8 @@
+code: GEM-24446
+products:
+  Gem Pack 3 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "656627"
+      mcmId: "850486"
+      cardtraderId: "353340"
+    proposed: [mcmId, cardtraderId]

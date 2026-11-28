@@ -1,0 +1,14 @@
+code: DP04
+products:
+  'Duelist Pack: Zane Truesdale Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213425"
+  'Duelist Pack: Zane Truesdale Booster Box [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "213424"
+  'Duelist Pack: Zane Truesdale Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213422"
+  'Duelist Pack: Zane Truesdale Booster Pack [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "213423"

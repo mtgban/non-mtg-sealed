@@ -1,0 +1,17 @@
+code: DUEA
+products:
+  Duelist Alliance - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "725100"
+  Duelist Alliance Booster Box:
+    identifiers:
+      tcgplayerProductId: "92293"
+      mcmId: "268620"
+      cardtraderId: "103996"
+    proposed: [mcmId, cardtraderId]
+  Duelist Alliance Booster Pack:
+    identifiers:
+      tcgplayerProductId: "92294"
+      mcmId: "268619"
+      cardtraderId: "103995"
+    proposed: [mcmId, cardtraderId]

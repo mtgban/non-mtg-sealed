@@ -1,0 +1,17 @@
+code: DUAD
+products:
+  Duelist's Advance Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "628480"
+      mcmId: "816804"
+      cardtraderId: "326399"
+    proposed: [mcmId, cardtraderId]
+  Duelist's Advance Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "628481"
+      mcmId: "816803"
+      cardtraderId: "326398"
+    proposed: [mcmId, cardtraderId]
+  Duelist's Advance Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "680958"

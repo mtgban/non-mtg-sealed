@@ -1,0 +1,7 @@
+code: SBC2
+products:
+  'Speed Duel: Battle City Finals Box':
+    identifiers:
+      tcgplayerProductId: "586058"
+      mcmId: "795428"
+    proposed: [mcmId]

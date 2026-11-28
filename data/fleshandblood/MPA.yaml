@@ -1,0 +1,24 @@
+code: MPA
+products:
+  Mastery Pack Assassin Booster Box:
+    identifiers:
+      tcgplayerProductId: "711356"
+      mcmId: "922658"
+      cardtraderId: "409186"
+      scgId: "SLD-FAB-BBX-MPA-EN"
+      miniaturemarketId: "01a0f8b816e97018b425e61acbd96c0a"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  Mastery Pack Assassin Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "711357"
+      mcmId: "922659"
+      cardtraderId: "409187"
+      scgId: "SLD-FAB-BBX-MPACASE-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Mastery Pack Assassin Booster Pack:
+    identifiers:
+      tcgplayerProductId: "711354"
+      mcmId: "922657"
+      cardtraderId: "409185"
+      miniaturemarketId: "01a0f8b825fa714db1a7eb4081d081ab"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]

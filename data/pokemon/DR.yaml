@@ -1,0 +1,20 @@
+code: DR
+products:
+  Dragon Theme Deck - "FireFang" [Salamence]:
+    identifiers:
+      tcgplayerProductId: "488300"
+      mcmId: "286517"
+      cardtraderId: "105253"
+    proposed: [mcmId, cardtraderId]
+  EX Dragon Booster Box:
+    identifiers:
+      tcgplayerProductId: "98518"
+      mcmId: "271910"
+      cardtraderId: "105251"
+    proposed: [mcmId, cardtraderId]
+  EX Dragon Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98519"
+      mcmId: "271842"
+      cardtraderId: "105250"
+    proposed: [mcmId, cardtraderId]

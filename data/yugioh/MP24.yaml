@@ -1,0 +1,18 @@
+code: MP24
+products:
+  '25th Anniversary Tin: Dueling Mirrors':
+    identifiers:
+      tcgplayerProductId: "544442"
+      mcmId: "765841"
+      cardtraderId: "290926"
+    proposed: [mcmId, cardtraderId]
+  '25th Anniversary Tin: Dueling Mirrors Case':
+    identifiers:
+      tcgplayerProductId: "544443"
+      mcmId: "765842"
+    proposed: [mcmId]
+  '25th Anniversary Tin: Dueling Mirrors Mega Pack':
+    identifiers:
+      tcgplayerProductId: "563327"
+      mcmId: "787625"
+    proposed: [mcmId]

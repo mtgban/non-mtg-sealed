@@ -1,0 +1,14 @@
+code: UD
+products:
+  Undaunted Booster Box:
+    identifiers:
+      tcgplayerProductId: "98587"
+      mcmId: "271928"
+      cardtraderId: "105457"
+    proposed: [mcmId, cardtraderId]
+  Undaunted Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98586"
+      mcmId: "271875"
+      cardtraderId: "105456"
+    proposed: [mcmId, cardtraderId]

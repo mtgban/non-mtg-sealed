@@ -1,0 +1,8 @@
+code: OP07-PRE
+products:
+  500 Years in the Future - Pre-Release Pack:
+    identifiers:
+      tcgplayerProductId: "552054"
+      mcmId: "776925"
+      cardtraderId: "299747"
+    proposed: [mcmId, cardtraderId]

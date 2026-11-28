@@ -1,0 +1,14 @@
+code: FIGA
+products:
+  Fists of the Gadgets Booster Box:
+    identifiers:
+      tcgplayerProductId: "191932"
+      mcmId: "390137"
+      cardtraderId: "104396"
+    proposed: [mcmId, cardtraderId]
+  Fists of the Gadgets Booster Pack:
+    identifiers:
+      tcgplayerProductId: "191933"
+      mcmId: "390142"
+      cardtraderId: "104395"
+    proposed: [mcmId, cardtraderId]

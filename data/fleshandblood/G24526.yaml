@@ -1,0 +1,12 @@
+code: G24526
+products:
+  'Armory Deck: Arakni':
+    identifiers:
+      tcgplayerProductId: "662600"
+      mcmId: "861228"
+      cardtraderId: "359533"
+      miniaturemarketId: "e96f0ae4f4c17a376e053d6954bf0889"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  'Armory Deck: Arakni Case':
+    identifiers:
+      tcgplayerProductId: "662605"

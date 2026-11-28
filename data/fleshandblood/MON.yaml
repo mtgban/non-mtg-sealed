@@ -1,0 +1,50 @@
+code: MON
+products:
+  Monarch Blitz Deck Display:
+    identifiers:
+      tcgplayerProductId: "237763"
+      scgId: "SLD-FAB-INT-MONBLITZ-EN-DISPLAY"
+    proposed: [scgId]
+  Monarch Blitz Deck Display Case:
+    identifiers:
+      tcgplayerProductId: "237771"
+  Monarch Blitz Deck [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "241421"
+  Monarch Booster Box Case [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "231039"
+      scgId: "SLD-FAB-BBX-MONCASE-EN-1ST"
+    proposed: [scgId]
+  Monarch Booster Box Case [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "231042"
+      mcmId: "656171"
+    proposed: [mcmId]
+  Monarch Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "231038"
+      mcmId: "605087"
+      cardtraderId: "216195"
+      scgId: "SLD-FAB-BBX-MON-EN-1ST"
+    proposed: [mcmId, cardtraderId, scgId]
+  Monarch Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "231041"
+      mcmId: "605088"
+      cardtraderId: "157314"
+    proposed: [mcmId, cardtraderId]
+  Monarch Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "231040"
+      mcmId: "605077"
+      cardtraderId: "216196"
+      scgId: "SLD-FAB-PCK-MON-EN-1ST"
+    proposed: [mcmId, cardtraderId, scgId]
+  Monarch Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "231043"
+      mcmId: "605078"
+      cardtraderId: "157315"
+      scgId: "SLD-FAB-PCK-MON-EN-UNL"
+    proposed: [mcmId, cardtraderId, scgId]

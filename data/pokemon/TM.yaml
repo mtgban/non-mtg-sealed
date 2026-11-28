@@ -1,0 +1,14 @@
+code: TM
+products:
+  Triumphant Booster Box:
+    identifiers:
+      tcgplayerProductId: "98535"
+      mcmId: "271927"
+      cardtraderId: "105464"
+    proposed: [mcmId, cardtraderId]
+  Triumphant Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98534"
+      mcmId: "271851"
+      cardtraderId: "105463"
+    proposed: [mcmId, cardtraderId]

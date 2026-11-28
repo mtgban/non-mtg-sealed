@@ -1,0 +1,29 @@
+code: WCD2022
+products:
+  2022 World Championship Deck [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "477232"
+  '2022 World Championship Deck: Andre Chiasson (The Shape of Mew)':
+    identifiers:
+      tcgplayerProductId: "475656"
+      mcmId: "690317"
+      cardtraderId: "322819"
+    proposed: [mcmId, cardtraderId]
+  '2022 World Championship Deck: Ondrej Skubal (ADP)':
+    identifiers:
+      tcgplayerProductId: "475657"
+      mcmId: "690320"
+      cardtraderId: "322820"
+    proposed: [mcmId, cardtraderId]
+  '2022 World Championship Deck: Rikuto Ohashi (Ice Rider Palkia)':
+    identifiers:
+      tcgplayerProductId: "475658"
+      mcmId: "690324"
+      cardtraderId: "322816"
+    proposed: [mcmId, cardtraderId]
+  '2022 World Championship Deck: Sebastian Lashmet (Cheryl Again)':
+    identifiers:
+      tcgplayerProductId: "475659"
+      mcmId: "690327"
+      cardtraderId: "322817"
+    proposed: [mcmId, cardtraderId]

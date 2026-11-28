@@ -1,0 +1,95 @@
+code: "1"
+products:
+  'Disney Lorcana: Collector Set Bundle':
+    identifiers:
+      tcgplayerProductId: "662116"
+      mcmId: "857541"
+      cardtraderId: "356678"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: The First Chapter Booster Box':
+    identifiers:
+      tcgplayerProductId: "485256"
+      mcmId: "730469"
+      cardtraderId: "258468"
+      scgId: "SLD-LOR-BBX-TFC-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: The First Chapter Booster Box Case':
+    identifiers:
+      tcgplayerProductId: "485258"
+      mcmId: "730470"
+      cardtraderId: "259478"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: The First Chapter Booster Pack':
+    identifiers:
+      tcgplayerProductId: "482406"
+      mcmId: "730464"
+      cardtraderId: "258469"
+      scgId: "SLD-LOR-PCK-TFC-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: The First Chapter Booster Pack Art Bundle [Set of 3]':
+    identifiers:
+      tcgplayerProductId: "662554"
+  'Disney Lorcana: The First Chapter Gift Set':
+    identifiers:
+      tcgplayerProductId: "482407"
+      mcmId: "730486"
+      cardtraderId: "258472"
+      scgId: "SLD-LOR-BXS-TFCGIFT-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: The First Chapter Illumineer''s Trove':
+    identifiers:
+      tcgplayerProductId: "482411"
+      mcmId: "730487"
+      cardtraderId: "258471"
+      scgId: "SLD-LOR-TRV-TFC-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: The First Chapter Illumineer''s Trove Case':
+    identifiers:
+      tcgplayerProductId: "690736"
+  'Disney Lorcana: The First Chapter Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "491182"
+      mcmId: "730465"
+      cardtraderId: "258470"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: The First Chapter Sleeved Booster Pack Art Bundle [Set of 3]':
+    identifiers:
+      tcgplayerProductId: "491183"
+  'Disney Lorcana: The First Chapter Starter Blister Bundle':
+    identifiers:
+      tcgplayerProductId: "599719"
+      mcmId: "917431"
+      cardtraderId: "417636"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: The First Chapter Starter Deck (Amber & Amethyst)':
+    identifiers:
+      tcgplayerProductId: "482417"
+      mcmId: "731689"
+      cardtraderId: "258474"
+      scgId: "SLD-LOR-INT-TFC-AMBERAMETHYST"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: The First Chapter Starter Deck (Emerald & Ruby)':
+    identifiers:
+      tcgplayerProductId: "482418"
+      mcmId: "731690"
+      cardtraderId: "258475"
+      scgId: "SLD-LOR-INT-TFC-EMERALDRUBY"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: The First Chapter Starter Deck (Sapphire & Steel)':
+    identifiers:
+      tcgplayerProductId: "482419"
+      mcmId: "731691"
+      cardtraderId: "258476"
+      scgId: "SLD-LOR-INT-TFC-SAPPHIRESTEEL"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: The First Chapter Starter Deck Display':
+    identifiers:
+      tcgplayerProductId: "485257"
+      mcmId: "731688"
+      cardtraderId: "258473"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: The First Chapter Starter Deck [Set of 3]':
+    identifiers:
+      tcgplayerProductId: "518785"
+      mcmId: "735807"
+    proposed: [mcmId]

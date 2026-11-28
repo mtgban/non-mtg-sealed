@@ -1,0 +1,11 @@
+code: MPB
+products:
+  Mastery Pack Brute Booster Box:
+    identifiers:
+      tcgplayerProductId: "735076"
+  Mastery Pack Brute Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "735077"
+  Mastery Pack Brute Booster Pack:
+    identifiers:
+      tcgplayerProductId: "735074"

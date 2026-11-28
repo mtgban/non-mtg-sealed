@@ -1,0 +1,60 @@
+code: WHT
+products:
+  White Flare  Binder Collection Case:
+    identifiers:
+      tcgplayerProductId: "630694"
+  White Flare Binder & Unova Poster Collection (Sam's Club):
+    identifiers:
+      tcgplayerProductId: "685927"
+  White Flare Binder Collection:
+    identifiers:
+      tcgplayerProductId: "630695"
+      mcmId: "824095"
+      cardtraderId: "331819"
+    proposed: [mcmId, cardtraderId]
+  White Flare Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "630696"
+      mcmId: "824108"
+      cardtraderId: "331813"
+    proposed: [mcmId, cardtraderId]
+  White Flare Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "630697"
+  White Flare Booster Bundle Display:
+    identifiers:
+      tcgplayerProductId: "630698"
+      mcmId: "836258"
+      cardtraderId: "354614"
+    proposed: [mcmId, cardtraderId]
+  White Flare Booster Pack:
+    identifiers:
+      tcgplayerProductId: "630699"
+      mcmId: "824087"
+    proposed: [mcmId]
+  White Flare Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "630689"
+      mcmId: "824089"
+      cardtraderId: "331811"
+    proposed: [mcmId, cardtraderId]
+  White Flare Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "630693"
+      mcmId: "824091"
+      cardtraderId: "346688"
+    proposed: [mcmId, cardtraderId]
+  White Flare Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "630688"
+      mcmId: "824093"
+      cardtraderId: "332024"
+    proposed: [mcmId, cardtraderId]
+  White Flare Pokemon Center Elite Trainer Box (Exclusive) Case:
+    identifiers:
+      tcgplayerProductId: "630692"
+  White Flare Tech Sticker Collection:
+    identifiers:
+      tcgplayerProductId: "630700"
+      cardtraderId: "331822"
+    proposed: [cardtraderId]

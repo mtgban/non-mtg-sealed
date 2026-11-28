@@ -1,0 +1,8 @@
+code: TN19
+products:
+  2019 Gold Sarcophagus Tin:
+    identifiers:
+      tcgplayerProductId: "194394"
+      mcmId: "390127"
+      cardtraderId: "104398"
+    proposed: [mcmId, cardtraderId]

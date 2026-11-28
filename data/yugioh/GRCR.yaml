@@ -1,0 +1,17 @@
+code: GRCR
+products:
+  The Grand Creators - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "725260"
+  The Grand Creators Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "257383"
+      mcmId: "577248"
+      cardtraderId: "171627"
+    proposed: [mcmId, cardtraderId]
+  The Grand Creators Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "257384"
+      mcmId: "577249"
+      cardtraderId: "171628"
+    proposed: [mcmId, cardtraderId]

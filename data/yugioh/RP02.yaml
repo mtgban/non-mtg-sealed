@@ -1,0 +1,17 @@
+code: RP02
+products:
+  Retro Pack 2 Blister (3-Pack):
+    identifiers:
+      tcgplayerProductId: "166471"
+  Retro Pack 2 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "166470"
+      mcmId: "230066"
+      cardtraderId: "103629"
+    proposed: [mcmId, cardtraderId]
+  Retro Pack 2 Box (3-Pack):
+    identifiers:
+      tcgplayerProductId: "166472"
+  Retro Pack 2 Display (8-Pack):
+    identifiers:
+      tcgplayerProductId: "168361"

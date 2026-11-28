@@ -1,0 +1,17 @@
+code: DP06
+products:
+  'Duelist Pack Collection Tin: Jaden Yuki':
+    identifiers:
+      tcgplayerProductId: "268266"
+  'Duelist Pack: Jaden Yuki 3 Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213415"
+  'Duelist Pack: Jaden Yuki 3 Booster Box [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "213417"
+  'Duelist Pack: Jaden Yuki 3 Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213414"
+  'Duelist Pack: Jaden Yuki 3 Booster Pack [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "213416"

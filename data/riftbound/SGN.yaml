@@ -1,0 +1,7 @@
+code: SGN
+products:
+  Secret Garden Box:
+    identifiers:
+      tcgplayerProductId: "710238"
+      cardtraderId: "402914"
+    proposed: [cardtraderId]

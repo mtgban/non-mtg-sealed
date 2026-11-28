@@ -1,0 +1,26 @@
+code: HA04
+products:
+  Hidden Arsenal 4 - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "57235"
+      mcmId: "254515"
+      cardtraderId: "103736"
+    proposed: [mcmId, cardtraderId]
+  Hidden Arsenal 4 - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "216881"
+  Hidden Arsenal 4 - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "216882"
+  Hidden Arsenal 4 - Special Edition:
+    identifiers:
+      tcgplayerProductId: "216883"
+      mcmId: "248475"
+      cardtraderId: "103737"
+    proposed: [mcmId, cardtraderId]
+  'Hidden Arsenal: Special Edition':
+    identifiers:
+      tcgplayerProductId: "57212"
+      mcmId: "248474"
+      cardtraderId: "103767"
+    proposed: [mcmId, cardtraderId]

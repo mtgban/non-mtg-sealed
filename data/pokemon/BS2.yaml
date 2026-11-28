@@ -1,0 +1,44 @@
+code: BS2
+products:
+  Base Set 2 - 2-Player CD-ROM Starter Set:
+    identifiers:
+      tcgplayerProductId: "107609"
+      mcmId: "286497"
+      cardtraderId: "105186"
+    proposed: [mcmId, cardtraderId]
+  Base Set 2 Booster Box:
+    identifiers:
+      tcgplayerProductId: "107610"
+      mcmId: "271890"
+      cardtraderId: "105181"
+    proposed: [mcmId, cardtraderId]
+  Base Set 2 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "138149"
+      mcmId: "271865"
+      cardtraderId: "105180"
+    proposed: [mcmId, cardtraderId]
+  Base Set 2 Theme Deck - "Grass Chopper":
+    identifiers:
+      tcgplayerProductId: "107611"
+      mcmId: "286498"
+      cardtraderId: "105183"
+    proposed: [mcmId, cardtraderId]
+  Base Set 2 Theme Deck - "Hot Water":
+    identifiers:
+      tcgplayerProductId: "107612"
+      mcmId: "286499"
+      cardtraderId: "105185"
+    proposed: [mcmId, cardtraderId]
+  Base Set 2 Theme Deck - "Lightning Bug":
+    identifiers:
+      tcgplayerProductId: "107613"
+      mcmId: "286500"
+      cardtraderId: "105184"
+    proposed: [mcmId, cardtraderId]
+  Base Set 2 Theme Deck - "Psych Out":
+    identifiers:
+      tcgplayerProductId: "107614"
+      mcmId: "286501"
+      cardtraderId: "105182"
+    proposed: [mcmId, cardtraderId]

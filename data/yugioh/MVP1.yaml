@@ -1,0 +1,14 @@
+code: MVP1
+products:
+  The Dark Side of Dimensions Movie Pack Booster Box:
+    identifiers:
+      tcgplayerProductId: "120692"
+      mcmId: "290078"
+      cardtraderId: "104102"
+    proposed: [mcmId, cardtraderId]
+  The Dark Side of Dimensions Movie Pack Booster Pack:
+    identifiers:
+      tcgplayerProductId: "120693"
+      mcmId: "290077"
+      cardtraderId: "104101"
+    proposed: [mcmId, cardtraderId]

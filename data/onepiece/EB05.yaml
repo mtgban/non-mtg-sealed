@@ -1,0 +1,31 @@
+code: EB05
+products:
+  'Extra Booster: One Piece Heroines Edition Vol.2 - Booster Box':
+    identifiers:
+      tcgplayerProductId: "711385"
+      mcmId: "884761"
+      cardtraderId: "399838"
+      miniaturemarketId: "019ffbf3503c73c881507917226d2845"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  'Extra Booster: One Piece Heroines Edition Vol.2 - Booster Box Case':
+    identifiers:
+      tcgplayerProductId: "711386"
+      mcmId: "884762"
+      cardtraderId: "389415"
+    proposed: [mcmId, cardtraderId]
+  'Extra Booster: One Piece Heroines Edition Vol.2 - Booster Pack':
+    identifiers:
+      tcgplayerProductId: "711383"
+      mcmId: "884760"
+      cardtraderId: "399839"
+      miniaturemarketId: "019ffbf366d370729a48d37f39dacb87"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  'Extra Booster: One Piece Heroines Edition Vol.2 - Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "711384"
+      mcmId: "923950"
+      cardtraderId: "423446"
+    proposed: [mcmId, cardtraderId]
+  'Extra Booster: One Piece Heroines Edition Vol.2 - Sleeved Booster Pack [Set of 4]':
+    identifiers:
+      tcgplayerProductId: "735457"

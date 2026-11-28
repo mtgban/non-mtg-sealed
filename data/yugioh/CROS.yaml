@@ -1,0 +1,14 @@
+code: CROS
+products:
+  Crossed Souls Booster Box:
+    identifiers:
+      tcgplayerProductId: "98382"
+      mcmId: "282503"
+      cardtraderId: "104040"
+    proposed: [mcmId, cardtraderId]
+  Crossed Souls Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98383"
+      mcmId: "282502"
+      cardtraderId: "104039"
+    proposed: [mcmId, cardtraderId]

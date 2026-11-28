@@ -1,0 +1,14 @@
+code: DRX
+products:
+  Dragons Exalted Booster Box:
+    identifiers:
+      tcgplayerProductId: "98540"
+      mcmId: "271893"
+      cardtraderId: "105521"
+    proposed: [mcmId, cardtraderId]
+  Dragons Exalted Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98541"
+      mcmId: "271827"
+      cardtraderId: "105520"
+    proposed: [mcmId, cardtraderId]

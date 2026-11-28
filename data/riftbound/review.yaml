@@ -1,0 +1,480 @@
+- store: mcmId
+  id: "848215"
+  name: 'Origins: Common Set'
+  reason: unknown card name
+- store: mcmId
+  id: "848216"
+  name: 'Origins: Uncommon Set'
+  reason: unknown card name
+- store: mcmId
+  id: "848217"
+  name: 'Origins: Rare Set'
+  reason: unknown card name
+- store: mcmId
+  id: "848218"
+  name: 'Origins: Epic Set'
+  reason: unknown card name
+- store: mcmId
+  id: "848219"
+  name: 'Origins: Full Set'
+  reason: unknown card name
+- store: mcmId
+  id: "862849"
+  name: Jinx Trial Deck
+  reason: unknown card name
+- store: mcmId
+  id: "862850"
+  name: Volibear Trial Deck
+  reason: unknown card name
+- store: mcmId
+  id: "862851"
+  name: Viktor Trial Deck
+  reason: unknown card name
+- store: mcmId
+  id: "862852"
+  name: Yasuo Trial Deck
+  reason: unknown card name
+- store: mcmId
+  id: "871234"
+  name: Project K Promos Booster
+  reason: unknown card name
+- store: mcmId
+  id: "871908"
+  name: 'Spiritforged: Common Set'
+  reason: unknown card name
+- store: mcmId
+  id: "871909"
+  name: 'Spiritforged: Uncommon Set'
+  reason: unknown card name
+- store: mcmId
+  id: "871910"
+  name: 'Spiritforged: Rare Set'
+  reason: unknown card name
+- store: mcmId
+  id: "871911"
+  name: 'Spiritforged: Epic Set'
+  reason: unknown card name
+- store: mcmId
+  id: "871912"
+  name: 'Spiritforged: Full Set'
+  reason: unknown card name
+- store: mcmId
+  id: "873304"
+  name: Lunar Revel Bundle
+  reason: unknown card name
+- store: mcmId
+  id: "874113"
+  name: Worlds 25 Commemorative Booster
+  reason: unknown card name
+- store: mcmId
+  id: "877733"
+  name: Replacement Card Booster
+  reason: unknown card name
+- store: mcmId
+  id: "886610"
+  name: 'Unleashed: Common Set'
+  reason: unknown card name
+- store: mcmId
+  id: "886611"
+  name: 'Unleashed: Uncommon Set'
+  reason: unknown card name
+- store: mcmId
+  id: "886612"
+  name: 'Unleashed: Rare Set'
+  reason: unknown card name
+- store: mcmId
+  id: "886613"
+  name: 'Unleashed: Epic Set'
+  reason: unknown card name
+- store: mcmId
+  id: "886614"
+  name: 'Unleashed: Full Set'
+  reason: unknown card name
+- store: mcmId
+  id: "898213"
+  name: Secret Garden Box Set
+  reason: unknown card name
+- store: mcmId
+  id: "898214"
+  name: 'Vendetta: Common Set'
+  reason: unknown card name
+- store: mcmId
+  id: "898215"
+  name: 'Vendetta: Uncommon Set'
+  reason: unknown card name
+- store: mcmId
+  id: "898216"
+  name: 'Vendetta: Rare Set'
+  reason: unknown card name
+- store: mcmId
+  id: "898217"
+  name: 'Vendetta: Epic Set'
+  reason: unknown card name
+- store: mcmId
+  id: "898218"
+  name: 'Vendetta: Full Set'
+  reason: unknown card name
+- store: mcmId
+  id: "904026"
+  name: Riftbound x T1 2025 Worlds Champion Signature Edition
+  reason: unknown card name
+- store: mcmId
+  id: "904521"
+  name: 'Arcane: Immersive Music Experience Booster'
+  reason: unknown card name
+- store: mcmId
+  id: "906004"
+  name: 'Unleashed: Prize Wall Rune Bundle'
+  reason: unknown card name
+- store: mcmId
+  id: "917596"
+  name: Legacy Vault
+  reason: unknown card name
+- store: mcmId
+  id: "917598"
+  name: Legacy Sleeved Booster
+  reason: unknown card name
+- store: mcmId
+  id: "920098"
+  name: K/DA Couture Collection Box
+  reason: unknown card name
+- store: mcmId
+  id: "920168"
+  name: 'Radiance: Common Set'
+  reason: unknown card name
+- store: mcmId
+  id: "920169"
+  name: 'Radiance: Uncommon Set'
+  reason: unknown card name
+- store: mcmId
+  id: "920170"
+  name: 'Radiance: Rare Set'
+  reason: unknown card name
+- store: mcmId
+  id: "920171"
+  name: 'Radiance: Epic Set'
+  reason: unknown card name
+- store: mcmId
+  id: "920172"
+  name: 'Radiance: Full Set'
+  reason: unknown card name
+- store: mcmId
+  id: "922931"
+  name: Worlds Bundle 2026
+  reason: unknown card name
+- store: cardtraderId
+  id: "330845"
+  name: 'Origins: Jinx Trial Deck'
+  reason: unknown card name
+- store: cardtraderId
+  id: "330846"
+  name: 'Origins: Viktor Trial Deck'
+  reason: unknown card name
+- store: cardtraderId
+  id: "330847"
+  name: 'Origins: Yasuo Trial Deck'
+  reason: unknown card name
+- store: cardtraderId
+  id: "330848"
+  name: 'Origins: Volibear Trial Deck'
+  reason: unknown card name
+- store: cardtraderId
+  id: "330871"
+  name: 2024 Trial Deck Case
+  reason: unknown card name
+- store: cardtraderId
+  id: "330873"
+  name: 2025 Trial Deck Case
+  reason: unknown card name
+- store: cardtraderId
+  id: "330874"
+  name: Promo Pack
+  reason: unknown card name
+- store: cardtraderId
+  id: "330875"
+  name: Arcane Promo Pack
+  reason: unknown card name
+- store: cardtraderId
+  id: "330880"
+  name: Gold Coin New Year Exclusive
+  reason: unknown card name
+- store: cardtraderId
+  id: "349091"
+  name: Arcane Complete Set
+  reason: unknown card name
+- store: cardtraderId
+  id: "355460"
+  name: Origins Slim Booster Box
+  reason: unknown card name
+- store: cardtraderId
+  id: "358702"
+  name: 'Origins: Champion Deck Set'
+  reason: unknown card name
+- store: cardtraderId
+  id: "359015"
+  name: 'Origins Proving Grounds: "Annie" Double-Sided Acrylic Standee'
+  reason: unknown card name
+- store: cardtraderId
+  id: "359016"
+  name: 'Origins Proving Grounds: "Garen" Double-Sided Acrylic Standee'
+  reason: unknown card name
+- store: cardtraderId
+  id: "359020"
+  name: 'Origins Proving Grounds: "Lux" Double-Sided Acrylic Standee'
+  reason: unknown card name
+- store: cardtraderId
+  id: "359024"
+  name: 'Origins Proving Grounds: "Master Yi" Double-Sided Acrylic Standee'
+  reason: unknown card name
+- store: cardtraderId
+  id: "361487"
+  name: Origins Slim Booster
+  reason: unknown card name
+- store: cardtraderId
+  id: "363126"
+  name: Spiritforged Slim Booster Box
+  reason: unknown card name
+- store: cardtraderId
+  id: "363136"
+  name: 'Origins: Jinx Trial Deck'
+  reason: unknown card name
+- store: cardtraderId
+  id: "363137"
+  name: 'Origins: Viktor Trial Deck'
+  reason: unknown card name
+- store: cardtraderId
+  id: "363138"
+  name: 'Origins: Volibear Trial Deck'
+  reason: unknown card name
+- store: cardtraderId
+  id: "363139"
+  name: 'Origins: Yasuo Trial Deck'
+  reason: unknown card name
+- store: cardtraderId
+  id: "374694"
+  name: Spiritforged Slim Booster
+  reason: unknown card name
+- store: cardtraderId
+  id: "374737"
+  name: 2026 Silver Poro Coin
+  reason: unknown card name
+- store: cardtraderId
+  id: "374739"
+  name: Lunar Revel 2026 Bundle
+  reason: unknown card name
+- store: cardtraderId
+  id: "374742"
+  name: 2026 Gold Poro Coin
+  reason: unknown card name
+- store: cardtraderId
+  id: "375498"
+  name: Tournament Gift Box
+  reason: unknown card name
+- store: cardtraderId
+  id: "379338"
+  name: Replacement Card Booster
+  reason: unknown card name
+- store: cardtraderId
+  id: "379341"
+  name: 'Origins: Instant Match Box 2025'
+  reason: unknown card name
+- store: cardtraderId
+  id: "379342"
+  name: Instant Match Box 2025 Die
+  reason: unknown card name
+- store: cardtraderId
+  id: "379349"
+  name: 9-Pocket "Miss Fortune - Buccaneer" Binder
+  reason: unknown card name
+- store: cardtraderId
+  id: "379350"
+  name: 9-Pocket "Lee Sin - Ascetic" Binder
+  reason: unknown card name
+- store: cardtraderId
+  id: "379351"
+  name: 9-Pocket "Kai'Sa - Evolutionary" Binder
+  reason: unknown card name
+- store: cardtraderId
+  id: "379353"
+  name: Spiritforged Classic Series 9-Pocket Binder
+  reason: unknown card name
+- store: cardtraderId
+  id: "379361"
+  name: 'Spiritforged: 9-Pocket "Irelia - Graceful" Binder'
+  reason: unknown card name
+- store: cardtraderId
+  id: "379362"
+  name: 'Spiritforged: 9-Pocket "Fiora - Worthy" Binder'
+  reason: unknown card name
+- store: cardtraderId
+  id: "379370"
+  name: 'Spiritforged: 9-Pocket "Ezreal - Dashing" Binder'
+  reason: unknown card name
+- store: cardtraderId
+  id: "380641"
+  name: 'Unleashed: Poro Scene Set'
+  reason: unknown card name
+- store: cardtraderId
+  id: "383045"
+  name: 2025 Trial Deck Set Set
+  reason: unknown card name
+- store: cardtraderId
+  id: "383046"
+  name: 2024 Trial Deck Set Set
+  reason: unknown card name
+- store: cardtraderId
+  id: "388487"
+  name: Unleashed Slim Booster Box
+  reason: unknown card name
+- store: cardtraderId
+  id: "388488"
+  name: Unleashed Slim Booster
+  reason: unknown card name
+- store: cardtraderId
+  id: "400775"
+  name: The T1 Worlds Champion | Signature Edition Box Set
+  reason: unknown card name
+- store: cardtraderId
+  id: "400792"
+  name: T1 Worlds Champion Deckbox
+  reason: unknown card name
+- store: cardtraderId
+  id: "400793"
+  name: T1 Worlds Champion Binder
+  reason: unknown card name
+- store: cardtraderId
+  id: "400794"
+  name: T1 Worlds Champion Storage Box
+  reason: unknown card name
+- store: cardtraderId
+  id: "400795"
+  name: T1 Worlds Champion Metal Die
+  reason: unknown card name
+- store: cardtraderId
+  id: "400796"
+  name: T1 Worlds Champion Metal Die
+  reason: unknown card name
+- store: cardtraderId
+  id: "403214"
+  name: 'Radiance: 9-Pocket Collector Binder'
+  reason: unknown card name
+- store: cardtraderId
+  id: "404546"
+  name: 'Legacy: Proving Grounds'
+  reason: unknown card name
+- store: cardtraderId
+  id: "404547"
+  name: The Reckoning Booster
+  reason: unknown card name
+- store: cardtraderId
+  id: "404548"
+  name: The Reckoning Booster Box
+  reason: unknown card name
+- store: cardtraderId
+  id: "408620"
+  name: 'Legacy: "Ashe" Champion Deck'
+  reason: unknown card name
+- store: cardtraderId
+  id: "408621"
+  name: 'Legacy: "Tryndamere" Champion Deck'
+  reason: unknown card name
+- store: cardtraderId
+  id: "408622"
+  name: 'Legacy: "Lux" Champion Deck'
+  reason: unknown card name
+- store: cardtraderId
+  id: "408623"
+  name: 'Legacy: "Garen" Champion Deck'
+  reason: unknown card name
+- store: cardtraderId
+  id: "408687"
+  name: Immersive Arcane Promo Pack
+  reason: unknown card name
+- store: cardtraderId
+  id: "408694"
+  name: 'Vendetta: Kayle vs Morgana Display Frame'
+  reason: unknown card name
+- store: cardtraderId
+  id: "408695"
+  name: 'Vendetta: Vi vs Jinx Display Frame'
+  reason: unknown card name
+- store: cardtraderId
+  id: "408696"
+  name: 'Vendetta: Jayce vs Viktor Display Frame'
+  reason: unknown card name
+- store: cardtraderId
+  id: "408697"
+  name: 'Vendetta: Ambessa vs Mel Display Frame'
+  reason: unknown card name
+- store: cardtraderId
+  id: "408699"
+  name: Legacy Vault
+  reason: unknown card name
+- store: cardtraderId
+  id: "408700"
+  name: 'Legacy: 9-Pocket Collector Binder'
+  reason: unknown card name
+- store: cardtraderId
+  id: "418392"
+  name: Cranky Overseer
+  reason: unknown card name
+- store: cardtraderId
+  id: "418394"
+  name: Den of Evil
+  reason: unknown card name
+- store: cardtraderId
+  id: "421567"
+  name: K/DA Couture Collection Box
+  reason: unknown card name
+- store: cardtraderId
+  id: "421570"
+  name: K/DA Couture Collection Dice Set
+  reason: unknown card name
+- store: cardtraderId
+  id: "423033"
+  name: Riftbound Worlds Bundle 2026
+  reason: unknown card name
+- store: cardtraderId
+  id: "424249"
+  name: 'K/DA Couture Collection: Card Display Book'
+  reason: unknown card name
+- store: scgId
+  id: "SLD-RIFT-BXS-OGN-EN"
+  name: 'Riftbound: League of Legends TCG - Origins Proving Grounds'
+  reason: unknown card name
+- store: scgId
+  id: "SLD-RIFT-STD-RAD-EN-SETOF2"
+  name: 'Riftbound: League of Legends TCG - Radiance Showdown Decks'
+  reason: unknown card name
+- store: scgId
+  id: "SLD-RIFT-STD-VEN-EN-SETOF2"
+  name: 'Riftbound: League of Legends TCG - Vendetta Champion Decks'
+  reason: unknown card name
+- store: scgId
+  id: "SLD-RIFT-VLT-RAD-EN"
+  name: 'Riftbound: League of Legends TCG - Radiance Vault'
+  reason: unknown card name
+- store: scgId
+  id: "SLD-RIFT-VLT-UNL-EN"
+  name: 'Riftbound: League of Legends TCG - Unleashed Vault'
+  reason: unknown card name
+- store: scgId
+  id: "SLD-RIFT-VLT-VEN-EN"
+  name: 'Riftbound: League of Legends TCG - Vendetta Vault'
+  reason: unknown card name
+- store: miniaturemarketId
+  id: "01a140ac02e97097b5d7be8605e1015c"
+  name: 'Riftbound TCG: Legacy - Champion Deck - Ashe (Preorder)'
+  reason: unknown card name
+- store: miniaturemarketId
+  id: "01a140ac0e9570328bd263ff179e90b8"
+  name: 'Riftbound TCG: Legacy - Champion Deck - Garen (Preorder)'
+  reason: unknown card name
+- store: miniaturemarketId
+  id: "01a140ac1c0c700e940888c37af8645e"
+  name: 'Riftbound TCG: Legacy - Champion Deck - Lux (Preorder)'
+  reason: unknown card name
+- store: miniaturemarketId
+  id: "01a140ac256572d9951809bbddbf68c3"
+  name: 'Riftbound TCG: Legacy - Champion Deck - Tryndamere (Preorder)'
+  reason: unknown card name

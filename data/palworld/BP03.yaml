@@ -1,0 +1,11 @@
+code: BP03
+products:
+  Eternal Ascent Booster Box:
+    identifiers:
+      tcgplayerProductId: "730047"
+  Eternal Ascent Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "723330"
+  Eternal Ascent Booster Pack:
+    identifiers:
+      tcgplayerProductId: "730050"

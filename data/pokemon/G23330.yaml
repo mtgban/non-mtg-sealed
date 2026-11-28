@@ -1,0 +1,14 @@
+code: G23330
+products:
+  My First Battle [Charmander & Squirtle]:
+    identifiers:
+      tcgplayerProductId: "520782"
+      mcmId: "721853"
+      cardtraderId: "271129"
+    proposed: [mcmId, cardtraderId]
+  My First Battle [Pikachu & Bulbasaur]:
+    identifiers:
+      tcgplayerProductId: "520781"
+      mcmId: "721852"
+      cardtraderId: "271128"
+    proposed: [mcmId, cardtraderId]

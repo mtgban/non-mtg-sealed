@@ -1,0 +1,11 @@
+code: SDPL
+products:
+  Powercode Link Structure Deck:
+    identifiers:
+      tcgplayerProductId: "173373"
+      mcmId: "361209"
+      cardtraderId: "104330"
+    proposed: [mcmId, cardtraderId]
+  Powercode Link Structure Deck Display Box:
+    identifiers:
+      tcgplayerProductId: "173376"

@@ -1,0 +1,115 @@
+code: SFA
+products:
+  Greninja ex Special Illustration Collection:
+    identifiers:
+      tcgplayerProductId: "553002"
+      mcmId: "770969"
+    proposed: [mcmId]
+  Kingambit Illustration Collection:
+    identifiers:
+      tcgplayerProductId: "553000"
+      mcmId: "770967"
+      cardtraderId: "287987"
+    proposed: [mcmId, cardtraderId]
+  Kingambit Illustration Collection Case:
+    identifiers:
+      tcgplayerProductId: "553094"
+  Kingdra ex Special Illustration Collection:
+    identifiers:
+      tcgplayerProductId: "553001"
+      mcmId: "770968"
+    proposed: [mcmId]
+  Shrouded Fable 3 Pack Blister Case:
+    identifiers:
+      tcgplayerProductId: "665643"
+  Shrouded Fable 3 Pack Blister [Pecharunt]:
+    identifiers:
+      tcgplayerProductId: "553007"
+      mcmId: "770957"
+      cardtraderId: "287990"
+    proposed: [mcmId, cardtraderId]
+  Shrouded Fable Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "553031"
+      mcmId: "770955"
+    proposed: [mcmId]
+  Shrouded Fable Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "635736"
+  Shrouded Fable Booster Bundle Display:
+    identifiers:
+      tcgplayerProductId: "618355"
+      mcmId: "804745"
+    proposed: [mcmId]
+  Shrouded Fable Booster Bundle Display Case:
+    identifiers:
+      tcgplayerProductId: "635485"
+  Shrouded Fable Booster Pack:
+    identifiers:
+      tcgplayerProductId: "552997"
+      mcmId: "770953"
+      cardtraderId: "287998"
+    proposed: [mcmId, cardtraderId]
+  Shrouded Fable Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "552999"
+      mcmId: "770958"
+      cardtraderId: "288001"
+    proposed: [mcmId, cardtraderId]
+  Shrouded Fable Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "553099"
+      mcmId: "770960"
+      cardtraderId: "288002"
+    proposed: [mcmId, cardtraderId]
+  Shrouded Fable Mini Tin (Dusknoir):
+    identifiers:
+      tcgplayerProductId: "553023"
+      mcmId: "770961"
+      cardtraderId: "287992"
+    proposed: [mcmId, cardtraderId]
+  Shrouded Fable Mini Tin (Fezandipiti):
+    identifiers:
+      tcgplayerProductId: "553018"
+      mcmId: "770965"
+      cardtraderId: "287996"
+    proposed: [mcmId, cardtraderId]
+  Shrouded Fable Mini Tin (Munkidori):
+    identifiers:
+      tcgplayerProductId: "553011"
+      mcmId: "770964"
+      cardtraderId: "287995"
+    proposed: [mcmId, cardtraderId]
+  Shrouded Fable Mini Tin (Okidogi):
+    identifiers:
+      tcgplayerProductId: "553012"
+      mcmId: "770963"
+      cardtraderId: "287994"
+    proposed: [mcmId, cardtraderId]
+  Shrouded Fable Mini Tin (Zoroark):
+    identifiers:
+      tcgplayerProductId: "553010"
+      mcmId: "770962"
+      cardtraderId: "287993"
+    proposed: [mcmId, cardtraderId]
+  Shrouded Fable Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "553008"
+      mcmId: "770966"
+      cardtraderId: "287991"
+    proposed: [mcmId, cardtraderId]
+  Shrouded Fable Mini Tin [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "553009"
+  Shrouded Fable Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "552998"
+      mcmId: "770959"
+      cardtraderId: "287983"
+    proposed: [mcmId, cardtraderId]
+  Shrouded Fable Pokemon Center Elite Trainer Box (Exclusive) Case:
+    identifiers:
+      tcgplayerProductId: "553102"
+  Shrouded Fable Special Illustration Collection Case:
+    identifiers:
+      tcgplayerProductId: "553075"

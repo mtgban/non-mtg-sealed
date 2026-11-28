@@ -1,0 +1,8 @@
+code: SDGU
+products:
+  Gates of the Underworld Structure Deck:
+    identifiers:
+      tcgplayerProductId: "57361"
+      mcmId: "251493"
+      cardtraderId: "103819"
+    proposed: [mcmId, cardtraderId]

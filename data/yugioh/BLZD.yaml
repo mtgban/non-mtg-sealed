@@ -1,0 +1,17 @@
+code: BLZD
+products:
+  Blazing Dominion Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "678156"
+      mcmId: "867582"
+      cardtraderId: "368314"
+    proposed: [mcmId, cardtraderId]
+  Blazing Dominion Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "678151"
+      mcmId: "867564"
+      cardtraderId: "368315"
+    proposed: [mcmId, cardtraderId]
+  Blazing Dominion Mini Booster Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "694069"

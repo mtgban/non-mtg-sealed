@@ -1,0 +1,139 @@
+code: SWSH09
+products:
+  Arceus V Figure Collection:
+    identifiers:
+      tcgplayerProductId: "265251"
+      mcmId: "609084"
+      cardtraderId: "266342"
+    proposed: [mcmId, cardtraderId]
+  Arceus V Figure Collection Case:
+    identifiers:
+      tcgplayerProductId: "651285"
+  Brilliant Stars 3 Pack Blister [Glaceon]:
+    identifiers:
+      tcgplayerProductId: "256132"
+      mcmId: "606766"
+    proposed: [mcmId]
+  Brilliant Stars 3 Pack Blister [Leafeon]:
+    identifiers:
+      tcgplayerProductId: "256130"
+      mcmId: "606765"
+    proposed: [mcmId]
+  Brilliant Stars Booster Box:
+    identifiers:
+      tcgplayerProductId: "256141"
+      mcmId: "583512"
+      cardtraderId: "200492"
+    proposed: [mcmId, cardtraderId]
+  Brilliant Stars Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "256145"
+      mcmId: "668175"
+    proposed: [mcmId]
+  Brilliant Stars Booster Pack:
+    identifiers:
+      tcgplayerProductId: "256124"
+      mcmId: "583513"
+      cardtraderId: "200779"
+    proposed: [mcmId, cardtraderId]
+  Brilliant Stars Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "256134"
+  Brilliant Stars Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "256137"
+      mcmId: "583507"
+    proposed: [mcmId]
+  Brilliant Stars Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "256144"
+  Brilliant Stars Build & Battle Stadium:
+    identifiers:
+      tcgplayerProductId: "256139"
+  Brilliant Stars Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "256138"
+      mcmId: "583510"
+      cardtraderId: "200794"
+    proposed: [mcmId, cardtraderId]
+  Brilliant Stars Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "264269"
+      mcmId: "873118"
+    proposed: [mcmId]
+  Brilliant Stars Fun Pack:
+    identifiers:
+      tcgplayerProductId: "509881"
+      mcmId: "606773"
+    proposed: [mcmId]
+  Brilliant Stars Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "256140"
+      mcmId: "583511"
+      cardtraderId: "273481"
+    proposed: [mcmId, cardtraderId]
+  Brilliant Stars Pokemon Center Elite Trainer Box (Exclusive) Case:
+    identifiers:
+      tcgplayerProductId: "639337"
+  Brilliant Stars Premium Checklane Blister [Hydreigon]:
+    identifiers:
+      tcgplayerProductId: "256143"
+      mcmId: "606764"
+      cardtraderId: "350655"
+    proposed: [mcmId, cardtraderId]
+  Brilliant Stars Premium Checklane Blister [Raichu]:
+    identifiers:
+      tcgplayerProductId: "722192"
+  Brilliant Stars Premium Checklane Blister [Salamence]:
+    identifiers:
+      tcgplayerProductId: "256142"
+      mcmId: "606763"
+      cardtraderId: "350652"
+    proposed: [mcmId, cardtraderId]
+  Brilliant Stars Premium Checklane Blister [Zoroark]:
+    identifiers:
+      tcgplayerProductId: "684658"
+  Brilliant Stars Single Pack Blister [Eevee]:
+    identifiers:
+      tcgplayerProductId: "256129"
+      mcmId: "606761"
+      cardtraderId: "350653"
+    proposed: [mcmId, cardtraderId]
+  Brilliant Stars Single Pack Blister [Flapple]:
+    identifiers:
+      tcgplayerProductId: "256128"
+      mcmId: "606762"
+      cardtraderId: "350654"
+    proposed: [mcmId, cardtraderId]
+  Brilliant Stars Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "256125"
+      mcmId: "674710"
+      cardtraderId: "424049"
+    proposed: [mcmId, cardtraderId]
+  Brilliant Stars Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "256135"
+  Brilliant Stars Sleeved Booster Pack Bundle [Set of 8]:
+    identifiers:
+      tcgplayerProductId: "256136"
+  Brilliant Stars Sleeved Booster Pack Case:
+    identifiers:
+      tcgplayerProductId: "599964"
+      mcmId: "674720"
+    proposed: [mcmId]
+  Glaceon / Leafeon VSTAR Special Collection [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "257375"
+  Glaceon VSTAR Special Collection:
+    identifiers:
+      tcgplayerProductId: "256146"
+      mcmId: "604989"
+      cardtraderId: "275756"
+    proposed: [mcmId, cardtraderId]
+  Leafeon VSTAR Special Collection:
+    identifiers:
+      tcgplayerProductId: "256147"
+      mcmId: "604988"
+      cardtraderId: "275755"
+    proposed: [mcmId, cardtraderId]

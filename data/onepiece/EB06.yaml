@@ -1,0 +1,11 @@
+code: EB06
+products:
+  'Extra Booster: East Blue Box':
+    identifiers:
+      tcgplayerProductId: "733408"
+  'Extra Booster: East Blue Box Case':
+    identifiers:
+      tcgplayerProductId: "733409"
+  'Extra Booster: East Blue Pack':
+    identifiers:
+      tcgplayerProductId: "733410"

@@ -1,0 +1,11 @@
+code: ST-25
+products:
+  'Starter Deck 25: BLUE Buggy':
+    identifiers:
+      tcgplayerProductId: "627674"
+      mcmId: "826848"
+      cardtraderId: "334711"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 25: BLUE Buggy Display':
+    identifiers:
+      tcgplayerProductId: "627675"

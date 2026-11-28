@@ -1,0 +1,20 @@
+code: CL
+products:
+  Call Of Legends Theme Deck - "Retort" [Lucario]:
+    identifiers:
+      tcgplayerProductId: "644851"
+      mcmId: "286612"
+      cardtraderId: "105473"
+    proposed: [mcmId, cardtraderId]
+  Call of Legends Booster Box:
+    identifiers:
+      tcgplayerProductId: "98514"
+      mcmId: "271887"
+      cardtraderId: "105471"
+    proposed: [mcmId, cardtraderId]
+  Call of Legends Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98515"
+      mcmId: "271882"
+      cardtraderId: "105470"
+    proposed: [mcmId, cardtraderId]

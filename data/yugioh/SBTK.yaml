@@ -1,0 +1,14 @@
+code: SBTK
+products:
+  'Speed Duel: Trials of the Kingdom Booster Box':
+    identifiers:
+      tcgplayerProductId: "199013"
+      mcmId: "413574"
+      cardtraderId: "104431"
+    proposed: [mcmId, cardtraderId]
+  'Speed Duel: Trials of the Kingdom Booster Pack':
+    identifiers:
+      tcgplayerProductId: "199014"
+      mcmId: "413579"
+      cardtraderId: "104430"
+    proposed: [mcmId, cardtraderId]

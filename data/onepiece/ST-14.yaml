@@ -1,0 +1,14 @@
+code: ST-14
+products:
+  'Starter Deck 14: 3D2Y':
+    identifiers:
+      tcgplayerProductId: "545026"
+      mcmId: "753287"
+      cardtraderId: "295249"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 14: 3D2Y Display':
+    identifiers:
+      tcgplayerProductId: "545028"
+  'Starter Deck 14: 3D2Y Display Case':
+    identifiers:
+      tcgplayerProductId: "545030"

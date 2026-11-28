@@ -1,0 +1,41 @@
+code: G2
+products:
+  Gym Challenge Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "276588"
+  Gym Challenge Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "285314"
+  Gym Challenge Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "138140"
+      mcmId: "271850"
+      cardtraderId: "105200"
+    proposed: [mcmId, cardtraderId]
+  Gym Challenge Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "138139"
+  Gym Challenge Theme Deck - "Blaine":
+    identifiers:
+      tcgplayerProductId: "277112"
+      mcmId: "286510"
+      cardtraderId: "105204"
+    proposed: [mcmId, cardtraderId]
+  Gym Challenge Theme Deck - "Giovanni":
+    identifiers:
+      tcgplayerProductId: "277128"
+      mcmId: "286511"
+      cardtraderId: "105205"
+    proposed: [mcmId, cardtraderId]
+  Gym Challenge Theme Deck - "Koga":
+    identifiers:
+      tcgplayerProductId: "277129"
+      mcmId: "286509"
+      cardtraderId: "105203"
+    proposed: [mcmId, cardtraderId]
+  Gym Challenge Theme Deck - "Sabrina":
+    identifiers:
+      tcgplayerProductId: "277126"
+      mcmId: "286508"
+      cardtraderId: "105202"
+    proposed: [mcmId, cardtraderId]

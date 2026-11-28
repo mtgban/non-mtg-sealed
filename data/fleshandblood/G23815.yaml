@@ -1,0 +1,26 @@
+code: G23815
+products:
+  The Hunted Blitz Deck Collection Box:
+    identifiers:
+      tcgplayerProductId: "591299"
+  The Hunted Booster Box:
+    identifiers:
+      tcgplayerProductId: "591274"
+      mcmId: "800081"
+      cardtraderId: "311056"
+      scgId: "SLD-FAB-BBX-HNT-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  The Hunted Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "591273"
+      mcmId: "800082"
+      cardtraderId: "341890"
+      scgId: "SLD-FAB-BBX-HNTCASE-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  The Hunted Booster Pack:
+    identifiers:
+      tcgplayerProductId: "591297"
+      mcmId: "800083"
+      cardtraderId: "311057"
+      scgId: "SLD-FAB-PCK-HNT-EN"
+    proposed: [mcmId, cardtraderId, scgId]

@@ -1,0 +1,20 @@
+code: LA
+products:
+  Legends Awakened Booster Box:
+    identifiers:
+      tcgplayerProductId: "98536"
+      mcmId: "271902"
+      cardtraderId: "105398"
+    proposed: [mcmId, cardtraderId]
+  Legends Awakened Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98537"
+      mcmId: "271835"
+      cardtraderId: "105397"
+    proposed: [mcmId, cardtraderId]
+  Legends Awakened Theme Deck - Metal Surge:
+    identifiers:
+      tcgplayerProductId: "693133"
+      mcmId: "286591"
+      cardtraderId: "105399"
+    proposed: [mcmId, cardtraderId]

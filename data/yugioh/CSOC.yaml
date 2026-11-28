@@ -1,0 +1,20 @@
+code: CSOC
+products:
+  Crossroads of Chaos - Booster Box:
+    identifiers:
+      tcgplayerProductId: "57181"
+      mcmId: "254497"
+      cardtraderId: "103579"
+    proposed: [mcmId, cardtraderId]
+  Crossroads of Chaos - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "270769"
+  Crossroads of Chaos - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "270770"
+  Crossroads of Chaos - Special Edition:
+    identifiers:
+      tcgplayerProductId: "57206"
+      mcmId: "254342"
+      cardtraderId: "103580"
+    proposed: [mcmId, cardtraderId]

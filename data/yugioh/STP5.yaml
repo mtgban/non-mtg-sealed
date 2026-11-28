@@ -1,0 +1,8 @@
+code: STP5
+products:
+  'Speed Duel: Tournament Pack 5':
+    identifiers:
+      tcgplayerProductId: "620843"
+      mcmId: "691914"
+      cardtraderId: "237199"
+    proposed: [mcmId, cardtraderId]

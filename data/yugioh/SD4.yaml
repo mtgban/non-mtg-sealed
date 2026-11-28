@@ -1,0 +1,8 @@
+code: SD4
+products:
+  Fury from the Deep Structure Deck:
+    identifiers:
+      tcgplayerProductId: "164625"
+      mcmId: "254259"
+      cardtraderId: "103417"
+    proposed: [mcmId, cardtraderId]

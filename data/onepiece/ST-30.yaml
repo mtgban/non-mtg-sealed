@@ -1,0 +1,16 @@
+code: ST-30
+products:
+  'Starter Deck EX: Luffy & Ace':
+    identifiers:
+      tcgplayerProductId: "692138"
+      mcmId: "891050"
+      cardtraderId: "394811"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck EX: Luffy & Ace Bonus Pack':
+    identifiers:
+      tcgplayerProductId: "692140"
+      mcmId: "891015"
+    proposed: [mcmId]
+  'Starter Deck EX: Luffy & Ace Display':
+    identifiers:
+      tcgplayerProductId: "692139"

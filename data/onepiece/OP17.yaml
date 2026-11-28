@@ -1,0 +1,39 @@
+code: OP17
+products:
+  Double Pack Set Vol. 12:
+    identifiers:
+      tcgplayerProductId: "704757"
+      mcmId: "875688"
+      cardtraderId: "399837"
+    proposed: [mcmId, cardtraderId]
+  Double Pack Set Vol. 12 Display:
+    identifiers:
+      tcgplayerProductId: "704878"
+  The World's Strongest Warriors Booster Box:
+    identifiers:
+      tcgplayerProductId: "704752"
+      mcmId: "873067"
+      cardtraderId: "399833"
+      miniaturemarketId: "019cd43fbfde736bbaff8ff98f15648a"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  The World's Strongest Warriors Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "704754"
+      mcmId: "873066"
+      cardtraderId: "399842"
+    proposed: [mcmId, cardtraderId]
+  The World's Strongest Warriors Booster Pack:
+    identifiers:
+      tcgplayerProductId: "704756"
+      mcmId: "873068"
+      miniaturemarketId: "019cd43fc8757205a031da5d7e5c4b69"
+    proposed: [mcmId, miniaturemarketId]
+  The World's Strongest Warriors Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "704755"
+      mcmId: "911352"
+      cardtraderId: "408543"
+    proposed: [mcmId, cardtraderId]
+  The World's Strongest Warriors Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "715980"

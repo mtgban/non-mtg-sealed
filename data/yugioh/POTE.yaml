@@ -1,0 +1,23 @@
+code: POTE
+products:
+  Power of the Elements - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "725271"
+  Power of the Elements Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "275786"
+      mcmId: "650570"
+      cardtraderId: "207406"
+    proposed: [mcmId, cardtraderId]
+  Power of the Elements Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "457020"
+  Power of the Elements Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "275784"
+      mcmId: "650572"
+      cardtraderId: "207405"
+    proposed: [mcmId, cardtraderId]
+  Power of the Elements Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "457022"

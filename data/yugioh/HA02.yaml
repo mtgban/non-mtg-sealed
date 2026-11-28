@@ -1,0 +1,14 @@
+code: HA02
+products:
+  Hidden Arsenal 2 - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "57233"
+      mcmId: "254513"
+      cardtraderId: "103698"
+    proposed: [mcmId, cardtraderId]
+  Hidden Arsenal 2 - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "35744"
+  Hidden Arsenal 2 - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "216871"

@@ -1,0 +1,14 @@
+code: SF
+products:
+  Stormfront Booster Box:
+    identifiers:
+      tcgplayerProductId: "98588"
+      mcmId: "271906"
+      cardtraderId: "105406"
+    proposed: [mcmId, cardtraderId]
+  Stormfront Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98589"
+      mcmId: "271867"
+      cardtraderId: "105405"
+    proposed: [mcmId, cardtraderId]

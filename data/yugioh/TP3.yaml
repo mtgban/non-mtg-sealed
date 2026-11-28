@@ -1,0 +1,8 @@
+code: TP3
+products:
+  Tournament Pack 3 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "518663"
+      mcmId: "297425"
+      cardtraderId: "102432"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,186 @@
+code: SWSH11
+products:
+  Arceus VSTAR Premium Collection:
+    identifiers:
+      tcgplayerProductId: "283325"
+      mcmId: "671862"
+    proposed: [mcmId]
+  Arceus VSTAR Ultra-Premium Collection:
+    identifiers:
+      tcgplayerProductId: "285674"
+      mcmId: "674575"
+    proposed: [mcmId]
+  Arceus VSTAR Ultra-Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "693585"
+  Hisuian Zoroark VSTAR Premium Collection:
+    identifiers:
+      tcgplayerProductId: "282402"
+      mcmId: "670805"
+    proposed: [mcmId]
+  Hisuian Zoroark VSTAR Premium Collection (International Version):
+    identifiers:
+      tcgplayerProductId: "637417"
+  Lost Origin 3 Pack Blister [Regigigas]:
+    identifiers:
+      tcgplayerProductId: "277329"
+      mcmId: "666155"
+      cardtraderId: "219765"
+    proposed: [mcmId, cardtraderId]
+  Lost Origin 3 Pack Blister [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "278792"
+  Lost Origin 3 Pack Blister [Weavile]:
+    identifiers:
+      tcgplayerProductId: "277330"
+      mcmId: "666154"
+      cardtraderId: "219764"
+    proposed: [mcmId, cardtraderId]
+  Lost Origin Booster Box:
+    identifiers:
+      tcgplayerProductId: "277324"
+      mcmId: "665526"
+    proposed: [mcmId]
+  Lost Origin Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "278793"
+      mcmId: "672309"
+    proposed: [mcmId]
+  Lost Origin Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "278819"
+      mcmId: "666176"
+      cardtraderId: "219705"
+    proposed: [mcmId, cardtraderId]
+  Lost Origin Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "479361"
+  Lost Origin Booster Pack:
+    identifiers:
+      tcgplayerProductId: "277325"
+      mcmId: "665527"
+      cardtraderId: "219759"
+    proposed: [mcmId, cardtraderId]
+  Lost Origin Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "278794"
+  Lost Origin Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "277345"
+      mcmId: "666148"
+    proposed: [mcmId]
+  Lost Origin Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "278795"
+  Lost Origin Build & Battle Stadium:
+    identifiers:
+      tcgplayerProductId: "277346"
+  Lost Origin Build & Battle Stadium Case:
+    identifiers:
+      tcgplayerProductId: "648474"
+  Lost Origin Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "277335"
+      mcmId: "666150"
+      cardtraderId: "219766"
+    proposed: [mcmId, cardtraderId]
+  Lost Origin Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "278796"
+      mcmId: "873120"
+    proposed: [mcmId]
+  Lost Origin Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "277336"
+      mcmId: "666151"
+      cardtraderId: "219767"
+    proposed: [mcmId, cardtraderId]
+  Lost Origin Pokemon Center Elite Trainer Box Case (Exclusive):
+    identifiers:
+      tcgplayerProductId: "652759"
+  Lost Origin Premium Checklane Blister [Infernape]:
+    identifiers:
+      tcgplayerProductId: "277331"
+      mcmId: "672595"
+    proposed: [mcmId]
+  Lost Origin Premium Checklane Blister [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "278803"
+  Lost Origin Premium Checklane Blister [Torterra]:
+    identifiers:
+      tcgplayerProductId: "277334"
+      mcmId: "672599"
+    proposed: [mcmId]
+  Lost Origin SWSH11 Build & Battle Box Case:
+    identifiers:
+      tcgplayerProductId: "496024"
+  Lost Origin Single Pack Blister [Croagunk]:
+    identifiers:
+      tcgplayerProductId: "277327"
+  Lost Origin Single Pack Blister [Scorbunny]:
+    identifiers:
+      tcgplayerProductId: "277328"
+  Lost Origin Single Pack Blister [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "278797"
+  Lost Origin Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "277326"
+      mcmId: "674698"
+      cardtraderId: "283713"
+    proposed: [mcmId, cardtraderId]
+  Lost Origin Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "278801"
+  Lost Origin Sleeved Booster Pack Bundle [Set of 8]:
+    identifiers:
+      tcgplayerProductId: "278804"
+  Lost Origin Sleeved Booster Pack Case:
+    identifiers:
+      tcgplayerProductId: "496131"
+      mcmId: "674700"
+    proposed: [mcmId]
+  Origin Forme Dialga VSTAR Premium Collection:
+    identifiers:
+      tcgplayerProductId: "282000"
+      mcmId: "669488"
+      cardtraderId: "265852"
+    proposed: [mcmId, cardtraderId]
+  Origin Forme Dialga/Palkia VSTAR Premium Collection [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "282005"
+  Origin Forme Palkia VSTAR Premium Collection:
+    identifiers:
+      tcgplayerProductId: "282001"
+      mcmId: "669489"
+      cardtraderId: "265854"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon Stacking Tin: Darkness':
+    identifiers:
+      tcgplayerProductId: "282405"
+      mcmId: "670808"
+    proposed: [mcmId]
+  'Pokemon Stacking Tin: Fighting':
+    identifiers:
+      tcgplayerProductId: "282403"
+      mcmId: "670806"
+    proposed: [mcmId]
+  'Pokemon Stacking Tin: Fire':
+    identifiers:
+      tcgplayerProductId: "282404"
+      mcmId: "670807"
+    proposed: [mcmId]
+  'Pokemon Stacking Tins: Fighting-Fire-Darkness Display':
+    identifiers:
+      tcgplayerProductId: "282407"
+  'Pokemon Stacking Tins: Fighting-Fire-Darkness [Set of 3]':
+    identifiers:
+      tcgplayerProductId: "282406"
+  'Sword & Shield Ultra-Premium Collection: Charizard':
+    identifiers:
+      tcgplayerProductId: "282401"
+      mcmId: "670732"
+    proposed: [mcmId]
+  'Sword & Shield Ultra-Premium Collection: Charizard Case':
+    identifiers:
+      tcgplayerProductId: "454377"

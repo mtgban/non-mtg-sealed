@@ -1,0 +1,20 @@
+code: SHVI
+products:
+  Shining Victories - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "116035"
+  Shining Victories - Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "215257"
+  Shining Victories - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "116036"
+  Shining Victories - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "215258"
+  'Shining Victories: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "119254"
+  'Shining Victories: Special Edition Display Box':
+    identifiers:
+      tcgplayerProductId: "119255"

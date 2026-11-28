@@ -1,0 +1,56 @@
+code: NVI
+products:
+  Noble Victories Booster Box:
+    identifiers:
+      tcgplayerProductId: "98571"
+      mcmId: "271897"
+      cardtraderId: "105496"
+    proposed: [mcmId, cardtraderId]
+  Noble Victories Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98570"
+      mcmId: "271831"
+      cardtraderId: "105495"
+    proposed: [mcmId, cardtraderId]
+  Noble Victories Theme Deck - "Fast Daze" [Accelgor]:
+    identifiers:
+      tcgplayerProductId: "98626"
+      mcmId: "286548"
+      cardtraderId: "105497"
+    proposed: [mcmId, cardtraderId]
+  Noble Victories Theme Deck - "Furious Knights" [Escavalier]:
+    identifiers:
+      tcgplayerProductId: "98627"
+      mcmId: "286549"
+      cardtraderId: "105498"
+    proposed: [mcmId, cardtraderId]
+  Prime Challenge Box [Espeon]:
+    identifiers:
+      tcgplayerProductId: "98628"
+      mcmId: "287062"
+      cardtraderId: "104816"
+    proposed: [mcmId, cardtraderId]
+  Prime Challenge Box [Machamp]:
+    identifiers:
+      tcgplayerProductId: "98630"
+      mcmId: "287063"
+      cardtraderId: "104817"
+    proposed: [mcmId, cardtraderId]
+  Prime Challenge Box [Umbreon]:
+    identifiers:
+      tcgplayerProductId: "98629"
+      mcmId: "287064"
+      cardtraderId: "104819"
+    proposed: [mcmId, cardtraderId]
+  Prime Challenge Box [Yanmega]:
+    identifiers:
+      tcgplayerProductId: "98631"
+      mcmId: "287065"
+      cardtraderId: "104820"
+    proposed: [mcmId, cardtraderId]
+  V for Victini Tin:
+    identifiers:
+      tcgplayerProductId: "98632"
+      mcmId: "286855"
+      cardtraderId: "104548"
+    proposed: [mcmId, cardtraderId]

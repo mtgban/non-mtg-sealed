@@ -1,0 +1,163 @@
+code: CLB
+products:
+  Celebrations Booster Pack:
+    identifiers:
+      tcgplayerProductId: "248577"
+      mcmId: "570888"
+      cardtraderId: "350660"
+    proposed: [mcmId, cardtraderId]
+  Celebrations Collection Case:
+    identifiers:
+      tcgplayerProductId: "455796"
+  Celebrations Collection Case [Dragapult Prime]:
+    identifiers:
+      tcgplayerProductId: "251880"
+  Celebrations Collection [Dark Sylveon V]:
+    identifiers:
+      tcgplayerProductId: "242809"
+      mcmId: "570892"
+      cardtraderId: "161195"
+    proposed: [mcmId, cardtraderId]
+  Celebrations Collection [Dragapult Prime]:
+    identifiers:
+      tcgplayerProductId: "242807"
+      mcmId: "570891"
+      cardtraderId: "161200"
+    proposed: [mcmId, cardtraderId]
+  Celebrations Collection [Lance's Charizard V]:
+    identifiers:
+      tcgplayerProductId: "242808"
+      mcmId: "570893"
+      cardtraderId: "161198"
+    proposed: [mcmId, cardtraderId]
+  Celebrations Collection [Pikachu V-UNION]:
+    identifiers:
+      tcgplayerProductId: "244726"
+  Celebrations Collector Chest:
+    identifiers:
+      tcgplayerProductId: "244727"
+      mcmId: "570908"
+      cardtraderId: "161105"
+    proposed: [mcmId, cardtraderId]
+  Celebrations Collector Chest Case:
+    identifiers:
+      tcgplayerProductId: "282156"
+  Celebrations Deluxe Pin Collection Case [Zacian LV. X]:
+    identifiers:
+      tcgplayerProductId: "256970"
+  Celebrations Deluxe Pin Collection [Zacian LV. X]:
+    identifiers:
+      tcgplayerProductId: "242810"
+      mcmId: "570894"
+      cardtraderId: "161199"
+    proposed: [mcmId, cardtraderId]
+  Celebrations Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "242811"
+      mcmId: "570895"
+      cardtraderId: "161102"
+    proposed: [mcmId, cardtraderId]
+  Celebrations Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "251895"
+      mcmId: "690878"
+    proposed: [mcmId]
+  Celebrations Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "242812"
+      mcmId: "579844"
+      cardtraderId: "207411"
+    proposed: [mcmId, cardtraderId]
+  Celebrations Mini Tin [Alola]:
+    identifiers:
+      tcgplayerProductId: "242819"
+  Celebrations Mini Tin [Galar]:
+    identifiers:
+      tcgplayerProductId: "242820"
+  Celebrations Mini Tin [Hoenn]:
+    identifiers:
+      tcgplayerProductId: "242815"
+  Celebrations Mini Tin [Johto]:
+    identifiers:
+      tcgplayerProductId: "242814"
+  Celebrations Mini Tin [Kalos]:
+    identifiers:
+      tcgplayerProductId: "242818"
+  Celebrations Mini Tin [Kanto]:
+    identifiers:
+      tcgplayerProductId: "242813"
+  Celebrations Mini Tin [Sinnoh]:
+    identifiers:
+      tcgplayerProductId: "242816"
+  Celebrations Mini Tin [Unova]:
+    identifiers:
+      tcgplayerProductId: "242817"
+  Celebrations Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "251199"
+      mcmId: "570896"
+      cardtraderId: "161104"
+    proposed: [mcmId, cardtraderId]
+  Celebrations Pokemon Center Elite Trainer Box Case (Exclusive):
+    identifiers:
+      tcgplayerProductId: "261802"
+  Celebrations Premium Figure Collection [Pikachu VMAX]:
+    identifiers:
+      tcgplayerProductId: "245139"
+      mcmId: "570906"
+      cardtraderId: "161107"
+    proposed: [mcmId, cardtraderId]
+  Celebrations Premium Playmat Collection [Pikachu V-UNION]:
+    identifiers:
+      tcgplayerProductId: "251217"
+      mcmId: "580596"
+      cardtraderId: "200821"
+    proposed: [mcmId, cardtraderId]
+  Celebrations Prime Collection:
+    identifiers:
+      tcgplayerProductId: "252416"
+      mcmId: "576729"
+      cardtraderId: "200819"
+    proposed: [mcmId, cardtraderId]
+  Celebrations Special Collection - V Memories:
+    identifiers:
+      tcgplayerProductId: "247470"
+  Celebrations Ultra-Premium Collection:
+    identifiers:
+      tcgplayerProductId: "245140"
+      mcmId: "570907"
+      cardtraderId: "161106"
+    proposed: [mcmId, cardtraderId]
+  Celebrations Ultra-Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "518638"
+  Pokemon Celebrations International Tin [Dark Sylveon V]:
+    identifiers:
+      tcgplayerProductId: "251988"
+      mcmId: "574579"
+      cardtraderId: "227473"
+    proposed: [mcmId, cardtraderId]
+  Pokemon Celebrations International Tin [Lance's Charizard V]:
+    identifiers:
+      tcgplayerProductId: "251987"
+      mcmId: "574580"
+      cardtraderId: "227480"
+    proposed: [mcmId, cardtraderId]
+  Pokemon Celebrations International Tin [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "252739"
+  Pokemon Celebrations Tin [Dark Sylveon V]:
+    identifiers:
+      tcgplayerProductId: "251989"
+      mcmId: "579730"
+      cardtraderId: "227475"
+    proposed: [mcmId, cardtraderId]
+  Pokemon Celebrations Tin [Lance's Charizard V]:
+    identifiers:
+      tcgplayerProductId: "251986"
+      mcmId: "579731"
+      cardtraderId: "227481"
+    proposed: [mcmId, cardtraderId]
+  Pokemon Celebrations Tin [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "252740"

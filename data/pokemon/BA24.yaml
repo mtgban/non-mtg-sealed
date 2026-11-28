@@ -1,0 +1,8 @@
+code: BA24
+products:
+  'Pokemon TCG: Battle Academy 2024':
+    identifiers:
+      tcgplayerProductId: "551930"
+      mcmId: "764568"
+      cardtraderId: "293427"
+    proposed: [mcmId, cardtraderId]

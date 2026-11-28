@@ -1,0 +1,14 @@
+code: LD10
+products:
+  'Legendary Duelists: Soulburning Volcano Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "493307"
+      mcmId: "706630"
+      cardtraderId: "255540"
+    proposed: [mcmId, cardtraderId]
+  'Legendary Duelists: Soulburning Volcano Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "493306"
+      mcmId: "706629"
+      cardtraderId: "255542"
+    proposed: [mcmId, cardtraderId]

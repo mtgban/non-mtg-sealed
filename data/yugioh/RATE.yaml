@@ -1,0 +1,20 @@
+code: RATE
+products:
+  Raging Tempest Booster Box:
+    identifiers:
+      tcgplayerProductId: "127066"
+      mcmId: "293019"
+      cardtraderId: "104142"
+    proposed: [mcmId, cardtraderId]
+  Raging Tempest Booster Pack:
+    identifiers:
+      tcgplayerProductId: "127067"
+      mcmId: "293018"
+      cardtraderId: "104141"
+    proposed: [mcmId, cardtraderId]
+  'Raging Tempest: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "129308"
+  'Raging Tempest: Special Edition Individual Box':
+    identifiers:
+      tcgplayerProductId: "129303"

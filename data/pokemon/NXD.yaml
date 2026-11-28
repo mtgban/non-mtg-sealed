@@ -1,0 +1,53 @@
+code: NXD
+products:
+  EX Tin [Kyurem]:
+    identifiers:
+      tcgplayerProductId: "98637"
+      mcmId: "286857"
+      cardtraderId: "104550"
+    proposed: [mcmId, cardtraderId]
+  EX Tin [Reshiram]:
+    identifiers:
+      tcgplayerProductId: "98636"
+      mcmId: "286856"
+      cardtraderId: "104549"
+    proposed: [mcmId, cardtraderId]
+  EX Tin [Zekrom]:
+    identifiers:
+      tcgplayerProductId: "98638"
+  Forces of Nature Collection:
+    identifiers:
+      tcgplayerProductId: "98639"
+      mcmId: "286972"
+      cardtraderId: "104759"
+    proposed: [mcmId, cardtraderId]
+  Mewtwo Collection:
+    identifiers:
+      tcgplayerProductId: "98635"
+      mcmId: "287059"
+      cardtraderId: "104813"
+    proposed: [mcmId, cardtraderId]
+  Next Destinies Booster Box:
+    identifiers:
+      tcgplayerProductId: "98539"
+      mcmId: "271896"
+      cardtraderId: "105503"
+    proposed: [mcmId, cardtraderId]
+  Next Destinies Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98538"
+      mcmId: "271830"
+      cardtraderId: "105502"
+    proposed: [mcmId, cardtraderId]
+  Next Destinies Theme Deck - "Explosive Edge" [Reshiram]:
+    identifiers:
+      tcgplayerProductId: "98633"
+      mcmId: "286550"
+      cardtraderId: "105504"
+    proposed: [mcmId, cardtraderId]
+  Next Destinies Theme Deck - "Voltage Vortex" [Zekrom]:
+    identifiers:
+      tcgplayerProductId: "98634"
+      mcmId: "286551"
+      cardtraderId: "105505"
+    proposed: [mcmId, cardtraderId]

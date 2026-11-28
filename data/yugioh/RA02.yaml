@@ -1,0 +1,14 @@
+code: RA02
+products:
+  25th Anniversary Rarity Collection II Booster Box:
+    identifiers:
+      tcgplayerProductId: "534532"
+  25th Anniversary Rarity Collection II Booster Pack:
+    identifiers:
+      tcgplayerProductId: "534539"
+      mcmId: "751946"
+      cardtraderId: "287154"
+    proposed: [mcmId, cardtraderId]
+  25th Anniversary Rarity Collection II Mini Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "554330"

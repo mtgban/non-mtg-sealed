@@ -1,0 +1,14 @@
+code: SDWD
+products:
+  Blue-Eyes White Destiny Structure Deck:
+    identifiers:
+      tcgplayerProductId: "588110"
+      mcmId: "791274"
+      cardtraderId: "314381"
+    proposed: [mcmId, cardtraderId]
+  Blue-Eyes White Destiny Structure Deck Display:
+    identifiers:
+      tcgplayerProductId: "588104"
+      mcmId: "791275"
+      cardtraderId: "314382"
+    proposed: [mcmId, cardtraderId]

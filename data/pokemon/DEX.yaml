@@ -1,0 +1,25 @@
+code: DEX
+products:
+  Dark Explorers 3 Pack Blister [Krookodile]:
+    identifiers:
+      tcgplayerProductId: "477180"
+  Dark Explorers 3 Pack Blister [Luxray]:
+    identifiers:
+      tcgplayerProductId: "477179"
+  Dark Explorers Booster Box:
+    identifiers:
+      tcgplayerProductId: "98520"
+      mcmId: "271892"
+      cardtraderId: "105513"
+    proposed: [mcmId, cardtraderId]
+  Dark Explorers Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98521"
+      mcmId: "271826"
+      cardtraderId: "105512"
+    proposed: [mcmId, cardtraderId]
+  Dark Explorers Sampling Pack:
+    identifiers:
+      tcgplayerProductId: "647766"
+      mcmId: "563283"
+    proposed: [mcmId]

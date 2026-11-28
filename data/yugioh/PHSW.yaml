@@ -1,0 +1,14 @@
+code: PHSW
+products:
+  Photon Shockwave - Booster Box:
+    identifiers:
+      tcgplayerProductId: "57236"
+      mcmId: "254509"
+      cardtraderId: "103822"
+    proposed: [mcmId, cardtraderId]
+  Photon Shockwave - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "57385"
+      mcmId: "251830"
+      cardtraderId: "103821"
+    proposed: [mcmId, cardtraderId]

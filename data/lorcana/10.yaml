@@ -1,0 +1,66 @@
+code: "10"
+products:
+  'Disney Lorcana: Whispers in the Well Booster Box':
+    identifiers:
+      tcgplayerProductId: "652703"
+      mcmId: "852850"
+      cardtraderId: "332060"
+      scgId: "SLD-LOR-BBX-010-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Whispers in the Well Booster Box Case':
+    identifiers:
+      tcgplayerProductId: "652704"
+      mcmId: "852851"
+      cardtraderId: "415517"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Whispers in the Well Booster Pack':
+    identifiers:
+      tcgplayerProductId: "652701"
+      mcmId: "852848"
+      cardtraderId: "352663"
+      scgId: "SLD-LOR-PCK-010-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Whispers in the Well Illumineer''s Trove':
+    identifiers:
+      tcgplayerProductId: "652709"
+      mcmId: "852857"
+      cardtraderId: "352721"
+      scgId: "SLD-LOR-TRV-010-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Whispers in the Well Illumineer''s Trove Case':
+    identifiers:
+      tcgplayerProductId: "690744"
+  'Disney Lorcana: Whispers in the Well Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "652705"
+      mcmId: "852849"
+      cardtraderId: "352664"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Whispers in the Well Sleeved Booster Pack Art Bundle [Set of 3]':
+    identifiers:
+      tcgplayerProductId: "653425"
+  'Disney Lorcana: Whispers in the Well Starter Deck (Amber & Emerald)':
+    identifiers:
+      tcgplayerProductId: "652707"
+      mcmId: "852854"
+      cardtraderId: "352718"
+      scgId: "SLD-LOR-INT-010-AMBEREMERALD"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Whispers in the Well Starter Deck (Sapphire & Steel)':
+    identifiers:
+      tcgplayerProductId: "652706"
+      mcmId: "852853"
+      cardtraderId: "352719"
+      scgId: "SLD-LOR-INT-010-SAPPHIRESTEEL"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Whispers in the Well Starter Deck Display':
+    identifiers:
+      tcgplayerProductId: "652708"
+      mcmId: "852856"
+      cardtraderId: "352720"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Whispers in the Well Starter Deck [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "655174"
+      mcmId: "852855"
+    proposed: [mcmId]

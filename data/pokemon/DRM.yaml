@@ -1,0 +1,41 @@
+code: DRM
+products:
+  Dragon Majesty Booster Pack:
+    identifiers:
+      tcgplayerProductId: "173392"
+      mcmId: "361541"
+      cardtraderId: "105833"
+    proposed: [mcmId, cardtraderId]
+  Dragon Majesty Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "173393"
+      mcmId: "361540"
+      cardtraderId: "105841"
+    proposed: [mcmId, cardtraderId]
+  Dragon Majesty Pin Collection [Latias]:
+    identifiers:
+      tcgplayerProductId: "175062"
+      mcmId: "361538"
+      cardtraderId: "105839"
+    proposed: [mcmId, cardtraderId]
+  Dragon Majesty Pin Collection [Latios]:
+    identifiers:
+      tcgplayerProductId: "175063"
+      mcmId: "361539"
+      cardtraderId: "105840"
+    proposed: [mcmId, cardtraderId]
+  'Dragon Majesty Special Collection: Salamence GX':
+    identifiers:
+      tcgplayerProductId: "180522"
+  'Dragon Majesty Special Collection: White Kyurem GX':
+    identifiers:
+      tcgplayerProductId: "180526"
+  Dragon Majesty Super-Premium Collection:
+    identifiers:
+      tcgplayerProductId: "175560"
+  Legends of Unova GX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "179033"
+  Ultra Necrozma GX Figure Collection:
+    identifiers:
+      tcgplayerProductId: "179038"

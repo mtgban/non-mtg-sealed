@@ -1,0 +1,20 @@
+code: DUPO
+products:
+  Duel Power Booster Pack:
+    identifiers:
+      tcgplayerProductId: "189546"
+      mcmId: "371767"
+      cardtraderId: "104368"
+    proposed: [mcmId, cardtraderId]
+  Duel Power Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "196713"
+  Duel Power Box Set:
+    identifiers:
+      tcgplayerProductId: "184343"
+  Duel Power Box Set [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "196712"
+  Duel Power Promo Pack:
+    identifiers:
+      tcgplayerProductId: "189550"

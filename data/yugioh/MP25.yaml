@@ -1,0 +1,28 @@
+code: MP25
+products:
+  2025 Mega-Pack Bundle:
+    identifiers:
+      tcgplayerProductId: "631893"
+      mcmId: "827585"
+      cardtraderId: "336313"
+    proposed: [mcmId, cardtraderId]
+  2025 Mega-Pack Bundle Display:
+    identifiers:
+      tcgplayerProductId: "652754"
+  2025 Mega-Pack Mega Pack:
+    identifiers:
+      tcgplayerProductId: "631994"
+      mcmId: "827577"
+      cardtraderId: "336315"
+    proposed: [mcmId, cardtraderId]
+  2025 Mega-Pack Tin:
+    identifiers:
+      tcgplayerProductId: "631999"
+      mcmId: "827581"
+      cardtraderId: "336312"
+    proposed: [mcmId, cardtraderId]
+  2025 Mega-Pack Tin Case:
+    identifiers:
+      tcgplayerProductId: "647561"
+      mcmId: "827582"
+    proposed: [mcmId]

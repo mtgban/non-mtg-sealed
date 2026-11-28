@@ -1,0 +1,13 @@
+code: MAMS
+products:
+  Magnificent Maestros Booster Pack:
+    identifiers:
+      tcgplayerProductId: "715297"
+      mcmId: "918988"
+    proposed: [mcmId]
+  Magnificent Maestros Box:
+    identifiers:
+      tcgplayerProductId: "715296"
+  Magnificent Maestros Display:
+    identifiers:
+      tcgplayerProductId: "711214"

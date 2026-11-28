@@ -1,0 +1,37 @@
+code: OP18
+products:
+  Double Pack Set Vol. 13:
+    identifiers:
+      tcgplayerProductId: "712907"
+      mcmId: "923827"
+      cardtraderId: "415848"
+    proposed: [mcmId, cardtraderId]
+  Double Pack Set Vol. 13 Display:
+    identifiers:
+      tcgplayerProductId: "712909"
+  The Dominance of God Booster Box:
+    identifiers:
+      tcgplayerProductId: "712901"
+      mcmId: "910146"
+      miniaturemarketId: "019ffbf3fb14706c9db6add1c97416ab"
+    proposed: [mcmId, miniaturemarketId]
+  The Dominance of God Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "712902"
+      mcmId: "910145"
+      cardtraderId: "406594"
+    proposed: [mcmId, cardtraderId]
+  The Dominance of God Booster Pack:
+    identifiers:
+      tcgplayerProductId: "712904"
+      mcmId: "910147"
+      miniaturemarketId: "019ffbf411d9703d8fd66dd516bf203c"
+    proposed: [mcmId, miniaturemarketId]
+  The Dominance of God Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "712903"
+      cardtraderId: "415849"
+    proposed: [cardtraderId]
+  The Dominance of God Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "735458"

@@ -1,0 +1,14 @@
+code: LM
+products:
+  Legend Maker Booster Box:
+    identifiers:
+      tcgplayerProductId: "98556"
+      mcmId: "271916"
+      cardtraderId: "105312"
+    proposed: [mcmId, cardtraderId]
+  Legend Maker Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98557"
+      mcmId: "271868"
+      cardtraderId: "105311"
+    proposed: [mcmId, cardtraderId]

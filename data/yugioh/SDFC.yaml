@@ -1,0 +1,11 @@
+code: SDFC
+products:
+  Freezing Chains Structure Deck Display [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "228254"
+  Freezing Chains Structure Deck [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "228253"
+      mcmId: "509135"
+      cardtraderId: "150735"
+    proposed: [mcmId, cardtraderId]

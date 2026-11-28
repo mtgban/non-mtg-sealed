@@ -1,0 +1,11 @@
+code: DUOV
+products:
+  Duel Overload Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "210879"
+      mcmId: "426866"
+      cardtraderId: "108015"
+    proposed: [mcmId, cardtraderId]
+  Duel Overload Box:
+    identifiers:
+      tcgplayerProductId: "209415"

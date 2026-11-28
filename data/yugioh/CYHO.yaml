@@ -1,0 +1,20 @@
+code: CYHO
+products:
+  Cybernetic Horizon Booster Box:
+    identifiers:
+      tcgplayerProductId: "169438"
+      mcmId: "327191"
+      cardtraderId: "104327"
+    proposed: [mcmId, cardtraderId]
+  Cybernetic Horizon Booster Pack:
+    identifiers:
+      tcgplayerProductId: "169440"
+      mcmId: "327192"
+      cardtraderId: "104326"
+    proposed: [mcmId, cardtraderId]
+  'Cybernetic Horizon: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "175060"
+  'Cybernetic Horizon: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "175059"

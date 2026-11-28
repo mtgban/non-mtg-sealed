@@ -1,0 +1,14 @@
+code: SEALED
+products:
+  Kaiba's Collector Box:
+    identifiers:
+      tcgplayerProductId: "149407"
+      mcmId: "299164"
+      cardtraderId: "104205"
+    proposed: [mcmId, cardtraderId]
+  Yugi's Collector Box:
+    identifiers:
+      tcgplayerProductId: "145608"
+      mcmId: "299165"
+      cardtraderId: "104193"
+    proposed: [mcmId, cardtraderId]

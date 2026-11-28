@@ -1,0 +1,8 @@
+code: OP06-PRE
+products:
+  Wings of the Captain - Pre-Release Pack:
+    identifiers:
+      tcgplayerProductId: "537437"
+      mcmId: "761329"
+      cardtraderId: "291313"
+    proposed: [mcmId, cardtraderId]

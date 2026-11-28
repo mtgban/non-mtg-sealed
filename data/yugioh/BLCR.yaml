@@ -1,0 +1,17 @@
+code: BLCR
+products:
+  'Battles of Legend: Crystal Revenge - Blister Pack':
+    identifiers:
+      tcgplayerProductId: "725101"
+  'Battles of Legend: Crystal Revenge Booster Box':
+    identifiers:
+      tcgplayerProductId: "282081"
+      mcmId: "655225"
+      cardtraderId: "221791"
+    proposed: [mcmId, cardtraderId]
+  'Battles of Legend: Crystal Revenge Booster Pack':
+    identifiers:
+      tcgplayerProductId: "282083"
+      mcmId: "655224"
+      cardtraderId: "221792"
+    proposed: [mcmId, cardtraderId]

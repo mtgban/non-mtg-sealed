@@ -1,0 +1,26 @@
+code: FLOD
+products:
+  Flames of Destruction - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "725269"
+  Flames of Destruction - Special Edition:
+    identifiers:
+      tcgplayerProductId: "168261"
+      mcmId: "316208"
+      cardtraderId: "104319"
+    proposed: [mcmId, cardtraderId]
+  Flames of Destruction Booster Box:
+    identifiers:
+      tcgplayerProductId: "162114"
+      mcmId: "316158"
+      cardtraderId: "104318"
+    proposed: [mcmId, cardtraderId]
+  Flames of Destruction Booster Pack:
+    identifiers:
+      tcgplayerProductId: "162113"
+      mcmId: "316159"
+      cardtraderId: "104317"
+    proposed: [mcmId, cardtraderId]
+  'Flames of Destruction: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "168362"

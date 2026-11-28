@@ -1,0 +1,121 @@
+code: FLO
+products:
+  Flowing Fists 3-Pack Blister Case:
+    identifiers:
+      tcgplayerProductId: "735059"
+  Flowing Fists 3-Pack Blister [Wimpod]:
+    identifiers:
+      tcgplayerProductId: "735058"
+      mcmId: "924650"
+      cardtraderId: "424109"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Booster Box:
+    identifiers:
+      tcgplayerProductId: "735045"
+      mcmId: "924659"
+      cardtraderId: "424115"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "735044"
+      mcmId: "924654"
+      cardtraderId: "424118"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "735066"
+      mcmId: "924646"
+      cardtraderId: "424117"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "735067"
+  Flowing Fists Booster Pack:
+    identifiers:
+      tcgplayerProductId: "735046"
+      mcmId: "924658"
+      cardtraderId: "424122"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "735055"
+  Flowing Fists Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "735069"
+      mcmId: "924644"
+      cardtraderId: "424119"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "735070"
+      mcmId: "924645"
+      cardtraderId: "424120"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "735050"
+      mcmId: "924662"
+      cardtraderId: "424106"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "735052"
+      mcmId: "924655"
+      cardtraderId: "424108"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "735053"
+      mcmId: "924660"
+      cardtraderId: "424116"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "735049"
+      mcmId: "924661"
+      cardtraderId: "424107"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Premium Checklane Blister [Armarouge Line] (Target Exclusive):
+    identifiers:
+      tcgplayerProductId: "735064"
+      mcmId: "924652"
+      cardtraderId: "424114"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Premium Checklane Blister [Bastiodon Line]:
+    identifiers:
+      tcgplayerProductId: "735062"
+      mcmId: "924647"
+      cardtraderId: "424110"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Premium Checklane Blister [Primarina Line]:
+    identifiers:
+      tcgplayerProductId: "735063"
+      mcmId: "924648"
+      cardtraderId: "424111"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Premium Checklane Blister [Silvally Line] (Target Exclusive):
+    identifiers:
+      tcgplayerProductId: "735065"
+      mcmId: "924651"
+      cardtraderId: "424113"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Single Pack Blister [Tynamo]:
+    identifiers:
+      tcgplayerProductId: "735060"
+      mcmId: "924649"
+      cardtraderId: "424112"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "735057"
+      mcmId: "924656"
+    proposed: [mcmId]
+  Flowing Fists Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "735047"
+      mcmId: "924657"
+      cardtraderId: "424055"
+    proposed: [mcmId, cardtraderId]
+  Flowing Fists Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "735056"

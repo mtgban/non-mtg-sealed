@@ -1,0 +1,8 @@
+code: VER
+products:
+  Rosetta Blitz Deck - Verdance:
+    identifiers:
+      tcgplayerProductId: "586043"
+      mcmId: "811995"
+      cardtraderId: "291983"
+    proposed: [mcmId, cardtraderId]

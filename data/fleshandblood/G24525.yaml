@@ -1,0 +1,41 @@
+code: G24525
+products:
+  Silver Age Chapter 2 Deck - Arakni, Web of Deceit (Chaos Assassin):
+    identifiers:
+      tcgplayerProductId: "662589"
+      mcmId: "868300"
+      cardtraderId: "359426"
+      miniaturemarketId: "019ac224829171e98ff872e1977cecb9"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Silver Age Chapter 2 Deck - Azalea (Ranger):
+    identifiers:
+      tcgplayerProductId: "662584"
+      mcmId: "868302"
+      cardtraderId: "359425"
+      miniaturemarketId: "019ac2248e5370d3adb368e0ebaebccf"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Silver Age Chapter 2 Deck - Dorinthea (Warrior):
+    identifiers:
+      tcgplayerProductId: "662585"
+      cardtraderId: "359429"
+      miniaturemarketId: "019ac2249a89737cb2b3cfe53ba46ab3"
+    proposed: [cardtraderId, miniaturemarketId]
+  Silver Age Chapter 2 Deck - Enigma (Mystic Illusionist):
+    identifiers:
+      tcgplayerProductId: "662588"
+      cardtraderId: "359430"
+      miniaturemarketId: "019ac224a90e7035a565b798e9b0ab2c"
+    proposed: [cardtraderId, miniaturemarketId]
+  Silver Age Chapter 2 Deck - Fai (Draconic Ninja):
+    identifiers:
+      tcgplayerProductId: "662587"
+      cardtraderId: "359431"
+      miniaturemarketId: "019ac224b425706f99358d85a905284b"
+    proposed: [cardtraderId, miniaturemarketId]
+  Silver Age Chapter 2 Deck Display:
+    identifiers:
+      tcgplayerProductId: "662576"
+      cardtraderId: "359436"
+      scgId: "SLD-FAB-INT-SAGE2-EN-DISPLAY"
+      miniaturemarketId: "019ac224774472618bae94278de3db61"
+    proposed: [cardtraderId, scgId, miniaturemarketId]

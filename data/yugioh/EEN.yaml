@@ -1,0 +1,20 @@
+code: EEN
+products:
+  Elemental Energy - Special Edition:
+    identifiers:
+      tcgplayerProductId: "57209"
+      mcmId: "254333"
+      cardtraderId: "103454"
+    proposed: [mcmId, cardtraderId]
+  Elemental Energy Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "57148"
+  Elemental Energy Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "531438"
+  Elemental Energy Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "27416"
+  Elemental Energy Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "173407"

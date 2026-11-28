@@ -1,0 +1,8 @@
+code: OP16-RE
+products:
+  The Time of Battle - Release Event Pack:
+    identifiers:
+      tcgplayerProductId: "697491"
+      mcmId: "891442"
+      cardtraderId: "395161"
+    proposed: [mcmId, cardtraderId]

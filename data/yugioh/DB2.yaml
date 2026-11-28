@@ -1,0 +1,17 @@
+code: DB2
+products:
+  Dark Beginning 2 - Booster Box:
+    identifiers:
+      tcgplayerProductId: "57184"
+      mcmId: "364540"
+      cardtraderId: "103426"
+    proposed: [mcmId, cardtraderId]
+  Dark Beginning 2 Blister Pack:
+    identifiers:
+      tcgplayerProductId: "194470"
+  Dark Beginning 2 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "194469"
+      mcmId: "230023"
+      cardtraderId: "103425"
+    proposed: [mcmId, cardtraderId]

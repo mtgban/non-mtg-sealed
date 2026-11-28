@@ -1,0 +1,179 @@
+code: SWSH01
+products:
+  Galar Partners Box [Cinderace V]:
+    identifiers:
+      tcgplayerProductId: "220750"
+  Galar Partners Box [Inteleon V]:
+    identifiers:
+      tcgplayerProductId: "220752"
+  Galar Partners Box [Rillaboom V]:
+    identifiers:
+      tcgplayerProductId: "220751"
+  Galar Partners International Tin [Cinderace V]:
+    identifiers:
+      tcgplayerProductId: "282886"
+  Galar Partners International Tin [Inteleon V]:
+    identifiers:
+      tcgplayerProductId: "282885"
+  Galar Partners International Tin [Rillaboom V]:
+    identifiers:
+      tcgplayerProductId: "282887"
+  Galar Partners International Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "283071"
+  Galar Partners Tin [Cinderace V]:
+    identifiers:
+      tcgplayerProductId: "206420"
+      mcmId: "433959"
+      cardtraderId: "133428"
+    proposed: [mcmId, cardtraderId]
+  Galar Partners Tin [Inteleon V]:
+    identifiers:
+      tcgplayerProductId: "206417"
+      mcmId: "433964"
+      cardtraderId: "133429"
+    proposed: [mcmId, cardtraderId]
+  Galar Partners Tin [Rillaboom V]:
+    identifiers:
+      tcgplayerProductId: "206422"
+      mcmId: "433954"
+      cardtraderId: "133427"
+    proposed: [mcmId, cardtraderId]
+  Galar Partners Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "206423"
+  Legends of Galar Tin + Galar Partners Tin 2-pack [Zacian V/Cinderace V] (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "287503"
+  Legends of Galar Tin + Galar Partners Tin 2-pack [Zacian V/Inteleon V] (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "287502"
+  Legends of Galar Tin + Galar Partners Tin 2-pack [Zacian V/Rillaboom V] (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "287500"
+  Legends of Galar Tin + Galar Partners Tin 2-pack [Zamazenta V/Cinderace V] (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "287504"
+  Legends of Galar Tin + Galar Partners Tin 2-pack [Zamazenta V/Inteleon V] (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "287505"
+  Legends of Galar Tin + Galar Partners Tin 2-pack [Zamazenta V/Rillaboom V] (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "287507"
+  Morpeko Pin Collection:
+    identifiers:
+      tcgplayerProductId: "210577"
+      mcmId: "492799"
+    proposed: [mcmId]
+  Snorlax Pin Collection:
+    identifiers:
+      tcgplayerProductId: "210576"
+      mcmId: "492794"
+    proposed: [mcmId]
+  Spring 2020 Collector's Chest Tin:
+    identifiers:
+      tcgplayerProductId: "209531"
+  Sword & Shield 3 Pack Blister [Galarian Ponyta]:
+    identifiers:
+      tcgplayerProductId: "206030"
+      mcmId: "585897"
+    proposed: [mcmId]
+  Sword & Shield 3 Pack Blister [Morpeko]:
+    identifiers:
+      tcgplayerProductId: "206029"
+      mcmId: "585898"
+    proposed: [mcmId]
+  Sword & Shield Booster Box:
+    identifiers:
+      tcgplayerProductId: "206027"
+      mcmId: "427146"
+    proposed: [mcmId]
+  Sword & Shield Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "530142"
+      mcmId: "668183"
+    proposed: [mcmId]
+  Sword & Shield Booster Pack:
+    identifiers:
+      tcgplayerProductId: "206028"
+      mcmId: "427151"
+      cardtraderId: "106763"
+    proposed: [mcmId, cardtraderId]
+  Sword & Shield Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "206040"
+      mcmId: "437174"
+      cardtraderId: "106768"
+    proposed: [mcmId, cardtraderId]
+  Sword & Shield Build & Battle Display:
+    identifiers:
+      tcgplayerProductId: "206033"
+  Sword & Shield Elite Trainer Box [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "244411"
+  Sword & Shield Elite Trainer Box [Zacian]:
+    identifiers:
+      tcgplayerProductId: "206038"
+      mcmId: "427136"
+      cardtraderId: "106769"
+    proposed: [mcmId, cardtraderId]
+  Sword & Shield Elite Trainer Box [Zamazenta]:
+    identifiers:
+      tcgplayerProductId: "206039"
+      mcmId: "427141"
+      cardtraderId: "106770"
+    proposed: [mcmId, cardtraderId]
+  Sword & Shield Single Blister Pack [Gossifleur]:
+    identifiers:
+      tcgplayerProductId: "206032"
+  Sword & Shield Single Blister Pack [Type:Null & Silvally]:
+    identifiers:
+      tcgplayerProductId: "665630"
+  Sword & Shield Single Blister Pack [Wimpod & Golisopod]:
+    identifiers:
+      tcgplayerProductId: "668504"
+  Sword & Shield Single Blister Pack [Wooloo]:
+    identifiers:
+      tcgplayerProductId: "206031"
+  Sword & Shield Theme Deck Display:
+    identifiers:
+      tcgplayerProductId: "206034"
+  Sword & Shield Theme Deck [Cinderace]:
+    identifiers:
+      tcgplayerProductId: "206035"
+      mcmId: "427126"
+      cardtraderId: "106766"
+    proposed: [mcmId, cardtraderId]
+  Sword & Shield Theme Deck [Inteleon]:
+    identifiers:
+      tcgplayerProductId: "206036"
+      mcmId: "427121"
+      cardtraderId: "106765"
+    proposed: [mcmId, cardtraderId]
+  Sword & Shield Theme Deck [Rillaboom]:
+    identifiers:
+      tcgplayerProductId: "206037"
+      mcmId: "427131"
+      cardtraderId: "106767"
+    proposed: [mcmId, cardtraderId]
+  Sword & Shield Trial Deck [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "206044"
+  Sword And Shield Base Set Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "487795"
+  Sword and Shield Base Set Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "265314"
+  Sword and Shield Base Set Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "263544"
+      mcmId: "674702"
+      cardtraderId: "287551"
+    proposed: [mcmId, cardtraderId]
+  Toxtricity V Box:
+    identifiers:
+      tcgplayerProductId: "206424"
+      mcmId: "433989"
+      cardtraderId: "104808"
+    proposed: [mcmId, cardtraderId]

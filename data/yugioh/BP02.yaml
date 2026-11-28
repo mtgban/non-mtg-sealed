@@ -1,0 +1,23 @@
+code: BP02
+products:
+  'Battle Pack 2: War of the Giants Booster Box':
+    identifiers:
+      tcgplayerProductId: "91360"
+      mcmId: "262217"
+      cardtraderId: "103910"
+    proposed: [mcmId, cardtraderId]
+  'Battle Pack 2: War of the Giants Booster Pack':
+    identifiers:
+      tcgplayerProductId: "93514"
+      mcmId: "262216"
+      cardtraderId: "103909"
+    proposed: [mcmId, cardtraderId]
+  Sealed Play Battle Kit 2 (Obelisk):
+    identifiers:
+      tcgplayerProductId: "482313"
+  Sealed Play Battle Kit 2 (Ra):
+    identifiers:
+      tcgplayerProductId: "482314"
+  Sealed Play Battle Kit 2 (Slifer):
+    identifiers:
+      tcgplayerProductId: "482315"

@@ -1,0 +1,33 @@
+code: LGC
+products:
+  Legacy - Booster Display:
+    identifiers:
+      tcgplayerProductId: "712806"
+      mcmId: "917595"
+      cardtraderId: "404545"
+      miniaturemarketId: "01a140abed20709cb8a2d3fc217fef3d"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Legacy - Booster Display Case:
+    identifiers:
+      tcgplayerProductId: "712808"
+  Legacy - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "712807"
+      mcmId: "917597"
+      cardtraderId: "408619"
+      miniaturemarketId: "01a140abf9537243b02341ff94a10bda"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Legacy - Pre-Rift Event Kit:
+    identifiers:
+      tcgplayerProductId: "712809"
+  Legacy - Pre-Rift Kit:
+    identifiers:
+      tcgplayerProductId: "712810"
+  Legacy - Vault Bundle:
+    identifiers:
+      tcgplayerProductId: "712813"
+      miniaturemarketId: "01a140ac330a70af87adbd78e160040e"
+    proposed: [miniaturemarketId]
+  Legacy - Vault Bundle Case:
+    identifiers:
+      tcgplayerProductId: "712812"

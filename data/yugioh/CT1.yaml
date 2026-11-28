@@ -1,0 +1,20 @@
+code: CT1
+products:
+  '2004 Collectors Tin: Blade Knight':
+    identifiers:
+      tcgplayerProductId: "206889"
+  '2004 Collectors Tin: Command Knight':
+    identifiers:
+      tcgplayerProductId: "206890"
+  '2004 Collectors Tin: Insect Queen':
+    identifiers:
+      tcgplayerProductId: "206892"
+  '2004 Collectors Tin: Obnoxious Celtic Guard':
+    identifiers:
+      tcgplayerProductId: "206893"
+  '2004 Collectors Tin: Swift Gaia the Fierce Knight':
+    identifiers:
+      tcgplayerProductId: "206891"
+  '2004 Collectors Tin: Total Defense Shogun':
+    identifiers:
+      tcgplayerProductId: "206888"

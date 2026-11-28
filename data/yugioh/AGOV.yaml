@@ -1,0 +1,17 @@
+code: AGOV
+products:
+  Age of Overlord Booster Box:
+    identifiers:
+      tcgplayerProductId: "501639"
+      mcmId: "719731"
+      cardtraderId: "259244"
+    proposed: [mcmId, cardtraderId]
+  Age of Overlord Booster Pack:
+    identifiers:
+      tcgplayerProductId: "501642"
+      mcmId: "719732"
+      cardtraderId: "265022"
+    proposed: [mcmId, cardtraderId]
+  Age of Overlord Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "543907"

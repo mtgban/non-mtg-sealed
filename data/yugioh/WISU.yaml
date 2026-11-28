@@ -1,0 +1,14 @@
+code: WISU
+products:
+  Wild Survivors Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "485088"
+      mcmId: "697059"
+      cardtraderId: "238492"
+    proposed: [mcmId, cardtraderId]
+  Wild Survivors Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "485089"
+      mcmId: "697060"
+      cardtraderId: "238493"
+    proposed: [mcmId, cardtraderId]

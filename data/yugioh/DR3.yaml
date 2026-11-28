@@ -1,0 +1,16 @@
+code: DR3
+products:
+  Dark Revelation 3 - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "216735"
+  Dark Revelation 3 - Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "57188"
+      mcmId: "714588"
+    proposed: [mcmId]
+  Dark Revelation 3 - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "216734"
+      mcmId: "230027"
+      cardtraderId: "103488"
+    proposed: [mcmId, cardtraderId]

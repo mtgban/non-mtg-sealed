@@ -1,0 +1,11 @@
+code: SS04
+products:
+  'Speed Duel Decks: Match of the Millennium & Twisted Nightmares Display Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "210862"
+  'Speed Duel: Match of the Millennium Starter Deck [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "210860"
+      mcmId: "439149"
+      cardtraderId: "109199"
+    proposed: [mcmId, cardtraderId]

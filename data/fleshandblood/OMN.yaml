@@ -1,0 +1,29 @@
+code: OMN
+products:
+  Omens of the Third Age Booster Box:
+    identifiers:
+      tcgplayerProductId: "682814"
+      mcmId: "877661"
+      cardtraderId: "377935"
+      scgId: "SLD-FAB-BBX-OMN-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Omens of the Third Age Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "682815"
+      mcmId: "877662"
+      cardtraderId: "377949"
+      scgId: "SLD-FAB-BBX-OMNCASE-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Omens of the Third Age Booster Pack:
+    identifiers:
+      tcgplayerProductId: "682812"
+      mcmId: "877659"
+      cardtraderId: "377936"
+      miniaturemarketId: "019d01e1560d704bbcd66ed2c2962a33"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Omens of the Third Age Pre-release Kit:
+    identifiers:
+      tcgplayerProductId: "682817"
+      mcmId: "877663"
+      cardtraderId: "377941"
+    proposed: [mcmId, cardtraderId]

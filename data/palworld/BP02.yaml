@@ -1,0 +1,11 @@
+code: BP02
+products:
+  Legends Awaken Booster Box:
+    identifiers:
+      tcgplayerProductId: "716519"
+  Legends Awaken Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "716520"
+  Legends Awaken Booster Pack:
+    identifiers:
+      tcgplayerProductId: "716521"

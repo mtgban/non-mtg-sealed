@@ -1,0 +1,8 @@
+code: OLD
+products:
+  Tales of Aria Blitz Deck - Oldhim:
+    identifiers:
+      tcgplayerProductId: "248244"
+      mcmId: "605099"
+      scgId: "SLD-FAB-INT-TOABLITZ-EN-OLDHIM"
+    proposed: [mcmId, scgId]

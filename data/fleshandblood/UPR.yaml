@@ -1,0 +1,31 @@
+code: UPR
+products:
+  Uprising Blitz Deck Display:
+    identifiers:
+      tcgplayerProductId: "270512"
+      mcmId: "662679"
+      cardtraderId: "210028"
+    proposed: [mcmId, cardtraderId]
+  Uprising Blitz Deck [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "270511"
+  Uprising Booster Box:
+    identifiers:
+      tcgplayerProductId: "270480"
+      mcmId: "654092"
+      cardtraderId: "210026"
+      scgId: "SLD-FAB-BBX-UPR-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Uprising Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "270481"
+      mcmId: "656164"
+      scgId: "SLD-FAB-BBX-UPRCASE-EN"
+    proposed: [mcmId, scgId]
+  Uprising Booster Pack:
+    identifiers:
+      tcgplayerProductId: "270482"
+      mcmId: "654093"
+      cardtraderId: "210027"
+      scgId: "SLD-FAB-PCK-UPR-EN"
+    proposed: [mcmId, cardtraderId, scgId]

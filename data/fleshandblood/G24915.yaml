@@ -1,0 +1,20 @@
+code: G24915
+products:
+  'Silver Age: Outbreak Deck - A-01, First Cogwarden':
+    identifiers:
+      tcgplayerProductId: "723453"
+      miniaturemarketId: "01a1694e047670a09cd2b993e9fd2fb9"
+    proposed: [miniaturemarketId]
+  'Silver Age: Outbreak Deck - Mortimer, Living Virus':
+    identifiers:
+      tcgplayerProductId: "723452"
+      miniaturemarketId: "01a1694e0f7572889d5bafbfc8d8d0de"
+    proposed: [miniaturemarketId]
+  'Silver Age: Outbreak Deck Display':
+    identifiers:
+      tcgplayerProductId: "723451"
+      mcmId: "926632"
+    proposed: [mcmId]
+  'Silver Age: Outbreak Deck Display Case':
+    identifiers:
+      tcgplayerProductId: "723454"

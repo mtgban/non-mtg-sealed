@@ -1,0 +1,14 @@
+code: LED2
+products:
+  'Legendary Duelists: Ancient Millennium Booster Box':
+    identifiers:
+      tcgplayerProductId: "155667"
+      mcmId: "314060"
+      cardtraderId: "104307"
+    proposed: [mcmId, cardtraderId]
+  'Legendary Duelists: Ancient Millennium Booster Pack':
+    identifiers:
+      tcgplayerProductId: "155668"
+      mcmId: "314061"
+      cardtraderId: "104306"
+    proposed: [mcmId, cardtraderId]

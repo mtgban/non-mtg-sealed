@@ -1,0 +1,11 @@
+code: ST-03
+products:
+  'Starter Deck 3: The Seven Warlords of The Sea':
+    identifiers:
+      tcgplayerProductId: "288227"
+      mcmId: "692263"
+      cardtraderId: "244397"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 3: The Seven Warlords of The Sea Display':
+    identifiers:
+      tcgplayerProductId: "288233"

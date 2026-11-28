@@ -1,0 +1,8 @@
+code: SDLS
+products:
+  Lost Sanctuary Structure Deck [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "57362"
+      mcmId: "254274"
+      cardtraderId: "103749"
+    proposed: [mcmId, cardtraderId]

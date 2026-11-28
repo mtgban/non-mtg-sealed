@@ -1,0 +1,27 @@
+code: MST
+products:
+  Part the Mistveil Booster Box:
+    identifiers:
+      tcgplayerProductId: "543923"
+      mcmId: "769052"
+      cardtraderId: "283385"
+      scgId: "SLD-FAB-BBX-MST-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Part the Mistveil Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "545006"
+      mcmId: "769053"
+      scgId: "SLD-FAB-BBX-MSTCASE-EN"
+    proposed: [mcmId, scgId]
+  Part the Mistveil Booster Pack:
+    identifiers:
+      tcgplayerProductId: "543922"
+      mcmId: "769051"
+      cardtraderId: "283379"
+      scgId: "SLD-FAB-PCK-MST-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Part the Mistveil Collection Box:
+    identifiers:
+      tcgplayerProductId: "543924"
+      cardtraderId: "283390"
+    proposed: [cardtraderId]

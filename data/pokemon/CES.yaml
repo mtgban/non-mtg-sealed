@@ -1,0 +1,99 @@
+code: CES
+products:
+  Battle Arena Deck [Mega Blastoise & Mega Charizard X]:
+    identifiers:
+      tcgplayerProductId: "175554"
+  Battle Arena Deck [Mega Blastoise]:
+    identifiers:
+      tcgplayerProductId: "175553"
+  Battle Arena Deck [Mega Charizard X]:
+    identifiers:
+      tcgplayerProductId: "175552"
+  Celestial Storm 3 Pack Booster Blister [Tapu Koko]:
+    identifiers:
+      tcgplayerProductId: "170275"
+      mcmId: "585932"
+    proposed: [mcmId]
+  Celestial Storm 3 Pack Booster Blister [Tapu Lele]:
+    identifiers:
+      tcgplayerProductId: "170276"
+      mcmId: "585933"
+    proposed: [mcmId]
+  Celestial Storm Booster Box:
+    identifiers:
+      tcgplayerProductId: "170273"
+      mcmId: "357063"
+      cardtraderId: "105822"
+    proposed: [mcmId, cardtraderId]
+  Celestial Storm Booster Pack:
+    identifiers:
+      tcgplayerProductId: "170274"
+      mcmId: "357064"
+      cardtraderId: "105821"
+    proposed: [mcmId, cardtraderId]
+  Celestial Storm Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "267042"
+  Celestial Storm Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "170280"
+      mcmId: "362625"
+      cardtraderId: "105825"
+    proposed: [mcmId, cardtraderId]
+  Celestial Storm Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "451149"
+  Celestial Storm Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "170277"
+      mcmId: "357062"
+      cardtraderId: "105826"
+    proposed: [mcmId, cardtraderId]
+  Celestial Storm Single Pack Blister [Tapu Bulu]:
+    identifiers:
+      tcgplayerProductId: "177898"
+  Celestial Storm Single Pack Blister [Tapu Fini]:
+    identifiers:
+      tcgplayerProductId: "177899"
+  Celestial Storm Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276582"
+  Celestial Storm Theme Deck - "Hydro Fury" [Swampert]:
+    identifiers:
+      tcgplayerProductId: "170279"
+      mcmId: "361596"
+      cardtraderId: "105823"
+    proposed: [mcmId, cardtraderId]
+  Celestial Storm Theme Deck - "Leaf Charge" [Sceptile]:
+    identifiers:
+      tcgplayerProductId: "170278"
+      mcmId: "361597"
+      cardtraderId: "105824"
+    proposed: [mcmId, cardtraderId]
+  Evolution Celebration Tin [Glaceon GX]:
+    identifiers:
+      tcgplayerProductId: "175555"
+  Evolution Celebration Tin [Leafeon GX]:
+    identifiers:
+      tcgplayerProductId: "175556"
+  Evolution Celebration Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "175562"
+  Evolution Celebration Tin [Sylveon GX]:
+    identifiers:
+      tcgplayerProductId: "175557"
+  Lunala GX Box:
+    identifiers:
+      tcgplayerProductId: "175559"
+      mcmId: "316118"
+      cardtraderId: "104724"
+    proposed: [mcmId, cardtraderId]
+  Solgaleo GX Box:
+    identifiers:
+      tcgplayerProductId: "175558"
+      mcmId: "316117"
+      cardtraderId: "104722"
+    proposed: [mcmId, cardtraderId]
+  Solgaleo GX Box & Lunala GX Box:
+    identifiers:
+      tcgplayerProductId: "175561"

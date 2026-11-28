@@ -1,0 +1,20 @@
+code: CHIM
+products:
+  Chaos Impact Booster Box:
+    identifiers:
+      tcgplayerProductId: "198514"
+      mcmId: "399129"
+      cardtraderId: "104424"
+    proposed: [mcmId, cardtraderId]
+  Chaos Impact Booster Pack:
+    identifiers:
+      tcgplayerProductId: "198515"
+      mcmId: "399134"
+      cardtraderId: "104423"
+    proposed: [mcmId, cardtraderId]
+  'Chaos Impact: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "200164"
+  'Chaos Impact: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "200163"

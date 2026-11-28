@@ -1,0 +1,17 @@
+code: SESL
+products:
+  Secret Slayers Booster Box:
+    identifiers:
+      tcgplayerProductId: "209426"
+      mcmId: "435999"
+      cardtraderId: "108361"
+    proposed: [mcmId, cardtraderId]
+  Secret Slayers Booster Box Case [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "209654"
+  Secret Slayers Booster Pack:
+    identifiers:
+      tcgplayerProductId: "209427"
+      mcmId: "436004"
+      cardtraderId: "108360"
+    proposed: [mcmId, cardtraderId]

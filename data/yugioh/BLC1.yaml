@@ -1,0 +1,20 @@
+code: BLC1
+products:
+  'Battles of Legend: Chapter 1 Booster Pack':
+    identifiers:
+      tcgplayerProductId: "529791"
+      mcmId: "748062"
+      cardtraderId: "277273"
+    proposed: [mcmId, cardtraderId]
+  'Battles of Legend: Chapter 1 Box':
+    identifiers:
+      tcgplayerProductId: "529789"
+      mcmId: "748060"
+      cardtraderId: "277272"
+    proposed: [mcmId, cardtraderId]
+  'Battles of Legend: Chapter 1 Box Display':
+    identifiers:
+      tcgplayerProductId: "529790"
+      mcmId: "748061"
+      cardtraderId: "277274"
+    proposed: [mcmId, cardtraderId]

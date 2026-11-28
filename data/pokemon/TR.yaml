@@ -1,0 +1,26 @@
+code: TR
+products:
+  Team Rocket Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "209436"
+  Team Rocket Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "209437"
+  Team Rocket Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "138136"
+  Team Rocket Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "138135"
+  Team Rocket Theme Deck - "Devastation":
+    identifiers:
+      tcgplayerProductId: "176942"
+      mcmId: "286502"
+      cardtraderId: "105191"
+    proposed: [mcmId, cardtraderId]
+  Team Rocket Theme Deck - "Trouble":
+    identifiers:
+      tcgplayerProductId: "176943"
+      mcmId: "286503"
+      cardtraderId: "105190"
+    proposed: [mcmId, cardtraderId]

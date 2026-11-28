@@ -1,0 +1,10 @@
+code: ST-22
+products:
+  'Starter Deck 22: Ace & Newgate':
+    identifiers:
+      tcgplayerProductId: "628448"
+      cardtraderId: "348088"
+    proposed: [cardtraderId]
+  'Starter Deck 22: Ace & Newgate Display':
+    identifiers:
+      tcgplayerProductId: "628449"

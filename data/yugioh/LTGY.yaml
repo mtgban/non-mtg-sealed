@@ -1,0 +1,14 @@
+code: LTGY
+products:
+  Lord of the Tachyon Galaxy Booster Box:
+    identifiers:
+      tcgplayerProductId: "91361"
+      mcmId: "261870"
+      cardtraderId: "103907"
+    proposed: [mcmId, cardtraderId]
+  Lord of the Tachyon Galaxy Booster Pack:
+    identifiers:
+      tcgplayerProductId: "235095"
+      mcmId: "261869"
+      cardtraderId: "103906"
+    proposed: [mcmId, cardtraderId]

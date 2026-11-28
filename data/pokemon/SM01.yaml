@@ -1,0 +1,144 @@
+code: SM01
+products:
+  Decidueye GX Challenge Box:
+    identifiers:
+      tcgplayerProductId: "230425"
+      mcmId: "653287"
+    proposed: [mcmId]
+  Incineroar GX Challenge Box:
+    identifiers:
+      tcgplayerProductId: "209655"
+      mcmId: "653288"
+    proposed: [mcmId]
+  Kingdra EX Box:
+    identifiers:
+      tcgplayerProductId: "131867"
+      mcmId: "295130"
+      cardtraderId: "104730"
+    proposed: [mcmId, cardtraderId]
+  Legacy Evolution Pin Collection:
+    identifiers:
+      tcgplayerProductId: "148381"
+      mcmId: "296835"
+      cardtraderId: "104683"
+    proposed: [mcmId, cardtraderId]
+  Legends of Alola Tin [Lunala GX]:
+    identifiers:
+      tcgplayerProductId: "129310"
+  Legends of Alola Tin [Solgaleo GX]:
+    identifiers:
+      tcgplayerProductId: "129309"
+  Lycanroc GX Box:
+    identifiers:
+      tcgplayerProductId: "131865"
+      mcmId: "295134"
+      cardtraderId: "104734"
+    proposed: [mcmId, cardtraderId]
+  Mega Camerupt EX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "129896"
+      mcmId: "295132"
+      cardtraderId: "104732"
+    proposed: [mcmId, cardtraderId]
+  Mega Sharpedo EX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "129897"
+  Mimikyu Pin Collection:
+    identifiers:
+      tcgplayerProductId: "129895"
+      mcmId: "560416"
+    proposed: [mcmId]
+  Primarina GX Challenge Box:
+    identifiers:
+      tcgplayerProductId: "656924"
+      mcmId: "653289"
+    proposed: [mcmId]
+  Scizor EX Box:
+    identifiers:
+      tcgplayerProductId: "131870"
+      mcmId: "295131"
+      cardtraderId: "104731"
+    proposed: [mcmId, cardtraderId]
+  Spring 2017 Collector's Chest Tin:
+    identifiers:
+      tcgplayerProductId: "267958"
+  Sun & Moon Base Set 3 Pack Blister [Litten]:
+    identifiers:
+      tcgplayerProductId: "126054"
+  Sun & Moon Base Set 3 Pack Blister [Togedemaru]:
+    identifiers:
+      tcgplayerProductId: "126052"
+  Sun & Moon Base Set Theme Deck - "Bright Tide" [Primarina]:
+    identifiers:
+      tcgplayerProductId: "126174"
+      mcmId: "295480"
+      cardtraderId: "105745"
+    proposed: [mcmId, cardtraderId]
+  Sun & Moon Base Set Theme Deck - "Forest Shadow" [Decidueye]:
+    identifiers:
+      tcgplayerProductId: "126172"
+      mcmId: "295478"
+      cardtraderId: "105743"
+    proposed: [mcmId, cardtraderId]
+  Sun & Moon Base Set Theme Deck - "Roaring Heat" [Incineroar]:
+    identifiers:
+      tcgplayerProductId: "126173"
+      mcmId: "295479"
+      cardtraderId: "105744"
+    proposed: [mcmId, cardtraderId]
+  Sun & Moon Booster Box:
+    identifiers:
+      tcgplayerProductId: "126048"
+      mcmId: "294124"
+    proposed: [mcmId]
+  Sun & Moon Booster Pack:
+    identifiers:
+      tcgplayerProductId: "129385"
+      mcmId: "294125"
+      cardtraderId: "105741"
+    proposed: [mcmId, cardtraderId]
+  Sun & Moon Booster Pack Art Bundle [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "267036"
+  Sun & Moon Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "243052"
+  Sun & Moon Elite Trainer Box [Lunala]:
+    identifiers:
+      tcgplayerProductId: "126091"
+      mcmId: "295477"
+      cardtraderId: "105748"
+    proposed: [mcmId, cardtraderId]
+  Sun & Moon Elite Trainer Box [Solgaleo]:
+    identifiers:
+      tcgplayerProductId: "126089"
+      mcmId: "294123"
+      cardtraderId: "105747"
+    proposed: [mcmId, cardtraderId]
+  Sun & Moon GX Challenge Box [Decidueye]:
+    identifiers:
+      tcgplayerProductId: "244314"
+  Sun & Moon GX Challenge Box [Incineroar]:
+    identifiers:
+      tcgplayerProductId: "244313"
+  Sun & Moon GX Challenge Box [Primarina]:
+    identifiers:
+      tcgplayerProductId: "656996"
+  Sun & Moon Prerelease Kit:
+    identifiers:
+      tcgplayerProductId: "206409"
+      mcmId: "319731"
+      cardtraderId: "105746"
+    proposed: [mcmId, cardtraderId]
+  Sun & Moon Single Blister Pack [Pikipek]:
+    identifiers:
+      tcgplayerProductId: "231690"
+  Sun & Moon Single Blister Pack [Rockruff]:
+    identifiers:
+      tcgplayerProductId: "231689"
+  Sun & Moon Sleeved Booster Pack Art Bundle [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "276574"
+  Zygarde Complete Forme Pin Collection:
+    identifiers:
+      tcgplayerProductId: "455776"

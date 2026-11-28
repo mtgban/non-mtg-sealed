@@ -1,0 +1,2756 @@
+code: MCAP
+products:
+  10th Movie Commemoration Set:
+    identifiers:
+      tcgplayerProductId: "266002"
+      mcmId: "611877"
+    proposed: [mcmId]
+  11th Movie Commemoration Set:
+    identifiers:
+      tcgplayerProductId: "266001"
+  2 Booster Packs & Celebi Collector's Pin:
+    identifiers:
+      tcgplayerProductId: "625049"
+      mcmId: "711687"
+    proposed: [mcmId]
+  2 Booster Packs & Jirachi Collector's Pin:
+    identifiers:
+      tcgplayerProductId: "625038"
+      mcmId: "711681"
+    proposed: [mcmId]
+  2 Booster Packs & Latias Collector's Pin:
+    identifiers:
+      tcgplayerProductId: "625050"
+      mcmId: "666821"
+    proposed: [mcmId]
+  2 Booster Packs & Latios Collector's Pin:
+    identifiers:
+      tcgplayerProductId: "625051"
+      mcmId: "666822"
+      cardtraderId: "321284"
+    proposed: [mcmId, cardtraderId]
+  2 Pack Blister [Snorlax, Morpeko & Applin Cards]:
+    identifiers:
+      tcgplayerProductId: "248714"
+      mcmId: "585726"
+    proposed: [mcmId]
+  2 Pack Blister [Tornadus, Thundurus & Landorus]:
+    identifiers:
+      tcgplayerProductId: "634329"
+  2-Pack Blister Pack [Meganium, Typhlosion & Feraligatr]:
+    identifiers:
+      tcgplayerProductId: "482320"
+  2-Pack Blister Pack [Oddish, Gloom, & Vileplume]:
+    identifiers:
+      tcgplayerProductId: "683264"
+  2-Pack Blister Pack [Raikou, Entei, & Suicune]:
+    identifiers:
+      tcgplayerProductId: "477178"
+  2-Pack Blister Pack [Team Rocket's Articuno, Zapdos & Tyranitar]:
+    identifiers:
+      tcgplayerProductId: "656995"
+  2-Pack Blister [Raikou] (1-tab):
+    identifiers:
+      tcgplayerProductId: "671274"
+      mcmId: "867795"
+      cardtraderId: "406049"
+    proposed: [mcmId, cardtraderId]
+  2-Pack Blister [Raikou] (3-tab):
+    identifiers:
+      tcgplayerProductId: "671271"
+      mcmId: "867796"
+      cardtraderId: "354629"
+    proposed: [mcmId, cardtraderId]
+  2-Pack Blister [Zarude] (1-Tab):
+    identifiers:
+      tcgplayerProductId: "714504"
+  2-Pack Blister [Zarude] (3-Tab):
+    identifiers:
+      tcgplayerProductId: "706250"
+  Aegislash ex Box (EU Exclusive):
+    identifiers:
+      tcgplayerProductId: "680666"
+  Alola Trio Pin Blister:
+    identifiers:
+      tcgplayerProductId: "668362"
+  Alolan Raichu Box:
+    identifiers:
+      tcgplayerProductId: "264259"
+  Alolan Sandslash GX Box:
+    identifiers:
+      tcgplayerProductId: "205384"
+      mcmId: "426091"
+      cardtraderId: "104662"
+    proposed: [mcmId, cardtraderId]
+  Annihilape ex Box:
+    identifiers:
+      tcgplayerProductId: "497177"
+      mcmId: "709542"
+      cardtraderId: "279177"
+    proposed: [mcmId, cardtraderId]
+  Archaludon ex Box:
+    identifiers:
+      tcgplayerProductId: "656955"
+      mcmId: "833708"
+      cardtraderId: "357831"
+    proposed: [mcmId, cardtraderId]
+  Armarouge ex Premium Collection:
+    identifiers:
+      tcgplayerProductId: "539305"
+      mcmId: "754818"
+      cardtraderId: "286878"
+    proposed: [mcmId, cardtraderId]
+  Ascended Heroes Elite Trainer Box and Pokeball (Sam's Club):
+    identifiers:
+      tcgplayerProductId: "723301"
+  Azure Legends Tin [Dialga ex]:
+    identifiers:
+      tcgplayerProductId: "616291"
+  Azure Legends Tin [Dialga ex] (International Version):
+    identifiers:
+      tcgplayerProductId: "628094"
+  Azure Legends Tin [Kyogre ex]:
+    identifiers:
+      tcgplayerProductId: "616292"
+  Azure Legends Tin [Kyogre ex] (International Version):
+    identifiers:
+      tcgplayerProductId: "633082"
+  Azure Legends Tin [Xerneas ex]:
+    identifiers:
+      tcgplayerProductId: "616293"
+  Azure Legends Tin [Xerneas ex] (International Version):
+    identifiers:
+      tcgplayerProductId: "633083"
+  Azure Legends Tins [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "619075"
+  Azure Legends Tins [Set of 3] (International Version):
+    identifiers:
+      tcgplayerProductId: "633084"
+  BW Sneak-Peek Tin [Oshawott]:
+    identifiers:
+      tcgplayerProductId: "206405"
+      mcmId: "286849"
+      cardtraderId: "104542"
+    proposed: [mcmId, cardtraderId]
+  BW Sneak-Peek Tin [Snivy]:
+    identifiers:
+      tcgplayerProductId: "206404"
+      mcmId: "286847"
+      cardtraderId: "104540"
+    proposed: [mcmId, cardtraderId]
+  BW Sneak-Peek Tin [Tepig]:
+    identifiers:
+      tcgplayerProductId: "206403"
+      mcmId: "286848"
+      cardtraderId: "104541"
+    proposed: [mcmId, cardtraderId]
+  Back-to-School 2024 Collector Chest:
+    identifiers:
+      tcgplayerProductId: "549454"
+      mcmId: "766687"
+      cardtraderId: "285871"
+    proposed: [mcmId, cardtraderId]
+  'Battle Arena Deck: Rayquaza GX':
+    identifiers:
+      tcgplayerProductId: "198526"
+      mcmId: "393952"
+      cardtraderId: "104440"
+    proposed: [mcmId, cardtraderId]
+  'Battle Arena Deck: Ultra Necrozma GX':
+    identifiers:
+      tcgplayerProductId: "198527"
+      mcmId: "393957"
+      cardtraderId: "104439"
+    proposed: [mcmId, cardtraderId]
+  'Battle Arena Deck: Ultra Necrozma GX & Rayquaza GX':
+    identifiers:
+      tcgplayerProductId: "200283"
+  Black Kyurem Box:
+    identifiers:
+      tcgplayerProductId: "206306"
+      mcmId: "286985"
+      cardtraderId: "104840"
+    proposed: [mcmId, cardtraderId]
+  Black Kyurem ex Box:
+    identifiers:
+      tcgplayerProductId: "662745"
+      mcmId: "833706"
+    proposed: [mcmId]
+  Blastoise EX Tin (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "711498"
+  Blastoise V/Venusaur V Battle Decks [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "239237"
+  Blastoise VMAX Battle Box:
+    identifiers:
+      tcgplayerProductId: "231295"
+      mcmId: "546841"
+      cardtraderId: "200867"
+    proposed: [mcmId, cardtraderId]
+  Blaziken ex & Volcanion ex Premium Collection:
+    identifiers:
+      tcgplayerProductId: "650229"
+      mcmId: "832231"
+      cardtraderId: "338964"
+    proposed: [mcmId, cardtraderId]
+  Blaziken ex Special Collection:
+    identifiers:
+      tcgplayerProductId: "662758"
+      mcmId: "833710"
+    proposed: [mcmId]
+  Bloodmoon Ursaluna ex Box:
+    identifiers:
+      tcgplayerProductId: "575897"
+      mcmId: "786052"
+      cardtraderId: "311024"
+    proposed: [mcmId, cardtraderId]
+  Boltund V Box:
+    identifiers:
+      tcgplayerProductId: "262968"
+      mcmId: "608111"
+    proposed: [mcmId]
+  Boltund V Showcase:
+    identifiers:
+      tcgplayerProductId: "268069"
+      mcmId: "650566"
+    proposed: [mcmId]
+  Charizard ex Premium Collection:
+    identifiers:
+      tcgplayerProductId: "516576"
+      mcmId: "725585"
+    proposed: [mcmId]
+  Charizard ex Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "523954"
+  Charizard ex Special Collection:
+    identifiers:
+      tcgplayerProductId: "616305"
+      mcmId: "807398"
+      cardtraderId: "320533"
+    proposed: [mcmId, cardtraderId]
+  Charizard ex Special Collection Case:
+    identifiers:
+      tcgplayerProductId: "639446"
+  Charizard ex Super-Premium Collection:
+    identifiers:
+      tcgplayerProductId: "560625"
+      mcmId: "779168"
+      cardtraderId: "296435"
+    proposed: [mcmId, cardtraderId]
+  Charizard ex Super-Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "649295"
+  Checklane 2 Mini-Pack Blister [Dragonite]:
+    identifiers:
+      tcgplayerProductId: "237105"
+  Checklane 2 Mini-Pack Blister [Machamp]:
+    identifiers:
+      tcgplayerProductId: "237106"
+  Checklane 2-Pack Blister [Archaludon] (1-tab):
+    identifiers:
+      tcgplayerProductId: "721885"
+  Checklane 2-Pack Blister [Archaludon] (3-tab):
+    identifiers:
+      tcgplayerProductId: "654113"
+  Checklane 2-Pack Blister [Pawmot] (1-tab):
+    identifiers:
+      tcgplayerProductId: "598499"
+  Checklane 2-Pack Blister [Pawmot] (3-tab):
+    identifiers:
+      tcgplayerProductId: "653625"
+  Checklane 2-Pack Pin Blister [Arceus]:
+    identifiers:
+      tcgplayerProductId: "650144"
+  Checklane 2-Pack Pin Blister [Celebi]:
+    identifiers:
+      tcgplayerProductId: "489632"
+  Checklane 2-Pack Pin Blister [Darkrai]:
+    identifiers:
+      tcgplayerProductId: "650148"
+  Checklane 2-Pack Pin Blister [Latias]:
+    identifiers:
+      tcgplayerProductId: "456111"
+  Checklane 2-Pack Pin Blister [Latios]:
+    identifiers:
+      tcgplayerProductId: "456118"
+  Checklane 2-Pack Pin Blister [Mega Alakazam]:
+    identifiers:
+      tcgplayerProductId: "713198"
+  Checklane 2-Pack Pin Blister [Mega Gengar]:
+    identifiers:
+      tcgplayerProductId: "713200"
+  Checklane 2-Pack Pin Blister [Mega Kangaskhan]:
+    identifiers:
+      tcgplayerProductId: "713199"
+  Clash of Legends Box - Darkrai & Cresselia Legend:
+    identifiers:
+      tcgplayerProductId: "206309"
+      mcmId: "287077"
+      cardtraderId: "104653"
+    proposed: [mcmId, cardtraderId]
+  Clash of Legends Box - Dialga & Palkia Legend:
+    identifiers:
+      tcgplayerProductId: "206310"
+      mcmId: "287078"
+      cardtraderId: "104655"
+    proposed: [mcmId, cardtraderId]
+  Collector's Pin Two Pack Blisters [Charizard]:
+    identifiers:
+      tcgplayerProductId: "235709"
+  Collector's Pin Two Pack Blisters [Dawn Wings Necrozma]:
+    identifiers:
+      tcgplayerProductId: "235714"
+  Collector's Pin Two Pack Blisters [Dusk Mane Necrozma]:
+    identifiers:
+      tcgplayerProductId: "235713"
+  Collector's Pin Two Pack Blisters [Espeon]:
+    identifiers:
+      tcgplayerProductId: "230085"
+  Collector's Pin Two Pack Blisters [Jirachi]:
+    identifiers:
+      tcgplayerProductId: "503300"
+  Collector's Pin Two Pack Blisters [Mimikyu]:
+    identifiers:
+      tcgplayerProductId: "235710"
+  Collector's Pin Two Pack Blisters [Umbreon]:
+    identifiers:
+      tcgplayerProductId: "230086"
+  Combined Powers Premium Collection:
+    identifiers:
+      tcgplayerProductId: "532385"
+      mcmId: "749086"
+      cardtraderId: "280961"
+    proposed: [mcmId, cardtraderId]
+  Combined Powers Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "532402"
+  Costco 6-Pack Poke Ball Tins (G25):
+    identifiers:
+      tcgplayerProductId: "685924"
+  Costco Ascended Heroes Mini Tins 5-Pack:
+    identifiers:
+      tcgplayerProductId: "719650"
+      mcmId: "924176"
+    proposed: [mcmId]
+  'Costco Exclusive 4-Tin Bundle: V Heroes Tin [Set of 3] + V Strikers [Empoleon]':
+    identifiers:
+      tcgplayerProductId: "702637"
+  'Costco Exclusive 4-Tin Bundle: V Powers Tin [Set of 3] + V Strikers [Tyranitar]':
+    identifiers:
+      tcgplayerProductId: "701600"
+  Costco Galar Pals Mini Tins 5-Pack:
+    identifiers:
+      tcgplayerProductId: "551456"
+      mcmId: "895920"
+    proposed: [mcmId]
+  'Costco Pokemon Collector 3-Pack: Crown Zenith ETB + Paldea Legends Tins':
+    identifiers:
+      tcgplayerProductId: "636312"
+  'Costco Pokemon Collector 3-Pack: Eevee Treasure Chest + 2 Poke Ball Tins':
+    identifiers:
+      tcgplayerProductId: "256408"
+  'Costco Pokemon Collector 3-Pack: Scarlet & Violet 151 ETB + Paldea Legends Tins':
+    identifiers:
+      tcgplayerProductId: "587750"
+  Costco Pokemon Evolving Skies Elite Trainer Box and Tin:
+    identifiers:
+      tcgplayerProductId: "610741"
+  Costco Pokemon Perfect Order 2-Pack Elite Trainer Box and Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "735151"
+  Costco Pokemon Pokemon Holiday Calendar and Great Ball Bundle:
+    identifiers:
+      tcgplayerProductId: "650885"
+  Costco Pokemon Prismatic Evolutions 2-Pack Trainer Box and Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "636740"
+  Costco Pokemon Scarlet & Violet 151 Mini Tin 5-pack (Magneton):
+    identifiers:
+      tcgplayerProductId: "587747"
+  Costco Pokemon Scarlet & Violet 151 Mini Tin 5-pack (Meowth):
+    identifiers:
+      tcgplayerProductId: "587746"
+  Costco Pokemon Scarlet & Violet Paldean Fates Mini Tin 5-pack:
+    identifiers:
+      tcgplayerProductId: "594729"
+  Costco Pokemon Surging Sparks 2-Pack Trainer Box and Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "650397"
+  Costco Prismatic Evolutions 8-Pack Mini Tins:
+    identifiers:
+      tcgplayerProductId: "653892"
+      mcmId: "854897"
+      cardtraderId: "354197"
+    proposed: [mcmId, cardtraderId]
+  Cyclizar ex Box:
+    identifiers:
+      tcgplayerProductId: "484372"
+      mcmId: "698558"
+      cardtraderId: "321023"
+    proposed: [mcmId, cardtraderId]
+  Cynthia's Garchomp ex Premium Collection:
+    identifiers:
+      tcgplayerProductId: "625952"
+      mcmId: "819412"
+      cardtraderId: "327133"
+    proposed: [mcmId, cardtraderId]
+  Cyrus Premium Tournament Collection Box:
+    identifiers:
+      tcgplayerProductId: "477286"
+      mcmId: "691019"
+      cardtraderId: "260725"
+    proposed: [mcmId, cardtraderId]
+  Cyrus/Klara Premium Tournament Collection Box [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "477288"
+  Cyrus/Klara Premium Tournament Collection Display:
+    identifiers:
+      tcgplayerProductId: "477289"
+      mcmId: "691029"
+      cardtraderId: "260716"
+    proposed: [mcmId, cardtraderId]
+  Dark Powers ex Special Collection:
+    identifiers:
+      tcgplayerProductId: "558746"
+      mcmId: "775965"
+      cardtraderId: "315143"
+    proposed: [mcmId, cardtraderId]
+  Dark Powers ex Special Collection Case:
+    identifiers:
+      tcgplayerProductId: "558747"
+  Darkrai VSTAR Premium Collection:
+    identifiers:
+      tcgplayerProductId: "286618"
+      mcmId: "675940"
+    proposed: [mcmId]
+  Darkrai VSTAR/Shaymin VSTAR Premium Collection [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "450103"
+  Decidueye ex Box:
+    identifiers:
+      tcgplayerProductId: "604493"
+      mcmId: "789508"
+    proposed: [mcmId]
+  Deck Crafter's Collection - Meowth ex:
+    identifiers:
+      tcgplayerProductId: "710570"
+      mcmId: "903002"
+    proposed: [mcmId]
+  Deluxe Battle Deck [Koraidon ex]:
+    identifiers:
+      tcgplayerProductId: "564146"
+      mcmId: "773881"
+      cardtraderId: "290686"
+    proposed: [mcmId, cardtraderId]
+  Deluxe Battle Deck [Meowscarada ex]:
+    identifiers:
+      tcgplayerProductId: "504250"
+      mcmId: "720135"
+      cardtraderId: "288016"
+    proposed: [mcmId, cardtraderId]
+  Deluxe Battle Deck [Miraidon ex]:
+    identifiers:
+      tcgplayerProductId: "564145"
+      mcmId: "773882"
+      cardtraderId: "290687"
+    proposed: [mcmId, cardtraderId]
+  Deluxe Battle Deck [Ninetales ex]:
+    identifiers:
+      tcgplayerProductId: "539429"
+      mcmId: "749930"
+      cardtraderId: "288019"
+    proposed: [mcmId, cardtraderId]
+  Deluxe Battle Deck [Quaquaval ex]:
+    identifiers:
+      tcgplayerProductId: "504252"
+      mcmId: "720136"
+      cardtraderId: "288018"
+    proposed: [mcmId, cardtraderId]
+  Deluxe Battle Deck [Zapdos ex]:
+    identifiers:
+      tcgplayerProductId: "539428"
+      mcmId: "749929"
+      cardtraderId: "288020"
+    proposed: [mcmId, cardtraderId]
+  'Deluxe Battle Deck: Miraidon ex/Koraidon ex  [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "564248"
+  'Deluxe Battle Deck: Quaquaval ex/Meowscarada ex [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "504257"
+  'Deluxe Battle Deck: Zapdos ex/Ninetales ex [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "541321"
+  Deoxys V / Zeraora V Battle Decks [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "280859"
+  Deoxys VMAX & VSTAR Battle Box:
+    identifiers:
+      tcgplayerProductId: "282002"
+      mcmId: "669849"
+    proposed: [mcmId]
+  Deoxys/Zeraora VMAX & VSTAR Battle Box [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "282004"
+  Divergent Powers Tin [Hisuian Decidueye V]:
+    identifiers:
+      tcgplayerProductId: "271941"
+  Divergent Powers Tin [Hisuian Decidueye V] (International Version):
+    identifiers:
+      tcgplayerProductId: "271942"
+  Divergent Powers Tin [Hisuian Samurott V]:
+    identifiers:
+      tcgplayerProductId: "271939"
+  Divergent Powers Tin [Hisuian Samurott V] (International Version):
+    identifiers:
+      tcgplayerProductId: "271943"
+  Divergent Powers Tin [Hisuian Typhlosion V]:
+    identifiers:
+      tcgplayerProductId: "271940"
+  Divergent Powers Tin [Hisuian Typhlosion V] (International Version):
+    identifiers:
+      tcgplayerProductId: "271944"
+  Divergent Powers Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "272521"
+  Divergent Powers Tin [Set of 3] (International Edition):
+    identifiers:
+      tcgplayerProductId: "272522"
+  Double Album Box:
+    identifiers:
+      tcgplayerProductId: "206350"
+      mcmId: "287092"
+      cardtraderId: "104675"
+    proposed: [mcmId, cardtraderId]
+  Dragonite Dragons Tin:
+    identifiers:
+      tcgplayerProductId: "218437"
+  Dragonite Dragons Tin (Walgreens Exclusive):
+    identifiers:
+      tcgplayerProductId: "594414"
+  EX Series Collector's Tin:
+    identifiers:
+      tcgplayerProductId: "206390"
+      cardtraderId: "147795"
+    proposed: [cardtraderId]
+  EX Tin [Keldeo]:
+    identifiers:
+      tcgplayerProductId: "625906"
+  Eevee Evolution VMAX Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "604240"
+  Eevee Evolution VMAX Premium Collection [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "249713"
+  Eevee Evolutions Premium Collection:
+    identifiers:
+      tcgplayerProductId: "286470"
+      mcmId: "675849"
+    proposed: [mcmId]
+  Eevee Evolutions Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "693199"
+  Eevee Evolutions Tin Case:
+    identifiers:
+      tcgplayerProductId: "243573"
+  Eevee Evolutions Tin [Flareon V]:
+    identifiers:
+      tcgplayerProductId: "243562"
+  Eevee Evolutions Tin [Flareon V] (Live Code Card):
+    identifiers:
+      tcgplayerProductId: "546616"
+  Eevee Evolutions Tin [Jolteon V]:
+    identifiers:
+      tcgplayerProductId: "243561"
+  Eevee Evolutions Tin [Jolteon V] (Live Code Card):
+    identifiers:
+      tcgplayerProductId: "546618"
+  Eevee Evolutions Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "243571"
+  Eevee Evolutions Tin [Vaporeon V]:
+    identifiers:
+      tcgplayerProductId: "243559"
+  Eevee Evolutions Tin [Vaporeon V] (Live Code Card):
+    identifiers:
+      tcgplayerProductId: "546617"
+  Eevee Pokemon Treasure Chest Tin:
+    identifiers:
+      tcgplayerProductId: "251014"
+  Elemental Power Tin [Flareon GX]:
+    identifiers:
+      tcgplayerProductId: "199787"
+  Elemental Power Tin [Jolteon GX]:
+    identifiers:
+      tcgplayerProductId: "199789"
+      mcmId: "370309"
+      cardtraderId: "104504"
+    proposed: [mcmId, cardtraderId]
+  Elemental Power Tin [Vaporeon GX]:
+    identifiers:
+      tcgplayerProductId: "199788"
+      mcmId: "370310"
+      cardtraderId: "104521"
+    proposed: [mcmId, cardtraderId]
+  Enhanced 2-Pack Blister Pack [Alolan Dugtrio, Alolan Muk, & Alolan Golem]:
+    identifiers:
+      tcgplayerProductId: "283135"
+  Enhanced 2-Pack Blister Pack [Armarouge, Revavroom & Houndstone]:
+    identifiers:
+      tcgplayerProductId: "616953"
+  Enhanced 2-Pack Blister Pack [Articuno, Zapdos, & Moltres]:
+    identifiers:
+      tcgplayerProductId: "489343"
+  Enhanced 2-Pack Blister Pack [Galarian Articuno, Galarian Zapdos, & Galarian Moltres]:
+    identifiers:
+      tcgplayerProductId: "279606"
+  Enhanced 2-Pack Blister Pack [Gengar, Marshadow, Team Rocket's Mimikyu]:
+    identifiers:
+      tcgplayerProductId: "714361"
+  Enhanced 2-Pack Blister Pack [Latios, Zekrom & Palkia]:
+    identifiers:
+      tcgplayerProductId: "616951"
+      mcmId: "789509"
+      cardtraderId: "304639"
+    proposed: [mcmId, cardtraderId]
+  Enhanced 2-Pack Blister Pack [Palafin, Baxcalibur & Garganacl]:
+    identifiers:
+      tcgplayerProductId: "616940"
+      mcmId: "765799"
+    proposed: [mcmId]
+  Epic Collection ex Deck [Feraligatr]:
+    identifiers:
+      tcgplayerProductId: "552236"
+      cardtraderId: "147826"
+    proposed: [cardtraderId]
+  Epic Collection ex Deck [Typhlosion]:
+    identifiers:
+      tcgplayerProductId: "552237"
+      cardtraderId: "147825"
+    proposed: [cardtraderId]
+  Evolving Powers Premium Collection (Target Exclusive):
+    identifiers:
+      tcgplayerProductId: "520353"
+  Fall 2019 Collector's Chest Tin:
+    identifiers:
+      tcgplayerProductId: "200142"
+      mcmId: "412294"
+      cardtraderId: "104686"
+    proposed: [mcmId, cardtraderId]
+  Fall 2020 Collector's Chest Tin + Great Ball 2-Pack (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "263031"
+  Fall 2020 Collector's Chest Tin + Level Ball 2-Pack (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "263033"
+  Fall 2020 Collector's Chest Tin + Poke Ball 2-Pack (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "263030"
+  Fall 2020 Collector's Chest Tin + Premier Ball 2-Pack (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "263029"
+  Fall 2020 Collector's Chest Tin + Ultra Ball 2-Pack (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "263034"
+  Fall 2023 Collector Chest:
+    identifiers:
+      tcgplayerProductId: "516647"
+      mcmId: "731698"
+      cardtraderId: "261393"
+    proposed: [mcmId, cardtraderId]
+  Fall 2024 Collector Chest:
+    identifiers:
+      tcgplayerProductId: "575706"
+      mcmId: "786051"
+      cardtraderId: "319573"
+    proposed: [mcmId, cardtraderId]
+  Fall 2025 Collector Chest:
+    identifiers:
+      tcgplayerProductId: "654593"
+      mcmId: "845850"
+      cardtraderId: "349039"
+    proposed: [mcmId, cardtraderId]
+  Flareon VMAX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "249705"
+      mcmId: "575534"
+      cardtraderId: "200869"
+    proposed: [mcmId, cardtraderId]
+  Flareon VMAX Premium Collection (EU Exclusive):
+    identifiers:
+      tcgplayerProductId: "701528"
+  Fusion Strike Elite Trainer Box & 6 Bonus Cards (Sam's Club):
+    identifiers:
+      tcgplayerProductId: "690199"
+  Galar Challengers Tin [Copperajah V]:
+    identifiers:
+      tcgplayerProductId: "220290"
+  Galar Challengers Tin [Polteageist V]:
+    identifiers:
+      tcgplayerProductId: "220289"
+  Galar Challengers Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "220292"
+  Galar Challengers Tin [Toxtricity V]:
+    identifiers:
+      tcgplayerProductId: "220291"
+  Galar Collection [Grookey] - with Zacian V:
+    identifiers:
+      tcgplayerProductId: "199780"
+      mcmId: "412299"
+      cardtraderId: "104690"
+    proposed: [mcmId, cardtraderId]
+  Galar Collection [Grookey] - with Zamazenta V:
+    identifiers:
+      tcgplayerProductId: "199778"
+      mcmId: "412304"
+      cardtraderId: "104695"
+    proposed: [mcmId, cardtraderId]
+  Galar Collection [Scorbunny] - with Zacian V:
+    identifiers:
+      tcgplayerProductId: "199782"
+      mcmId: "412309"
+      cardtraderId: "104696"
+    proposed: [mcmId, cardtraderId]
+  Galar Collection [Scorbunny] - with Zamazenta V:
+    identifiers:
+      tcgplayerProductId: "199784"
+      mcmId: "412314"
+      cardtraderId: "104699"
+    proposed: [mcmId, cardtraderId]
+  Galar Collection [Sobble] - with Zacian V:
+    identifiers:
+      tcgplayerProductId: "199786"
+      mcmId: "412319"
+      cardtraderId: "104702"
+    proposed: [mcmId, cardtraderId]
+  Galar Collection [Sobble] - with Zamazenta V:
+    identifiers:
+      tcgplayerProductId: "199785"
+      mcmId: "412324"
+      cardtraderId: "104709"
+    proposed: [mcmId, cardtraderId]
+  Galar Pal Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "207991"
+  Galar Pal Mini Tin [Galarian Ponyta]:
+    identifiers:
+      tcgplayerProductId: "207986"
+  Galar Pal Mini Tin [Grookey & Wooloo]:
+    identifiers:
+      tcgplayerProductId: "207987"
+  Galar Pal Mini Tin [Scorbunny & Pikachu]:
+    identifiers:
+      tcgplayerProductId: "207988"
+  Galar Pal Mini Tin [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "207992"
+  Galar Pal Mini Tin [Sobble & Rookidee]:
+    identifiers:
+      tcgplayerProductId: "207989"
+  Galar Pal Mini Tin [Yamper & Morpeko]:
+    identifiers:
+      tcgplayerProductId: "207990"
+  Galar Power Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "218853"
+      mcmId: "761359"
+      cardtraderId: "297685"
+    proposed: [mcmId, cardtraderId]
+  Galar Power Mini Tin [Dragapult]:
+    identifiers:
+      tcgplayerProductId: "218854"
+  Galar Power Mini Tin [Galarian Obstagoon]:
+    identifiers:
+      tcgplayerProductId: "218857"
+  Galar Power Mini Tin [Galarian Rapidash]:
+    identifiers:
+      tcgplayerProductId: "218856"
+  Galar Power Mini Tin [Galarian Sirfetch'd]:
+    identifiers:
+      tcgplayerProductId: "218855"
+  Galar Power Mini Tin [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "449727"
+  Galar Power Mini Tin [Toxtricity]:
+    identifiers:
+      tcgplayerProductId: "218858"
+  Gardevoir V/Victini V Battle Decks [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "239236"
+      cardtraderId: "311101"
+    proposed: [cardtraderId]
+  General Mills 25th Anniversary Booster Pack:
+    identifiers:
+      tcgplayerProductId: "232770"
+      mcmId: "550936"
+      cardtraderId: "284707"
+    proposed: [mcmId, cardtraderId]
+  General Mills Promo Booster Pack [Kanto]:
+    identifiers:
+      tcgplayerProductId: "190359"
+  General Mills Promo Booster Pack [Sun & Moon]:
+    identifiers:
+      tcgplayerProductId: "190360"
+  Grafaiai ex Box:
+    identifiers:
+      tcgplayerProductId: "546458"
+      mcmId: "752019"
+      cardtraderId: "281417"
+    proposed: [mcmId, cardtraderId]
+  Grand Adventure Collection:
+    identifiers:
+      tcgplayerProductId: "594896"
+      mcmId: "784944"
+      cardtraderId: "306795"
+    proposed: [mcmId, cardtraderId]
+  Greninja EX & Kingdra EX Special Collection Box:
+    identifiers:
+      tcgplayerProductId: "656950"
+  Greninja ex Battle Deck & 2 Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "575186"
+      mcmId: "776349"
+    proposed: [mcmId]
+  Greninja ex Ultra-Premium Collection:
+    identifiers:
+      tcgplayerProductId: "594491"
+      mcmId: "784540"
+      cardtraderId: "305754"
+    proposed: [mcmId, cardtraderId]
+  Gyarados ex Premium Collection:
+    identifiers:
+      tcgplayerProductId: "526914"
+      mcmId: "739424"
+      cardtraderId: "280431"
+    proposed: [mcmId, cardtraderId]
+  Heavy Hitters Premium Collection (Fall 2023):
+    identifiers:
+      tcgplayerProductId: "529698"
+  Hidden Potential Tin [Gallade V]:
+    identifiers:
+      tcgplayerProductId: "281982"
+  Hidden Potential Tin [Gallade V] (International Version):
+    identifiers:
+      tcgplayerProductId: "281989"
+  Hidden Potential Tin [Giratina V]:
+    identifiers:
+      tcgplayerProductId: "281984"
+  Hidden Potential Tin [Giratina V] (International Version):
+    identifiers:
+      tcgplayerProductId: "281990"
+  Hidden Potential Tin [Rotom V]:
+    identifiers:
+      tcgplayerProductId: "281981"
+  Hidden Potential Tin [Rotom V] (International Version):
+    identifiers:
+      tcgplayerProductId: "281988"
+  Hidden Potential Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "281993"
+  Hidden Potential Tin [Set of 3] (International Version):
+    identifiers:
+      tcgplayerProductId: "281994"
+  Holiday Calendar:
+    identifiers:
+      tcgplayerProductId: "282250"
+      mcmId: "664856"
+      cardtraderId: "261457"
+    proposed: [mcmId, cardtraderId]
+  Holiday Calendar 2023:
+    identifiers:
+      tcgplayerProductId: "505939"
+      mcmId: "720134"
+      cardtraderId: "261396"
+    proposed: [mcmId, cardtraderId]
+  Holiday Calendar 2024:
+    identifiers:
+      tcgplayerProductId: "559089"
+      mcmId: "773883"
+      cardtraderId: "290688"
+    proposed: [mcmId, cardtraderId]
+  Holiday Calendar 2025:
+    identifiers:
+      tcgplayerProductId: "639828"
+      mcmId: "829738"
+      cardtraderId: "336857"
+    proposed: [mcmId, cardtraderId]
+  Holiday Calendar 2025 Case:
+    identifiers:
+      tcgplayerProductId: "639830"
+  Hop's Zacian ex Box:
+    identifiers:
+      tcgplayerProductId: "616303"
+      mcmId: "806218"
+      cardtraderId: "320535"
+    proposed: [mcmId, cardtraderId]
+  Houndstone ex Box:
+    identifiers:
+      tcgplayerProductId: "561521"
+      mcmId: "779167"
+      cardtraderId: "315125"
+    proposed: [mcmId, cardtraderId]
+  Houndstone ex Box Case:
+    identifiers:
+      tcgplayerProductId: "561885"
+  Hydreigon ex & Dragapult ex Premium Collection:
+    identifiers:
+      tcgplayerProductId: "653199"
+      mcmId: "841205"
+      cardtraderId: "345796"
+    proposed: [mcmId, cardtraderId]
+  Incineroar ex and Torterra ex Special Collection:
+    identifiers:
+      tcgplayerProductId: "664092"
+      mcmId: "833713"
+      cardtraderId: "353002"
+    proposed: [mcmId, cardtraderId]
+  Infernape V Box:
+    identifiers:
+      tcgplayerProductId: "277568"
+      mcmId: "665995"
+    proposed: [mcmId]
+  Infernape V Showcase:
+    identifiers:
+      tcgplayerProductId: "282645"
+      mcmId: "669417"
+    proposed: [mcmId]
+  Iono Premium Tournament Collection Box:
+    identifiers:
+      tcgplayerProductId: "545403"
+  Iono Premium Tournament Collection Display:
+    identifiers:
+      tcgplayerProductId: "545404"
+      mcmId: "751838"
+      cardtraderId: "281418"
+    proposed: [mcmId, cardtraderId]
+  Iono's Bellibolt ex Premium Collection:
+    identifiers:
+      tcgplayerProductId: "616304"
+      mcmId: "807399"
+      cardtraderId: "319158"
+    proposed: [mcmId, cardtraderId]
+  Iron Valiant ex Box:
+    identifiers:
+      tcgplayerProductId: "516578"
+      mcmId: "731701"
+      cardtraderId: "282430"
+    proposed: [mcmId, cardtraderId]
+  Jirachi GX Collection:
+    identifiers:
+      tcgplayerProductId: "226133"
+      mcmId: "523085"
+      cardtraderId: "200878"
+    proposed: [mcmId, cardtraderId]
+  Jirachi V Box:
+    identifiers:
+      tcgplayerProductId: "583776"
+      mcmId: "731421"
+    proposed: [mcmId]
+  Jolteon VMAX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "249693"
+      cardtraderId: "200871"
+    proposed: [cardtraderId]
+  Jolteon VMAX Premium Collection (EU Exclusive):
+    identifiers:
+      tcgplayerProductId: "701529"
+  Kanto Friends Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "224742"
+      mcmId: "824218"
+      cardtraderId: "332487"
+    proposed: [mcmId, cardtraderId]
+  Kanto Friends Mini Tin [Bulbasaur]:
+    identifiers:
+      tcgplayerProductId: "185261"
+  Kanto Friends Mini Tin [Charmander]:
+    identifiers:
+      tcgplayerProductId: "185264"
+  Kanto Friends Mini Tin [Eevee]:
+    identifiers:
+      tcgplayerProductId: "185263"
+  Kanto Friends Mini Tin [Pikachu]:
+    identifiers:
+      tcgplayerProductId: "185262"
+      mcmId: "368282"
+      cardtraderId: "104520"
+    proposed: [mcmId, cardtraderId]
+  Kanto Friends Mini Tin [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "550688"
+  Kanto Friends Mini Tin [Squirtle]:
+    identifiers:
+      tcgplayerProductId: "185265"
+  Kanto Friends Mini Tins 5-Pack:
+    identifiers:
+      tcgplayerProductId: "253839"
+  Kanto Power Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "224741"
+      mcmId: "905505"
+      cardtraderId: "200901"
+    proposed: [mcmId, cardtraderId]
+  Kanto Power Mini Tin [Charizard]:
+    identifiers:
+      tcgplayerProductId: "198431"
+      mcmId: "399309"
+      cardtraderId: "104641"
+    proposed: [mcmId, cardtraderId]
+  Kanto Power Mini Tin [Dragonite]:
+    identifiers:
+      tcgplayerProductId: "198434"
+      mcmId: "399304"
+      cardtraderId: "104640"
+    proposed: [mcmId, cardtraderId]
+  Kanto Power Mini Tin [Mew]:
+    identifiers:
+      tcgplayerProductId: "198437"
+      mcmId: "399299"
+      cardtraderId: "104523"
+    proposed: [mcmId, cardtraderId]
+  Kanto Power Mini Tin [Mewtwo]:
+    identifiers:
+      tcgplayerProductId: "198438"
+      mcmId: "399289"
+      cardtraderId: "104638"
+    proposed: [mcmId, cardtraderId]
+  Kanto Power Mini Tin [Vulpix]:
+    identifiers:
+      tcgplayerProductId: "198439"
+      mcmId: "399294"
+      cardtraderId: "104639"
+    proposed: [mcmId, cardtraderId]
+  Kanto Power Mini Tins 5-Pack:
+    identifiers:
+      tcgplayerProductId: "245522"
+  Keldeo Box:
+    identifiers:
+      tcgplayerProductId: "206308"
+      mcmId: "286992"
+      cardtraderId: "104847"
+    proposed: [mcmId, cardtraderId]
+  Klara Premium Tournament Collection Box:
+    identifiers:
+      tcgplayerProductId: "477284"
+      mcmId: "691021"
+      cardtraderId: "260718"
+    proposed: [mcmId, cardtraderId]
+  Kleavor VSTAR Premium Collection:
+    identifiers:
+      tcgplayerProductId: "270478"
+      mcmId: "612035"
+      cardtraderId: "290215"
+    proposed: [mcmId, cardtraderId]
+  Kleavor VSTAR Premium Collection (International):
+    identifiers:
+      tcgplayerProductId: "637464"
+  Kleavor VSTAR Special Collection:
+    identifiers:
+      tcgplayerProductId: "532560"
+  Knock Out Collection [Alakazam]:
+    identifiers:
+      tcgplayerProductId: "628493"
+      mcmId: "802082"
+      cardtraderId: "315109"
+    proposed: [mcmId, cardtraderId]
+  Knock Out Collection [Boltund, Eiscue, Galarian Sirfetch'd]:
+    identifiers:
+      tcgplayerProductId: "264422"
+  Knock Out Collection [Chesnaught, Delphox, Greninja]:
+    identifiers:
+      tcgplayerProductId: "186979"
+  Knock Out Collection [Chien-Pao]:
+    identifiers:
+      tcgplayerProductId: "628494"
+      mcmId: "802083"
+      cardtraderId: "315108"
+    proposed: [mcmId, cardtraderId]
+  Knock Out Collection [Druddigon, Noivern, Hydreigon]:
+    identifiers:
+      tcgplayerProductId: "186977"
+  Knock Out Collection [Galarian Slowking, Galarian Obstagoon, and Dragapult]:
+    identifiers:
+      tcgplayerProductId: "477475"
+  Knock Out Collection [Iron Jugulis]:
+    identifiers:
+      tcgplayerProductId: "603323"
+      mcmId: "750080"
+    proposed: [mcmId]
+  Knock Out Collection [Kyogre]:
+    identifiers:
+      tcgplayerProductId: "670782"
+      cardtraderId: "354631"
+    proposed: [cardtraderId]
+  Knock Out Collection [Lucario, Bisharp, and Zoroark]:
+    identifiers:
+      tcgplayerProductId: "186994"
+      mcmId: "299109"
+      cardtraderId: "104654"
+    proposed: [mcmId, cardtraderId]
+  Knock Out Collection [Shaymin, Zeraora, and Marshadow]:
+    identifiers:
+      tcgplayerProductId: "543172"
+  Knock Out Collection [Suicune]:
+    identifiers:
+      tcgplayerProductId: "670783"
+      mcmId: "867794"
+      cardtraderId: "354630"
+    proposed: [mcmId, cardtraderId]
+  Knock Out Collection [Toxtricity, Duraludon, Sandaconda]:
+    identifiers:
+      tcgplayerProductId: "264416"
+  Knock Out Collection [Tyranitar, Shiftry, and Vivillon]:
+    identifiers:
+      tcgplayerProductId: "186984"
+      mcmId: "299110"
+      cardtraderId: "104656"
+    proposed: [mcmId, cardtraderId]
+  Kyurem V Box:
+    identifiers:
+      tcgplayerProductId: "286477"
+      mcmId: "675846"
+    proposed: [mcmId]
+  Latias ex Special Collection:
+    identifiers:
+      tcgplayerProductId: "657884"
+      mcmId: "833711"
+    proposed: [mcmId]
+  League Battle Deck Case [Mega Greninja ex]:
+    identifiers:
+      tcgplayerProductId: "718644"
+  League Battle Deck Case [Mega Lucario ex]:
+    identifiers:
+      tcgplayerProductId: "684107"
+  League Battle Deck Display [Shadow Rider/Ice Rider Calyrex VMAX]:
+    identifiers:
+      tcgplayerProductId: "271998"
+      cardtraderId: "257411"
+    proposed: [cardtraderId]
+  League Battle Deck [Charizard ex]:
+    identifiers:
+      tcgplayerProductId: "575294"
+      mcmId: "786055"
+      cardtraderId: "311028"
+    proposed: [mcmId, cardtraderId]
+  League Battle Deck [Dragapult ex]:
+    identifiers:
+      tcgplayerProductId: "623029"
+      mcmId: "810412"
+      cardtraderId: "321712"
+    proposed: [mcmId, cardtraderId]
+  League Battle Deck [Gardevoir ex]:
+    identifiers:
+      tcgplayerProductId: "539385"
+      mcmId: "754819"
+      cardtraderId: "288005"
+    proposed: [mcmId, cardtraderId]
+  League Battle Deck [Ice Rider Calyrex VMAX]:
+    identifiers:
+      tcgplayerProductId: "271947"
+      mcmId: "650946"
+      cardtraderId: "257408"
+    proposed: [mcmId, cardtraderId]
+  League Battle Deck [Inteleon VMAX]:
+    identifiers:
+      tcgplayerProductId: "236379"
+      mcmId: "547836"
+      cardtraderId: "158615"
+    proposed: [mcmId, cardtraderId]
+  League Battle Deck [Mega Greninja ex]:
+    identifiers:
+      tcgplayerProductId: "718643"
+      mcmId: "904773"
+    proposed: [mcmId]
+  League Battle Deck [Mega Lucario ex]:
+    identifiers:
+      tcgplayerProductId: "684106"
+      mcmId: "877299"
+      cardtraderId: "399229"
+    proposed: [mcmId, cardtraderId]
+  League Battle Deck [Miraidon ex]:
+    identifiers:
+      tcgplayerProductId: "516580"
+      mcmId: "731699"
+      cardtraderId: "288010"
+    proposed: [mcmId, cardtraderId]
+  League Battle Deck [Origin Forme Palkia VSTAR]:
+    identifiers:
+      tcgplayerProductId: "484213"
+      mcmId: "698561"
+      cardtraderId: "321022"
+    proposed: [mcmId, cardtraderId]
+  League Battle Deck [Rapid Strike Urshifu VMAX]:
+    identifiers:
+      tcgplayerProductId: "248072"
+      mcmId: "574441"
+    proposed: [mcmId]
+  League Battle Deck [Rapid/Single Strike Urshifu VMAX] [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "248073"
+  League Battle Deck [Shadow Rider Calyrex VMAX]:
+    identifiers:
+      tcgplayerProductId: "271946"
+      mcmId: "650945"
+      cardtraderId: "257409"
+    proposed: [mcmId, cardtraderId]
+  League Battle Deck [Shadow Rider/Ice Rider Calyrex VMAX] [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "271997"
+      cardtraderId: "257410"
+    proposed: [cardtraderId]
+  League Battle Deck [Single Strike Urshifu VMAX]:
+    identifiers:
+      tcgplayerProductId: "248071"
+      mcmId: "574442"
+    proposed: [mcmId]
+  League Battle Deck [Team Rocket's Mewtwo ex]:
+    identifiers:
+      tcgplayerProductId: "654567"
+      mcmId: "844435"
+      cardtraderId: "353008"
+    proposed: [mcmId, cardtraderId]
+  League Battle Deck [Zacian V]:
+    identifiers:
+      tcgplayerProductId: "226138"
+      mcmId: "522995"
+      cardtraderId: "149527"
+    proposed: [mcmId, cardtraderId]
+  League Battle Decks [Pikachu & Zekrom GX]:
+    identifiers:
+      tcgplayerProductId: "214269"
+      mcmId: "453393"
+      cardtraderId: "132733"
+    proposed: [mcmId, cardtraderId]
+  League Battle Decks [Reshiram & Charizard GX]:
+    identifiers:
+      tcgplayerProductId: "214270"
+      mcmId: "453398"
+      cardtraderId: "132732"
+    proposed: [mcmId, cardtraderId]
+  League Battle Decks [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "214271"
+  Legendary Beasts Collector Pin 3 Pack Blister [Entei]:
+    identifiers:
+      tcgplayerProductId: "265945"
+  Legendary Beasts Collector Pin 3 Pack Blister [Raikou]:
+    identifiers:
+      tcgplayerProductId: "265943"
+  Legendary Beasts Collector Pin 3 Pack Blister [Suicune]:
+    identifiers:
+      tcgplayerProductId: "265946"
+  Legendary Birds Pin 3 Pack Blister [Articuno Pin]:
+    identifiers:
+      tcgplayerProductId: "266637"
+  Legendary Birds Pin 3 Pack Blister [Moltres Pin]:
+    identifiers:
+      tcgplayerProductId: "266642"
+  Legendary Birds Pin 3 Pack Blister [Zapdos Pin]:
+    identifiers:
+      tcgplayerProductId: "266641"
+  Legendary Dragons of Unova Collection:
+    identifiers:
+      tcgplayerProductId: "206316"
+      mcmId: "286973"
+      cardtraderId: "104760"
+    proposed: [mcmId, cardtraderId]
+  Legendary Warriors Premium Collection:
+    identifiers:
+      tcgplayerProductId: "594495"
+      mcmId: "793365"
+    proposed: [mcmId]
+  Legends of Johto Pin Collection:
+    identifiers:
+      tcgplayerProductId: "228813"
+  Let's Play Pokemon TCG Box:
+    identifiers:
+      tcgplayerProductId: "202117"
+  Let's Play Theme Deck [Eevee]:
+    identifiers:
+      tcgplayerProductId: "181697"
+      mcmId: "373092"
+      cardtraderId: "104503"
+    proposed: [mcmId, cardtraderId]
+  Let's Play Theme Deck [Pikachu]:
+    identifiers:
+      tcgplayerProductId: "181696"
+      mcmId: "373091"
+      cardtraderId: "104502"
+    proposed: [mcmId, cardtraderId]
+  Lillie Premium Tournament Collection Box:
+    identifiers:
+      tcgplayerProductId: "626605"
+  Lillie Premium Tournament Collection Box Case:
+    identifiers:
+      tcgplayerProductId: "657111"
+  Lucario VSTAR Premium Collection:
+    identifiers:
+      tcgplayerProductId: "262637"
+  Lucario VSTAR Special Collection:
+    identifiers:
+      tcgplayerProductId: "497728"
+      mcmId: "606792"
+      cardtraderId: "296178"
+    proposed: [mcmId, cardtraderId]
+  Lugia ex & Latias ex Premium Collection:
+    identifiers:
+      tcgplayerProductId: "655739"
+      mcmId: "850128"
+      cardtraderId: "352985"
+    proposed: [mcmId, cardtraderId]
+  Lugia ex Special Collection:
+    identifiers:
+      tcgplayerProductId: "665038"
+      mcmId: "833709"
+    proposed: [mcmId]
+  Lumiose City Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "685574"
+      mcmId: "878511"
+      cardtraderId: "380325"
+    proposed: [mcmId, cardtraderId]
+  Lumiose City Mini Tin Display Case:
+    identifiers:
+      tcgplayerProductId: "685581"
+  Lumiose City Mini Tin [Emboar & Inkay]:
+    identifiers:
+      tcgplayerProductId: "685577"
+      mcmId: "878508"
+      cardtraderId: "380328"
+    proposed: [mcmId, cardtraderId]
+  Lumiose City Mini Tin [Feraligatr & Budew]:
+    identifiers:
+      tcgplayerProductId: "685578"
+      mcmId: "878509"
+      cardtraderId: "380329"
+    proposed: [mcmId, cardtraderId]
+  Lumiose City Mini Tin [Gallade & Goomy]:
+    identifiers:
+      tcgplayerProductId: "685579"
+      mcmId: "878510"
+      cardtraderId: "380330"
+    proposed: [mcmId, cardtraderId]
+  Lumiose City Mini Tin [Meganium & Meowstic]:
+    identifiers:
+      tcgplayerProductId: "685576"
+      mcmId: "878507"
+      cardtraderId: "380327"
+    proposed: [mcmId, cardtraderId]
+  Lumiose City Mini Tin [Salamence & Litleo]:
+    identifiers:
+      tcgplayerProductId: "685575"
+      mcmId: "878506"
+      cardtraderId: "380326"
+    proposed: [mcmId, cardtraderId]
+  Lumiose City Mini Tin [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "685580"
+  Lycanroc V / Corviknight V Battle Decks [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "264764"
+  Lycanroc ex Box (EU Exclusive):
+    identifiers:
+      tcgplayerProductId: "680671"
+  Mabosstiff ex Box:
+    identifiers:
+      tcgplayerProductId: "531572"
+      mcmId: "749087"
+      cardtraderId: "279178"
+    proposed: [mcmId, cardtraderId]
+  Mabosstiff ex Box Case:
+    identifiers:
+      tcgplayerProductId: "532404"
+  Mabosstiff ex Showcase:
+    identifiers:
+      tcgplayerProductId: "633081"
+      mcmId: "759994"
+    proposed: [mcmId]
+  Marnie Premium Tournament Collection Box:
+    identifiers:
+      tcgplayerProductId: "241093"
+      mcmId: "565749"
+      cardtraderId: "164211"
+    proposed: [mcmId, cardtraderId]
+  Marshadow Box (International Version):
+    identifiers:
+      tcgplayerProductId: "236549"
+  Masks of Ogerpon Premium Collection:
+    identifiers:
+      tcgplayerProductId: "629647"
+      mcmId: "822319"
+      cardtraderId: "331616"
+    proposed: [mcmId, cardtraderId]
+  Meddling Sparks Premium Collection:
+    identifiers:
+      tcgplayerProductId: "606605"
+      mcmId: "796789"
+      cardtraderId: "315114"
+    proposed: [mcmId, cardtraderId]
+  Mega Battle Deck (Mega Diancie ex):
+    identifiers:
+      tcgplayerProductId: "659193"
+      mcmId: "841990"
+      cardtraderId: "345798"
+    proposed: [mcmId, cardtraderId]
+  Mega Battle Deck (Mega Gengar ex):
+    identifiers:
+      tcgplayerProductId: "659192"
+      mcmId: "841989"
+      cardtraderId: "345797"
+    proposed: [mcmId, cardtraderId]
+  Mega Battle Deck Display (Mega Gengar ex/Mega Diancie ex):
+    identifiers:
+      tcgplayerProductId: "661998"
+  'Mega Battle Deck: Mega Gengar ex/Mega Diancie ex [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "661999"
+  Mega Charizard Tin (Mega Charizard X):
+    identifiers:
+      tcgplayerProductId: "671250"
+      mcmId: "862173"
+      cardtraderId: "363642"
+    proposed: [mcmId, cardtraderId]
+  Mega Charizard Tin (Mega Charizard Y):
+    identifiers:
+      tcgplayerProductId: "671249"
+      mcmId: "862174"
+      cardtraderId: "363643"
+    proposed: [mcmId, cardtraderId]
+  Mega Charizard Tin Case:
+    identifiers:
+      tcgplayerProductId: "679554"
+  Mega Charizard X ex Ultra Premium Collection:
+    identifiers:
+      tcgplayerProductId: "654213"
+      mcmId: "846718"
+      cardtraderId: "352969"
+    proposed: [mcmId, cardtraderId]
+  Mega Charizard X ex Ultra Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "664895"
+  Mega Forces Tin Case:
+    identifiers:
+      tcgplayerProductId: "702509"
+  Mega Forces Tin [Mega Darkrai ex]:
+    identifiers:
+      tcgplayerProductId: "702506"
+      mcmId: "894474"
+      cardtraderId: "403245"
+    proposed: [mcmId, cardtraderId]
+  Mega Forces Tin [Mega Dragonite ex]:
+    identifiers:
+      tcgplayerProductId: "702505"
+      mcmId: "894473"
+      cardtraderId: "403243"
+    proposed: [mcmId, cardtraderId]
+  Mega Forces Tin [Mega Zeraora ex]:
+    identifiers:
+      tcgplayerProductId: "702507"
+      mcmId: "894475"
+      cardtraderId: "403244"
+    proposed: [mcmId, cardtraderId]
+  Mega Forces Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "702508"
+  Mega Greninja ex Premium Collection:
+    identifiers:
+      tcgplayerProductId: "690660"
+      mcmId: "884751"
+      cardtraderId: "388485"
+    proposed: [mcmId, cardtraderId]
+  Mega Greninja ex Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "690661"
+  Mega Kangaskhan ex Box:
+    identifiers:
+      tcgplayerProductId: "654211"
+      mcmId: "848361"
+      cardtraderId: "352978"
+    proposed: [mcmId, cardtraderId]
+  Mega Latias ex Box:
+    identifiers:
+      tcgplayerProductId: "654188"
+      mcmId: "838385"
+      cardtraderId: "344923"
+    proposed: [mcmId, cardtraderId]
+  Mega Lucario ex Premium Figure Collection:
+    identifiers:
+      tcgplayerProductId: "656487"
+      mcmId: "844445"
+      cardtraderId: "352970"
+    proposed: [mcmId, cardtraderId]
+  Mega Lucario ex Premium Figure Collection Case:
+    identifiers:
+      tcgplayerProductId: "656488"
+  Mega Moonlit Tin Case:
+    identifiers:
+      tcgplayerProductId: "686439"
+  Mega Moonlit Tin [Mega Clefable ex]:
+    identifiers:
+      tcgplayerProductId: "686438"
+      mcmId: "878505"
+      cardtraderId: "380381"
+    proposed: [mcmId, cardtraderId]
+  Mega Moonlit Tin [Mega Gengar ex]:
+    identifiers:
+      tcgplayerProductId: "686437"
+      mcmId: "878504"
+      cardtraderId: "380380"
+    proposed: [mcmId, cardtraderId]
+  Mega Venusaur ex Premium Collection:
+    identifiers:
+      tcgplayerProductId: "654212"
+      mcmId: "848362"
+      cardtraderId: "352974"
+    proposed: [mcmId, cardtraderId]
+  Mega Zygarde ex Premium Collection:
+    identifiers:
+      tcgplayerProductId: "682939"
+      mcmId: "873312"
+      cardtraderId: "374638"
+    proposed: [mcmId, cardtraderId]
+  Mega Zygarde ex Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "682940"
+  Melmetal ex Box:
+    identifiers:
+      tcgplayerProductId: "662750"
+      mcmId: "833707"
+    proposed: [mcmId]
+  Melmetal ex Box &. Black Kyurem ex Box [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "731226"
+  Meowth VMAX Special Collection:
+    identifiers:
+      tcgplayerProductId: "205464"
+      mcmId: "427116"
+      cardtraderId: "104664"
+    proposed: [mcmId, cardtraderId]
+  Meowth VMAX Special Collection (International Version):
+    identifiers:
+      tcgplayerProductId: "230427"
+  Mew V Box:
+    identifiers:
+      tcgplayerProductId: "286476"
+      mcmId: "675845"
+    proposed: [mcmId]
+  Mighty Mysterious Tin [Darkrai]:
+    identifiers:
+      tcgplayerProductId: "247819"
+  Mighty Mysterious Tin [Mimikyu]:
+    identifiers:
+      tcgplayerProductId: "247818"
+  Mighty Mysterious Tin [Snorlax]:
+    identifiers:
+      tcgplayerProductId: "247820"
+  Mighty Mysterious Tins [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "648586"
+  Mimikyu ex & Alcremie ex Premium Collection:
+    identifiers:
+      tcgplayerProductId: "655747"
+      mcmId: "850127"
+      cardtraderId: "352981"
+    proposed: [mcmId, cardtraderId]
+  Mimikyu ex Box:
+    identifiers:
+      tcgplayerProductId: "475802"
+      mcmId: "690300"
+      cardtraderId: "311086"
+    proposed: [mcmId, cardtraderId]
+  Mimikyu ex Showcase:
+    identifiers:
+      tcgplayerProductId: "498043"
+      mcmId: "701133"
+    proposed: [mcmId]
+  Morpeko V-UNION Special Collection:
+    identifiers:
+      tcgplayerProductId: "262646"
+      mcmId: "606658"
+    proposed: [mcmId]
+  Mythical 2-Pack Blister [Celebi]:
+    identifiers:
+      tcgplayerProductId: "517119"
+  Mythical 2-Pack Blister [Jirachi]:
+    identifiers:
+      tcgplayerProductId: "517120"
+  Mythical Squishy Premium Collection:
+    identifiers:
+      tcgplayerProductId: "248205"
+      mcmId: "574305"
+      cardtraderId: "200854"
+    proposed: [mcmId, cardtraderId]
+  Ogerpon ex Premium Collection:
+    identifiers:
+      tcgplayerProductId: "576482"
+      mcmId: "786054"
+      cardtraderId: "311860"
+    proposed: [mcmId, cardtraderId]
+  Oinkologne ex Box:
+    identifiers:
+      tcgplayerProductId: "527801"
+      mcmId: "721849"
+      cardtraderId: "279179"
+    proposed: [mcmId, cardtraderId]
+  Palafin ex Box:
+    identifiers:
+      tcgplayerProductId: "547129"
+      mcmId: "764569"
+      cardtraderId: "293428"
+    proposed: [mcmId, cardtraderId]
+  Paldea Adventure Chest:
+    identifiers:
+      tcgplayerProductId: "532025"
+      mcmId: "749098"
+      cardtraderId: "276777"
+    proposed: [mcmId, cardtraderId]
+  Paldea Adventure Chest Case:
+    identifiers:
+      tcgplayerProductId: "621135"
+  Paldea Collection [Fuecoco/Koraidon ex]:
+    identifiers:
+      tcgplayerProductId: "451119"
+  Paldea Collection [Fuecoco/Miraidon ex]:
+    identifiers:
+      tcgplayerProductId: "477170"
+  Paldea Collection [Quaxly/Koraidon ex]:
+    identifiers:
+      tcgplayerProductId: "477171"
+  Paldea Collection [Quaxly/Miraidon ex]:
+    identifiers:
+      tcgplayerProductId: "451120"
+  Paldea Collection [Set of 3] (Koraidon ex):
+    identifiers:
+      tcgplayerProductId: "477173"
+  Paldea Collection [Set of 3] (Miraidon ex):
+    identifiers:
+      tcgplayerProductId: "451121"
+  Paldea Collection [Set of 6]:
+    identifiers:
+      tcgplayerProductId: "477174"
+  Paldea Collection [Sprigatito/Koraidon ex]:
+    identifiers:
+      tcgplayerProductId: "477172"
+  Paldea Collection [Sprigatito/Miraidon ex]:
+    identifiers:
+      tcgplayerProductId: "451118"
+  Paldea Friends Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "496018"
+      mcmId: "698562"
+      cardtraderId: "249765"
+    proposed: [mcmId, cardtraderId]
+  Paldea Friends Mini Tin Display Case:
+    identifiers:
+      tcgplayerProductId: "496020"
+  Paldea Friends Mini Tin [Fuecoco & Smoliv]:
+    identifiers:
+      tcgplayerProductId: "484357"
+  Paldea Friends Mini Tin [Pawmi & Lechonk]:
+    identifiers:
+      tcgplayerProductId: "484362"
+  Paldea Friends Mini Tin [Pikachu & Capsakid]:
+    identifiers:
+      tcgplayerProductId: "484358"
+  Paldea Friends Mini Tin [Quaxly & Smoliv]:
+    identifiers:
+      tcgplayerProductId: "484359"
+  Paldea Friends Mini Tin [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "484363"
+  Paldea Friends Mini Tin [Sprigatito & Fidough]:
+    identifiers:
+      tcgplayerProductId: "484360"
+  Paldea Friends Mini Tins 5-Pack:
+    identifiers:
+      tcgplayerProductId: "633085"
+  Paldea Legends Tin [Koraidon ex]:
+    identifiers:
+      tcgplayerProductId: "497390"
+  Paldea Legends Tin [Koraidon ex] (International Version):
+    identifiers:
+      tcgplayerProductId: "497387"
+      mcmId: "703206"
+      cardtraderId: "261405"
+    proposed: [mcmId, cardtraderId]
+  Paldea Legends Tin [Miraidon ex]:
+    identifiers:
+      tcgplayerProductId: "497389"
+  Paldea Legends Tin [Miraidon ex] (International Version):
+    identifiers:
+      tcgplayerProductId: "497388"
+      mcmId: "703204"
+      cardtraderId: "261404"
+    proposed: [mcmId, cardtraderId]
+  Paldea Legends Tins [Bundle of 2]:
+    identifiers:
+      tcgplayerProductId: "509570"
+  Paldea Legends Tins [Bundle of 2] (International Version):
+    identifiers:
+      tcgplayerProductId: "543171"
+  Paldea Partners Tin [Meowscarada ex]:
+    identifiers:
+      tcgplayerProductId: "504330"
+  Paldea Partners Tin [Meowscarada ex] [International Edition]:
+    identifiers:
+      tcgplayerProductId: "504332"
+      mcmId: "720137"
+      cardtraderId: "261400"
+    proposed: [mcmId, cardtraderId]
+  Paldea Partners Tin [Quaquaval ex]:
+    identifiers:
+      tcgplayerProductId: "504438"
+  Paldea Partners Tin [Quaquaval ex] [International]:
+    identifiers:
+      tcgplayerProductId: "504442"
+      mcmId: "720140"
+      cardtraderId: "261402"
+    proposed: [mcmId, cardtraderId]
+  Paldea Partners Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "517101"
+  Paldea Partners Tin [Skeledirge ex]:
+    identifiers:
+      tcgplayerProductId: "504431"
+  Paldea Partners Tin [Skeledirge ex] [International Edition]:
+    identifiers:
+      tcgplayerProductId: "504435"
+      mcmId: "720138"
+      cardtraderId: "261401"
+    proposed: [mcmId, cardtraderId]
+  Paradox Clash Tin [Iron Leaves ex]:
+    identifiers:
+      tcgplayerProductId: "544241"
+  Paradox Clash Tin [Iron Leaves ex] (International):
+    identifiers:
+      tcgplayerProductId: "549432"
+  Paradox Clash Tin [Walking Wake ex]:
+    identifiers:
+      tcgplayerProductId: "544239"
+  Paradox Clash Tin [Walking Wake ex] (International):
+    identifiers:
+      tcgplayerProductId: "549433"
+  Paradox Destinies Tin [Gouging Fire ex]:
+    identifiers:
+      tcgplayerProductId: "562358"
+  Paradox Destinies Tin [Iron Boulder ex]:
+    identifiers:
+      tcgplayerProductId: "562356"
+  Paradox Destinies Tin [Iron Crown ex]:
+    identifiers:
+      tcgplayerProductId: "562354"
+  Paradox Destinies Tin [Iron Crown ex] (International Version):
+    identifiers:
+      tcgplayerProductId: "698545"
+  Paradox Destinies Tin [Raging Bolt ex]:
+    identifiers:
+      tcgplayerProductId: "562357"
+  Paradox Destinies Tin [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "562360"
+  Paradox Fury Premium Collection:
+    identifiers:
+      tcgplayerProductId: "575185"
+      mcmId: "776348"
+      cardtraderId: "295807"
+    proposed: [mcmId, cardtraderId]
+  Paradox Powers ex Special Collection:
+    identifiers:
+      tcgplayerProductId: "621096"
+      mcmId: "726584"
+    proposed: [mcmId]
+  Paradox Wisdom Premium Collection:
+    identifiers:
+      tcgplayerProductId: "583521"
+      mcmId: "781907"
+      cardtraderId: "295806"
+    proposed: [mcmId, cardtraderId]
+  Pikachu & Eevee Poke Ball Collection:
+    identifiers:
+      tcgplayerProductId: "179376"
+      mcmId: "362929"
+      cardtraderId: "104712"
+    proposed: [mcmId, cardtraderId]
+  Pikachu & Zekrom GX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "253396"
+  Pikachu & Zekrom GX Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "693200"
+  Pikachu V Box:
+    identifiers:
+      tcgplayerProductId: "260709"
+      mcmId: "605849"
+      cardtraderId: "311087"
+    proposed: [mcmId, cardtraderId]
+  Pikachu V Showcase:
+    identifiers:
+      tcgplayerProductId: "265706"
+      mcmId: "606659"
+    proposed: [mcmId]
+  Poke Ball Tin Display (Q1 2019):
+    identifiers:
+      tcgplayerProductId: "257713"
+  Poke Ball Tin Display (Q1 2020):
+    identifiers:
+      tcgplayerProductId: "257715"
+  Poke Ball Tin Display (Q1 2021):
+    identifiers:
+      tcgplayerProductId: "257717"
+  Poke Ball Tin Display (Q2 2020):
+    identifiers:
+      tcgplayerProductId: "257716"
+  Poke Ball Tin Display (Q2 2022):
+    identifiers:
+      tcgplayerProductId: "265250"
+  Poke Ball Tin Display (Q3 2019):
+    identifiers:
+      tcgplayerProductId: "257714"
+  Poke Ball Tin Display (Q3 2023):
+    identifiers:
+      tcgplayerProductId: "516946"
+  Poke Ball Tin Display (Q4 2018):
+    identifiers:
+      tcgplayerProductId: "257712"
+  Poke Ball Tin Display (Q4 2021):
+    identifiers:
+      tcgplayerProductId: "257718"
+  Poke Ball Tin Display (Q4 2024):
+    identifiers:
+      tcgplayerProductId: "564280"
+  Poke Ball Tin Display (Q4 2025):
+    identifiers:
+      tcgplayerProductId: "654590"
+  Poke Ball with Two Mini Tins (Sam's Club):
+    identifiers:
+      tcgplayerProductId: "683004"
+  Pokemon - Poke Ball Tin + 2 Kanto Power Mini Tins - Dusk Ball:
+    identifiers:
+      tcgplayerProductId: "245519"
+  Pokemon - Poke Ball Tin + 2 Kanto Power Mini Tins - Great Ball:
+    identifiers:
+      tcgplayerProductId: "245518"
+  Pokemon - Poke Ball Tin + 2 Kanto Power Mini Tins - Poke Ball:
+    identifiers:
+      tcgplayerProductId: "245517"
+  Pokemon - Poke Ball Tin + 2 Kanto Power Mini Tins - Premier Ball:
+    identifiers:
+      tcgplayerProductId: "245520"
+  Pokemon - Poke Ball Tin + 2 Kanto Power Mini Tins - Ultra Ball:
+    identifiers:
+      tcgplayerProductId: "245521"
+  Pokemon - Poke Ball Tin - Dive Ball:
+    identifiers:
+      tcgplayerProductId: "210170"
+  Pokemon - Poke Ball Tin - Dusk Ball:
+    identifiers:
+      tcgplayerProductId: "214268"
+  Pokemon - Poke Ball Tin - Great Ball:
+    identifiers:
+      tcgplayerProductId: "198519"
+      cardtraderId: "261407"
+    proposed: [cardtraderId]
+  Pokemon - Poke Ball Tin - Great Ball (Q4 2024):
+    identifiers:
+      tcgplayerProductId: "587366"
+  Pokemon - Poke Ball Tin - Great Ball (Q4 2025):
+    identifiers:
+      tcgplayerProductId: "688966"
+  Pokemon - Poke Ball Tin - Level Ball:
+    identifiers:
+      tcgplayerProductId: "231292"
+  Pokemon - Poke Ball Tin - Love Ball:
+    identifiers:
+      tcgplayerProductId: "271585"
+  Pokemon - Poke Ball Tin - Lure Ball:
+    identifiers:
+      tcgplayerProductId: "516987"
+      mcmId: "721850"
+      cardtraderId: "261406"
+    proposed: [mcmId, cardtraderId]
+  Pokemon - Poke Ball Tin - Luxury Ball:
+    identifiers:
+      tcgplayerProductId: "198520"
+  Pokemon - Poke Ball Tin - Moon Ball:
+    identifiers:
+      tcgplayerProductId: "686298"
+  Pokemon - Poke Ball Tin - Moon Ball (Q4 2024):
+    identifiers:
+      tcgplayerProductId: "587369"
+  Pokemon - Poke Ball Tin - Poke Ball:
+    identifiers:
+      tcgplayerProductId: "181267"
+      mcmId: "853938"
+    proposed: [mcmId]
+  Pokemon - Poke Ball Tin - Poke Ball (Q4 2024):
+    identifiers:
+      tcgplayerProductId: "587365"
+  Pokemon - Poke Ball Tin - Poke Ball (Q4 2025):
+    identifiers:
+      tcgplayerProductId: "688964"
+  Pokemon - Poke Ball Tin - Premier Ball:
+    identifiers:
+      tcgplayerProductId: "198522"
+      cardtraderId: "261410"
+    proposed: [cardtraderId]
+  Pokemon - Poke Ball Tin - Premier Ball (Q4 2024):
+    identifiers:
+      tcgplayerProductId: "587367"
+  Pokemon - Poke Ball Tin - Premier Ball (Q4 2025):
+    identifiers:
+      tcgplayerProductId: "688967"
+  Pokemon - Poke Ball Tin - Quick Ball:
+    identifiers:
+      tcgplayerProductId: "181268"
+  Pokemon - Poke Ball Tin - Repeat Ball:
+    identifiers:
+      tcgplayerProductId: "668648"
+      mcmId: "845431"
+      cardtraderId: "375152"
+    proposed: [mcmId, cardtraderId]
+  Pokemon - Poke Ball Tin - Repeat Ball (Q4 2025):
+    identifiers:
+      tcgplayerProductId: "688968"
+  Pokemon - Poke Ball Tin - Ultra Ball:
+    identifiers:
+      tcgplayerProductId: "210169"
+      cardtraderId: "261409"
+    proposed: [cardtraderId]
+  Pokemon - Poke Ball Tin - Ultra Ball (Q4 2024):
+    identifiers:
+      tcgplayerProductId: "587368"
+  Pokemon - Poke Ball Tin - Ultra Ball (Q4 2025):
+    identifiers:
+      tcgplayerProductId: "688965"
+  Pokemon Champions Tin [Gengar]:
+    identifiers:
+      tcgplayerProductId: "686503"
+      cardtraderId: "332488"
+    proposed: [cardtraderId]
+  Pokemon Day 2026 Collection:
+    identifiers:
+      tcgplayerProductId: "668590"
+      mcmId: "859327"
+      cardtraderId: "358700"
+    proposed: [mcmId, cardtraderId]
+  Pokemon Day 2026 Collection Case:
+    identifiers:
+      tcgplayerProductId: "668591"
+  'Pokemon Stacking Tin: Dragon':
+    identifiers:
+      tcgplayerProductId: "541175"
+      mcmId: "749095"
+      cardtraderId: "281427"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon Stacking Tin: Electric':
+    identifiers:
+      tcgplayerProductId: "260867"
+  'Pokemon Stacking Tin: Grass':
+    identifiers:
+      tcgplayerProductId: "260866"
+      mcmId: "604985"
+    proposed: [mcmId]
+  'Pokemon Stacking Tin: Metal':
+    identifiers:
+      tcgplayerProductId: "541171"
+      mcmId: "749096"
+      cardtraderId: "281428"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon Stacking Tin: Ogerpon':
+    identifiers:
+      tcgplayerProductId: "616296"
+      mcmId: "804349"
+      cardtraderId: "314943"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon Stacking Tin: Paradox Pokemon':
+    identifiers:
+      tcgplayerProductId: "616295"
+      mcmId: "804348"
+      cardtraderId: "314942"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon Stacking Tin: Psychic':
+    identifiers:
+      tcgplayerProductId: "541168"
+      mcmId: "749094"
+      cardtraderId: "281426"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon Stacking Tin: Treasures of Ruin':
+    identifiers:
+      tcgplayerProductId: "616294"
+      mcmId: "804347"
+      cardtraderId: "314941"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon Stacking Tin: Water':
+    identifiers:
+      tcgplayerProductId: "260865"
+      mcmId: "604986"
+    proposed: [mcmId]
+  Pokemon Stacking Tins [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "260869"
+  Pokemon Stacking Tins [Set of 3] (Psychic, Metal, and Dragon):
+    identifiers:
+      tcgplayerProductId: "541205"
+  Pokemon Stacking Tins [Set of 6]:
+    identifiers:
+      tcgplayerProductId: "260868"
+  'Pokemon Stacking Tins: Treasures of Ruin, Paradox Pokemon, Ogerpon Display':
+    identifiers:
+      tcgplayerProductId: "616298"
+  'Pokemon Stacking Tins: Treasures of Ruin, Paradox Pokemon, Ogerpon [Set of 3]':
+    identifiers:
+      tcgplayerProductId: "616297"
+  'Pokemon TCG: Back to School Bundle':
+    identifiers:
+      tcgplayerProductId: "273611"
+  'Pokemon TCG: Back to School Eraser Blister 2023 [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "497966"
+  'Pokemon TCG: Back to School Eraser Blister 2024 [Bellibolt]':
+    identifiers:
+      tcgplayerProductId: "549453"
+      mcmId: "766690"
+      cardtraderId: "285864"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon TCG: Back to School Eraser Blister 2024 [Gengar]':
+    identifiers:
+      tcgplayerProductId: "549452"
+      mcmId: "766689"
+      cardtraderId: "285862"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon TCG: Back to School Eraser Blister 2024 [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "549451"
+  'Pokemon TCG: Back to School Eraser Blister [Eevee]':
+    identifiers:
+      tcgplayerProductId: "273609"
+      mcmId: "654793"
+    proposed: [mcmId]
+  'Pokemon TCG: Back to School Eraser Blister [Lechonk]':
+    identifiers:
+      tcgplayerProductId: "497853"
+      mcmId: "709523"
+      cardtraderId: "261398"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon TCG: Back to School Eraser Blister [Pikachu]':
+    identifiers:
+      tcgplayerProductId: "273608"
+      mcmId: "654792"
+    proposed: [mcmId]
+  'Pokemon TCG: Back to School Eraser Blister [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "273610"
+  'Pokemon TCG: Back to School Eraser Blister [Smoliv]':
+    identifiers:
+      tcgplayerProductId: "497856"
+      mcmId: "709524"
+      cardtraderId: "261397"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon TCG: Back to School Pencil Case':
+    identifiers:
+      tcgplayerProductId: "273613"
+      mcmId: "654794"
+    proposed: [mcmId]
+  'Pokemon TCG: Back to School Pencil Case 2023':
+    identifiers:
+      tcgplayerProductId: "497851"
+      mcmId: "709525"
+    proposed: [mcmId]
+  'Pokemon TCG: Back to School Pencil Case 2024':
+    identifiers:
+      tcgplayerProductId: "549443"
+      mcmId: "766688"
+    proposed: [mcmId]
+  'Pokemon TCG: Basic Energy Box':
+    identifiers:
+      tcgplayerProductId: "181695"
+      mcmId: "327210"
+    proposed: [mcmId]
+  'Pokemon TCG: EX Collector''s Box [Deoxys]':
+    identifiers:
+      tcgplayerProductId: "210198"
+      mcmId: "287057"
+      cardtraderId: "104811"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon TCG: EX Collector''s Box [Rayquaza]':
+    identifiers:
+      tcgplayerProductId: "210199"
+      mcmId: "287058"
+      cardtraderId: "104812"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon TCG: SWSH Basic Energy Box':
+    identifiers:
+      tcgplayerProductId: "209322"
+  'Pokemon TCG: Starter Gift Set':
+    identifiers:
+      tcgplayerProductId: "210197"
+      cardtraderId: "147778"
+    proposed: [cardtraderId]
+  'Pokemon TCG: Tempest Gift Box':
+    identifiers:
+      tcgplayerProductId: "451099"
+      mcmId: "687415"
+      cardtraderId: "147790"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon TCG: Tempest Theme Deck':
+    identifiers:
+      tcgplayerProductId: "480208"
+      mcmId: "687417"
+      cardtraderId: "147791"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon TCG: Thunderstorm Gift Box':
+    identifiers:
+      tcgplayerProductId: "210200"
+      mcmId: "687414"
+      cardtraderId: "147789"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon TCG: Trainer''s Toolkit (2020)':
+    identifiers:
+      tcgplayerProductId: "214360"
+      mcmId: "466014"
+    proposed: [mcmId]
+  'Pokemon TCG: Trainer''s Toolkit (2021)':
+    identifiers:
+      tcgplayerProductId: "241109"
+      mcmId: "565748"
+      cardtraderId: "200866"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon TCG: Trainer''s Toolkit (2021) Case':
+    identifiers:
+      tcgplayerProductId: "277564"
+  'Pokemon TCG: Trainer''s Toolkit (2022)':
+    identifiers:
+      tcgplayerProductId: "275938"
+      mcmId: "653285"
+      cardtraderId: "300062"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon TCG: Trainer''s Toolkit (2023)':
+    identifiers:
+      tcgplayerProductId: "497380"
+      mcmId: "703209"
+      cardtraderId: "300063"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon TCG: Trainer''s Toolkit (2024)':
+    identifiers:
+      tcgplayerProductId: "564274"
+      mcmId: "781909"
+      cardtraderId: "295808"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon TCG: Trainer''s Toolkit (2025)':
+    identifiers:
+      tcgplayerProductId: "653203"
+      mcmId: "841988"
+      cardtraderId: "345800"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon TCG: Twin Mini Portfolio & Booster Packs [Mega Mewtwo & Guzzlord]':
+    identifiers:
+      tcgplayerProductId: "624518"
+  Pokémon Collector's Chest Plus Pencil Case:
+    identifiers:
+      tcgplayerProductId: "514256"
+  Premium Checklane Blister [Gallade]:
+    identifiers:
+      tcgplayerProductId: "200568"
+      mcmId: "585998"
+    proposed: [mcmId]
+  Premium Checklane Blister [Gardevoir]:
+    identifiers:
+      tcgplayerProductId: "200567"
+      mcmId: "585999"
+    proposed: [mcmId]
+  Prismatic Evolutions Elite Trainer Box and Pokeball (Sam's Club):
+    identifiers:
+      tcgplayerProductId: "644852"
+  Prismatic Evolutions Lucario ex & Tyranitar ex Premium Collection (Sam's Club):
+    identifiers:
+      tcgplayerProductId: "648365"
+      cardtraderId: "345802"
+    proposed: [cardtraderId]
+  Professor Juniper Premium Tournament Collection Box:
+    identifiers:
+      tcgplayerProductId: "268713"
+      mcmId: "611311"
+      cardtraderId: "260730"
+    proposed: [mcmId, cardtraderId]
+  Professor Juniper Premium Tournament Collection Box Case:
+    identifiers:
+      tcgplayerProductId: "278924"
+  Rayquaza V / Noivern V Battle Decks [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "245731"
+  Reshiram & Archaludon ex Box [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "670267"
+  Reshiram & Charizard GX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "248208"
+  Reshiram ex Box:
+    identifiers:
+      tcgplayerProductId: "666512"
+      mcmId: "833705"
+      cardtraderId: "357876"
+    proposed: [mcmId, cardtraderId]
+  Retail Exclusive Pokemon Paldean Fates Mini Tins + Poke Ball Tin:
+    identifiers:
+      tcgplayerProductId: "616737"
+  Rival Battle Deck [Marnie]:
+    identifiers:
+      tcgplayerProductId: "623014"
+      mcmId: "813964"
+      cardtraderId: "323141"
+    proposed: [mcmId, cardtraderId]
+  Rival Battle Deck [Steven]:
+    identifiers:
+      tcgplayerProductId: "623015"
+      mcmId: "813965"
+      cardtraderId: "323140"
+    proposed: [mcmId, cardtraderId]
+  Roaring Moon ex Box:
+    identifiers:
+      tcgplayerProductId: "516577"
+      mcmId: "731700"
+      cardtraderId: "279180"
+    proposed: [mcmId, cardtraderId]
+  Salamence Dragons Tin:
+    identifiers:
+      tcgplayerProductId: "218438"
+  Salamence ex & Reshiram ex Premium Collection:
+    identifiers:
+      tcgplayerProductId: "653899"
+      mcmId: "838384"
+      cardtraderId: "357912"
+    proposed: [mcmId, cardtraderId]
+  Shaymin VSTAR Premium Collection:
+    identifiers:
+      tcgplayerProductId: "286619"
+      mcmId: "675941"
+    proposed: [mcmId]
+  Sinnoh Star Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "263259"
+  Sinnoh Star Mini Tin [Chimchar]:
+    identifiers:
+      tcgplayerProductId: "262641"
+  Sinnoh Star Mini Tin [Munchlax]:
+    identifiers:
+      tcgplayerProductId: "262642"
+  Sinnoh Star Mini Tin [Piplup]:
+    identifiers:
+      tcgplayerProductId: "262638"
+  Sinnoh Star Mini Tin [Riolu]:
+    identifiers:
+      tcgplayerProductId: "262639"
+  Sinnoh Star Mini Tin [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "263258"
+  Sinnoh Star Mini Tin [Turtwig]:
+    identifiers:
+      tcgplayerProductId: "262640"
+  Sinnoh Stars Mini Tins 5-Pack:
+    identifiers:
+      tcgplayerProductId: "532539"
+  Slashing Legends Tin [Koraidon ex]:
+    identifiers:
+      tcgplayerProductId: "623647"
+  Slashing Legends Tin [Zacian ex]:
+    identifiers:
+      tcgplayerProductId: "623648"
+  Small But Mighty Premium Collection:
+    identifiers:
+      tcgplayerProductId: "226128"
+  Snorlax & Lapras VMAX Collection:
+    identifiers:
+      tcgplayerProductId: "653192"
+  Snorlax ex & Blissey ex Special Collection:
+    identifiers:
+      tcgplayerProductId: "662770"
+      mcmId: "833712"
+    proposed: [mcmId]
+  Spring 2022 Collector Bundle:
+    identifiers:
+      tcgplayerProductId: "261779"
+      mcmId: "606294"
+    proposed: [mcmId]
+  Spring 2022 Collector Chest:
+    identifiers:
+      tcgplayerProductId: "265252"
+      mcmId: "609457"
+      cardtraderId: "341093"
+    proposed: [mcmId, cardtraderId]
+  Strong Bonds Tin [Blissey]:
+    identifiers:
+      tcgplayerProductId: "229748"
+  Strong Bonds Tin [Gardevoir]:
+    identifiers:
+      tcgplayerProductId: "229747"
+  Summer 2023 Collector's Chest Tin:
+    identifiers:
+      tcgplayerProductId: "497870"
+  Sword & Shield Ultra-Premium Collection - Zacian & Zamazenta:
+    identifiers:
+      tcgplayerProductId: "226136"
+      mcmId: "523010"
+      cardtraderId: "200830"
+    proposed: [mcmId, cardtraderId]
+  TAG TEAM Generations Premium Collection:
+    identifiers:
+      tcgplayerProductId: "200172"
+      mcmId: "399609"
+      cardtraderId: "104752"
+    proposed: [mcmId, cardtraderId]
+  TAG TEAM Powers Collection [Espeon & Deoxys GX]:
+    identifiers:
+      tcgplayerProductId: "209532"
+      mcmId: "449223"
+      cardtraderId: "133440"
+    proposed: [mcmId, cardtraderId]
+  TAG TEAM Powers Collection [Umbreon & Darkrai GX]:
+    identifiers:
+      tcgplayerProductId: "209533"
+      mcmId: "449228"
+      cardtraderId: "133439"
+    proposed: [mcmId, cardtraderId]
+  Tapu Koko Box (International Version):
+    identifiers:
+      tcgplayerProductId: "230426"
+  Team Rocket Tin Case:
+    identifiers:
+      tcgplayerProductId: "692923"
+  Team Rocket Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "653216"
+  Team Rocket Tin [Team Rocket's Mewtwo ex]:
+    identifiers:
+      tcgplayerProductId: "649193"
+  Team Rocket Tin [Team Rocket's Mewtwo ex] (International Version):
+    identifiers:
+      tcgplayerProductId: "649200"
+  Team Rocket Tin [Team Rocket's Nidoking ex]:
+    identifiers:
+      tcgplayerProductId: "649194"
+  Team Rocket Tin [Team Rocket's Nidoking ex] (International Version):
+    identifiers:
+      tcgplayerProductId: "649199"
+  Team Rocket Tin [Team Rocket's Persian ex]:
+    identifiers:
+      tcgplayerProductId: "649195"
+  Team Rocket Tin [Team Rocket's Persian ex] (International Version):
+    identifiers:
+      tcgplayerProductId: "649197"
+  Team Rocket's Mewtwo ex Box:
+    identifiers:
+      tcgplayerProductId: "625695"
+      mcmId: "819414"
+      cardtraderId: "327134"
+    proposed: [mcmId, cardtraderId]
+  Team Rocket's Mewtwo ex Box Case:
+    identifiers:
+      tcgplayerProductId: "634607"
+  Team Rocket's Moltres ex Ultra-Premium Collection:
+    identifiers:
+      tcgplayerProductId: "656997"
+      mcmId: "844440"
+      cardtraderId: "353004"
+    proposed: [mcmId, cardtraderId]
+  Team Rocket's Moltres ex Ultra-Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "664898"
+  Tera Brawlers Premium Collection:
+    identifiers:
+      tcgplayerProductId: "563857"
+      mcmId: "774322"
+    proposed: [mcmId]
+  Tera Team Premium Collection:
+    identifiers:
+      tcgplayerProductId: "594539"
+      mcmId: "789985"
+      cardtraderId: "304640"
+    proposed: [mcmId, cardtraderId]
+  Terapagos ex Ultra-Premium Collection:
+    identifiers:
+      tcgplayerProductId: "575198"
+      mcmId: "782517"
+      cardtraderId: "296437"
+    proposed: [mcmId, cardtraderId]
+  Terapagos ex Ultra-Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "696827"
+  Trainer Battle Deck - Brock of Pewter City Gym (JP Pokemon Center Exclusive):
+    identifiers:
+      tcgplayerProductId: "271999"
+  Trainer Battle Deck - Misty of Cerulean City Gym (JP Pokemon Center Exclusive):
+    identifiers:
+      tcgplayerProductId: "272000"
+  Trainer's Legendary Box [Ho-Oh]:
+    identifiers:
+      tcgplayerProductId: "477255"
+      mcmId: "849775"
+    proposed: [mcmId]
+  Trainer's Legendary Box [Lugia]:
+    identifiers:
+      tcgplayerProductId: "477254"
+      mcmId: "849758"
+    proposed: [mcmId]
+  Triple Whammy Tin Case:
+    identifiers:
+      tcgplayerProductId: "692924"
+  Triple Whammy Tin [Darkrai]:
+    identifiers:
+      tcgplayerProductId: "591146"
+  Triple Whammy Tin [Slaking]:
+    identifiers:
+      tcgplayerProductId: "591147"
+  Triple Whammy Tin [Tyranitar]:
+    identifiers:
+      tcgplayerProductId: "591145"
+  Triple Whammy Tins [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "648588"
+  Tsareena Ex Box:
+    identifiers:
+      tcgplayerProductId: "596517"
+  Tyranitar Ex Box:
+    identifiers:
+      tcgplayerProductId: "596518"
+  V Battle Deck Bundle [Deoxys V / Zeraora V]:
+    identifiers:
+      tcgplayerProductId: "280864"
+  V Battle Deck Bundle [Lycanroc V / Corviknight V]:
+    identifiers:
+      tcgplayerProductId: "263542"
+      mcmId: "584315"
+      cardtraderId: "311228"
+    proposed: [mcmId, cardtraderId]
+  V Battle Deck Bundle [Rayquaza V/Noivern V]:
+    identifiers:
+      tcgplayerProductId: "245728"
+      mcmId: "573189"
+      cardtraderId: "311231"
+    proposed: [mcmId, cardtraderId]
+  V Battle Deck Bundle [Venusaur V/Blastoise V]:
+    identifiers:
+      tcgplayerProductId: "230394"
+  V Battle Deck Bundle [Victini V/Gardevoir V]:
+    identifiers:
+      tcgplayerProductId: "233354"
+      mcmId: "546816"
+      cardtraderId: "311099"
+    proposed: [mcmId, cardtraderId]
+  V Battle Deck Display [Venusaur V/Blastoise V]:
+    identifiers:
+      tcgplayerProductId: "230393"
+  V Battle Deck Display [Victini V/Gardevoir V]:
+    identifiers:
+      tcgplayerProductId: "233355"
+      cardtraderId: "311100"
+    proposed: [cardtraderId]
+  V Battle Deck [Blastoise V]:
+    identifiers:
+      tcgplayerProductId: "230396"
+      mcmId: "523140"
+    proposed: [mcmId]
+  V Battle Deck [Corviknight V]:
+    identifiers:
+      tcgplayerProductId: "264758"
+      mcmId: "584310"
+      cardtraderId: "311230"
+    proposed: [mcmId, cardtraderId]
+  V Battle Deck [Deoxys V]:
+    identifiers:
+      tcgplayerProductId: "280857"
+      mcmId: "669619"
+    proposed: [mcmId]
+  V Battle Deck [Gardevoir V]:
+    identifiers:
+      tcgplayerProductId: "233357"
+      mcmId: "546806"
+      cardtraderId: "311102"
+    proposed: [mcmId, cardtraderId]
+  V Battle Deck [Lycanroc V]:
+    identifiers:
+      tcgplayerProductId: "264757"
+      mcmId: "584308"
+      cardtraderId: "311229"
+    proposed: [mcmId, cardtraderId]
+  V Battle Deck [Noivern V]:
+    identifiers:
+      tcgplayerProductId: "245733"
+      mcmId: "573188"
+      cardtraderId: "311234"
+    proposed: [mcmId, cardtraderId]
+  V Battle Deck [Rayquaza V]:
+    identifiers:
+      tcgplayerProductId: "245732"
+      mcmId: "573187"
+      cardtraderId: "311233"
+    proposed: [mcmId, cardtraderId]
+  V Battle Deck [Venusaur V]:
+    identifiers:
+      tcgplayerProductId: "230397"
+      mcmId: "523135"
+    proposed: [mcmId]
+  V Battle Deck [Victini V]:
+    identifiers:
+      tcgplayerProductId: "233356"
+      mcmId: "546811"
+      cardtraderId: "311103"
+    proposed: [mcmId, cardtraderId]
+  V Battle Deck [Zeraora V]:
+    identifiers:
+      tcgplayerProductId: "280858"
+      mcmId: "669620"
+    proposed: [mcmId]
+  V Forces Tin Display:
+    identifiers:
+      tcgplayerProductId: "230399"
+  V Forces Tin [Galarian Slowbro V]:
+    identifiers:
+      tcgplayerProductId: "230400"
+      mcmId: "540596"
+      cardtraderId: "311125"
+    proposed: [mcmId, cardtraderId]
+  V Forces Tin [Lucario V]:
+    identifiers:
+      tcgplayerProductId: "230401"
+      mcmId: "540586"
+      cardtraderId: "311131"
+    proposed: [mcmId, cardtraderId]
+  V Forces Tin [Mew V]:
+    identifiers:
+      tcgplayerProductId: "230402"
+      mcmId: "540591"
+      cardtraderId: "311130"
+    proposed: [mcmId, cardtraderId]
+  V Forces Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "230403"
+  V Heroes Tin [Espeon V]:
+    identifiers:
+      tcgplayerProductId: "262969"
+      mcmId: "653671"
+      cardtraderId: "311115"
+    proposed: [mcmId, cardtraderId]
+  V Heroes Tin [Espeon V] (International Version):
+    identifiers:
+      tcgplayerProductId: "270153"
+      mcmId: "606786"
+      cardtraderId: "311114"
+    proposed: [mcmId, cardtraderId]
+  V Heroes Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "262972"
+  V Heroes Tin [Set of 3] (International Version):
+    identifiers:
+      tcgplayerProductId: "270154"
+  V Heroes Tin [Sylveon V]:
+    identifiers:
+      tcgplayerProductId: "262970"
+      mcmId: "653672"
+      cardtraderId: "311113"
+    proposed: [mcmId, cardtraderId]
+  V Heroes Tin [Sylveon V] (International Version):
+    identifiers:
+      tcgplayerProductId: "270151"
+      mcmId: "606787"
+      cardtraderId: "311112"
+    proposed: [mcmId, cardtraderId]
+  V Heroes Tin [Umbreon V]:
+    identifiers:
+      tcgplayerProductId: "262971"
+      mcmId: "653670"
+      cardtraderId: "311117"
+    proposed: [mcmId, cardtraderId]
+  V Heroes Tin [Umbreon V] (International Version):
+    identifiers:
+      tcgplayerProductId: "270152"
+      mcmId: "606788"
+      cardtraderId: "311116"
+    proposed: [mcmId, cardtraderId]
+  V Powers Tin [Eevee V]:
+    identifiers:
+      tcgplayerProductId: "220310"
+  V Powers Tin [Eevee V] (International Version):
+    identifiers:
+      tcgplayerProductId: "256831"
+  V Powers Tin [Eternatus V]:
+    identifiers:
+      tcgplayerProductId: "220311"
+  V Powers Tin [Eternatus V] (International Version):
+    identifiers:
+      tcgplayerProductId: "256832"
+  V Powers Tin [Pikachu V]:
+    identifiers:
+      tcgplayerProductId: "220308"
+  V Powers Tin [Pikachu V] (International Version):
+    identifiers:
+      tcgplayerProductId: "256830"
+  V Powers Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "221761"
+  V Powers Tin [Set of 3] (International Version):
+    identifiers:
+      tcgplayerProductId: "256833"
+  VMAX Dragons Premium Collection:
+    identifiers:
+      tcgplayerProductId: "287228"
+      mcmId: "680138"
+    proposed: [mcmId]
+  Valentine's Day Box:
+    identifiers:
+      tcgplayerProductId: "735297"
+  Valentine's Day Box Case:
+    identifiers:
+      tcgplayerProductId: "735298"
+  Vaporeon VMAX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "249689"
+      cardtraderId: "200870"
+    proposed: [cardtraderId]
+  Vaporeon VMAX Premium Collection (EU Exclusive):
+    identifiers:
+      tcgplayerProductId: "701530"
+  Venusaur VMAX Battle Box:
+    identifiers:
+      tcgplayerProductId: "231294"
+      mcmId: "546836"
+      cardtraderId: "200868"
+    proposed: [mcmId, cardtraderId]
+  Venusaur ex & Blastoise ex Premium Collection:
+    identifiers:
+      tcgplayerProductId: "635621"
+      mcmId: "825503"
+      cardtraderId: "333487"
+    proposed: [mcmId, cardtraderId]
+  Vibrant Paldea Mini Tin Collection Display:
+    identifiers:
+      tcgplayerProductId: "554175"
+  Vibrant Paldea Mini Tin [Arboliva]:
+    identifiers:
+      tcgplayerProductId: "554181"
+  Vibrant Paldea Mini Tin [Ceruledge]:
+    identifiers:
+      tcgplayerProductId: "554183"
+  Vibrant Paldea Mini Tin [Dachsbun]:
+    identifiers:
+      tcgplayerProductId: "554179"
+  Vibrant Paldea Mini Tin [Espathra]:
+    identifiers:
+      tcgplayerProductId: "554180"
+  Vibrant Paldea Mini Tin [Palafin]:
+    identifiers:
+      tcgplayerProductId: "554182"
+  Vibrant Paldea Mini Tin [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "554184"
+  Victini ex/Miraidon ex Battle Decks [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "616920"
+  Virizion V Box:
+    identifiers:
+      tcgplayerProductId: "280847"
+      mcmId: "669626"
+      cardtraderId: "333807"
+    proposed: [mcmId, cardtraderId]
+  Virizion V Showcase:
+    identifiers:
+      tcgplayerProductId: "659947"
+  White Kyurem Box:
+    identifiers:
+      tcgplayerProductId: "206307"
+      mcmId: "287012"
+      cardtraderId: "104791"
+    proposed: [mcmId, cardtraderId]
+  World of Illusions Box:
+    identifiers:
+      tcgplayerProductId: "206311"
+      mcmId: "287013"
+      cardtraderId: "104792"
+    proposed: [mcmId, cardtraderId]
+  XY 3 Pack Blister [Giratina]:
+    identifiers:
+      tcgplayerProductId: "276609"
+      mcmId: "586316"
+    proposed: [mcmId]
+  Zeraora VMAX & VSTAR Battle Box:
+    identifiers:
+      tcgplayerProductId: "282003"
+      mcmId: "669848"
+    proposed: [mcmId]
+  ex Battle Deck (Chien-Pao/Tinkaton] [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "497967"
+  ex Battle Deck [Ampharos ex]:
+    identifiers:
+      tcgplayerProductId: "484380"
+      mcmId: "698560"
+      cardtraderId: "288022"
+    proposed: [mcmId, cardtraderId]
+  ex Battle Deck [Chien-Pao ex]:
+    identifiers:
+      tcgplayerProductId: "497842"
+      mcmId: "709543"
+      cardtraderId: "288006"
+    proposed: [mcmId, cardtraderId]
+  ex Battle Deck [Greninja ex]:
+    identifiers:
+      tcgplayerProductId: "527671"
+      mcmId: "723925"
+      cardtraderId: "288008"
+    proposed: [mcmId, cardtraderId]
+  ex Battle Deck [Houndoom ex]:
+    identifiers:
+      tcgplayerProductId: "531574"
+      mcmId: "749089"
+      cardtraderId: "288024"
+    proposed: [mcmId, cardtraderId]
+  ex Battle Deck [Iron Leaves ex]:
+    identifiers:
+      tcgplayerProductId: "564278"
+      mcmId: "794228"
+      cardtraderId: "395299"
+    proposed: [mcmId, cardtraderId]
+  ex Battle Deck [Kangaskhan ex]:
+    identifiers:
+      tcgplayerProductId: "527674"
+      mcmId: "723924"
+      cardtraderId: "288007"
+    proposed: [mcmId, cardtraderId]
+  ex Battle Deck [Lucario ex]:
+    identifiers:
+      tcgplayerProductId: "484382"
+      mcmId: "698559"
+      cardtraderId: "288021"
+    proposed: [mcmId, cardtraderId]
+  ex Battle Deck [Melmetal ex]:
+    identifiers:
+      tcgplayerProductId: "531573"
+      mcmId: "749088"
+      cardtraderId: "288023"
+    proposed: [mcmId, cardtraderId]
+  ex Battle Deck [Miraidon ex]:
+    identifiers:
+      tcgplayerProductId: "557327"
+  ex Battle Deck [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "484384"
+  ex Battle Deck [Tapu Koko ex]:
+    identifiers:
+      tcgplayerProductId: "564277"
+      mcmId: "794227"
+      cardtraderId: "395298"
+    proposed: [mcmId, cardtraderId]
+  ex Battle Deck [Tinkaton ex]:
+    identifiers:
+      tcgplayerProductId: "497841"
+      mcmId: "709544"
+      cardtraderId: "288009"
+    proposed: [mcmId, cardtraderId]
+  ex Battle Deck [Victini ex]:
+    identifiers:
+      tcgplayerProductId: "557326"
+      mcmId: "767570"
+      cardtraderId: "288025"
+    proposed: [mcmId, cardtraderId]

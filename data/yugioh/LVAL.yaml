@@ -1,0 +1,26 @@
+code: LVAL
+products:
+  Legacy of the Valiant Deluxe Edition:
+    identifiers:
+      tcgplayerProductId: "283343"
+      mcmId: "266313"
+      cardtraderId: "103958"
+    proposed: [mcmId, cardtraderId]
+  Legacy of the Valiant Deluxe Edition - Blue:
+    identifiers:
+      tcgplayerProductId: "79203"
+  Legacy of the Valiant Deluxe Edition - Red:
+    identifiers:
+      tcgplayerProductId: "79202"
+  Legacy of the Valiant [1st Edition] - Booster Box:
+    identifiers:
+      tcgplayerProductId: "77966"
+      mcmId: "265540"
+      cardtraderId: "103957"
+    proposed: [mcmId, cardtraderId]
+  Legacy of the Valiant [1st Edition] - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "77967"
+  Legacy of the Valiant [Unlimited Edition] - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "226124"

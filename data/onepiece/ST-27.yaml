@@ -1,0 +1,11 @@
+code: ST-27
+products:
+  'Starter Deck 27: BLACK Marshall.D.Teach':
+    identifiers:
+      tcgplayerProductId: "627678"
+      mcmId: "826850"
+      cardtraderId: "334706"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 27: BLACK Marshall.D.Teach Display':
+    identifiers:
+      tcgplayerProductId: "627679"

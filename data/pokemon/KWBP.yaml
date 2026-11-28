@@ -1,0 +1,7 @@
+code: KWBP
+products:
+  Poke Card Creator Pack:
+    identifiers:
+      tcgplayerProductId: "162279"
+      mcmId: "605997"
+    proposed: [mcmId]

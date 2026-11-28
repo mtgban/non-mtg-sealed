@@ -1,0 +1,8 @@
+code: SMK2
+products:
+  'Sun & Moon Trainer Kit: Alolan Sandslash & Alolan Ninetales':
+    identifiers:
+      tcgplayerProductId: "162111"
+  'Sun & Moon Trainer Kit: Alolan Sandslash & Alolan Ninetales Display':
+    identifiers:
+      tcgplayerProductId: "253837"

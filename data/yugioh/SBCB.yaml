@@ -1,0 +1,8 @@
+code: SBCB
+products:
+  'Speed Duel: Battle City Box':
+    identifiers:
+      tcgplayerProductId: "220429"
+      mcmId: "491109"
+      cardtraderId: "146298"
+    proposed: [mcmId, cardtraderId]

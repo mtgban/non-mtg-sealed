@@ -1,0 +1,66 @@
+code: VEN
+products:
+  Vendetta - Booster Display:
+    identifiers:
+      tcgplayerProductId: "693380"
+      mcmId: "888358"
+      cardtraderId: "374963"
+      scgId: "SLD-RIFT-BBX-VEN-EN"
+      miniaturemarketId: "019d683d4a3c71ff97f23bc494605ab3"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  Vendetta - Booster Display Case:
+    identifiers:
+      tcgplayerProductId: "693382"
+      mcmId: "888359"
+      cardtraderId: "374964"
+      scgId: "SLD-RIFT-BBX-VENCASE-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Vendetta - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "693377"
+      mcmId: "888357"
+      cardtraderId: "379017"
+      miniaturemarketId: "019d683d4fc270a1b6c8abd3238ecc2a"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Vendetta - Nexus Night Promo Pack:
+    identifiers:
+      tcgplayerProductId: "711001"
+      mcmId: "898171"
+      cardtraderId: "408707"
+    proposed: [mcmId, cardtraderId]
+  Vendetta - Pre-Rift Event Kit:
+    identifiers:
+      tcgplayerProductId: "707963"
+  Vendetta - Pre-Rift Kit:
+    identifiers:
+      tcgplayerProductId: "697969"
+      mcmId: "888354"
+      cardtraderId: "379020"
+    proposed: [mcmId, cardtraderId]
+  'Vendetta - Showdown Decks: Zed vs Shen':
+    identifiers:
+      tcgplayerProductId: "697971"
+      mcmId: "888360"
+      cardtraderId: "379019"
+    proposed: [mcmId, cardtraderId]
+  'Vendetta - Showdown Decks: Zed vs Shen Display':
+    identifiers:
+      tcgplayerProductId: "706237"
+  Vendetta - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "710855"
+      mcmId: "888356"
+    proposed: [mcmId]
+  Vendetta - Sleeved Booster Pack Art Bundle [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "710856"
+  Vendetta - Vault Bundle:
+    identifiers:
+      tcgplayerProductId: "697970"
+      mcmId: "888355"
+      cardtraderId: "379018"
+      miniaturemarketId: "019d683d598671fc872ec93fe7b79556"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Vendetta - Vault Bundle Case:
+    identifiers:
+      tcgplayerProductId: "711444"

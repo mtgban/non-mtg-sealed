@@ -1,0 +1,8 @@
+code: RWB
+products:
+  'Riftbound: Worlds Bundle 2025':
+    identifiers:
+      tcgplayerProductId: "658333"
+      mcmId: "862801"
+      cardtraderId: "353676"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,8 @@
+code: STP6
+products:
+  'Speed Duel: Tournament Pack 6':
+    identifiers:
+      tcgplayerProductId: "620835"
+      mcmId: "718739"
+      cardtraderId: "260242"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,105 @@
+code: SM9
+products:
+  Melmetal GX Box:
+    identifiers:
+      tcgplayerProductId: "185246"
+      mcmId: "368289"
+      cardtraderId: "104706"
+    proposed: [mcmId, cardtraderId]
+  TAG TEAM Tin Case:
+    identifiers:
+      tcgplayerProductId: "595411"
+  TAG TEAM Tin [Celebi & Venusaur GX]:
+    identifiers:
+      tcgplayerProductId: "185256"
+  TAG TEAM Tin [Eevee & Snorlax GX]:
+    identifiers:
+      tcgplayerProductId: "185257"
+  TAG TEAM Tin [Pikachu & Zekrom GX]:
+    identifiers:
+      tcgplayerProductId: "185258"
+  TAG TEAM Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "185259"
+  Team Up - Mini Booster Pack:
+    identifiers:
+      tcgplayerProductId: "690691"
+  Team Up 3 Pack Blister [Deoxys]:
+    identifiers:
+      tcgplayerProductId: "181700"
+      mcmId: "585923"
+    proposed: [mcmId]
+  Team Up 3 Pack Blister [Ultra Necrozma]:
+    identifiers:
+      tcgplayerProductId: "181701"
+      mcmId: "585924"
+    proposed: [mcmId]
+  Team Up Booster Box:
+    identifiers:
+      tcgplayerProductId: "181698"
+      mcmId: "366886"
+      cardtraderId: "105860"
+    proposed: [mcmId, cardtraderId]
+  Team Up Booster Pack:
+    identifiers:
+      tcgplayerProductId: "181699"
+      mcmId: "366887"
+      cardtraderId: "105859"
+    proposed: [mcmId, cardtraderId]
+  Team Up Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "267044"
+  Team Up Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "181704"
+      mcmId: "366885"
+      cardtraderId: "105864"
+    proposed: [mcmId, cardtraderId]
+  Team Up Premium Checklane Blister [Gyarados]:
+    identifiers:
+      tcgplayerProductId: "624521"
+  Team Up Premium Checklane Blister [Raichu]:
+    identifiers:
+      tcgplayerProductId: "624522"
+  Team Up Prerelease Kit:
+    identifiers:
+      tcgplayerProductId: "183975"
+      mcmId: "372086"
+      cardtraderId: "105863"
+    proposed: [mcmId, cardtraderId]
+  Team Up Prerelease Kit Display:
+    identifiers:
+      tcgplayerProductId: "547128"
+  Team Up Single Pack Blister [Mimikyu]:
+    identifiers:
+      tcgplayerProductId: "181702"
+  Team Up Single Pack Blister [Pikachu]:
+    identifiers:
+      tcgplayerProductId: "181703"
+  Team Up Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "524330"
+      mcmId: "926201"
+      cardtraderId: "424060"
+    proposed: [mcmId, cardtraderId]
+  Team Up Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276584"
+  Team Up Theme Deck - "Relentless Flame" [Charizard]:
+    identifiers:
+      tcgplayerProductId: "181705"
+      mcmId: "367370"
+      cardtraderId: "105861"
+    proposed: [mcmId, cardtraderId]
+  Team Up Theme Deck - "Torrential Cannon" [Blastoise]:
+    identifiers:
+      tcgplayerProductId: "181706"
+      mcmId: "367369"
+      cardtraderId: "105862"
+    proposed: [mcmId, cardtraderId]
+  Towering Splash GX Box:
+    identifiers:
+      tcgplayerProductId: "181693"
+      mcmId: "367077"
+      cardtraderId: "104738"
+    proposed: [mcmId, cardtraderId]

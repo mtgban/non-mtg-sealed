@@ -1,0 +1,14 @@
+code: MGED
+products:
+  'Maximum Gold: El Dorado Display [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "246444"
+  'Maximum Gold: El Dorado Display [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "729921"
+  'Maximum Gold: El Dorado Mini-Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "246445"
+  'Maximum Gold: El Dorado Mini-Box Set [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "246446"

@@ -1,0 +1,8 @@
+code: ARA
+products:
+  Rosetta Blitz Deck - Aurora:
+    identifiers:
+      tcgplayerProductId: "586040"
+      mcmId: "811992"
+      cardtraderId: "291984"
+    proposed: [mcmId, cardtraderId]

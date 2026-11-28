@@ -1,0 +1,20 @@
+code: SV
+products:
+  Supreme Victors Booster Box:
+    identifiers:
+      tcgplayerProductId: "98575"
+      mcmId: "271939"
+      cardtraderId: "105426"
+    proposed: [mcmId, cardtraderId]
+  Supreme Victors Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98574"
+      mcmId: "271859"
+      cardtraderId: "105425"
+    proposed: [mcmId, cardtraderId]
+  Supreme Victors Theme Deck - "Overflow":
+    identifiers:
+      tcgplayerProductId: "645310"
+      mcmId: "286600"
+      cardtraderId: "105428"
+    proposed: [mcmId, cardtraderId]

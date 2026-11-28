@@ -1,0 +1,17 @@
+code: BETB
+products:
+  Beyond the Brave Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "711263"
+      mcmId: "902999"
+      cardtraderId: "401040"
+    proposed: [mcmId, cardtraderId]
+  Beyond the Brave Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "711264"
+      mcmId: "902998"
+      cardtraderId: "401039"
+    proposed: [mcmId, cardtraderId]
+  Beyond the Brave Tuck Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "725351"

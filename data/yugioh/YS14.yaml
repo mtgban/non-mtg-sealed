@@ -1,0 +1,8 @@
+code: YS14
+products:
+  Space-Time Showdown Starter Deck:
+    identifiers:
+      tcgplayerProductId: "91459"
+      mcmId: "267997"
+      cardtraderId: "103984"
+    proposed: [mcmId, cardtraderId]

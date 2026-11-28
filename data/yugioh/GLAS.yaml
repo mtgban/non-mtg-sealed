@@ -1,0 +1,23 @@
+code: GLAS
+products:
+  Gladiator's Assault - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "57177"
+  Gladiator's Assault - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "57193"
+  Gladiator's Assault - Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "216722"
+  Gladiator's Assault - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "27408"
+  Gladiator's Assault - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "216721"
+  Gladiator's Assault - Special Edition:
+    identifiers:
+      tcgplayerProductId: "57211"
+      mcmId: "254338"
+      cardtraderId: "103533"
+    proposed: [mcmId, cardtraderId]

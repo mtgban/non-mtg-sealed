@@ -1,0 +1,16 @@
+code: GFTP
+products:
+  Ghosts From the Past Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "228255"
+      mcmId: "527360"
+      cardtraderId: "155118"
+    proposed: [mcmId, cardtraderId]
+  Ghosts From the Past Box Display [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "229657"
+  Ghosts From the Past Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "228256"
+      mcmId: "527365"
+    proposed: [mcmId]

@@ -1,0 +1,17 @@
+code: WIRA
+products:
+  Wing Raiders Blister Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "257374"
+  Wing Raiders Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "111851"
+      mcmId: "287719"
+      cardtraderId: "104084"
+    proposed: [mcmId, cardtraderId]
+  Wing Raiders Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "111852"
+      mcmId: "287718"
+      cardtraderId: "104082"
+    proposed: [mcmId, cardtraderId]

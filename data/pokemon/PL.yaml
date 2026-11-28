@@ -1,0 +1,50 @@
+code: PL
+products:
+  Fall 2009 Collector's Tin [Garchomp LV.X]:
+    identifiers:
+      tcgplayerProductId: "485826"
+      mcmId: "286910"
+      cardtraderId: "104592"
+    proposed: [mcmId, cardtraderId]
+  Fall 2009 Collector's Tin [Rayquaza LV.X]:
+    identifiers:
+      tcgplayerProductId: "485827"
+      mcmId: "286911"
+      cardtraderId: "104593"
+    proposed: [mcmId, cardtraderId]
+  Platinum Booster Box:
+    identifiers:
+      tcgplayerProductId: "98592"
+      mcmId: "271936"
+      cardtraderId: "105412"
+    proposed: [mcmId, cardtraderId]
+  Platinum Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98591"
+      mcmId: "271857"
+      cardtraderId: "105411"
+    proposed: [mcmId, cardtraderId]
+  Platinum Theme Deck - "Flourish":
+    identifiers:
+      tcgplayerProductId: "229173"
+      mcmId: "286594"
+      cardtraderId: "105413"
+    proposed: [mcmId, cardtraderId]
+  Platinum Theme Deck - "Rebellion":
+    identifiers:
+      tcgplayerProductId: "229175"
+      mcmId: "286595"
+      cardtraderId: "105414"
+    proposed: [mcmId, cardtraderId]
+  Spring 2009 Collector's Tin [Dialga LV.X]:
+    identifiers:
+      tcgplayerProductId: "485825"
+      mcmId: "286906"
+      cardtraderId: "104588"
+    proposed: [mcmId, cardtraderId]
+  Spring 2009 Collector's Tin [Shaymin LV.X]:
+    identifiers:
+      tcgplayerProductId: "485824"
+      mcmId: "286908"
+      cardtraderId: "104590"
+    proposed: [mcmId, cardtraderId]

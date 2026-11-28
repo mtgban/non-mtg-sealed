@@ -1,0 +1,14 @@
+code: GEIM
+products:
+  Genesis Impact Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "224347"
+      mcmId: "491114"
+      cardtraderId: "146299"
+    proposed: [mcmId, cardtraderId]
+  Genesis Impact Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "224346"
+      mcmId: "491119"
+      cardtraderId: "146300"
+    proposed: [mcmId, cardtraderId]

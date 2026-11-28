@@ -1,0 +1,86 @@
+code: "9"
+products:
+  'Disney Lorcana: Fabled Booster Box':
+    identifiers:
+      tcgplayerProductId: "645298"
+      mcmId: "830057"
+      cardtraderId: "332061"
+      scgId: "SLD-LOR-BBX-009-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Fabled Booster Box Case':
+    identifiers:
+      tcgplayerProductId: "645300"
+      mcmId: "830058"
+      cardtraderId: "346031"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Fabled Booster Pack':
+    identifiers:
+      tcgplayerProductId: "649927"
+      mcmId: "830055"
+      cardtraderId: "346025"
+      scgId: "SLD-LOR-PCK-009-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Fabled Collection Starter Set':
+    identifiers:
+      tcgplayerProductId: "646033"
+      mcmId: "830063"
+      cardtraderId: "332058"
+      scgId: "SLD-LOR-BUN-009-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Fabled Collection Starter Set Case':
+    identifiers:
+      tcgplayerProductId: "702806"
+  'Disney Lorcana: Fabled Gift Set':
+    identifiers:
+      tcgplayerProductId: "645308"
+      mcmId: "830064"
+      cardtraderId: "346033"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Fabled Illumineer''s Trove':
+    identifiers:
+      tcgplayerProductId: "645299"
+      mcmId: "830065"
+      cardtraderId: "346032"
+      scgId: "SLD-LOR-TRV-009-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Fabled Illumineer''s Trove Case':
+    identifiers:
+      tcgplayerProductId: "690702"
+  'Disney Lorcana: Fabled Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "652306"
+      mcmId: "830056"
+      cardtraderId: "346026"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Fabled Sleeved Booster Pack Art Bundle [Set of 3]':
+    identifiers:
+      tcgplayerProductId: "652308"
+  'Disney Lorcana: Fabled Sleeved Booster Pack Case':
+    identifiers:
+      tcgplayerProductId: "652312"
+  'Disney Lorcana: Fabled Starter Deck (Amber & Sapphire)':
+    identifiers:
+      tcgplayerProductId: "645306"
+      mcmId: "830060"
+      cardtraderId: "346029"
+      scgId: "SLD-LOR-INT-009-EN-AMBERSAPPHIRE"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Fabled Starter Deck (Emerald & Ruby)':
+    identifiers:
+      tcgplayerProductId: "645305"
+      mcmId: "830059"
+      cardtraderId: "346030"
+      scgId: "SLD-LOR-INT-009-EN-EMERALDRUBY"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Fabled Starter Deck Display':
+    identifiers:
+      tcgplayerProductId: "645313"
+      mcmId: "830062"
+      cardtraderId: "346027"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Fabled Starter Deck [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "645307"
+      mcmId: "830061"
+      cardtraderId: "346028"
+    proposed: [mcmId, cardtraderId]

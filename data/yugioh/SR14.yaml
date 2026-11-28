@@ -1,0 +1,14 @@
+code: SR14
+products:
+  Fire Kings Structure Deck Display [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "516552"
+      mcmId: "732577"
+      cardtraderId: "270686"
+    proposed: [mcmId, cardtraderId]
+  Fire Kings Structure Deck [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "516551"
+      mcmId: "732578"
+      cardtraderId: "260251"
+    proposed: [mcmId, cardtraderId]

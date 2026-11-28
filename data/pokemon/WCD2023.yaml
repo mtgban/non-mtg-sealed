@@ -1,0 +1,29 @@
+code: WCD2023
+products:
+  2023 World Championship Deck [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "532027"
+  '2023 World Championship Deck: Gabriel Fernandez (Colorless Lugia)':
+    identifiers:
+      tcgplayerProductId: "532028"
+      mcmId: "749099"
+      cardtraderId: "288011"
+    proposed: [mcmId, cardtraderId]
+  '2023 World Championship Deck: Shao Tong Yen (Lost Box Kyogre)':
+    identifiers:
+      tcgplayerProductId: "532031"
+      mcmId: "749102"
+      cardtraderId: "288014"
+    proposed: [mcmId, cardtraderId]
+  '2023 World Championship Deck: Tord Reklev (Psychic Elegance)':
+    identifiers:
+      tcgplayerProductId: "532030"
+      mcmId: "749101"
+      cardtraderId: "288013"
+    proposed: [mcmId, cardtraderId]
+  '2023 World Championship Deck: Vance Kelley (Mew''s Revenge)':
+    identifiers:
+      tcgplayerProductId: "532029"
+      mcmId: "749100"
+      cardtraderId: "288012"
+    proposed: [mcmId, cardtraderId]

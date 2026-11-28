@@ -1,0 +1,11 @@
+code: DUSA
+products:
+  Duelist Saga Box:
+    identifiers:
+      tcgplayerProductId: "129557"
+      mcmId: "293975"
+      cardtraderId: "104149"
+    proposed: [mcmId, cardtraderId]
+  Duelist Saga Display:
+    identifiers:
+      tcgplayerProductId: "129709"

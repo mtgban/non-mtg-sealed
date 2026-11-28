@@ -1,0 +1,11 @@
+code: ST-28
+products:
+  'Starter Deck 28: GREEN/YELLOW Yamato':
+    identifiers:
+      tcgplayerProductId: "627681"
+      mcmId: "826851"
+      cardtraderId: "334713"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 28: GREEN/YELLOW Yamato Display':
+    identifiers:
+      tcgplayerProductId: "627680"

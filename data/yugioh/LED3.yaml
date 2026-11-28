@@ -1,0 +1,14 @@
+code: LED3
+products:
+  'Legendary Duelists: White Dragon Abyss Booster Box':
+    identifiers:
+      tcgplayerProductId: "173925"
+      mcmId: "362589"
+      cardtraderId: "104342"
+    proposed: [mcmId, cardtraderId]
+  'Legendary Duelists: White Dragon Abyss Booster Pack':
+    identifiers:
+      tcgplayerProductId: "173926"
+      mcmId: "362590"
+      cardtraderId: "104341"
+    proposed: [mcmId, cardtraderId]

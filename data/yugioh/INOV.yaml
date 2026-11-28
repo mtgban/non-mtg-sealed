@@ -1,0 +1,20 @@
+code: INOV
+products:
+  'Invasion: Vengeance Booster Box':
+    identifiers:
+      tcgplayerProductId: "123984"
+      mcmId: "293024"
+      cardtraderId: "104133"
+    proposed: [mcmId, cardtraderId]
+  'Invasion: Vengeance Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "124817"
+  'Invasion: Vengeance Booster Pack [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "257172"
+  'Invasion: Vengeance: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "125852"
+  'Invasion: Vengeance: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "127430"

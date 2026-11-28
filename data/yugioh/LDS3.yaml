@@ -1,0 +1,15 @@
+code: LDS3
+products:
+  'Legendary Duelists: Season 3 Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "272035"
+      mcmId: "587505"
+    proposed: [mcmId]
+  'Legendary Duelists: Season 3 Box Display [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "272251"
+      cardtraderId: "218604"
+    proposed: [cardtraderId]
+  'Legendary Duelists: Season 3 Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "272036"

@@ -1,0 +1,23 @@
+code: CT05
+products:
+  '2008 Collectors Tin: Wave 1 - Red Dragon Archfiend':
+    identifiers:
+      tcgplayerProductId: "206910"
+  '2008 Collectors Tin: Wave 1 - Stardust Dragon':
+    identifiers:
+      tcgplayerProductId: "206909"
+  '2008 Collectors Tin: Wave 2 - Black Rose Dragon':
+    identifiers:
+      tcgplayerProductId: "206914"
+  '2008 Collectors Tin: Wave 2 - Turbo Warrior':
+    identifiers:
+      tcgplayerProductId: "206915"
+  '2008 Exclusive Collectors Tin: Yusei (Red Version)':
+    identifiers:
+      tcgplayerProductId: "206912"
+  '2008 Exclusive Collectors Tin: Yusei (White Version)':
+    identifiers:
+      tcgplayerProductId: "206911"
+  '2008 Exclusive Collectors Tin: Yusei (Yellow Version)':
+    identifiers:
+      tcgplayerProductId: "206913"

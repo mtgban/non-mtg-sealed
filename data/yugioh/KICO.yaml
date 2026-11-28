@@ -1,0 +1,17 @@
+code: KICO
+products:
+  King's Court - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "725270"
+  King's Court Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "236330"
+      mcmId: "548796"
+      cardtraderId: "155364"
+    proposed: [mcmId, cardtraderId]
+  King's Court Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "236333"
+      mcmId: "548801"
+      cardtraderId: "155365"
+    proposed: [mcmId, cardtraderId]

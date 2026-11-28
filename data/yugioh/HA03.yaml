@@ -1,0 +1,14 @@
+code: HA03
+products:
+  Hidden Arsenal 3 - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "57234"
+      mcmId: "254514"
+      cardtraderId: "103721"
+    proposed: [mcmId, cardtraderId]
+  Hidden Arsenal 3 - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "216872"
+  Hidden Arsenal 3 - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "216873"

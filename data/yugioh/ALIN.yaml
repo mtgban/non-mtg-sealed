@@ -1,0 +1,17 @@
+code: ALIN
+products:
+  Alliance Insight Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "614142"
+      mcmId: "806128"
+      cardtraderId: "322703"
+    proposed: [mcmId, cardtraderId]
+  Alliance Insight Booster Box [1st Edition] Mini Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "630023"
+  Alliance Insight Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "614143"
+      mcmId: "806129"
+      cardtraderId: "322704"
+    proposed: [mcmId, cardtraderId]

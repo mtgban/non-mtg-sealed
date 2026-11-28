@@ -1,0 +1,22 @@
+code: PHRA
+products:
+  Phantom Rage Blister Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "270749"
+  Phantom Rage Booster Box Case [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "221422"
+      mcmId: "532862"
+    proposed: [mcmId]
+  Phantom Rage Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "220329"
+      mcmId: "479954"
+      cardtraderId: "144692"
+    proposed: [mcmId, cardtraderId]
+  Phantom Rage Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "220330"
+      mcmId: "479959"
+      cardtraderId: "144691"
+    proposed: [mcmId, cardtraderId]

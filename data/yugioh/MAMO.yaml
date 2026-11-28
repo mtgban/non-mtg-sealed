@@ -1,0 +1,15 @@
+code: MAMO
+products:
+  Magnificent Monsters Booster Pack:
+    identifiers:
+      tcgplayerProductId: "715292"
+      mcmId: "907072"
+    proposed: [mcmId]
+  Magnificent Monsters Box:
+    identifiers:
+      tcgplayerProductId: "715291"
+      mcmId: "888392"
+    proposed: [mcmId]
+  Magnificent Monsters Display:
+    identifiers:
+      tcgplayerProductId: "694826"

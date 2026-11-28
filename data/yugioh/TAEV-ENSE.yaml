@@ -1,0 +1,14 @@
+code: TAEV-ENSE
+products:
+  Tactical Evolution Special Edition:
+    identifiers:
+      tcgplayerProductId: "213494"
+      mcmId: "254337"
+      cardtraderId: "103507"
+    proposed: [mcmId, cardtraderId]
+  Tactical Evolution Special Edition - Blister Pack (Masked Beast Des Gardius):
+    identifiers:
+      tcgplayerProductId: "213493"
+  Tactical Evolution Special Edition - Blister Pack (The Mask Of Remnants):
+    identifiers:
+      tcgplayerProductId: "213491"

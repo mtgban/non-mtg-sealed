@@ -1,0 +1,8 @@
+code: TP4
+products:
+  Tournament Pack 4 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "518664"
+      mcmId: "297426"
+      cardtraderId: "102454"
+    proposed: [mcmId, cardtraderId]

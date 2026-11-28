@@ -1,0 +1,32 @@
+code: OUT
+products:
+  Outsiders Blitz Deck Display:
+    identifiers:
+      tcgplayerProductId: "477994"
+      mcmId: "704548"
+      cardtraderId: "236491"
+      scgId: "SLD-FAB-INT-OUTBLITZ-EN-DISPLAY"
+    proposed: [mcmId, cardtraderId, scgId]
+  Outsiders Blitz Deck [Set of 6]:
+    identifiers:
+      tcgplayerProductId: "477995"
+  Outsiders Booster Box:
+    identifiers:
+      tcgplayerProductId: "477233"
+      mcmId: "695242"
+      cardtraderId: "236492"
+      scgId: "SLD-FAB-BBX-OUT-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Outsiders Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "477235"
+      mcmId: "695243"
+      scgId: "SLD-FAB-BBX-OUTCASE-EN"
+    proposed: [mcmId, scgId]
+  Outsiders Booster Pack:
+    identifiers:
+      tcgplayerProductId: "477234"
+      mcmId: "695241"
+      cardtraderId: "236490"
+      scgId: "SLD-FAB-PCK-OUT-EN"
+    proposed: [mcmId, cardtraderId, scgId]

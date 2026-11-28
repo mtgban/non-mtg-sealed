@@ -1,0 +1,14 @@
+code: LED4
+products:
+  'Legendary Duelists: Sisters of the Rose Booster Box':
+    identifiers:
+      tcgplayerProductId: "180731"
+      mcmId: "366881"
+      cardtraderId: "104354"
+    proposed: [mcmId, cardtraderId]
+  'Legendary Duelists: Sisters of the Rose Booster Pack':
+    identifiers:
+      tcgplayerProductId: "180732"
+      mcmId: "366882"
+      cardtraderId: "104353"
+    proposed: [mcmId, cardtraderId]

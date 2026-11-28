@@ -1,0 +1,20 @@
+code: DP03
+products:
+  'Duelist Pack: Jaden Yuki 2 Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213407"
+  'Duelist Pack: Jaden Yuki 2 Booster Box [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "213408"
+      mcmId: "611241"
+      cardtraderId: "208060"
+    proposed: [mcmId, cardtraderId]
+  'Duelist Pack: Jaden Yuki 2 Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213406"
+  'Duelist Pack: Jaden Yuki 2 Booster Pack [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "213412"
+  'Duelist Pack: Jaden Yuki and Aster Phoenix 2-Pack Blister':
+    identifiers:
+      tcgplayerProductId: "247757"

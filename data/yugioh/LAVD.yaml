@@ -1,0 +1,8 @@
+code: LAVD
+products:
+  'Legendary Arc-V Decks: Box Set':
+    identifiers:
+      tcgplayerProductId: "693164"
+      mcmId: "897514"
+      cardtraderId: "401044"
+    proposed: [mcmId, cardtraderId]

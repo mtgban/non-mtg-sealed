@@ -1,0 +1,119 @@
+code: XY
+products:
+  Collector's Pin Three Pack Blisters (Chespin):
+    identifiers:
+      tcgplayerProductId: "97712"
+  Collector's Pin Three Pack Blisters (Fennekin):
+    identifiers:
+      tcgplayerProductId: "645312"
+  Collector's Pin Three Pack Blisters (Froakie):
+    identifiers:
+      tcgplayerProductId: "645311"
+  Garchomp EX Box:
+    identifiers:
+      tcgplayerProductId: "97729"
+      mcmId: "286998"
+      cardtraderId: "104775"
+    proposed: [mcmId, cardtraderId]
+  Kalos Starter Figure Box [Chespin Box]:
+    identifiers:
+      tcgplayerProductId: "97713"
+  Kalos Starter Figure Box [Fennekin Box]:
+    identifiers:
+      tcgplayerProductId: "97714"
+  Kalos Starter Figure Box [Froakie Box]:
+    identifiers:
+      tcgplayerProductId: "97715"
+  Legend of Kalos Tin [Xerneas EX]:
+    identifiers:
+      tcgplayerProductId: "97726"
+  Legend of Kalos Tin [Yveltal EX]:
+    identifiers:
+      tcgplayerProductId: "97727"
+  Sylveon Collection:
+    identifiers:
+      tcgplayerProductId: "91598"
+      mcmId: "287072"
+      cardtraderId: "104827"
+    proposed: [mcmId, cardtraderId]
+  XY 3 Pack Blister [Gallade]:
+    identifiers:
+      tcgplayerProductId: "97734"
+      mcmId: "586421"
+    proposed: [mcmId]
+  XY Base Set Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "562107"
+      mcmId: "926228"
+      cardtraderId: "424353"
+    proposed: [mcmId, cardtraderId]
+  XY Base Set Theme Deck - "Destruction Rush" [Yveltal]:
+    identifiers:
+      tcgplayerProductId: "91604"
+      mcmId: "286618"
+      cardtraderId: "105575"
+    proposed: [mcmId, cardtraderId]
+  XY Base Set Theme Deck - "Resilient Life" [Xerneas]:
+    identifiers:
+      tcgplayerProductId: "91603"
+      mcmId: "286617"
+      cardtraderId: "105574"
+    proposed: [mcmId, cardtraderId]
+  XY Booster Box:
+    identifiers:
+      tcgplayerProductId: "91601"
+      mcmId: "271942"
+      cardtraderId: "105573"
+    proposed: [mcmId, cardtraderId]
+  XY Booster Pack:
+    identifiers:
+      tcgplayerProductId: "91602"
+      mcmId: "271861"
+      cardtraderId: "105572"
+    proposed: [mcmId, cardtraderId]
+  XY Collector Pin 3 Pack Blisters [Xerneas]:
+    identifiers:
+      tcgplayerProductId: "97722"
+  XY Collector Pin 3 Pack Blisters [Yveltal]:
+    identifiers:
+      tcgplayerProductId: "97723"
+  XY Elite Trainer Box [Xerneas]:
+    identifiers:
+      tcgplayerProductId: "97747"
+      mcmId: "286955"
+      cardtraderId: "105576"
+    proposed: [mcmId, cardtraderId]
+  XY Elite Trainer Box [Yveltal]:
+    identifiers:
+      tcgplayerProductId: "97748"
+      mcmId: "286956"
+      cardtraderId: "105577"
+    proposed: [mcmId, cardtraderId]
+  XY Single Pack Blister [Dragonite]:
+    identifiers:
+      tcgplayerProductId: "97743"
+  XY Single Pack Blister [Salamence]:
+    identifiers:
+      tcgplayerProductId: "97736"
+  XY Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276589"
+  XY Three Pack Blister [Gyarados]:
+    identifiers:
+      tcgplayerProductId: "97735"
+  XY Two Pack Blister [Dragon Trio]:
+    identifiers:
+      tcgplayerProductId: "97733"
+  XY Two Pack Blister [Kanto Trio]:
+    identifiers:
+      tcgplayerProductId: "97732"
+  Xerneas Figure Collection:
+    identifiers:
+      tcgplayerProductId: "97724"
+      mcmId: "679975"
+    proposed: [mcmId]
+  Yveltal Figure Collection:
+    identifiers:
+      tcgplayerProductId: "97725"
+      mcmId: "679972"
+    proposed: [mcmId]

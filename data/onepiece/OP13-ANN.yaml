@@ -1,0 +1,14 @@
+code: OP13-ANN
+products:
+  Carrying On His Will - 3rd Anniversary Tournament 3 Brothers Pack:
+    identifiers:
+      tcgplayerProductId: "657797"
+      mcmId: "857371"
+      cardtraderId: "355501"
+    proposed: [mcmId, cardtraderId]
+  Carrying On His Will - 3rd Anniversary Tournament Pack:
+    identifiers:
+      tcgplayerProductId: "657796"
+      mcmId: "857532"
+      cardtraderId: "355500"
+    proposed: [mcmId, cardtraderId]

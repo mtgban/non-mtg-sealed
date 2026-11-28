@@ -1,0 +1,8 @@
+code: G23477
+products:
+  Part the Mistveil Blitz Deck - Enigma:
+    identifiers:
+      tcgplayerProductId: "543925"
+      mcmId: "773477"
+      cardtraderId: "283387"
+    proposed: [mcmId, cardtraderId]

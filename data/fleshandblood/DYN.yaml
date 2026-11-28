@@ -1,0 +1,22 @@
+code: DYN
+products:
+  Dynasty Booster Box:
+    identifiers:
+      tcgplayerProductId: "450341"
+      mcmId: "674258"
+      cardtraderId: "221810"
+      scgId: "SLD-FAB-BBX-DYN-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Dynasty Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "450342"
+      mcmId: "679555"
+      scgId: "SLD-FAB-BBX-DYNCASE-EN"
+    proposed: [mcmId, scgId]
+  Dynasty Booster Pack:
+    identifiers:
+      tcgplayerProductId: "450343"
+      mcmId: "674257"
+      cardtraderId: "221814"
+      scgId: "SLD-FAB-PCK-DYN-EN"
+    proposed: [mcmId, cardtraderId, scgId]

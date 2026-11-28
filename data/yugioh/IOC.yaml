@@ -1,0 +1,20 @@
+code: IOC
+products:
+  Invasion of Chaos Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "173413"
+  Invasion of Chaos Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "173414"
+  Invasion of Chaos Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "173415"
+  Invasion of Chaos Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "173416"
+  'Invasion of Chaos: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "170814"
+  'Invasion of Chaos: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "170815"

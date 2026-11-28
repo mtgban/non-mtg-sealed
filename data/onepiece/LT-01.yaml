@@ -1,0 +1,11 @@
+code: LT-01
+products:
+  Learn Together Deck Set:
+    identifiers:
+      tcgplayerProductId: "628478"
+      mcmId: "852789"
+      cardtraderId: "350031"
+    proposed: [mcmId, cardtraderId]
+  Learn Together Deck Set Display:
+    identifiers:
+      tcgplayerProductId: "628479"

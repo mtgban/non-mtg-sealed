@@ -1,0 +1,25 @@
+code: PRB-01
+products:
+  Premium Booster - Booster Box:
+    identifiers:
+      tcgplayerProductId: "545399"
+      mcmId: "776438"
+      cardtraderId: "296499"
+    proposed: [mcmId, cardtraderId]
+  Premium Booster - Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "545400"
+      mcmId: "804898"
+      cardtraderId: "296500"
+    proposed: [mcmId, cardtraderId]
+  Premium Booster - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "545398"
+      mcmId: "799449"
+    proposed: [mcmId]
+  Premium Booster - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "622980"
+      mcmId: "824428"
+      cardtraderId: "332930"
+    proposed: [mcmId, cardtraderId]

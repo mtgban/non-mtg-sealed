@@ -1,0 +1,12 @@
+code: ADA
+products:
+  'Armory Deck: Azalea':
+    identifiers:
+      tcgplayerProductId: "558192"
+      mcmId: "783468"
+      cardtraderId: "296180"
+      scgId: "SLD-FAB-INT-AAZ-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Armory Deck: Azalea Case':
+    identifiers:
+      tcgplayerProductId: "558191"

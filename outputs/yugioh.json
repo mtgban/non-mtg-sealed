@@ -1,1 +1,1138 @@
-{}
+{
+  "25LP": {
+    "Limited Pack World Championship 2025 Box": {"tcgplayerProductId": "646456", "mcmId": "834924", "cardtraderId": "344089"},
+    "Limited Pack World Championship 2025 Pack": {"tcgplayerProductId": "646455", "mcmId": "834913", "cardtraderId": "344088"}
+  },
+  "26LP": {
+    "Limited Pack World Championship 2026 Box": {"tcgplayerProductId": "702321", "mcmId": "904082", "cardtraderId": "401043"},
+    "Limited Pack World Championship 2026 Pack": {"tcgplayerProductId": "702319", "mcmId": "904081"}
+  },
+  "5DS1": {
+    "5D's 2008 Starter Deck": {"tcgplayerProductId": "250492", "mcmId": "248162", "cardtraderId": "103568"}
+  },
+  "5DS2": {
+    "5D's 2009 Starter Deck [1st Edition]": {"tcgplayerProductId": "265232", "mcmId": "248159", "cardtraderId": "103620"}
+  },
+  "5DS3": {
+    "Duelist Toolbox Starter Deck [1st Edition]": {"tcgplayerProductId": "164615", "mcmId": "249106", "cardtraderId": "103694"}
+  },
+  "ABPF": {
+    "Absolute Powerforce - Special Edition": {"tcgplayerProductId": "57203", "mcmId": "254347", "cardtraderId": "103671"}
+  },
+  "ABYR": {
+    "Abyss Rising - Booster Box": {"tcgplayerProductId": "67306", "mcmId": "259345", "cardtraderId": "103886"},
+    "Abyss Rising - Booster Pack": {"tcgplayerProductId": "67303", "mcmId": "259344", "cardtraderId": "103885"},
+    "Abyss Rising - Special Edition": {"tcgplayerProductId": "67305", "mcmId": "260927", "cardtraderId": "103887"}
+  },
+  "AGOV": {
+    "Age of Overlord Booster Box": {"tcgplayerProductId": "501639", "mcmId": "719731", "cardtraderId": "259244"},
+    "Age of Overlord Booster Pack": {"tcgplayerProductId": "501642", "mcmId": "719732", "cardtraderId": "265022"}
+  },
+  "ALIN": {
+    "Alliance Insight Booster Box [1st Edition]": {"tcgplayerProductId": "614142", "mcmId": "806128", "cardtraderId": "322703"},
+    "Alliance Insight Booster Pack [1st Edition]": {"tcgplayerProductId": "614143", "mcmId": "806129", "cardtraderId": "322704"}
+  },
+  "AMDE": {
+    "Amazing Defenders Booster Box [1st Edition]": {"tcgplayerProductId": "448631", "mcmId": "673384", "cardtraderId": "224136"},
+    "Amazing Defenders Booster Pack [1st Edition]": {"tcgplayerProductId": "448632", "mcmId": "673383", "cardtraderId": "224138"}
+  },
+  "ANGU": {
+    "Ancient Guardians Booster Box [1st Edition]": {"tcgplayerProductId": "229604", "mcmId": "527350", "cardtraderId": "151872"},
+    "Ancient Guardians Booster Pack [1st Edition]": {"tcgplayerProductId": "229603", "mcmId": "527355", "cardtraderId": "151871"}
+  },
+  "ANPR": {
+    "Ancient Prophecy: Special Edition": {"tcgplayerProductId": "57204", "mcmId": "254345", "cardtraderId": "103653"}
+  },
+  "BACH": {
+    "Battle of Chaos Booster Box [1st Edition]": {"tcgplayerProductId": "257389", "mcmId": "577252", "cardtraderId": "171206"},
+    "Battle of Chaos Booster Pack [1st Edition]": {"tcgplayerProductId": "257390", "mcmId": "577251", "cardtraderId": "171211"}
+  },
+  "BETB": {
+    "Beyond the Brave Booster Box [1st Edition]": {"tcgplayerProductId": "711263", "mcmId": "902999", "cardtraderId": "401040"},
+    "Beyond the Brave Booster Pack [1st Edition]": {"tcgplayerProductId": "711264", "mcmId": "902998", "cardtraderId": "401039"}
+  },
+  "BLAR": {
+    "Battles of Legend: Armageddon Booster Box [1st Edition]": {"tcgplayerProductId": "214993", "mcmId": "453263", "cardtraderId": "109207"},
+    "Battles of Legend: Armageddon Booster Pack [1st Edition]": {"tcgplayerProductId": "214983", "mcmId": "453268", "cardtraderId": "109206"}
+  },
+  "BLC1": {
+    "Battles of Legend: Chapter 1 Booster Pack": {"tcgplayerProductId": "529791", "mcmId": "748062", "cardtraderId": "277273"},
+    "Battles of Legend: Chapter 1 Box": {"tcgplayerProductId": "529789", "mcmId": "748060", "cardtraderId": "277272"},
+    "Battles of Legend: Chapter 1 Box Display": {"tcgplayerProductId": "529790", "mcmId": "748061", "cardtraderId": "277274"}
+  },
+  "BLCR": {
+    "Battles of Legend: Crystal Revenge Booster Box": {"tcgplayerProductId": "282081", "mcmId": "655225", "cardtraderId": "221791"},
+    "Battles of Legend: Crystal Revenge Booster Pack": {"tcgplayerProductId": "282083", "mcmId": "655224", "cardtraderId": "221792"}
+  },
+  "BLGG": {
+    "Battles of Legend: Glorious Gallery Booster Box [1st Edition]": {"tcgplayerProductId": "678649", "mcmId": "880079", "cardtraderId": "380907"},
+    "Battles of Legend: Glorious Gallery Booster Pack [1st Edition]": {"tcgplayerProductId": "678648", "mcmId": "880076", "cardtraderId": "380908"}
+  },
+  "BLHR": {
+    "Battles of Legend: Hero's Revenge Booster Box": {"tcgplayerProductId": "191344", "mcmId": "373182", "cardtraderId": "104383"},
+    "Battles of Legend: Hero's Revenge Booster Pack": {"tcgplayerProductId": "191345", "mcmId": "373185", "cardtraderId": "104382"}
+  },
+  "BLLR": {
+    "Battles of Legend: Light's Revenge Booster Box": {"tcgplayerProductId": "133736", "mcmId": "297732", "cardtraderId": "104167"},
+    "Battles of Legend: Light's Revenge Booster Pack": {"tcgplayerProductId": "133738", "mcmId": "297733", "cardtraderId": "104166"}
+  },
+  "BLMM": {
+    "Battles of Legend: Monster Mayhem Booster Box [1st Edition]": {"tcgplayerProductId": "628482", "mcmId": "813997", "cardtraderId": "324127"},
+    "Battles of Legend: Monster Mayhem Booster Pack [1st Edition]": {"tcgplayerProductId": "628483", "mcmId": "813996", "cardtraderId": "326400"}
+  },
+  "BLMR": {
+    "Battles of Legend: Monstrous Revenge Booster Box": {"tcgplayerProductId": "485796", "mcmId": "699660", "cardtraderId": "243535"},
+    "Battles of Legend: Monstrous Revenge Booster Pack": {"tcgplayerProductId": "485800", "mcmId": "699659", "cardtraderId": "243536"}
+  },
+  "BLRR": {
+    "Battles of Legend: Relentless Revenge - Booster Box": {"tcgplayerProductId": "166599", "mcmId": "327194", "cardtraderId": "104324"},
+    "Battles of Legend: Relentless Revenge - Booster Pack": {"tcgplayerProductId": "166600", "mcmId": "327195", "cardtraderId": "104323"}
+  },
+  "BLTR": {
+    "Battles of Legend: Terminal Revenge Booster Box": {"tcgplayerProductId": "541573", "mcmId": "759881", "cardtraderId": "282026"},
+    "Battles of Legend: Terminal Revenge Booster Pack": {"tcgplayerProductId": "541576", "mcmId": "759880", "cardtraderId": "282028"},
+    "Battles of Legend: Terminal revenge Sleeved Booster Pack": {"tcgplayerProductId": "725288", "mcmId": "798970", "cardtraderId": "282029"}
+  },
+  "BLVO": {
+    "Blazing Vortex Booster Box [1st Edition]": {"tcgplayerProductId": "228244", "mcmId": "509125", "cardtraderId": "151286"},
+    "Blazing Vortex Booster Pack [1st Edition]": {"tcgplayerProductId": "228243", "mcmId": "509130", "cardtraderId": "151285"}
+  },
+  "BLZD": {
+    "Blazing Dominion Booster Box [1st Edition]": {"tcgplayerProductId": "678156", "mcmId": "867582", "cardtraderId": "368314"},
+    "Blazing Dominion Booster Pack [1st Edition]": {"tcgplayerProductId": "678151", "mcmId": "867564", "cardtraderId": "368315"}
+  },
+  "BODE": {
+    "Burst of Destiny Booster Box [1st Edition]": {"tcgplayerProductId": "243716", "mcmId": "574176", "cardtraderId": "163520"},
+    "Burst of Destiny Booster Pack [1st Edition]": {"tcgplayerProductId": "243715", "mcmId": "574178", "cardtraderId": "163525"}
+  },
+  "BOSH": {
+    "Breakers of Shadow Booster Box": {"tcgplayerProductId": "110897", "mcmId": "287160", "cardtraderId": "104076"},
+    "Breakers of Shadow Booster Pack": {"tcgplayerProductId": "110898", "mcmId": "287159", "cardtraderId": "104075"}
+  },
+  "BP01": {
+    "Battle Pack: Epic Dawn - Booster Box [1st Edition]": {"tcgplayerProductId": "215271", "mcmId": "254951", "cardtraderId": "103848"},
+    "Battle Pack: Epic Dawn - Booster Pack [1st Edition]": {"tcgplayerProductId": "215270", "mcmId": "254950", "cardtraderId": "103847"}
+  },
+  "BP02": {
+    "Battle Pack 2: War of the Giants Booster Box": {"tcgplayerProductId": "91360", "mcmId": "262217", "cardtraderId": "103910"},
+    "Battle Pack 2: War of the Giants Booster Pack": {"tcgplayerProductId": "93514", "mcmId": "262216", "cardtraderId": "103909"}
+  },
+  "BP03": {
+    "Battle Pack 3: Monster League Booster Box": {"tcgplayerProductId": "91592", "mcmId": "268042", "cardtraderId": "103988"},
+    "Battle Pack 3: Monster League Booster Pack": {"tcgplayerProductId": "91593", "mcmId": "268043", "cardtraderId": "103987"}
+  },
+  "BPRO": {
+    "Burst Protocol Booster Box [1st Edition]": {"tcgplayerProductId": "668601", "mcmId": "864327", "cardtraderId": "358705"},
+    "Burst Protocol Booster Pack [1st Edition]": {"tcgplayerProductId": "668602", "mcmId": "864326", "cardtraderId": "358706"},
+    "Burst Protocol Sleeved Booster Pack": {"tcgplayerProductId": "680960", "cardtraderId": "380927"}
+  },
+  "BROL": {
+    "Brothers of Legend Booster Box [1st Edition]": {"tcgplayerProductId": "243710", "mcmId": "574175", "cardtraderId": "163534"},
+    "Brothers of Legend Booster Pack [1st Edition]": {"tcgplayerProductId": "243711", "mcmId": "574177", "cardtraderId": "163536"}
+  },
+  "CBLZ": {
+    "Cosmo Blazer Booster Box [1st Edition]": {"tcgplayerProductId": "91363", "mcmId": "259890", "cardtraderId": "103891"},
+    "Cosmo Blazer: Special Edition": {"tcgplayerProductId": "450100", "mcmId": "261006", "cardtraderId": "103892"}
+  },
+  "CH01": {
+    "THE CHRONICLES DECK: The Fallen & the Virtuous (All-Foil Edition) Deck": {"tcgplayerProductId": "653375", "mcmId": "852137", "cardtraderId": "352940"},
+    "THE CHRONICLES DECK: The Fallen & the Virtuous (All-Foil Edition) Deck Display": {"tcgplayerProductId": "653377", "mcmId": "852139", "cardtraderId": "352941"}
+  },
+  "CH02": {
+    "THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition) Deck": {"tcgplayerProductId": "663407", "mcmId": "864323", "cardtraderId": "364887"},
+    "THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition) Deck Display": {"tcgplayerProductId": "663418", "mcmId": "864324", "cardtraderId": "364888"}
+  },
+  "CHIM": {
+    "Chaos Impact Booster Box": {"tcgplayerProductId": "198514", "mcmId": "399129", "cardtraderId": "104424"},
+    "Chaos Impact Booster Pack": {"tcgplayerProductId": "198515", "mcmId": "399134", "cardtraderId": "104423"}
+  },
+  "CIBR": {
+    "Circuit Break Booster Box": {"tcgplayerProductId": "145851", "mcmId": "299055", "cardtraderId": "104198"},
+    "Circuit Break Booster Pack": {"tcgplayerProductId": "145852", "mcmId": "299056", "cardtraderId": "104197"}
+  },
+  "CORE": {
+    "Clash of Rebellions Booster Box": {"tcgplayerProductId": "101546", "mcmId": "283525", "cardtraderId": "104053"},
+    "Clash of Rebellions Booster Pack": {"tcgplayerProductId": "101547", "mcmId": "283524", "cardtraderId": "104052"}
+  },
+  "CORI": {
+    "Chaos Origins Booster Box [1st Edition]": {"tcgplayerProductId": "691167", "mcmId": "880078", "cardtraderId": "380911"},
+    "Chaos Origins Booster Pack [1st Edition]": {"tcgplayerProductId": "691168", "mcmId": "880077", "cardtraderId": "380914"}
+  },
+  "COTD": {
+    "Code of the Duelist Booster Box": {"tcgplayerProductId": "138115", "mcmId": "297734", "cardtraderId": "104171"},
+    "Code of the Duelist Booster Pack": {"tcgplayerProductId": "138116", "mcmId": "297735", "cardtraderId": "104170"}
+  },
+  "CRBR": {
+    "Crossover Breakers  - Booster Pack": {"tcgplayerProductId": "580776", "mcmId": "782522", "cardtraderId": "302344"},
+    "Crossover Breakers - Booster Box": {"tcgplayerProductId": "580777", "mcmId": "782523", "cardtraderId": "302338"}
+  },
+  "CRMS": {
+    "Crimson Crisis - Booster Box": {"tcgplayerProductId": "57180", "mcmId": "254498", "cardtraderId": "103622"},
+    "Crimson Crisis - Booster Pack": {"tcgplayerProductId": "29069", "mcmId": "230063", "cardtraderId": "103621"},
+    "Crimson Crisis - Special Edition": {"tcgplayerProductId": "57205", "mcmId": "254343", "cardtraderId": "103623"}
+  },
+  "CROS": {
+    "Crossed Souls Booster Box": {"tcgplayerProductId": "98382", "mcmId": "282503", "cardtraderId": "104040"},
+    "Crossed Souls Booster Pack": {"tcgplayerProductId": "98383", "mcmId": "282502", "cardtraderId": "104039"}
+  },
+  "CSOC": {
+    "Crossroads of Chaos - Booster Box": {"tcgplayerProductId": "57181", "mcmId": "254497", "cardtraderId": "103579"},
+    "Crossroads of Chaos - Special Edition": {"tcgplayerProductId": "57206", "mcmId": "254342", "cardtraderId": "103580"}
+  },
+  "CT12": {
+    "2015 Mega-Tin [Dark Rebellion Xyz Dragon]": {"tcgplayerProductId": "104384", "mcmId": "284727", "cardtraderId": "199825"},
+    "2015 Mega-Tin [Odd-Eyes Pendulum Dragon]": {"tcgplayerProductId": "104383", "mcmId": "284726", "cardtraderId": "199826"}
+  },
+  "CT14": {
+    "2017 Mega-Tin [Kaiba]": {"tcgplayerProductId": "138117", "mcmId": "297737", "cardtraderId": "104186"},
+    "2017 Mega-Tin [Yugi]": {"tcgplayerProductId": "138118", "mcmId": "297738", "cardtraderId": "104187"}
+  },
+  "CYAC": {
+    "Cyberstorm Access Booster Box [1st Edition]": {"tcgplayerProductId": "484142", "mcmId": "690505", "cardtraderId": "237203"},
+    "Cyberstorm Access Booster Pack [1st Edition]": {"tcgplayerProductId": "484141", "mcmId": "690504", "cardtraderId": "237204"}
+  },
+  "CYHO": {
+    "Cybernetic Horizon Booster Box": {"tcgplayerProductId": "169438", "mcmId": "327191", "cardtraderId": "104327"},
+    "Cybernetic Horizon Booster Pack": {"tcgplayerProductId": "169440", "mcmId": "327192", "cardtraderId": "104326"}
+  },
+  "DABL": {
+    "Darkwing Blast Booster Box": {"tcgplayerProductId": "276698", "mcmId": "660434", "cardtraderId": "221793"},
+    "Darkwing Blast Booster Pack": {"tcgplayerProductId": "276699", "mcmId": "660433", "cardtraderId": "221794"}
+  },
+  "DAMA": {
+    "Dawn of Majesty Booster Box": {"tcgplayerProductId": "241145", "mcmId": "562131", "cardtraderId": "155797"},
+    "Dawn of Majesty Booster Pack": {"tcgplayerProductId": "241143", "mcmId": "562132", "cardtraderId": "155796"}
+  },
+  "DASA": {
+    "Dark Saviors Booster Box": {"tcgplayerProductId": "165462", "mcmId": "319217", "cardtraderId": "104322"},
+    "Dark Saviors Booster Pack": {"tcgplayerProductId": "165463", "mcmId": "319218", "cardtraderId": "104321"}
+  },
+  "DB1": {
+    "Dark Beginning 1 - Booster Box": {"tcgplayerProductId": "57183", "mcmId": "364539", "cardtraderId": "103409"},
+    "Dark Beginning 1 Booster Pack": {"tcgplayerProductId": "254762", "mcmId": "230022", "cardtraderId": "103408"}
+  },
+  "DB2": {
+    "Dark Beginning 2 - Booster Box": {"tcgplayerProductId": "57184", "mcmId": "364540", "cardtraderId": "103426"},
+    "Dark Beginning 2 Booster Pack": {"tcgplayerProductId": "194469", "mcmId": "230023", "cardtraderId": "103425"}
+  },
+  "DCR-EN-23055": {
+    "Dark Crisis Booster Pack (25th Anniversary Edition)": {"tcgplayerProductId": "487270", "mcmId": "708256", "cardtraderId": "269737"}
+  },
+  "DESO": {
+    "Destiny Soldiers Booster Box": {"tcgplayerProductId": "125162", "mcmId": "293020", "cardtraderId": "104138"},
+    "Destiny Soldiers Booster Pack": {"tcgplayerProductId": "125163", "mcmId": "293021", "cardtraderId": "104137"}
+  },
+  "DIFO": {
+    "Dimension Force Booster Box [1st Edition]": {"tcgplayerProductId": "265274", "mcmId": "587709", "cardtraderId": "202656"},
+    "Dimension Force Booster Pack [1st Edition]": {"tcgplayerProductId": "265273", "mcmId": "587708", "cardtraderId": "202655"}
+  },
+  "DLCS": {
+    "Dragons of Legend: The Complete Series Booster Pack [1st Edition]": {"tcgplayerProductId": "220341", "mcmId": "499355", "cardtraderId": "169293"}
+  },
+  "DOCS": {
+    "Dimension of Chaos - Booster Box": {"tcgplayerProductId": "106105", "mcmId": "285573", "cardtraderId": "104065"},
+    "Dimension of Chaos - Booster Pack": {"tcgplayerProductId": "106106", "mcmId": "285572", "cardtraderId": "104064"}
+  },
+  "DOOD": {
+    "Doom of Dimensions Booster Box [1st Edition]": {"tcgplayerProductId": "637643", "mcmId": "834874", "cardtraderId": "344074"},
+    "Doom of Dimensions Booster Pack [1st Edition]": {"tcgplayerProductId": "637642", "mcmId": "834873", "cardtraderId": "344075"}
+  },
+  "DP03": {
+    "Duelist Pack: Jaden Yuki 2 Booster Box [Unlimited Edition]": {"tcgplayerProductId": "213408", "mcmId": "611241", "cardtraderId": "208060"}
+  },
+  "DP05": {
+    "Duelist Pack: Aster Phoenix Booster Box [Unlimited Edition]": {"tcgplayerProductId": "213421", "mcmId": "611237", "cardtraderId": "208056"}
+  },
+  "DP07": {
+    "Duelist Pack: Jesse Anderson Booster Box [1st Edition]": {"tcgplayerProductId": "213428", "mcmId": "611240", "cardtraderId": "208053"}
+  },
+  "DP08": {
+    "Duelist Pack: Yusei Booster Box [1st Edition]": {"tcgplayerProductId": "213441", "mcmId": "611239", "cardtraderId": "208054"},
+    "Duelist Pack: Yusei Booster Pack [1st Edition]": {"tcgplayerProductId": "213438", "mcmId": "230064", "cardtraderId": "103615"}
+  },
+  "DP1": {
+    "Duelist Pack: Jaden Yuki Booster Box [1st Edition]": {"tcgplayerProductId": "213059", "mcmId": "611235", "cardtraderId": "208058"}
+  },
+  "DP11": {
+    "Duelist Pack: Crow Booster Box [1st Edition]": {"tcgplayerProductId": "57182", "mcmId": "272152", "cardtraderId": "103739"},
+    "Duelist Pack: Crow Booster Pack [1st Edition]": {"tcgplayerProductId": "213413", "mcmId": "246675", "cardtraderId": "103738"}
+  },
+  "DPBC": {
+    "Duelist Pack: Battle City Booster Box [1st Edition]": {"tcgplayerProductId": "100011", "mcmId": "286681", "cardtraderId": "104074"},
+    "Duelist Pack: Battle City Booster Pack [1st Edition]": {"tcgplayerProductId": "99960", "mcmId": "286680", "cardtraderId": "104073"}
+  },
+  "DPCT-DPC5": {
+    "2011 Duelist Pack Tin": {"tcgplayerProductId": "39396", "mcmId": "254413", "cardtraderId": "103680"}
+  },
+  "DPDG": {
+    "Duelist Pack: Dimensional Guardians Booster Box": {"tcgplayerProductId": "131411", "mcmId": "296050", "cardtraderId": "104163"},
+    "Duelist Pack: Dimensional Guardians Booster Pack": {"tcgplayerProductId": "131412", "mcmId": "296051", "cardtraderId": "104162"}
+  },
+  "DPKB": {
+    "Duelist Pack: Kaiba - Booster Box [1st Edition]": {"tcgplayerProductId": "35091", "mcmId": "372100", "cardtraderId": "103690"}
+  },
+  "DPRP": {
+    "Duelist Pack: Rivals of the Pharaoh Booster Box": {"tcgplayerProductId": "122869", "mcmId": "290530", "cardtraderId": "104123"},
+    "Duelist Pack: Rivals of the Pharaoh Booster Pack": {"tcgplayerProductId": "122870", "mcmId": "290531", "cardtraderId": "104122"}
+  },
+  "DPYG": {
+    "Duelist Pack: Yugi Booster Box [1st Edition]": {"tcgplayerProductId": "213410", "mcmId": "611238", "cardtraderId": "208055"},
+    "Duelist Pack: Yugi Booster Pack [1st Edition]": {"tcgplayerProductId": "148265", "mcmId": "230061"}
+  },
+  "DR04": {
+    "Dark Revelation 4 - Booster Pack [Unlimited Edition]": {"tcgplayerProductId": "133798", "mcmId": "230028", "cardtraderId": "103529"}
+  },
+  "DR1": {
+    "Dark Revelation 1 - Booster Box [Unlimited Edition]": {"tcgplayerProductId": "57186", "mcmId": "714587"},
+    "Dark Revelation 1 - Booster Pack [Unlimited Edition]": {"tcgplayerProductId": "216731", "mcmId": "230024", "cardtraderId": "103414"}
+  },
+  "DR2": {
+    "Dark Revelation 2 - Booster Box [Unlimited Edition]": {"tcgplayerProductId": "57187", "mcmId": "357196", "cardtraderId": "103444"},
+    "Dark Revelation 2 - Booster Pack [Unlimited Edition]": {"tcgplayerProductId": "216732", "mcmId": "230007", "cardtraderId": "103443"}
+  },
+  "DR3": {
+    "Dark Revelation 3 - Booster Box [Unlimited Edition]": {"tcgplayerProductId": "57188", "mcmId": "714588"},
+    "Dark Revelation 3 - Booster Pack [Unlimited Edition]": {"tcgplayerProductId": "216734", "mcmId": "230027", "cardtraderId": "103488"}
+  },
+  "DREV": {
+    "Duelist Revolution - Booster Box": {"tcgplayerProductId": "57190", "mcmId": "254504", "cardtraderId": "103709"},
+    "Duelist Revolution - Booster Pack": {"tcgplayerProductId": "35854", "mcmId": "242299", "cardtraderId": "103708"},
+    "Duelist Revolution - Special Edition": {"tcgplayerProductId": "57208", "mcmId": "251526", "cardtraderId": "103710"}
+  },
+  "DRL2": {
+    "Dragons of Legend 2 Booster Box": {"tcgplayerProductId": "100012", "mcmId": "283523", "cardtraderId": "104051"},
+    "Dragons of Legend 2 Booster Pack": {"tcgplayerProductId": "100013", "mcmId": "283522", "cardtraderId": "104050"}
+  },
+  "DRL3": {
+    "Dragons of Legend: Unleashed Booster Box": {"tcgplayerProductId": "121241", "mcmId": "290083", "cardtraderId": "104116"},
+    "Dragons of Legend: Unleashed Booster Pack": {"tcgplayerProductId": "121242", "mcmId": "290082", "cardtraderId": "104115"}
+  },
+  "DRLG": {
+    "Dragons of Legend Booster Box [Unlimited Edition]": {"tcgplayerProductId": "92849", "mcmId": "266532", "cardtraderId": "103971"},
+    "Dragons of Legend Booster Pack": {"tcgplayerProductId": "82541", "mcmId": "266531", "cardtraderId": "103970"}
+  },
+  "DUAD": {
+    "Duelist's Advance Booster Box [1st Edition]": {"tcgplayerProductId": "628480", "mcmId": "816804", "cardtraderId": "326399"},
+    "Duelist's Advance Booster Pack [1st Edition]": {"tcgplayerProductId": "628481", "mcmId": "816803", "cardtraderId": "326398"}
+  },
+  "DUEA": {
+    "Duelist Alliance Booster Box": {"tcgplayerProductId": "92293", "mcmId": "268620", "cardtraderId": "103996"},
+    "Duelist Alliance Booster Pack": {"tcgplayerProductId": "92294", "mcmId": "268619", "cardtraderId": "103995"}
+  },
+  "DUEA-DE": {
+    "Duelist Alliance: Deluxe Edition": {"tcgplayerProductId": "93465", "mcmId": "269421", "cardtraderId": "103997"}
+  },
+  "DUNE": {
+    "Duelist Nexus Booster Box [1st Edition]": {"tcgplayerProductId": "490047", "mcmId": "703219", "cardtraderId": "243537"},
+    "Duelist Nexus Booster Pack [1st Edition]": {"tcgplayerProductId": "490050", "mcmId": "703220", "cardtraderId": "243538"}
+  },
+  "DUOV": {
+    "Duel Overload Booster Pack [1st Edition]": {"tcgplayerProductId": "210879", "mcmId": "426866", "cardtraderId": "108015"}
+  },
+  "DUPO": {
+    "Duel Power Booster Pack": {"tcgplayerProductId": "189546", "mcmId": "371767", "cardtraderId": "104368"}
+  },
+  "DUSA": {
+    "Duelist Saga Box": {"tcgplayerProductId": "129557", "mcmId": "293975", "cardtraderId": "104149"}
+  },
+  "EEN": {
+    "Elemental Energy - Special Edition": {"tcgplayerProductId": "57209", "mcmId": "254333", "cardtraderId": "103454"}
+  },
+  "ETCO": {
+    "Eternity Code Booster Box [1st Edition]": {"tcgplayerProductId": "210558", "mcmId": "435989", "cardtraderId": "109197"},
+    "Eternity Code Booster Pack [1st Edition]": {"tcgplayerProductId": "210559", "mcmId": "435994", "cardtraderId": "109196"}
+  },
+  "EXFO": {
+    "Extreme Force Booster Box": {"tcgplayerProductId": "154682", "mcmId": "312198", "cardtraderId": "104303"},
+    "Extreme Force Booster Pack": {"tcgplayerProductId": "154683", "mcmId": "312199", "cardtraderId": "104302"}
+  },
+  "EXVC": {
+    "Extreme Victory - Booster Box": {"tcgplayerProductId": "57191", "mcmId": "254507", "cardtraderId": "103741"},
+    "Extreme Victory - Booster Pack": {"tcgplayerProductId": "46796", "mcmId": "246058", "cardtraderId": "103740"}
+  },
+  "FIGA": {
+    "Fists of the Gadgets Booster Box": {"tcgplayerProductId": "191932", "mcmId": "390137", "cardtraderId": "104396"},
+    "Fists of the Gadgets Booster Pack": {"tcgplayerProductId": "191933", "mcmId": "390142", "cardtraderId": "104395"}
+  },
+  "FLOD": {
+    "Flames of Destruction - Special Edition": {"tcgplayerProductId": "168261", "mcmId": "316208", "cardtraderId": "104319"},
+    "Flames of Destruction Booster Box": {"tcgplayerProductId": "162114", "mcmId": "316158", "cardtraderId": "104318"},
+    "Flames of Destruction Booster Pack": {"tcgplayerProductId": "162113", "mcmId": "316159", "cardtraderId": "104317"}
+  },
+  "FOTB": {
+    "Force of the Breaker: Special Edition": {"tcgplayerProductId": "528779", "mcmId": "254336", "cardtraderId": "103501"}
+  },
+  "FUEN": {
+    "Fusion Enforcers Booster Box [1st Edition]": {"tcgplayerProductId": "127521", "mcmId": "293972", "cardtraderId": "104146"}
+  },
+  "GEIM": {
+    "Genesis Impact Booster Box [1st Edition]": {"tcgplayerProductId": "224347", "mcmId": "491114", "cardtraderId": "146299"},
+    "Genesis Impact Booster Pack [1st Edition]": {"tcgplayerProductId": "224346", "mcmId": "491119", "cardtraderId": "146300"}
+  },
+  "GFP2": {
+    "Ghosts From the Past: The 2nd Haunting Display [1st Edition]": {"tcgplayerProductId": "260911", "mcmId": "582939"},
+    "Ghosts From the Past: The 2nd Haunting Pack [1st Edition]": {"tcgplayerProductId": "260853", "mcmId": "582938", "cardtraderId": "202549"}
+  },
+  "GFTP": {
+    "Ghosts From the Past Booster Pack [1st Edition]": {"tcgplayerProductId": "228255", "mcmId": "527360", "cardtraderId": "155118"},
+    "Ghosts From the Past Box [1st Edition]": {"tcgplayerProductId": "228256", "mcmId": "527365"}
+  },
+  "GLAS": {
+    "Gladiator's Assault - Special Edition": {"tcgplayerProductId": "57211", "mcmId": "254338", "cardtraderId": "103533"}
+  },
+  "GLD3": {
+    "Gold Series 3 - Booster Box": {"tcgplayerProductId": "57196", "mcmId": "701487"},
+    "Gold Series 3 - Booster Pack": {"tcgplayerProductId": "35507", "mcmId": "242298", "cardtraderId": "103695"}
+  },
+  "GLD4": {
+    "Gold Series 4: Pyramids Edition - Booster Pack": {"tcgplayerProductId": "47604", "mcmId": "247430", "cardtraderId": "103743"}
+  },
+  "GLVI": {
+    "Glorious Victors Booster Box [1st Edition]": {"tcgplayerProductId": "713238", "mcmId": "922479", "cardtraderId": "418955"},
+    "Glorious Victors Booster Pack [1st Edition]": {"tcgplayerProductId": "713237", "mcmId": "922478", "cardtraderId": "418954"}
+  },
+  "GRCR": {
+    "The Grand Creators Booster Box [1st Edition]": {"tcgplayerProductId": "257383", "mcmId": "577248", "cardtraderId": "171627"},
+    "The Grand Creators Booster Pack [1st Edition]": {"tcgplayerProductId": "257384", "mcmId": "577249", "cardtraderId": "171628"}
+  },
+  "HA01": {
+    "Hidden Arsenal - Booster Box [Unlimited Edition]": {"tcgplayerProductId": "57232", "mcmId": "254512", "cardtraderId": "103658"},
+    "Hidden Arsenal - Booster Pack [Unlimited Edition]": {"tcgplayerProductId": "33771", "mcmId": "230068", "cardtraderId": "103657"}
+  },
+  "HA02": {
+    "Hidden Arsenal 2 - Booster Box [1st Edition]": {"tcgplayerProductId": "57233", "mcmId": "254513", "cardtraderId": "103698"}
+  },
+  "HA03": {
+    "Hidden Arsenal 3 - Booster Box [1st Edition]": {"tcgplayerProductId": "57234", "mcmId": "254514", "cardtraderId": "103721"}
+  },
+  "HA04": {
+    "Hidden Arsenal 4 - Booster Box [1st Edition]": {"tcgplayerProductId": "57235", "mcmId": "254515", "cardtraderId": "103736"},
+    "Hidden Arsenal 4 - Special Edition": {"tcgplayerProductId": "216883", "mcmId": "248475", "cardtraderId": "103737"},
+    "Hidden Arsenal: Special Edition": {"tcgplayerProductId": "57212", "mcmId": "248474", "cardtraderId": "103767"}
+  },
+  "HAC1": {
+    "Hidden Arsenal: Chapter 1 Box Display [1st Edition]": {"tcgplayerProductId": "265053", "cardtraderId": "260736"},
+    "Hidden Arsenal: Chapter 1 Pack [1st Edition]": {"tcgplayerProductId": "264835", "mcmId": "577254", "cardtraderId": "199901"}
+  },
+  "HISU": {
+    "Hidden Summoners Booster Box": {"tcgplayerProductId": "176961", "mcmId": "363253", "cardtraderId": "104351"},
+    "Hidden Summoners Booster Pack": {"tcgplayerProductId": "176962", "mcmId": "363254", "cardtraderId": "104350"}
+  },
+  "HSRD": {
+    "High-Speed Riders Booster Box": {"tcgplayerProductId": "105823", "mcmId": "284448", "cardtraderId": "104062"},
+    "High-Speed Riders Booster Pack": {"tcgplayerProductId": "105824", "mcmId": "284447", "cardtraderId": "104061"}
+  },
+  "IGAS": {
+    "Ignition Assault Booster Box": {"tcgplayerProductId": "205305", "mcmId": "413599", "cardtraderId": "198488"},
+    "Ignition Assault Booster Pack": {"tcgplayerProductId": "205306", "mcmId": "413604", "cardtraderId": "169294"}
+  },
+  "INCH": {
+    "The Infinity Chasers Booster Box": {"tcgplayerProductId": "184335", "mcmId": "369482", "cardtraderId": "104364"},
+    "The Infinity Chasers Booster Pack": {"tcgplayerProductId": "184336", "mcmId": "369483", "cardtraderId": "104363"}
+  },
+  "INFO": {
+    "The Infinite Forbidden Booster Box [1st Edition]": {"tcgplayerProductId": "542372", "mcmId": "760294", "cardtraderId": "282030"},
+    "The Infinite Forbidden Booster Pack [1st Edition]": {"tcgplayerProductId": "542373", "mcmId": "760293", "cardtraderId": "282032"}
+  },
+  "INOV": {
+    "Invasion: Vengeance Booster Box": {"tcgplayerProductId": "123984", "mcmId": "293024", "cardtraderId": "104133"}
+  },
+  "IOC-EN-23056": {
+    "Invasion of Chaos Booster Box (25th Anniversary Edition)": {"tcgplayerProductId": "488583", "mcmId": "690520", "cardtraderId": "237212"},
+    "Invasion of Chaos Booster Pack (25th Anniversary Edition)": {"tcgplayerProductId": "478084", "mcmId": "690525", "cardtraderId": "237209"}
+  },
+  "JOTL": {
+    "Judgment of the Light - Booster Box [1st Edition]": {"tcgplayerProductId": "70752", "mcmId": "263269", "cardtraderId": "103921"}
+  },
+  "JUSH": {
+    "Justice Hunters Booster Box [1st Edition]": {"tcgplayerProductId": "631603", "mcmId": "827515", "cardtraderId": "336309"},
+    "Justice Hunters Booster Pack [1st Edition]": {"tcgplayerProductId": "631605", "mcmId": "827514", "cardtraderId": "336310"}
+  },
+  "KC01": {
+    "25th Anniversary Ultimate Kaiba Set Briefcase": {"tcgplayerProductId": "530853", "cardtraderId": "349446"}
+  },
+  "KICO": {
+    "King's Court Booster Box [1st Edition]": {"tcgplayerProductId": "236330", "mcmId": "548796", "cardtraderId": "155364"},
+    "King's Court Booster Pack [1st Edition]": {"tcgplayerProductId": "236333", "mcmId": "548801", "cardtraderId": "155365"}
+  },
+  "L26D": {
+    "Legendary Modern Decks: Box Set": {"tcgplayerProductId": "668392", "mcmId": "872881", "cardtraderId": "358712"}
+  },
+  "LAVD": {
+    "Legendary Arc-V Decks: Box Set": {"tcgplayerProductId": "693164", "mcmId": "897514", "cardtraderId": "401044"}
+  },
+  "LC01": {
+    "Legendary Collection: Gameboard Edition": {"tcgplayerProductId": "95050", "mcmId": "265378", "cardtraderId": "103828"}
+  },
+  "LC01-22895": {
+    "Legendary Collection: 25th Anniversary Edition Box": {"tcgplayerProductId": "477987", "mcmId": "690526", "cardtraderId": "237202"}
+  },
+  "LC02": {
+    "Legendary Collection 2: Gameboard Edition": {"tcgplayerProductId": "95051", "mcmId": "265379", "cardtraderId": "103769"}
+  },
+  "LC04": {
+    "Legendary Collection 4 - Mega-Pack Booster Pack": {"tcgplayerProductId": "77310", "mcmId": "264003", "cardtraderId": "103939"}
+  },
+  "LC05": {
+    "Legendary Collection 5D's Mega Pack": {"tcgplayerProductId": "93828", "mcmId": "269778", "cardtraderId": "104010"}
+  },
+  "LC06": {
+    "Legendary Collection Kaiba Box Set [1st Edition]": {"tcgplayerProductId": "158175", "mcmId": "315137", "cardtraderId": "104308"},
+    "Legendary Collection Kaiba Mega Pack [1st Edition]": {"tcgplayerProductId": "158177", "mcmId": "315136"}
+  },
+  "LD10": {
+    "Legendary Duelists: Soulburning Volcano Booster Box [1st Edition]": {"tcgplayerProductId": "493307", "mcmId": "706630", "cardtraderId": "255540"},
+    "Legendary Duelists: Soulburning Volcano Booster Pack [1st Edition]": {"tcgplayerProductId": "493306", "mcmId": "706629", "cardtraderId": "255542"}
+  },
+  "LDS1": {
+    "Legendary Duelists: Season 1 Booster Pack [1st Edition]": {"tcgplayerProductId": "214984", "mcmId": "453233", "cardtraderId": "109202"}
+  },
+  "LDS2": {
+    "Legendary Duelists: Season 2 Booster Pack [1st Edition]": {"tcgplayerProductId": "227893", "mcmId": "567875", "cardtraderId": "151293"},
+    "Legendary Duelists: Season 2 Box Display [1st Edition]": {"tcgplayerProductId": "229435", "cardtraderId": "150734"}
+  },
+  "LDS3": {
+    "Legendary Duelists: Season 3 Booster Pack [1st Edition]": {"tcgplayerProductId": "272035", "mcmId": "587505"},
+    "Legendary Duelists: Season 3 Box Display [1st Edition]": {"tcgplayerProductId": "272251", "cardtraderId": "218604"}
+  },
+  "LED2": {
+    "Legendary Duelists: Ancient Millennium Booster Box": {"tcgplayerProductId": "155667", "mcmId": "314060", "cardtraderId": "104307"},
+    "Legendary Duelists: Ancient Millennium Booster Pack": {"tcgplayerProductId": "155668", "mcmId": "314061", "cardtraderId": "104306"}
+  },
+  "LED3": {
+    "Legendary Duelists: White Dragon Abyss Booster Box": {"tcgplayerProductId": "173925", "mcmId": "362589", "cardtraderId": "104342"},
+    "Legendary Duelists: White Dragon Abyss Booster Pack": {"tcgplayerProductId": "173926", "mcmId": "362590", "cardtraderId": "104341"}
+  },
+  "LED4": {
+    "Legendary Duelists: Sisters of the Rose Booster Box": {"tcgplayerProductId": "180731", "mcmId": "366881", "cardtraderId": "104354"},
+    "Legendary Duelists: Sisters of the Rose Booster Pack": {"tcgplayerProductId": "180732", "mcmId": "366882", "cardtraderId": "104353"}
+  },
+  "LED5": {
+    "Legendary Duelists: Immortal Destiny Booster Box": {"tcgplayerProductId": "197026", "mcmId": "399144", "cardtraderId": "104402"},
+    "Legendary Duelists: Immortal Destiny Booster Pack": {"tcgplayerProductId": "197027", "mcmId": "399149", "cardtraderId": "104401"}
+  },
+  "LED7": {
+    "Legendary Duelists: Rage of Ra Booster Box Case [1st Edition]": {"tcgplayerProductId": "222967", "mcmId": "650561"}
+  },
+  "LED8": {
+    "Legendary Duelists: Synchro Storm Booster Box [1st Edition]": {"tcgplayerProductId": "240556", "mcmId": "562127"},
+    "Legendary Duelists: Synchro Storm Booster Pack [1st Edition]": {"tcgplayerProductId": "240555", "mcmId": "562128", "cardtraderId": "155793"}
+  },
+  "LED9": {
+    "Legendary Duelists: Duels From the Deep Booster Box [1st Edition]": {"tcgplayerProductId": "260859", "mcmId": "587500", "cardtraderId": "210094"},
+    "Legendary Duelists: Duels From the Deep Booster Pack [1st Edition]": {"tcgplayerProductId": "260858", "mcmId": "587501", "cardtraderId": "202727"}
+  },
+  "LEDE": {
+    "Legacy of Destruction Booster Box [1st Edition]": {"tcgplayerProductId": "531836", "mcmId": "749675", "cardtraderId": "279054"},
+    "Legacy of Destruction Booster Pack [1st Edition]": {"tcgplayerProductId": "531839", "mcmId": "749676", "cardtraderId": "279056"}
+  },
+  "LEDU": {
+    "Legendary Duelists Booster Box": {"tcgplayerProductId": "144981", "mcmId": "298648", "cardtraderId": "104192"},
+    "Legendary Duelists Booster Pack": {"tcgplayerProductId": "144982", "mcmId": "298649", "cardtraderId": "104191"}
+  },
+  "LIOV": {
+    "Lightning Overdrive Booster Box [1st Edition]": {"tcgplayerProductId": "231515", "mcmId": "548746", "cardtraderId": "155361"},
+    "Lightning Overdrive Booster Pack [1st Edition]": {"tcgplayerProductId": "231514", "mcmId": "548751", "cardtraderId": "155360"}
+  },
+  "LOB-EN-23050": {
+    "Legend of Blue Eyes White Dragon Booster Box (25th Anniversary Edition)": {"tcgplayerProductId": "488581", "mcmId": "690516", "cardtraderId": "237211"},
+    "Legend of Blue Eyes White Dragon Booster Pack (25th Anniversary Edition)": {"tcgplayerProductId": "478122", "mcmId": "690521", "cardtraderId": "237205"}
+  },
+  "LODT-23579": {
+    "Light of Destruction - Booster Box (2020 Date Reprint)": {"tcgplayerProductId": "562065", "mcmId": "765899", "cardtraderId": "295748"},
+    "Light of Destruction - Booster Pack [2020 Date Reprint]": {"tcgplayerProductId": "562066", "mcmId": "765898", "cardtraderId": "298679"}
+  },
+  "LTGY": {
+    "Lord of the Tachyon Galaxy Booster Box": {"tcgplayerProductId": "91361", "mcmId": "261870", "cardtraderId": "103907"},
+    "Lord of the Tachyon Galaxy Booster Pack": {"tcgplayerProductId": "235095", "mcmId": "261869", "cardtraderId": "103906"}
+  },
+  "LVAL": {
+    "Legacy of the Valiant Deluxe Edition": {"tcgplayerProductId": "283343", "mcmId": "266313", "cardtraderId": "103958"},
+    "Legacy of the Valiant [1st Edition] - Booster Box": {"tcgplayerProductId": "77966", "mcmId": "265540", "cardtraderId": "103957"}
+  },
+  "MACR": {
+    "Maximum Crisis Booster Box": {"tcgplayerProductId": "130610", "mcmId": "295537", "cardtraderId": "104159"},
+    "Maximum Crisis Booster Pack": {"tcgplayerProductId": "130611", "mcmId": "295538", "cardtraderId": "104157"}
+  },
+  "MAGO": {
+    "Maximum Gold Display [1st Edition]": {"tcgplayerProductId": "220324", "cardtraderId": "144689"}
+  },
+  "MAMA": {
+    "Magnificent Mavens Booster Pack": {"tcgplayerProductId": "282045", "mcmId": "662999"},
+    "Magnificent Mavens Box": {"tcgplayerProductId": "282048", "mcmId": "662996", "cardtraderId": "221796"},
+    "Magnificent Mavens Box Display": {"tcgplayerProductId": "282050", "mcmId": "662997", "cardtraderId": "221795"}
+  },
+  "MAMO": {
+    "Magnificent Monsters Booster Pack": {"tcgplayerProductId": "715292", "mcmId": "907072"},
+    "Magnificent Monsters Box": {"tcgplayerProductId": "715291", "mcmId": "888392"}
+  },
+  "MAMS": {
+    "Magnificent Maestros Booster Pack": {"tcgplayerProductId": "715297", "mcmId": "918988"}
+  },
+  "MAZE": {
+    "Maze of Memories Booster Box [1st Edition]": {"tcgplayerProductId": "457028", "mcmId": "687404", "cardtraderId": "237201"},
+    "Maze of Memories Booster Pack [1st Edition]": {"tcgplayerProductId": "457030", "mcmId": "687403", "cardtraderId": "237200"}
+  },
+  "MC2": {
+    "Master Collection Volume 2 Binder": {"tcgplayerProductId": "173431", "mcmId": "262233", "cardtraderId": "103445"}
+  },
+  "MIL1": {
+    "Millennium Pack - Booster Box [1st Edition]": {"tcgplayerProductId": "115951", "mcmId": "288432", "cardtraderId": "104091"},
+    "Millennium Pack - Booster Pack [1st Edition]": {"tcgplayerProductId": "115952", "mcmId": "288431", "cardtraderId": "104090"}
+  },
+  "MISC": {
+    "Masterpiece Series: Platinum Blue-Eyes White Dragon": {"tcgplayerProductId": "247327", "mcmId": "576923", "cardtraderId": "171055"},
+    "Masterpiece Series: Platinum Dark Magician": {"tcgplayerProductId": "528671", "mcmId": "740220"},
+    "Stainless Steel Egyptian God Cards": {"tcgplayerProductId": "554800", "mcmId": "760307", "cardtraderId": "282033"}
+  },
+  "MP20": {
+    "2020 Tin of Lost Memories": {"tcgplayerProductId": "217821", "mcmId": "463239"},
+    "2020 Tin of Lost Memories Mega Pack": {"tcgplayerProductId": "217822", "mcmId": "463234", "cardtraderId": "133596"}
+  },
+  "MP21": {
+    "2021 Tin of Ancient Battles": {"tcgplayerProductId": "241346", "mcmId": "562135"},
+    "2021 Tin of Ancient Battles Case": {"tcgplayerProductId": "248195", "mcmId": "562134", "cardtraderId": "251353"},
+    "2021 Tin of Ancient Battles Mega Pack": {"tcgplayerProductId": "243606", "mcmId": "562133", "cardtraderId": "155713"}
+  },
+  "MP22": {
+    "2022 Tin of the Pharaoh's Gods": {"tcgplayerProductId": "275402", "mcmId": "610446", "cardtraderId": "208064"},
+    "2022 Tin of the Pharaoh's Gods Case": {"tcgplayerProductId": "275400", "mcmId": "610447", "cardtraderId": "251350"},
+    "2022 Tin of the Pharaoh's Gods Mega Pack": {"tcgplayerProductId": "275401", "mcmId": "673373", "cardtraderId": "220410"}
+  },
+  "MP24": {
+    "25th Anniversary Tin: Dueling Mirrors": {"tcgplayerProductId": "544442", "mcmId": "765841", "cardtraderId": "290926"},
+    "25th Anniversary Tin: Dueling Mirrors Case": {"tcgplayerProductId": "544443", "mcmId": "765842"},
+    "25th Anniversary Tin: Dueling Mirrors Mega Pack": {"tcgplayerProductId": "563327", "mcmId": "787625"}
+  },
+  "MP25": {
+    "2025 Mega-Pack Bundle": {"tcgplayerProductId": "631893", "mcmId": "827585", "cardtraderId": "336313"},
+    "2025 Mega-Pack Mega Pack": {"tcgplayerProductId": "631994", "mcmId": "827577", "cardtraderId": "336315"},
+    "2025 Mega-Pack Tin": {"tcgplayerProductId": "631999", "mcmId": "827581", "cardtraderId": "336312"},
+    "2025 Mega-Pack Tin Case": {"tcgplayerProductId": "647561", "mcmId": "827582"}
+  },
+  "MRD-EN-23052": {
+    "Metal Raiders Booster Box (25th Anniversary Edition)": {"tcgplayerProductId": "488576", "mcmId": "690517", "cardtraderId": "237213"},
+    "Metal Raiders Booster Pack (25th Anniversary Edition)": {"tcgplayerProductId": "478110", "mcmId": "690522", "cardtraderId": "237206"}
+  },
+  "MVP1": {
+    "The Dark Side of Dimensions Movie Pack Booster Box": {"tcgplayerProductId": "120692", "mcmId": "290078", "cardtraderId": "104102"},
+    "The Dark Side of Dimensions Movie Pack Booster Pack": {"tcgplayerProductId": "120693", "mcmId": "290077", "cardtraderId": "104101"}
+  },
+  "MVP1-ENS": {
+    "The Dark Side of Dimensions Movie Pack: Secret Edition Pack": {"tcgplayerProductId": "206827", "cardtraderId": "104104"}
+  },
+  "MYFI": {
+    "Mystic Fighters Booster Box": {"tcgplayerProductId": "198516", "mcmId": "406949", "cardtraderId": "104428"},
+    "Mystic Fighters Booster Pack": {"tcgplayerProductId": "198517", "mcmId": "406954", "cardtraderId": "104427"}
+  },
+  "MZMI": {
+    "Maze of Millennia Booster Box [1st Edition]": {"tcgplayerProductId": "517371", "mcmId": "737448", "cardtraderId": "272040"},
+    "Maze of Millennia Booster Pack [1st Edition]": {"tcgplayerProductId": "517377", "mcmId": "737447", "cardtraderId": "272041"},
+    "Maze of Millennia Sleeved Booster Pack [1st Edition]": {"tcgplayerProductId": "543933", "cardtraderId": "380925"}
+  },
+  "MZMU": {
+    "Maze of Muertos Booster Box [1st Edition]": {"tcgplayerProductId": "668603", "mcmId": "864475", "cardtraderId": "358710"},
+    "Maze of Muertos Booster Pack [1st Edition]": {"tcgplayerProductId": "668604", "mcmId": "864474", "cardtraderId": "358709"}
+  },
+  "MZTM": {
+    "Maze of the Master Booster Box [1st Edition]": {"tcgplayerProductId": "594707", "mcmId": "800168", "cardtraderId": "317236"},
+    "Maze of the Master Booster Pack [1st Edition]": {"tcgplayerProductId": "594711", "mcmId": "800167", "cardtraderId": "317237"}
+  },
+  "NECH": {
+    "The New Challengers Booster Box": {"tcgplayerProductId": "94105", "mcmId": "269772", "cardtraderId": "104014"},
+    "The New Challengers Booster Pack": {"tcgplayerProductId": "94106", "mcmId": "269770", "cardtraderId": "104013"}
+  },
+  "NKRT": {
+    "Noble Knights of the Round Table Box Set": {"tcgplayerProductId": "93827", "mcmId": "270922", "cardtraderId": "104017"}
+  },
+  "NUMH": {
+    "Number Hunters Booster Box [1st Edition]": {"tcgplayerProductId": "70044", "mcmId": "263043", "cardtraderId": "103919"},
+    "Number Hunters Booster Pack [1st Edition]": {"tcgplayerProductId": "70045", "mcmId": "263042", "cardtraderId": "103918"}
+  },
+  "PEVO": {
+    "Pendulum Evolution Booster Box": {"tcgplayerProductId": "131452", "mcmId": "296052", "cardtraderId": "104165"},
+    "Pendulum Evolution Booster Pack": {"tcgplayerProductId": "131453", "mcmId": "296053", "cardtraderId": "104164"}
+  },
+  "PHHY": {
+    "Photon Hypernova Booster Box": {"tcgplayerProductId": "451303", "mcmId": "675892", "cardtraderId": "224140"},
+    "Photon Hypernova Booster Pack": {"tcgplayerProductId": "451304", "mcmId": "675893", "cardtraderId": "224142"}
+  },
+  "PHNI": {
+    "Phantom Nightmare Booster Box [1st Edition]": {"tcgplayerProductId": "518873", "mcmId": "737455", "cardtraderId": "270683"},
+    "Phantom Nightmare Booster Pack [1st Edition]": {"tcgplayerProductId": "518874", "mcmId": "737456", "cardtraderId": "270684"}
+  },
+  "PHRA": {
+    "Phantom Rage Booster Box Case [1st Edition]": {"tcgplayerProductId": "221422", "mcmId": "532862"},
+    "Phantom Rage Booster Box [1st Edition]": {"tcgplayerProductId": "220329", "mcmId": "479954", "cardtraderId": "144692"},
+    "Phantom Rage Booster Pack [1st Edition]": {"tcgplayerProductId": "220330", "mcmId": "479959", "cardtraderId": "144691"}
+  },
+  "PHRE": {
+    "Phantom Revenge Booster Box [1st Edition]": {"tcgplayerProductId": "656958", "mcmId": "857554", "cardtraderId": "357348"},
+    "Phantom Revenge Booster Pack [1st Edition]": {"tcgplayerProductId": "656957", "mcmId": "857555", "cardtraderId": "357344"}
+  },
+  "PHSW": {
+    "Photon Shockwave - Booster Box": {"tcgplayerProductId": "57236", "mcmId": "254509", "cardtraderId": "103822"},
+    "Photon Shockwave - Booster Pack": {"tcgplayerProductId": "57385", "mcmId": "251830", "cardtraderId": "103821"}
+  },
+  "POTD": {
+    "Power of the Duelist - Booster Box [1st Edition]": {"tcgplayerProductId": "57228", "mcmId": "254488", "cardtraderId": "103470"},
+    "Power of the Duelist - Booster Pack [1st Edition]": {"tcgplayerProductId": "27413", "mcmId": "230029", "cardtraderId": "103469"}
+  },
+  "POTE": {
+    "Power of the Elements Booster Box [1st Edition]": {"tcgplayerProductId": "275786", "mcmId": "650570", "cardtraderId": "207406"},
+    "Power of the Elements Booster Pack [1st Edition]": {"tcgplayerProductId": "275784", "mcmId": "650572", "cardtraderId": "207405"}
+  },
+  "PP01": {
+    "Premium Pack 1 Booster Box": {"tcgplayerProductId": "57237", "mcmId": "263228", "cardtraderId": "103526"},
+    "Premium Pack 1 Booster Pack": {"tcgplayerProductId": "177539", "mcmId": "263227", "cardtraderId": "103525"}
+  },
+  "PP02": {
+    "Premium Pack 2 Booster Box": {"tcgplayerProductId": "57238", "mcmId": "263229", "cardtraderId": "103553"},
+    "Premium Pack 2 Booster Pack": {"tcgplayerProductId": "177540", "mcmId": "230030", "cardtraderId": "103552"}
+  },
+  "PRIO": {
+    "Primal Origin Deluxe Edition": {"tcgplayerProductId": "83370", "mcmId": "266946", "cardtraderId": "103974"}
+  },
+  "PSV-EN-23054": {
+    "Pharaoh's Servant Booster Box (25th Anniversary Edition)": {"tcgplayerProductId": "488579", "mcmId": "690518", "cardtraderId": "237214"},
+    "Pharaoh's Servant Booster Pack (25th Anniversary Edition)": {"tcgplayerProductId": "478056", "mcmId": "690523", "cardtraderId": "237207"}
+  },
+  "PTDN": {
+    "Phantom Darkness - Booster Box [Unlimited Edition]": {"tcgplayerProductId": "215252", "mcmId": "254494", "cardtraderId": "103539"},
+    "Phantom Darkness - Booster Pack [Unlimited Edition]": {"tcgplayerProductId": "215251", "mcmId": "230025", "cardtraderId": "103538"},
+    "Phantom Darkness - Special Edition": {"tcgplayerProductId": "57202", "mcmId": "254339", "cardtraderId": "103540"}
+  },
+  "RA01": {
+    "25th Anniversary Rarity Collection Booster Box": {"tcgplayerProductId": "501748", "mcmId": "719734", "cardtraderId": "260250"},
+    "25th Anniversary Rarity Collection Booster Pack": {"tcgplayerProductId": "501747", "mcmId": "719735", "cardtraderId": "260249"}
+  },
+  "RA02": {
+    "25th Anniversary Rarity Collection II Booster Pack": {"tcgplayerProductId": "534539", "mcmId": "751946", "cardtraderId": "287154"}
+  },
+  "RA03": {
+    "Quarter Century Bonanza Booster Box": {"tcgplayerProductId": "575145", "mcmId": "781865", "cardtraderId": "302321"},
+    "Quarter Century Bonanza Booster Pack": {"tcgplayerProductId": "575144", "mcmId": "781864", "cardtraderId": "302314"},
+    "Quarter Century Bonanza Tuck Box (Retail Exclusive)": {"tcgplayerProductId": "605130", "mcmId": "799217", "cardtraderId": "314269"}
+  },
+  "RA04": {
+    "Quarter Century Stampede Booster Box": {"tcgplayerProductId": "605103", "mcmId": "804152", "cardtraderId": "314263"},
+    "Quarter Century Stampede Booster Pack": {"tcgplayerProductId": "605104", "mcmId": "804151", "cardtraderId": "314261"}
+  },
+  "RA05": {
+    "Rarity Collection 5 Booster Box": {"tcgplayerProductId": "668522", "mcmId": "863266", "cardtraderId": "364431"},
+    "Rarity Collection 5 Booster Pack": {"tcgplayerProductId": "668523", "mcmId": "863265", "cardtraderId": "364432"}
+  },
+  "RATE": {
+    "Raging Tempest Booster Box": {"tcgplayerProductId": "127066", "mcmId": "293019", "cardtraderId": "104142"},
+    "Raging Tempest Booster Pack": {"tcgplayerProductId": "127067", "mcmId": "293018", "cardtraderId": "104141"}
+  },
+  "REDU": {
+    "Return of the Duelist - Booster Box": {"tcgplayerProductId": "60114", "mcmId": "257766", "cardtraderId": "103864"},
+    "Return of the Duelist - Booster Pack": {"tcgplayerProductId": "60115", "mcmId": "257765", "cardtraderId": "103863"},
+    "Return of the Duelist: Special Edition": {"tcgplayerProductId": "549615", "mcmId": "257767", "cardtraderId": "103865"}
+  },
+  "RGBT": {
+    "Raging Battle - Booster Box": {"tcgplayerProductId": "57239", "mcmId": "254499", "cardtraderId": "103625"},
+    "Raging Battle - Booster Pack": {"tcgplayerProductId": "31945", "mcmId": "230062", "cardtraderId": "103624"}
+  },
+  "ROTA": {
+    "Rage of the Abyss Booster Box [1st Edition]": {"tcgplayerProductId": "555696", "mcmId": "774289", "cardtraderId": "291404"},
+    "Rage of the Abyss Booster Pack [1st Edition]": {"tcgplayerProductId": "555698", "mcmId": "774290", "cardtraderId": "291406"}
+  },
+  "ROTD": {
+    "Rise of the Duelist Booster Box [1st Edition]": {"tcgplayerProductId": "216848", "mcmId": "457223", "cardtraderId": "133592"},
+    "Rise of the Duelist Booster Pack [1st Edition]": {"tcgplayerProductId": "216849", "mcmId": "457228", "cardtraderId": "133593"}
+  },
+  "RP01": {
+    "Retro Pack Booster Pack": {"tcgplayerProductId": "166469", "mcmId": "230067", "cardtraderId": "103549"},
+    "Retro Pack Box (3-Pack)": {"tcgplayerProductId": "166463", "mcmId": "263685", "cardtraderId": "103551"}
+  },
+  "RP01-23592": {
+    "Retro Pack (2020 Date Reprint) Booster Box (Retail Exclusive)": {"tcgplayerProductId": "565623", "mcmId": "786592", "cardtraderId": "298563"},
+    "Retro Pack (2020 Date Reprint) Booster Pack": {"tcgplayerProductId": "564135", "mcmId": "782526", "cardtraderId": "298562"},
+    "Retro Pack Box (4-Pack)": {"tcgplayerProductId": "564136", "mcmId": "782525", "cardtraderId": "298773"}
+  },
+  "RP02": {
+    "Retro Pack 2 Booster Pack": {"tcgplayerProductId": "166470", "mcmId": "230066", "cardtraderId": "103629"}
+  },
+  "RYMP": {
+    "Ra Yellow Mega Pack: Special Edition Pack": {"tcgplayerProductId": "116354", "mcmId": "264354", "cardtraderId": "103840"},
+    "Ra Yellow Mega-Pack Booster Box": {"tcgplayerProductId": "116356", "mcmId": "272151", "cardtraderId": "103839"},
+    "Ra Yellow Mega-Pack Booster Pack": {"tcgplayerProductId": "116355", "mcmId": "253167", "cardtraderId": "103838"}
+  },
+  "SAST": {
+    "Savage Strike Booster Box": {"tcgplayerProductId": "182465", "mcmId": "366879", "cardtraderId": "104358"},
+    "Savage Strike Booster Pack": {"tcgplayerProductId": "182464", "mcmId": "366880", "cardtraderId": "104357"}
+  },
+  "SBAD": {
+    "Speed Duel: Attack from the Deep Booster Box": {"tcgplayerProductId": "186111", "mcmId": "371539"},
+    "Speed Duel: Attack from the Deep Booster Pack": {"tcgplayerProductId": "186112", "mcmId": "371540", "cardtraderId": "104380"}
+  },
+  "SBC1": {
+    "Speed Duel: Streets of Battle City Box": {"tcgplayerProductId": "488605", "mcmId": "703088", "cardtraderId": "243539"}
+  },
+  "SBC2": {
+    "Speed Duel: Battle City Finals Box": {"tcgplayerProductId": "586058", "mcmId": "795428"}
+  },
+  "SBCB": {
+    "Speed Duel: Battle City Box": {"tcgplayerProductId": "220429", "mcmId": "491109", "cardtraderId": "146298"}
+  },
+  "SBLS": {
+    "Speed Duel: Arena of Lost Souls Booster Box": {"tcgplayerProductId": "184338", "mcmId": "369480"},
+    "Speed Duel: Arena of Lost Souls Booster Pack": {"tcgplayerProductId": "184337", "mcmId": "369481"}
+  },
+  "SBSC": {
+    "Speed Duel: Scars of Battle Booster Box": {"tcgplayerProductId": "191928", "mcmId": "379305"},
+    "Speed Duel: Scars of Battle Booster Pack": {"tcgplayerProductId": "191929", "mcmId": "379308", "cardtraderId": "104389"}
+  },
+  "SBTK": {
+    "Speed Duel: Trials of the Kingdom Booster Box": {"tcgplayerProductId": "199013", "mcmId": "413574", "cardtraderId": "104431"},
+    "Speed Duel: Trials of the Kingdom Booster Pack": {"tcgplayerProductId": "199014", "mcmId": "413579", "cardtraderId": "104430"}
+  },
+  "SD09": {
+    "Dinosaur's Rage Structure Deck": {"tcgplayerProductId": "163780", "mcmId": "254264", "cardtraderId": "103483"}
+  },
+  "SD3": {
+    "Blaze of Destruction Structure Deck": {"tcgplayerProductId": "164624", "mcmId": "254258", "cardtraderId": "103419"}
+  },
+  "SD4": {
+    "Fury from the Deep Structure Deck": {"tcgplayerProductId": "164625", "mcmId": "254259", "cardtraderId": "103417"}
+  },
+  "SDAZ": {
+    "Albaz Strike Structure Deck Display [1st Edition]": {"tcgplayerProductId": "286611", "mcmId": "650569", "cardtraderId": "207404"},
+    "Albaz Strike Structure Deck [1st Edition]": {"tcgplayerProductId": "257371", "mcmId": "579356", "cardtraderId": "171546"}
+  },
+  "SDBT": {
+    "Beware of Traptrix Structure Deck Display [1st Edition]": {"tcgplayerProductId": "451589", "mcmId": "681220", "cardtraderId": "229475"},
+    "Beware of Traptrix Structure Deck [1st Edition]": {"tcgplayerProductId": "451588", "mcmId": "681221", "cardtraderId": "229474"}
+  },
+  "SDCB": {
+    "Legend of the Crystal Beasts Structure Deck Display": {"tcgplayerProductId": "275361", "mcmId": "652786", "cardtraderId": "221798"},
+    "Legend of the Crystal Beasts Structure Deck [1st Edition]": {"tcgplayerProductId": "275360", "mcmId": "652778", "cardtraderId": "221797"}
+  },
+  "SDCH": {
+    "Spirit Charmers Structure Deck [1st Edition]": {"tcgplayerProductId": "220334", "mcmId": "479949", "cardtraderId": "144690"}
+  },
+  "SDCK": {
+    "The Crimson King Structure Deck Display [1st Edition]": {"tcgplayerProductId": "497833", "mcmId": "714629", "cardtraderId": "260244"},
+    "The Crimson King Structure Deck [1st Edition]": {"tcgplayerProductId": "497832", "mcmId": "714632", "cardtraderId": "251334"}
+  },
+  "SDCL": {
+    "Cyberse Link Structure Deck": {"tcgplayerProductId": "146997", "mcmId": "300250", "cardtraderId": "104201"}
+  },
+  "SDFC": {
+    "Freezing Chains Structure Deck [1st Edition]": {"tcgplayerProductId": "228253", "mcmId": "509135", "cardtraderId": "150735"}
+  },
+  "SDGR": {
+    "Geargia Rampage Structure Deck": {"tcgplayerProductId": "93523", "mcmId": "269777", "cardtraderId": "104006"}
+  },
+  "SDGU": {
+    "Gates of the Underworld Structure Deck": {"tcgplayerProductId": "57361", "mcmId": "251493", "cardtraderId": "103819"}
+  },
+  "SDLI": {
+    "Realm of Light Structure Deck": {"tcgplayerProductId": "91027", "mcmId": "267620"}
+  },
+  "SDLS": {
+    "Lost Sanctuary Structure Deck [1st Edition]": {"tcgplayerProductId": "57362", "mcmId": "254274", "cardtraderId": "103749"}
+  },
+  "SDMA": {
+    "Marik Structure Deck": {"tcgplayerProductId": "123752", "mcmId": "254272", "cardtraderId": "103712"}
+  },
+  "SDMP": {
+    "Master of Pendulum Structure Deck": {"tcgplayerProductId": "108780", "mcmId": "286754", "cardtraderId": "104070"}
+  },
+  "SDMY": {
+    "Yugi Muto Structure Deck": {"tcgplayerProductId": "123798", "mcmId": "293028"}
+  },
+  "SDOK": {
+    "Onslaught of the Fire Kings Structure Deck": {"tcgplayerProductId": "67706", "mcmId": "260385", "cardtraderId": "103897"}
+  },
+  "SDPD": {
+    "Pendulum Domination Structure Deck": {"tcgplayerProductId": "127022", "mcmId": "293022", "cardtraderId": "104139"}
+  },
+  "SDPL": {
+    "Powercode Link Structure Deck": {"tcgplayerProductId": "173373", "mcmId": "361209", "cardtraderId": "104330"}
+  },
+  "SDRE-1155": {
+    "Poseidra Value Box": {"tcgplayerProductId": "71186", "mcmId": "264338", "cardtraderId": "103879"}
+  },
+  "SDRR": {
+    "Rokket Revolt Structure Deck": {"tcgplayerProductId": "191931", "mcmId": "389902", "cardtraderId": "104392"},
+    "Rokket Revolt Structure Deck Display Box": {"tcgplayerProductId": "191946", "mcmId": "703099"}
+  },
+  "SDSA": {
+    "Sacred Beasts Structure Deck [1st Edition]": {"tcgplayerProductId": "214982", "mcmId": "453258", "cardtraderId": "109205"}
+  },
+  "SDSB": {
+    "Soulburner Structure Deck": {"tcgplayerProductId": "183523", "mcmId": "367855", "cardtraderId": "104361"}
+  },
+  "SDSE": {
+    "Synchron Extreme Structure Deck [1st Edition]": {"tcgplayerProductId": "103906", "mcmId": "283998", "cardtraderId": "104057"}
+  },
+  "SDWA-1158": {
+    "Shadow Samurai Value Box": {"tcgplayerProductId": "71266", "mcmId": "264337", "cardtraderId": "103858"}
+  },
+  "SDWD": {
+    "Blue-Eyes White Destiny Structure Deck": {"tcgplayerProductId": "588110", "mcmId": "791274", "cardtraderId": "314381"},
+    "Blue-Eyes White Destiny Structure Deck Display": {"tcgplayerProductId": "588104", "mcmId": "791275", "cardtraderId": "314382"}
+  },
+  "SDWS": {
+    "Warriors' Strike Structure Deck": {"tcgplayerProductId": "174709", "mcmId": "607066"}
+  },
+  "SDZW": {
+    "Zombie World Structure Deck": {"tcgplayerProductId": "158877", "mcmId": "254268", "cardtraderId": "103573"}
+  },
+  "SEALED": {
+    "Kaiba's Collector Box": {"tcgplayerProductId": "149407", "mcmId": "299164", "cardtraderId": "104205"},
+    "Yugi's Collector Box": {"tcgplayerProductId": "145608", "mcmId": "299165", "cardtraderId": "104193"}
+  },
+  "SECE": {
+    "Secrets of Eternity Booster Box [1st Edition]": {"tcgplayerProductId": "95325", "mcmId": "271434", "cardtraderId": "104021"},
+    "Secrets of Eternity Booster Pack [1st Edition]": {"tcgplayerProductId": "95324", "mcmId": "271433", "cardtraderId": "104020"}
+  },
+  "SESL": {
+    "Secret Slayers Booster Box": {"tcgplayerProductId": "209426", "mcmId": "435999", "cardtraderId": "108361"},
+    "Secret Slayers Booster Pack": {"tcgplayerProductId": "209427", "mcmId": "436004", "cardtraderId": "108360"}
+  },
+  "SGX1": {
+    "Speed Duel GX: Duel Academy Box": {"tcgplayerProductId": "257391", "mcmId": "577285", "cardtraderId": "202551"}
+  },
+  "SGX2": {
+    "Speed Duel GX: Midterm Paradox Mini Box": {"tcgplayerProductId": "279461", "mcmId": "650563", "cardtraderId": "207402"},
+    "Speed Duel GX: Midterm Paradox Mini Box Display": {"tcgplayerProductId": "448704", "mcmId": "650564", "cardtraderId": "208977"}
+  },
+  "SGX4": {
+    "Speed Duel GX: Midterm Destruction Mini Box": {"tcgplayerProductId": "530881", "mcmId": "746101", "cardtraderId": "279053"}
+  },
+  "SHSP": {
+    "Shadow Specters Special Edition": {"tcgplayerProductId": "72461", "mcmId": "265398", "cardtraderId": "103947"},
+    "Shadow Specters [1st Edition] - Booster Box": {"tcgplayerProductId": "71188", "mcmId": "264707", "cardtraderId": "103946"}
+  },
+  "SHVA": {
+    "Shadows in Valhalla Booster Box": {"tcgplayerProductId": "173374", "mcmId": "361210", "cardtraderId": "104335"},
+    "Shadows in Valhalla Booster Pack": {"tcgplayerProductId": "173375", "mcmId": "361211", "cardtraderId": "169297"}
+  },
+  "SKE": {
+    "Kaiba Evolution Starter Deck [1st Edition]": {"tcgplayerProductId": "212808", "mcmId": "254279", "cardtraderId": "102459"}
+  },
+  "SOFU": {
+    "Soul Fusion Booster Box": {"tcgplayerProductId": "175259", "mcmId": "363264", "cardtraderId": "104345"},
+    "Soul Fusion Booster Pack": {"tcgplayerProductId": "175260", "mcmId": "363265", "cardtraderId": "104344"}
+  },
+  "SOVR": {
+    "Stardust Overdrive - Booster Box": {"tcgplayerProductId": "57198", "mcmId": "254501", "cardtraderId": "103660"},
+    "Stardust Overdrive - Booster Pack": {"tcgplayerProductId": "33738", "mcmId": "230069", "cardtraderId": "103659"},
+    "Stardust Overdrive - Special Edition": {"tcgplayerProductId": "57219", "mcmId": "254346", "cardtraderId": "103661"}
+  },
+  "SP14": {
+    "Star Pack 2014 Booster Box": {"tcgplayerProductId": "91358", "mcmId": "266312", "cardtraderId": "103968"},
+    "Star Pack 2014 Booster Pack": {"tcgplayerProductId": "98954", "mcmId": "266311", "cardtraderId": "103967"}
+  },
+  "SP15": {
+    "Star Pack ARC-V Booster Box": {"tcgplayerProductId": "99781", "mcmId": "283159", "cardtraderId": "104049"},
+    "Star Pack ARC-V Booster Pack": {"tcgplayerProductId": "99782", "mcmId": "283079", "cardtraderId": "104048"}
+  },
+  "SP17": {
+    "Star Pack - Battle Royal Booster Box": {"tcgplayerProductId": "163861", "mcmId": "295535", "cardtraderId": "104148"},
+    "Star Pack - Battle Royal Booster Pack": {"tcgplayerProductId": "163860", "mcmId": "295536", "cardtraderId": "104147"}
+  },
+  "SP18": {
+    "Star Pack VRAINS Booster Box": {"tcgplayerProductId": "158173", "mcmId": "316220", "cardtraderId": "104313"},
+    "Star Pack VRAINS Booster Pack": {"tcgplayerProductId": "158174", "mcmId": "316221", "cardtraderId": "104312"}
+  },
+  "SPWA": {
+    "Spirit Warriors Booster Box": {"tcgplayerProductId": "147004", "mcmId": "300252", "cardtraderId": "104204"},
+    "Spirit Warriors Booster Pack": {"tcgplayerProductId": "147005", "mcmId": "300253", "cardtraderId": "104203"}
+  },
+  "SR01": {
+    "Emperor of Darkness Structure Deck [1st Edition]": {"tcgplayerProductId": "111646", "mcmId": "287690", "cardtraderId": "104079"}
+  },
+  "SR02": {
+    "Rise of the True Dragons Structure Deck": {"tcgplayerProductId": "119119", "mcmId": "289533", "cardtraderId": "104097"}
+  },
+  "SR05": {
+    "Wave of Light Structure Deck": {"tcgplayerProductId": "152367", "mcmId": "312190", "cardtraderId": "104299"}
+  },
+  "SR06": {
+    "Lair of Darkness Structure Deck [1st Edition]": {"tcgplayerProductId": "162112", "mcmId": "316250", "cardtraderId": "104315"}
+  },
+  "SR07": {
+    "Zombie Horde Structure Deck": {"tcgplayerProductId": "176951", "mcmId": "363255", "cardtraderId": "104349"}
+  },
+  "SR08": {
+    "Order of the Spellcasters Structure Deck": {"tcgplayerProductId": "184344", "mcmId": "370613", "cardtraderId": "104374"}
+  },
+  "SR10": {
+    "Mechanized Madness Structure Deck [1st Edition]": {"tcgplayerProductId": "209433", "mcmId": "435984", "cardtraderId": "108577"}
+  },
+  "SR13": {
+    "Dark World Structure Deck Display [1st Edition]": {"tcgplayerProductId": "283526", "mcmId": "669460"},
+    "Dark World Structure Deck [1st Edition]": {"tcgplayerProductId": "283525", "mcmId": "669459", "cardtraderId": "230628"}
+  },
+  "SR14": {
+    "Fire Kings Structure Deck Display [1st Edition]": {"tcgplayerProductId": "516552", "mcmId": "732577", "cardtraderId": "270686"},
+    "Fire Kings Structure Deck [1st Edition]": {"tcgplayerProductId": "516551", "mcmId": "732578", "cardtraderId": "260251"}
+  },
+  "SRL-EN-23053": {
+    "Spell Ruler Booster Box (25th Anniversary Edition)": {"tcgplayerProductId": "488582", "mcmId": "690519", "cardtraderId": "237215"},
+    "Spell Ruler Booster Pack (25th Anniversary Edition)": {"tcgplayerProductId": "478127", "mcmId": "690524", "cardtraderId": "237208"}
+  },
+  "SS01": {
+    "Destiny Masters Speed Duel Deck": {"tcgplayerProductId": "180837", "mcmId": "365215", "cardtraderId": "104355"}
+  },
+  "SS02": {
+    "Duelists of Tomorrow Speed Duel Deck": {"tcgplayerProductId": "180838", "mcmId": "365214", "cardtraderId": "104356"}
+  },
+  "SS03": {
+    "Ultimate Predators Speed Duel Deck": {"tcgplayerProductId": "191930", "mcmId": "379311"}
+  },
+  "SS04": {
+    "Speed Duel: Match of the Millennium Starter Deck [1st Edition]": {"tcgplayerProductId": "210860", "mcmId": "439149", "cardtraderId": "109199"}
+  },
+  "SS05": {
+    "Speed Duel: Twisted Nightmares Starter Deck [1st Edition]": {"tcgplayerProductId": "210861", "mcmId": "439154", "cardtraderId": "109198"}
+  },
+  "STBL": {
+    "Starstrike Blast - Booster Box": {"tcgplayerProductId": "57199", "mcmId": "254505", "cardtraderId": "103716"},
+    "Starstrike Blast - Booster Pack": {"tcgplayerProductId": "38635", "mcmId": "244362", "cardtraderId": "103715"}
+  },
+  "STON": {
+    "Strike of Neos - Booster Pack": {"tcgplayerProductId": "27411", "mcmId": "230009", "cardtraderId": "103494"}
+  },
+  "STOR": {
+    "Storm of Ragnarok - Booster Box": {"tcgplayerProductId": "57200", "mcmId": "254506", "cardtraderId": "103727"},
+    "Storm of Ragnarok - Booster Pack": {"tcgplayerProductId": "39329", "mcmId": "245684", "cardtraderId": "103726"},
+    "Storm of Ragnarok - Special Edition": {"tcgplayerProductId": "57220", "mcmId": "253431", "cardtraderId": "103728"}
+  },
+  "STP1": {
+    "Speed Duel: Tournament Pack 1": {"tcgplayerProductId": "244732", "mcmId": "371904", "cardtraderId": "104372"}
+  },
+  "STP2": {
+    "Speed Duel: Tournament Pack 2": {"tcgplayerProductId": "244733", "mcmId": "407529", "cardtraderId": "104404"}
+  },
+  "STP5": {
+    "Speed Duel: Tournament Pack 5": {"tcgplayerProductId": "620843", "mcmId": "691914", "cardtraderId": "237199"}
+  },
+  "STP6": {
+    "Speed Duel: Tournament Pack 6": {"tcgplayerProductId": "620835", "mcmId": "718739", "cardtraderId": "260242"}
+  },
+  "SUDA": {
+    "Supreme Darkness Booster Box [1st Edition]": {"tcgplayerProductId": "586046", "mcmId": "790024", "cardtraderId": "302347"},
+    "Supreme Darkness Booster Pack [1st Edition]": {"tcgplayerProductId": "586047", "mcmId": "790022", "cardtraderId": "302351"}
+  },
+  "TAEV-ENSE": {
+    "Tactical Evolution Special Edition": {"tcgplayerProductId": "213494", "mcmId": "254337", "cardtraderId": "103507"}
+  },
+  "TAMA": {
+    "Tactical Masters Booster Box [1st Edition]": {"tcgplayerProductId": "270772", "mcmId": "607049", "cardtraderId": "220408"},
+    "Tactical Masters Booster Pack [1st Edition]": {"tcgplayerProductId": "270771", "mcmId": "607051", "cardtraderId": "220409"}
+  },
+  "TDGS": {
+    "The Duelist Genesis Booster Box": {"tcgplayerProductId": "57189", "mcmId": "254496", "cardtraderId": "103572"}
+  },
+  "TDIL": {
+    "The Dark Illusion Booster Box": {"tcgplayerProductId": "120694", "mcmId": "290080", "cardtraderId": "104112"},
+    "The Dark Illusion Booster Pack": {"tcgplayerProductId": "120695", "mcmId": "290079", "cardtraderId": "104111"}
+  },
+  "THSF": {
+    "The Secret Forces - Booster Box": {"tcgplayerProductId": "96069", "mcmId": "272150", "cardtraderId": "104031"},
+    "The Secret Forces - Booster Pack": {"tcgplayerProductId": "96068", "mcmId": "272149", "cardtraderId": "104030"}
+  },
+  "TN19": {
+    "2019 Gold Sarcophagus Tin": {"tcgplayerProductId": "194394", "mcmId": "390127", "cardtraderId": "104398"}
+  },
+  "TN23": {
+    "25th Anniversary Tin: Dueling Heroes": {"tcgplayerProductId": "493308", "mcmId": "706045", "cardtraderId": "258516"},
+    "25th Anniversary Tin: Dueling Heroes Case": {"tcgplayerProductId": "493309", "mcmId": "706046", "cardtraderId": "258518"},
+    "25th Anniversary Tin: Dueling Heroes Mega Pack": {"tcgplayerProductId": "493310", "mcmId": "706048", "cardtraderId": "270612"}
+  },
+  "TP1": {
+    "Tournament Pack 1 Booster Pack": {"tcgplayerProductId": "518661", "mcmId": "297423", "cardtraderId": "102399"}
+  },
+  "TP2": {
+    "Tournament Pack 2 Booster Pack": {"tcgplayerProductId": "518662", "mcmId": "297424", "cardtraderId": "102403"}
+  },
+  "TP3": {
+    "Tournament Pack 3 Booster Pack": {"tcgplayerProductId": "518663", "mcmId": "297425", "cardtraderId": "102432"}
+  },
+  "TP4": {
+    "Tournament Pack 4 Booster Pack": {"tcgplayerProductId": "518664", "mcmId": "297426", "cardtraderId": "102454"}
+  },
+  "TP5": {
+    "Tournament Pack 5 Booster Pack": {"tcgplayerProductId": "518665", "mcmId": "297427", "cardtraderId": "102482"}
+  },
+  "TP6": {
+    "Tournament Pack 6 Booster Pack": {"tcgplayerProductId": "518666", "mcmId": "297428", "cardtraderId": "103424"}
+  },
+  "TP7": {
+    "Tournament Pack 7 Booster Pack": {"tcgplayerProductId": "518667", "mcmId": "297429", "cardtraderId": "104314"}
+  },
+  "TP8": {
+    "Tournament Pack 8 Booster Pack": {"tcgplayerProductId": "518668", "mcmId": "297430", "cardtraderId": "103462"}
+  },
+  "TPSS": {
+    "2-Player Starter Set": {"tcgplayerProductId": "509131", "mcmId": "722646", "cardtraderId": "273557"}
+  },
+  "TSHD": {
+    "The Shining Darkness - Booster Box": {"tcgplayerProductId": "35089", "mcmId": "254503", "cardtraderId": "103692"},
+    "The Shining Darkness - Booster Pack": {"tcgplayerProductId": "35088", "mcmId": "240939", "cardtraderId": "103691"}
+  },
+  "VASM": {
+    "Valiant Smashers Booster Box [1st Edition]": {"tcgplayerProductId": "512533", "mcmId": "727615", "cardtraderId": "269103"},
+    "Valiant Smashers Booster Pack [1st Edition]": {"tcgplayerProductId": "512537", "mcmId": "727617", "cardtraderId": "269105"},
+    "Valiant Smashers Sleeved Booster Pack": {"tcgplayerProductId": "725281", "cardtraderId": "380922"}
+  },
+  "VBX": {
+    "Silver Dragon Value Box": {"tcgplayerProductId": "71185", "mcmId": "264001", "cardtraderId": "103936"}
+  },
+  "WIRA": {
+    "Wing Raiders Booster Box [1st Edition]": {"tcgplayerProductId": "111851", "mcmId": "287719", "cardtraderId": "104084"},
+    "Wing Raiders Booster Pack [1st Edition]": {"tcgplayerProductId": "111852", "mcmId": "287718", "cardtraderId": "104082"}
+  },
+  "WISU": {
+    "Wild Survivors Booster Box [1st Edition]": {"tcgplayerProductId": "485088", "mcmId": "697059", "cardtraderId": "238492"},
+    "Wild Survivors Booster Pack [1st Edition]": {"tcgplayerProductId": "485089", "mcmId": "697060", "cardtraderId": "238493"}
+  },
+  "YAP1": {
+    "Anniversary Pack": {"tcgplayerProductId": "272187", "mcmId": "287687", "cardtraderId": "103581"}
+  },
+  "YMP1": {
+    "Yu-Gi-Oh! 3D Bonds Beyond Time Movie Booster Pack": {"tcgplayerProductId": "240200", "mcmId": "245724", "cardtraderId": "103725"}
+  },
+  "YS11": {
+    "Starter Deck: Dawn of the Xyz": {"tcgplayerProductId": "164613", "mcmId": "248157", "cardtraderId": "103752"}
+  },
+  "YS12": {
+    "Xyz Symphony Starter Deck": {"tcgplayerProductId": "118774", "mcmId": "254069", "cardtraderId": "103846"}
+  },
+  "YS13": {
+    "V for Victory Super Starter Deck": {"tcgplayerProductId": "69029", "mcmId": "262173", "cardtraderId": "103916"}
+  },
+  "YS14": {
+    "Space-Time Showdown Starter Deck": {"tcgplayerProductId": "91459", "mcmId": "267997", "cardtraderId": "103984"}
+  },
+  "YS15-ENF": {
+    "Saber Force Starter Deck": {"tcgplayerProductId": "98953", "mcmId": "320874", "cardtraderId": "104046"}
+  },
+  "YS15-ENL": {
+    "Dark Legion Starter Deck": {"tcgplayerProductId": "98952", "mcmId": "320873", "cardtraderId": "104045"}
+  },
+  "YS16": {
+    "Yuya Starter Deck": {"tcgplayerProductId": "118883", "mcmId": "289534", "cardtraderId": "104096"}
+  },
+  "YS17": {
+    "Link Strike Starter Deck": {"tcgplayerProductId": "133769", "mcmId": "297731", "cardtraderId": "104168"}
+  },
+  "YS18": {
+    "Codebreaker Starter Deck": {"tcgplayerProductId": "169427", "mcmId": "327193", "cardtraderId": "104325"}
+  },
+  "YSDJ": {
+    "Jaden Yuki Starter Deck": {"tcgplayerProductId": "141258", "mcmId": "254329", "cardtraderId": "103504"}
+  },
+  "YSYR": {
+    "Yugi Reloaded Starter Deck": {"tcgplayerProductId": "77737", "mcmId": "265405", "cardtraderId": "103949"}
+  },
+  "ZTIN": {
+    "2013 Zexal Collection Tin": {"tcgplayerProductId": "67749", "mcmId": "260926", "cardtraderId": "103901"}
+  }
+}

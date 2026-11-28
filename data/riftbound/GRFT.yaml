@@ -1,0 +1,10 @@
+code: GRFT
+products:
+  Gift of the Rift Bundle:
+    identifiers:
+      tcgplayerProductId: "714486"
+      mcmId: "917164"
+      cardtraderId: "404544"
+      scgId: "SLD-RIFT-BUN-GIFTRIFT-EN"
+      miniaturemarketId: "01a1216eb9e07104a3449b3f0cfbd49a"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]

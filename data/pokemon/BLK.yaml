@@ -1,0 +1,117 @@
+code: BLK
+products:
+  Black Bolt  Binder Collection Case:
+    identifiers:
+      tcgplayerProductId: "630429"
+  Black Bolt Binder & Unova Poster Collection (Sam's Club):
+    identifiers:
+      tcgplayerProductId: "685926"
+  Black Bolt Binder Collection:
+    identifiers:
+      tcgplayerProductId: "630430"
+      mcmId: "824094"
+      cardtraderId: "331818"
+    proposed: [mcmId, cardtraderId]
+  Black Bolt Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "630431"
+      mcmId: "824107"
+      cardtraderId: "331812"
+    proposed: [mcmId, cardtraderId]
+  Black Bolt Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "630432"
+  Black Bolt Booster Bundle Display:
+    identifiers:
+      tcgplayerProductId: "630433"
+      mcmId: "836257"
+      cardtraderId: "354613"
+    proposed: [mcmId, cardtraderId]
+  Black Bolt Booster Pack:
+    identifiers:
+      tcgplayerProductId: "630434"
+      mcmId: "824086"
+    proposed: [mcmId]
+  Black Bolt Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "630686"
+      mcmId: "824088"
+      cardtraderId: "331810"
+    proposed: [mcmId, cardtraderId]
+  Black Bolt Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "630690"
+      mcmId: "824090"
+      cardtraderId: "346689"
+    proposed: [mcmId, cardtraderId]
+  Black Bolt Pokemon Center Elite Trainer Box (Exclusive):
+    identifiers:
+      tcgplayerProductId: "630687"
+      mcmId: "824092"
+      cardtraderId: "332023"
+    proposed: [mcmId, cardtraderId]
+  Black Bolt Pokemon Center Elite Trainer Box (Exclusive) Case:
+    identifiers:
+      tcgplayerProductId: "630691"
+  Black Bolt Tech Sticker Collection:
+    identifiers:
+      tcgplayerProductId: "630614"
+      cardtraderId: "331823"
+    proposed: [cardtraderId]
+  Unova Heavy Hitters Premium Collection:
+    identifiers:
+      tcgplayerProductId: "668632"
+      mcmId: "867792"
+      cardtraderId: "359077"
+    proposed: [mcmId, cardtraderId]
+  Unova Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "630446"
+      mcmId: "824097"
+      cardtraderId: "331825"
+    proposed: [mcmId, cardtraderId]
+  Unova Mini Tin Display Case:
+    identifiers:
+      tcgplayerProductId: "630447"
+  Unova Mini Tin [Alomomola & Axew]:
+    identifiers:
+      tcgplayerProductId: "630444"
+  Unova Mini Tin [Chandelure & Zorua]:
+    identifiers:
+      tcgplayerProductId: "630439"
+  Unova Mini Tin [Elektross & Galvantula]:
+    identifiers:
+      tcgplayerProductId: "630445"
+  Unova Mini Tin [Garbodor & Amoonguss]:
+    identifiers:
+      tcgplayerProductId: "630438"
+  Unova Mini Tin [Krookodile & Excadrill]:
+    identifiers:
+      tcgplayerProductId: "630440"
+  Unova Mini Tin [Lilligant & Whimsicot]:
+    identifiers:
+      tcgplayerProductId: "630442"
+  Unova Mini Tin [Mienshao & Klinklang]:
+    identifiers:
+      tcgplayerProductId: "630443"
+  Unova Mini Tin [Volcarona & Emolga]:
+    identifiers:
+      tcgplayerProductId: "630441"
+  Unova Poster Collection:
+    identifiers:
+      tcgplayerProductId: "630612"
+      mcmId: "824096"
+      cardtraderId: "331820"
+    proposed: [mcmId, cardtraderId]
+  Unova Poster Collection Case:
+    identifiers:
+      tcgplayerProductId: "630613"
+  Unova Victini Illustration Collection:
+    identifiers:
+      tcgplayerProductId: "630615"
+      mcmId: "824106"
+      cardtraderId: "331821"
+    proposed: [mcmId, cardtraderId]
+  Unova Victini Illustration Collection Case:
+    identifiers:
+      tcgplayerProductId: "649220"

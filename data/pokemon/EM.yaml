@@ -1,0 +1,26 @@
+code: EM
+products:
+  Emerald Booster Box:
+    identifiers:
+      tcgplayerProductId: "98547"
+      mcmId: "271912"
+      cardtraderId: "105291"
+    proposed: [mcmId, cardtraderId]
+  Emerald Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98546"
+      mcmId: "271843"
+      cardtraderId: "105290"
+    proposed: [mcmId, cardtraderId]
+  Emerald Theme Deck - "Hydrobloom" [Milotic]:
+    identifiers:
+      tcgplayerProductId: "232874"
+      mcmId: "286629"
+      cardtraderId: "105292"
+    proposed: [mcmId, cardtraderId]
+  Emerald Theme Deck - "Wildfire" [Manectric]:
+    identifiers:
+      tcgplayerProductId: "232875"
+      mcmId: "286630"
+      cardtraderId: "105293"
+    proposed: [mcmId, cardtraderId]

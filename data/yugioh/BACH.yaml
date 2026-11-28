@@ -1,0 +1,17 @@
+code: BACH
+products:
+  Battle of Chaos - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "725256"
+  Battle of Chaos Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "257389"
+      mcmId: "577252"
+      cardtraderId: "171206"
+    proposed: [mcmId, cardtraderId]
+  Battle of Chaos Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "257390"
+      mcmId: "577251"
+      cardtraderId: "171211"
+    proposed: [mcmId, cardtraderId]

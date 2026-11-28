@@ -1,0 +1,65 @@
+code: DEP
+products:
+  Detective Pikachu Booster Pack:
+    identifiers:
+      tcgplayerProductId: "187239"
+      mcmId: "370625"
+      cardtraderId: "105869"
+    proposed: [mcmId, cardtraderId]
+  Detective Pikachu Cafe Figure Collection:
+    identifiers:
+      tcgplayerProductId: "264420"
+  Detective Pikachu Case File:
+    identifiers:
+      tcgplayerProductId: "185245"
+      mcmId: "370624"
+      cardtraderId: "105876"
+    proposed: [mcmId, cardtraderId]
+  Detective Pikachu On the Case Figure Collection:
+    identifiers:
+      tcgplayerProductId: "197563"
+  Detective Pikachu Special Case File - 3 Pack Booster Blister:
+    identifiers:
+      tcgplayerProductId: "190325"
+  Detective Pikachu Special Promo Booster Pack:
+    identifiers:
+      tcgplayerProductId: "189810"
+  Detective Pikachu Tin [Charizard]:
+    identifiers:
+      tcgplayerProductId: "502477"
+  Detective Pikachu Tin [Mewtwo]:
+    identifiers:
+      tcgplayerProductId: "502478"
+  Detective Pikachu Two Pack Blister:
+    identifiers:
+      tcgplayerProductId: "264258"
+  'Detective Pikachu: Charizard GX Case File':
+    identifiers:
+      tcgplayerProductId: "185242"
+      mcmId: "370623"
+      cardtraderId: "105875"
+    proposed: [mcmId, cardtraderId]
+  'Detective Pikachu: Charizard GX Special Case File':
+    identifiers:
+      tcgplayerProductId: "237678"
+      mcmId: "557673"
+      cardtraderId: "200814"
+    proposed: [mcmId, cardtraderId]
+  'Detective Pikachu: Collector Chest':
+    identifiers:
+      tcgplayerProductId: "185244"
+      mcmId: "371783"
+      cardtraderId: "105870"
+    proposed: [mcmId, cardtraderId]
+  'Detective Pikachu: Greninja GX Case File':
+    identifiers:
+      tcgplayerProductId: "185243"
+      mcmId: "370622"
+      cardtraderId: "105874"
+    proposed: [mcmId, cardtraderId]
+  'Detective Pikachu: Mewtwo GX Case File':
+    identifiers:
+      tcgplayerProductId: "190324"
+      mcmId: "370781"
+      cardtraderId: "105877"
+    proposed: [mcmId, cardtraderId]

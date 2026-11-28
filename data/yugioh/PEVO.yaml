@@ -1,0 +1,14 @@
+code: PEVO
+products:
+  Pendulum Evolution Booster Box:
+    identifiers:
+      tcgplayerProductId: "131452"
+      mcmId: "296052"
+      cardtraderId: "104165"
+    proposed: [mcmId, cardtraderId]
+  Pendulum Evolution Booster Pack:
+    identifiers:
+      tcgplayerProductId: "131453"
+      mcmId: "296053"
+      cardtraderId: "104164"
+    proposed: [mcmId, cardtraderId]

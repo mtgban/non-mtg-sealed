@@ -1,0 +1,37 @@
+code: OP12
+products:
+  Double Pack Set Vol. 8:
+    identifiers:
+      tcgplayerProductId: "628348"
+      mcmId: "845308"
+      cardtraderId: "348428"
+    proposed: [mcmId, cardtraderId]
+  Double Pack Set Vol. 8 Display:
+    identifiers:
+      tcgplayerProductId: "628349"
+  Legacy of the Master - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "650645"
+      mcmId: "850405"
+    proposed: [mcmId]
+  Legacy of the Master Booster Box:
+    identifiers:
+      tcgplayerProductId: "628346"
+      mcmId: "830647"
+    proposed: [mcmId]
+  Legacy of the Master Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "628347"
+      mcmId: "830648"
+      cardtraderId: "339315"
+    proposed: [mcmId, cardtraderId]
+  Legacy of the Master Booster Pack:
+    identifiers:
+      tcgplayerProductId: "628345"
+      mcmId: "830649"
+    proposed: [mcmId]
+  Special DON!! Card Pack DP-08:
+    identifiers:
+      tcgplayerProductId: "651980"
+      mcmId: "874410"
+    proposed: [mcmId]

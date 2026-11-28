@@ -1,0 +1,14 @@
+code: ETCO
+products:
+  Eternity Code Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "210558"
+      mcmId: "435989"
+      cardtraderId: "109197"
+    proposed: [mcmId, cardtraderId]
+  Eternity Code Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "210559"
+      mcmId: "435994"
+      cardtraderId: "109196"
+    proposed: [mcmId, cardtraderId]

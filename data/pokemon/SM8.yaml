@@ -1,0 +1,99 @@
+code: SM8
+products:
+  Fall 2018 Collector Chest:
+    identifiers:
+      tcgplayerProductId: "180518"
+      mcmId: "371781"
+      cardtraderId: "104635"
+    proposed: [mcmId, cardtraderId]
+  Flareon GX Special Collection:
+    identifiers:
+      tcgplayerProductId: "181708"
+      mcmId: "368286"
+      cardtraderId: "104701"
+    proposed: [mcmId, cardtraderId]
+  Island Guardians GX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "177864"
+      mcmId: "362933"
+      cardtraderId: "104714"
+    proposed: [mcmId, cardtraderId]
+  Island Guardians GX Premium Pin Collection:
+    identifiers:
+      tcgplayerProductId: "181707"
+  Jolteon GX Special Collection:
+    identifiers:
+      tcgplayerProductId: "181709"
+      mcmId: "368287"
+      cardtraderId: "104704"
+    proposed: [mcmId, cardtraderId]
+  Lost Thunder 3 Pack Blister [Alolan Exeggutor]:
+    identifiers:
+      tcgplayerProductId: "177905"
+      mcmId: "585927"
+    proposed: [mcmId]
+  Lost Thunder 3 Pack Blister [Altaria]:
+    identifiers:
+      tcgplayerProductId: "177904"
+      mcmId: "585928"
+    proposed: [mcmId]
+  Lost Thunder Booster Box:
+    identifiers:
+      tcgplayerProductId: "175509"
+      mcmId: "363267"
+      cardtraderId: "105843"
+    proposed: [mcmId, cardtraderId]
+  Lost Thunder Booster Pack:
+    identifiers:
+      tcgplayerProductId: "175510"
+      mcmId: "363268"
+      cardtraderId: "105842"
+    proposed: [mcmId, cardtraderId]
+  Lost Thunder Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "267043"
+  Lost Thunder Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "179423"
+      mcmId: "372085"
+      cardtraderId: "105846"
+    proposed: [mcmId, cardtraderId]
+  Lost Thunder Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "175511"
+      mcmId: "363266"
+      cardtraderId: "105847"
+    proposed: [mcmId, cardtraderId]
+  Lost Thunder Fun Pack:
+    identifiers:
+      tcgplayerProductId: "684508"
+  Lost Thunder Launch Kit:
+    identifiers:
+      tcgplayerProductId: "229391"
+  Lost Thunder Single Pack Blister [Rowlett]:
+    identifiers:
+      tcgplayerProductId: "177907"
+  Lost Thunder Single Pack Blister [Salandit]:
+    identifiers:
+      tcgplayerProductId: "177906"
+  Lost Thunder Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276583"
+  Lost Thunder Theme Deck - "Blazing Volcano" [Entei]:
+    identifiers:
+      tcgplayerProductId: "177527"
+      mcmId: "363377"
+      cardtraderId: "105845"
+    proposed: [mcmId, cardtraderId]
+  Lost Thunder Theme Deck - "Storm Caller" [Raikou]:
+    identifiers:
+      tcgplayerProductId: "177528"
+      mcmId: "363376"
+      cardtraderId: "105844"
+    proposed: [mcmId, cardtraderId]
+  Vaporeon GX Special Collection:
+    identifiers:
+      tcgplayerProductId: "181710"
+      mcmId: "368288"
+      cardtraderId: "104705"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,8 @@
+code: SDSE
+products:
+  Synchron Extreme Structure Deck [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "103906"
+      mcmId: "283998"
+      cardtraderId: "104057"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,14 @@
+code: N3
+products:
+  Neo Revelation Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "634445"
+      mcmId: "271935"
+      cardtraderId: "105217"
+    proposed: [mcmId, cardtraderId]
+  Neo Revelation Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "138145"
+  Neo Revelation Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "138146"

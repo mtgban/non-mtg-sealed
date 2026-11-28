@@ -1,0 +1,11 @@
+code: T12025
+products:
+  T1 Worlds Champion Player Bundle:
+    identifiers:
+      tcgplayerProductId: "716007"
+      mcmId: "923937"
+      cardtraderId: "400776"
+    proposed: [mcmId, cardtraderId]
+  T1 Worlds Champion Signature Edition Bundle:
+    identifiers:
+      tcgplayerProductId: "716008"

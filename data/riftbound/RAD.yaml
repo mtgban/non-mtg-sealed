@@ -1,0 +1,68 @@
+code: RAD
+products:
+  Radiance - Booster Display:
+    identifiers:
+      tcgplayerProductId: "711365"
+      mcmId: "897515"
+      cardtraderId: "374965"
+      scgId: "SLD-RIFT-BBX-RAD-EN"
+      miniaturemarketId: "019fd3c2d75e71769061cb8847480e8d"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  Radiance - Booster Display Case:
+    identifiers:
+      tcgplayerProductId: "711366"
+      mcmId: "897516"
+      cardtraderId: "374966"
+      scgId: "SLD-RIFT-BBX-RADCASE-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Radiance - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "711362"
+      mcmId: "897512"
+      cardtraderId: "399489"
+      miniaturemarketId: "019fd3c2e3027048b7cb28dc3b8e2810"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Radiance - Nexus Night Promo Pack:
+    identifiers:
+      tcgplayerProductId: "732873"
+      mcmId: "917622"
+      cardtraderId: "419090"
+    proposed: [mcmId, cardtraderId]
+  Radiance - Pre-Rift Event Kit:
+    identifiers:
+      tcgplayerProductId: "711371"
+      mcmId: "897519"
+    proposed: [mcmId]
+  Radiance - Pre-Rift Kit:
+    identifiers:
+      tcgplayerProductId: "711370"
+      cardtraderId: "399491"
+    proposed: [cardtraderId]
+  'Radiance - Showdown Decks: Evelynn vs Seraphine':
+    identifiers:
+      tcgplayerProductId: "711368"
+      mcmId: "897517"
+      cardtraderId: "399493"
+    proposed: [mcmId, cardtraderId]
+  'Radiance - Showdown Decks: Evelynn vs Seraphine Display':
+    identifiers:
+      tcgplayerProductId: "711369"
+  Radiance - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "711363"
+      mcmId: "897513"
+      cardtraderId: "399490"
+    proposed: [mcmId, cardtraderId]
+  Radiance - Sleeved Booster Pack Art Bundle (Set of 3):
+    identifiers:
+      tcgplayerProductId: "711364"
+  Radiance - Vault Bundle:
+    identifiers:
+      tcgplayerProductId: "711372"
+      mcmId: "897518"
+      cardtraderId: "399492"
+      miniaturemarketId: "019fd3c2fa6d73ff8ccabbf7da1f9e39"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Radiance - Vault Bundle Case:
+    identifiers:
+      tcgplayerProductId: "711446"

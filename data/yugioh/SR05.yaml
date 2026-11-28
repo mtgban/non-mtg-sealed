@@ -1,0 +1,8 @@
+code: SR05
+products:
+  Wave of Light Structure Deck:
+    identifiers:
+      tcgplayerProductId: "152367"
+      mcmId: "312190"
+      cardtraderId: "104299"
+    proposed: [mcmId, cardtraderId]

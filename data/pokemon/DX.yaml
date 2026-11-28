@@ -1,0 +1,26 @@
+code: DX
+products:
+  Deoxys Booster Box:
+    identifiers:
+      tcgplayerProductId: "98563"
+      mcmId: "271909"
+      cardtraderId: "105284"
+    proposed: [mcmId, cardtraderId]
+  Deoxys Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98562"
+      mcmId: "271841"
+      cardtraderId: "105283"
+    proposed: [mcmId, cardtraderId]
+  Deoxys Theme Deck - "Jetstream":
+    identifiers:
+      tcgplayerProductId: "232862"
+      mcmId: "286527"
+      cardtraderId: "105286"
+    proposed: [mcmId, cardtraderId]
+  Deoxys Theme Deck - "Starcharge":
+    identifiers:
+      tcgplayerProductId: "232861"
+      mcmId: "286526"
+      cardtraderId: "105285"
+    proposed: [mcmId, cardtraderId]

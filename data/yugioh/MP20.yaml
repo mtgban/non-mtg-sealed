@@ -1,0 +1,16 @@
+code: MP20
+products:
+  2020 Tin of Lost Memories:
+    identifiers:
+      tcgplayerProductId: "217821"
+      mcmId: "463239"
+    proposed: [mcmId]
+  2020 Tin of Lost Memories Case:
+    identifiers:
+      tcgplayerProductId: "221093"
+  2020 Tin of Lost Memories Mega Pack:
+    identifiers:
+      tcgplayerProductId: "217822"
+      mcmId: "463234"
+      cardtraderId: "133596"
+    proposed: [mcmId, cardtraderId]

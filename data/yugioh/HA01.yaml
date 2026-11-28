@@ -1,0 +1,14 @@
+code: HA01
+products:
+  Hidden Arsenal - Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "57232"
+      mcmId: "254512"
+      cardtraderId: "103658"
+    proposed: [mcmId, cardtraderId]
+  Hidden Arsenal - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "33771"
+      mcmId: "230068"
+      cardtraderId: "103657"
+    proposed: [mcmId, cardtraderId]

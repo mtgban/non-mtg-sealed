@@ -1,0 +1,17 @@
+code: DP05
+products:
+  'Duelist Pack: Aster Phoenix Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213420"
+  'Duelist Pack: Aster Phoenix Booster Box [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "213421"
+      mcmId: "611237"
+      cardtraderId: "208056"
+    proposed: [mcmId, cardtraderId]
+  'Duelist Pack: Aster Phoenix Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213418"
+  'Duelist Pack: Aster Phoenix Booster Pack [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "213419"

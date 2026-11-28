@@ -1,0 +1,14 @@
+code: ST-06
+products:
+  'Starter Deck 6: Absolute Justice':
+    identifiers:
+      tcgplayerProductId: "455868"
+      mcmId: "698572"
+      cardtraderId: "244440"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 6: Absolute Justice Display':
+    identifiers:
+      tcgplayerProductId: "455869"
+  'Starter Deck 6: Absolute Justice Display Case':
+    identifiers:
+      tcgplayerProductId: "480247"

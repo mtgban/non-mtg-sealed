@@ -1,0 +1,23 @@
+code: PRIO
+products:
+  Primal Origin - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "82545"
+  Primal Origin - Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "215259"
+  Primal Origin - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "82544"
+  Primal Origin - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "215260"
+  Primal Origin -Plus-:
+    identifiers:
+      tcgplayerProductId: "213635"
+  Primal Origin Deluxe Edition:
+    identifiers:
+      tcgplayerProductId: "83370"
+      mcmId: "266946"
+      cardtraderId: "103974"
+    proposed: [mcmId, cardtraderId]

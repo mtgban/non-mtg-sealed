@@ -1,0 +1,63 @@
+code: "12"
+products:
+  'Disney Lorcana: Wilds Unknown 2-Player Starter Set':
+    identifiers:
+      tcgplayerProductId: "682038"
+      mcmId: "882162"
+      cardtraderId: "379253"
+      scgId: "SLD-LOR-STD-012-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Wilds Unknown 2-Player Starter Set Display':
+    identifiers:
+      tcgplayerProductId: "680711"
+  'Disney Lorcana: Wilds Unknown Best Buddies Bundle':
+    identifiers:
+      tcgplayerProductId: "719823"
+      mcmId: "917437"
+      cardtraderId: "417631"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Wilds Unknown Booster Box':
+    identifiers:
+      tcgplayerProductId: "678165"
+      mcmId: "882157"
+      cardtraderId: "379251"
+      scgId: "SLD-LOR-BBX-012-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Wilds Unknown Booster Box Case':
+    identifiers:
+      tcgplayerProductId: "678166"
+      mcmId: "882159"
+      cardtraderId: "415519"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Wilds Unknown Booster Pack':
+    identifiers:
+      tcgplayerProductId: "678167"
+      mcmId: "882160"
+      cardtraderId: "379252"
+      scgId: "SLD-LOR-PCK-012-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Wilds Unknown Illumineer''s Trove':
+    identifiers:
+      tcgplayerProductId: "678168"
+      mcmId: "882163"
+      cardtraderId: "379255"
+      scgId: "SLD-LOR-TRV-012-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Wilds Unknown Illumineer''s Trove Case':
+    identifiers:
+      tcgplayerProductId: "691669"
+  'Disney Lorcana: Wilds Unknown Prerelease Box':
+    identifiers:
+      tcgplayerProductId: "682077"
+  'Disney Lorcana: Wilds Unknown Prerelease Box Case':
+    identifiers:
+      tcgplayerProductId: "694066"
+  'Disney Lorcana: Wilds Unknown Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "682040"
+      mcmId: "882161"
+      cardtraderId: "385249"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Wilds Unknown Sleeved Booster Pack Art Bundle [Set of 3]':
+    identifiers:
+      tcgplayerProductId: "692236"

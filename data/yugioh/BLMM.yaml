@@ -1,0 +1,17 @@
+code: BLMM
+products:
+  'Battles of Legend: Monster Mayhem Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "628482"
+      mcmId: "813997"
+      cardtraderId: "324127"
+    proposed: [mcmId, cardtraderId]
+  'Battles of Legend: Monster Mayhem Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "628483"
+      mcmId: "813996"
+      cardtraderId: "326400"
+    proposed: [mcmId, cardtraderId]
+  'Battles of Legend: Monster Mayhem Tuck Box (Retail Exclusive)':
+    identifiers:
+      tcgplayerProductId: "637995"

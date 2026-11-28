@@ -1,0 +1,8 @@
+code: SS01
+products:
+  Destiny Masters Speed Duel Deck:
+    identifiers:
+      tcgplayerProductId: "180837"
+      mcmId: "365215"
+      cardtraderId: "104355"
+    proposed: [mcmId, cardtraderId]

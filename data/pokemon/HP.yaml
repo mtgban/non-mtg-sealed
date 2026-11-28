@@ -1,0 +1,26 @@
+code: HP
+products:
+  Holon Phantoms Booster Box:
+    identifiers:
+      tcgplayerProductId: "98523"
+      mcmId: "271915"
+      cardtraderId: "105319"
+    proposed: [mcmId, cardtraderId]
+  Holon Phantoms Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98522"
+      mcmId: "271846"
+      cardtraderId: "105318"
+    proposed: [mcmId, cardtraderId]
+  Holon Phantoms Theme Deck - "FireMist":
+    identifiers:
+      tcgplayerProductId: "232850"
+      mcmId: "286534"
+      cardtraderId: "105320"
+    proposed: [mcmId, cardtraderId]
+  Holon Phantoms Theme Deck - "FloodRush":
+    identifiers:
+      tcgplayerProductId: "232851"
+      mcmId: "286535"
+      cardtraderId: "105321"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,20 @@
+code: BPT
+products:
+  '2003 Collectors Tin: Joey Wheeler & Gearfried the Iron Knight':
+    identifiers:
+      tcgplayerProductId: "206887"
+  '2003 Collectors Tin: Joey Wheeler & Jinzo':
+    identifiers:
+      tcgplayerProductId: "206886"
+  '2003 Collectors Tin: Seto Kaiba & Blue-Eyes White Dragon':
+    identifiers:
+      tcgplayerProductId: "206884"
+  '2003 Collectors Tin: Seto Kaiba & XYZ-Dragon Cannon':
+    identifiers:
+      tcgplayerProductId: "206885"
+  '2003 Collectors Tin: Yami Yugi & Buster Blader':
+    identifiers:
+      tcgplayerProductId: "206883"
+  '2003 Collectors Tin: Yami Yugi & Dark Magician':
+    identifiers:
+      tcgplayerProductId: "206882"

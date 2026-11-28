@@ -1,0 +1,14 @@
+code: BLVO
+products:
+  Blazing Vortex Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "228244"
+      mcmId: "509125"
+      cardtraderId: "151286"
+    proposed: [mcmId, cardtraderId]
+  Blazing Vortex Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "228243"
+      mcmId: "509130"
+      cardtraderId: "151285"
+    proposed: [mcmId, cardtraderId]

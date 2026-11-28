@@ -1,0 +1,14 @@
+code: ST-29
+products:
+  'Starter Deck 29: Egghead':
+    identifiers:
+      tcgplayerProductId: "671479"
+      mcmId: "865560"
+      cardtraderId: "366331"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 29: Egghead Bonus Pack':
+    identifiers:
+      tcgplayerProductId: "672894"
+  'Starter Deck 29: Egghead Display':
+    identifiers:
+      tcgplayerProductId: "671480"

@@ -1,0 +1,214 @@
+code: PGO
+products:
+  Pokemon GO Booster Pack:
+    identifiers:
+      tcgplayerProductId: "274421"
+      mcmId: "653699"
+      cardtraderId: "213030"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Collection [Alolan Exeggutor V]:
+    identifiers:
+      tcgplayerProductId: "270716"
+      mcmId: "653708"
+      cardtraderId: "218083"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "270708"
+      mcmId: "653700"
+      cardtraderId: "218084"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "271513"
+      mcmId: "690879"
+    proposed: [mcmId]
+  Pokemon GO Melmetal V/Mewtwo V Battle Decks [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "271504"
+      cardtraderId: "218085"
+    proposed: [cardtraderId]
+  Pokemon GO Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "271512"
+      mcmId: "653717"
+      cardtraderId: "297683"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Mini Tin [Blissey]:
+    identifiers:
+      tcgplayerProductId: "270729"
+      mcmId: "653713"
+      cardtraderId: "218086"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Mini Tin [Eevee]:
+    identifiers:
+      tcgplayerProductId: "270731"
+      mcmId: "653714"
+      cardtraderId: "218087"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Mini Tin [Magikarp]:
+    identifiers:
+      tcgplayerProductId: "270728"
+      mcmId: "653712"
+      cardtraderId: "218088"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Mini Tin [Pikachu]:
+    identifiers:
+      tcgplayerProductId: "270730"
+      mcmId: "653716"
+      cardtraderId: "218089"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Mini Tin [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "271500"
+      cardtraderId: "218090"
+    proposed: [cardtraderId]
+  Pokemon GO Mini Tin [Snorlax]:
+    identifiers:
+      tcgplayerProductId: "270732"
+      mcmId: "653715"
+      cardtraderId: "218091"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Pin Collection Case:
+    identifiers:
+      tcgplayerProductId: "692922"
+  Pokemon GO Pin Collection [Bulbasaur]:
+    identifiers:
+      tcgplayerProductId: "275825"
+      mcmId: "664333"
+      cardtraderId: "218092"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Pin Collection [Charmander]:
+    identifiers:
+      tcgplayerProductId: "275826"
+      mcmId: "664334"
+      cardtraderId: "218093"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Pin Collection [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "275845"
+      cardtraderId: "218094"
+    proposed: [cardtraderId]
+  Pokemon GO Pin Collection [Squirtle]:
+    identifiers:
+      tcgplayerProductId: "275827"
+      mcmId: "664335"
+      cardtraderId: "218095"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Poke Ball Tin - Great Ball:
+    identifiers:
+      tcgplayerProductId: "270733"
+      mcmId: "653718"
+      cardtraderId: "218096"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Poke Ball Tin - Poke Ball:
+    identifiers:
+      tcgplayerProductId: "270734"
+      mcmId: "653720"
+      cardtraderId: "218097"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Poke Ball Tin - Ultra Ball:
+    identifiers:
+      tcgplayerProductId: "270735"
+      mcmId: "653719"
+      cardtraderId: "218098"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Poke Ball Tin Display:
+    identifiers:
+      tcgplayerProductId: "271511"
+      mcmId: "653721"
+      cardtraderId: "218100"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Poke Ball Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "271501"
+      cardtraderId: "218099"
+    proposed: [cardtraderId]
+  Pokemon GO Pokemon Center Elite Trainer Box Plus (Exclusive):
+    identifiers:
+      tcgplayerProductId: "270709"
+      mcmId: "653701"
+      cardtraderId: "218101"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Premier Deck Holder Collection [Dragonite VSTAR]:
+    identifiers:
+      tcgplayerProductId: "275842"
+      mcmId: "664332"
+      cardtraderId: "218102"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Premium Collection [Radiant Eevee]:
+    identifiers:
+      tcgplayerProductId: "270717"
+      mcmId: "653709"
+      cardtraderId: "218103"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Special Collection - Team Instinct:
+    identifiers:
+      tcgplayerProductId: "270713"
+      mcmId: "653705"
+      cardtraderId: "218104"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Special Collection - Team Mystic:
+    identifiers:
+      tcgplayerProductId: "270714"
+      mcmId: "653706"
+      cardtraderId: "218105"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Special Collection - Team Valor:
+    identifiers:
+      tcgplayerProductId: "270715"
+      mcmId: "653707"
+      cardtraderId: "218106"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Special Collection [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "271502"
+      cardtraderId: "218107"
+    proposed: [cardtraderId]
+  Pokemon GO Tin [Blissey]:
+    identifiers:
+      tcgplayerProductId: "270725"
+      mcmId: "653710"
+      cardtraderId: "218108"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Tin [Pikachu]:
+    identifiers:
+      tcgplayerProductId: "270726"
+      mcmId: "653742"
+      cardtraderId: "218109"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "271503"
+      cardtraderId: "218111"
+    proposed: [cardtraderId]
+  Pokemon GO Tin [Snorlax]:
+    identifiers:
+      tcgplayerProductId: "270727"
+      mcmId: "653711"
+      cardtraderId: "218110"
+    proposed: [mcmId, cardtraderId]
+  Pokemon GO V Battle Deck Bundle Case [Mewtwo V/Melmetal V]:
+    identifiers:
+      tcgplayerProductId: "675282"
+  Pokemon GO V Battle Deck Bundle [Mewtwo V/Melmetal V]:
+    identifiers:
+      tcgplayerProductId: "270712"
+      mcmId: "653704"
+      cardtraderId: "218112"
+    proposed: [mcmId, cardtraderId]
+  Pokemon Go Pokemon Center Elite Trainer Box Plus Case (Exclusive):
+    identifiers:
+      tcgplayerProductId: "630089"
+  V Battle Deck [Melmetal V]:
+    identifiers:
+      tcgplayerProductId: "270711"
+      mcmId: "653703"
+      cardtraderId: "218113"
+    proposed: [mcmId, cardtraderId]
+  V Battle Deck [Mewtwo V]:
+    identifiers:
+      tcgplayerProductId: "270710"
+      mcmId: "653702"
+      cardtraderId: "218114"
+    proposed: [mcmId, cardtraderId]

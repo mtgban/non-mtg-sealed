@@ -1,0 +1,15 @@
+code: SPW
+products:
+  'Smash Palace: Chorus of Steel Box Set':
+    identifiers:
+      tcgplayerProductId: "709988"
+      cardtraderId: "409189"
+    proposed: [cardtraderId]
+  'Smash Palace: Chorus of Steel Box Set Case':
+    identifiers:
+      tcgplayerProductId: "709989"
+  'Smash Palace: Chorus of Steel Event Deck':
+    identifiers:
+      tcgplayerProductId: "710111"
+      cardtraderId: "409196"
+    proposed: [cardtraderId]

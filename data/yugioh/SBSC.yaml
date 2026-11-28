@@ -1,0 +1,13 @@
+code: SBSC
+products:
+  'Speed Duel: Scars of Battle Booster Box':
+    identifiers:
+      tcgplayerProductId: "191928"
+      mcmId: "379305"
+    proposed: [mcmId]
+  'Speed Duel: Scars of Battle Booster Pack':
+    identifiers:
+      tcgplayerProductId: "191929"
+      mcmId: "379308"
+      cardtraderId: "104389"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,11 @@
+code: SDSB
+products:
+  Soulburner Structure Deck:
+    identifiers:
+      tcgplayerProductId: "183523"
+      mcmId: "367855"
+      cardtraderId: "104361"
+    proposed: [mcmId, cardtraderId]
+  Soulburner Structure Deck Display:
+    identifiers:
+      tcgplayerProductId: "183540"

@@ -1,0 +1,17 @@
+code: JUSH
+products:
+  Justice Hunters Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "631603"
+      mcmId: "827515"
+      cardtraderId: "336309"
+    proposed: [mcmId, cardtraderId]
+  Justice Hunters Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "631605"
+      mcmId: "827514"
+      cardtraderId: "336310"
+    proposed: [mcmId, cardtraderId]
+  Justice Hunters Field Center Card Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "650159"

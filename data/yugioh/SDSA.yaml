@@ -1,0 +1,11 @@
+code: SDSA
+products:
+  Sacred Beasts Structure Deck Display [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "228746"
+  Sacred Beasts Structure Deck [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "214982"
+      mcmId: "453258"
+      cardtraderId: "109205"
+    proposed: [mcmId, cardtraderId]

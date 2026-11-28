@@ -1,0 +1,14 @@
+code: PSV-EN-23054
+products:
+  Pharaoh's Servant Booster Box (25th Anniversary Edition):
+    identifiers:
+      tcgplayerProductId: "488579"
+      mcmId: "690518"
+      cardtraderId: "237214"
+    proposed: [mcmId, cardtraderId]
+  Pharaoh's Servant Booster Pack (25th Anniversary Edition):
+    identifiers:
+      tcgplayerProductId: "478056"
+      mcmId: "690523"
+      cardtraderId: "237207"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,11 @@
+code: SD01
+products:
+  Set Sail Deck Set:
+    identifiers:
+      tcgplayerProductId: "694893"
+      mcmId: "909945"
+      cardtraderId: "408332"
+    proposed: [mcmId, cardtraderId]
+  Set Sail Deck Set Display:
+    identifiers:
+      tcgplayerProductId: "694894"

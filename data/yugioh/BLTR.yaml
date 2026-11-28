@@ -1,0 +1,20 @@
+code: BLTR
+products:
+  'Battles of Legend: Terminal Revenge Booster Box':
+    identifiers:
+      tcgplayerProductId: "541573"
+      mcmId: "759881"
+      cardtraderId: "282026"
+    proposed: [mcmId, cardtraderId]
+  'Battles of Legend: Terminal Revenge Booster Pack':
+    identifiers:
+      tcgplayerProductId: "541576"
+      mcmId: "759880"
+      cardtraderId: "282028"
+    proposed: [mcmId, cardtraderId]
+  'Battles of Legend: Terminal revenge Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "725288"
+      mcmId: "798970"
+      cardtraderId: "282029"
+    proposed: [mcmId, cardtraderId]

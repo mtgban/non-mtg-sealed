@@ -1,0 +1,9 @@
+code: G24268
+products:
+  'Armory Deck: Gravy Bones':
+    identifiers:
+      tcgplayerProductId: "624355"
+      mcmId: "822760"
+      cardtraderId: "329516"
+      miniaturemarketId: "0af111aee960eb5f43255c6e02c63640"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]

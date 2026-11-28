@@ -1,0 +1,12 @@
+code: ST-33
+products:
+  'Starter Deck 33: BLUE Kuzan':
+    identifiers:
+      tcgplayerProductId: "704890"
+      mcmId: "897430"
+      cardtraderId: "400455"
+      miniaturemarketId: "019cbf3b8983707cbfdc806d580f92a2"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  'Starter Deck 33: BLUE Kuzan Display':
+    identifiers:
+      tcgplayerProductId: "704891"

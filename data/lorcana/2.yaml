@@ -1,0 +1,75 @@
+code: "2"
+products:
+  'Disney Lorcana: Disney100 Collector''s Edition':
+    identifiers:
+      tcgplayerProductId: "516281"
+      mcmId: "737391"
+      cardtraderId: "262789"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Rise of the Floodborn Booster Box':
+    identifiers:
+      tcgplayerProductId: "516276"
+      mcmId: "737343"
+      cardtraderId: "262794"
+      scgId: "SLD-LOR-BBX-002-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Rise of the Floodborn Booster Box Case':
+    identifiers:
+      tcgplayerProductId: "518639"
+      mcmId: "737342"
+      cardtraderId: "269908"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Rise of the Floodborn Booster Pack':
+    identifiers:
+      tcgplayerProductId: "516297"
+      mcmId: "737316"
+      cardtraderId: "262798"
+      scgId: "SLD-LOR-PCK-002-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Rise of the Floodborn Illumineer''s Trove':
+    identifiers:
+      tcgplayerProductId: "516277"
+      mcmId: "737388"
+      cardtraderId: "262788"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Rise of the Floodborn Illumineer''s Trove Case':
+    identifiers:
+      tcgplayerProductId: "690737"
+  'Disney Lorcana: Rise of the Floodborn Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "529695"
+      mcmId: "737313"
+      cardtraderId: "272393"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Rise of the Floodborn Sleeved Booster Pack Art Bundle [Set of 3]':
+    identifiers:
+      tcgplayerProductId: "531988"
+  'Disney Lorcana: Rise of the Floodborn Sleeved Booster Pack Case':
+    identifiers:
+      tcgplayerProductId: "664081"
+  'Disney Lorcana: Rise of the Floodborn Starter Deck (Amber & Sapphire)':
+    identifiers:
+      tcgplayerProductId: "516290"
+      mcmId: "737373"
+      cardtraderId: "262791"
+      scgId: "SLD-LOR-INT-002-AMBERSAPPHIRE"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Rise of the Floodborn Starter Deck (Amethyst & Steel)':
+    identifiers:
+      tcgplayerProductId: "516293"
+      mcmId: "737374"
+      cardtraderId: "262790"
+      scgId: "SLD-LOR-INT-002-AMETHYSTSTEEL"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Rise of the Floodborn Starter Deck Display':
+    identifiers:
+      tcgplayerProductId: "518643"
+      mcmId: "737364"
+      cardtraderId: "264875"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Rise of the Floodborn Starter Deck [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "518862"
+      mcmId: "737370"
+      cardtraderId: "262792"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,41 @@
+code: OP07
+products:
+  500 Years in the Future - Booster Box:
+    identifiers:
+      tcgplayerProductId: "532106"
+      mcmId: "750069"
+      cardtraderId: "289590"
+    proposed: [mcmId, cardtraderId]
+  500 Years in the Future - Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "532107"
+      mcmId: "750068"
+      cardtraderId: "296489"
+    proposed: [mcmId, cardtraderId]
+  500 Years in the Future - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "532104"
+      mcmId: "750070"
+      cardtraderId: "289593"
+    proposed: [mcmId, cardtraderId]
+  500 Years in the Future - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "532105"
+  Double Pack Set Volume 4:
+    identifiers:
+      tcgplayerProductId: "549493"
+      mcmId: "753000"
+      cardtraderId: "291950"
+    proposed: [mcmId, cardtraderId]
+  Double Pack Set Volume 4 Display:
+    identifiers:
+      tcgplayerProductId: "549495"
+  Double Pack Set Volume 4 Display Case:
+    identifiers:
+      tcgplayerProductId: "549496"
+  Special DON!! Card Pack DP-04:
+    identifiers:
+      tcgplayerProductId: "557077"
+      mcmId: "780224"
+      cardtraderId: "291975"
+    proposed: [mcmId, cardtraderId]

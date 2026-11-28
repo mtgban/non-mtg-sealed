@@ -1,0 +1,14 @@
+code: THSF
+products:
+  The Secret Forces - Booster Box:
+    identifiers:
+      tcgplayerProductId: "96069"
+      mcmId: "272150"
+      cardtraderId: "104031"
+    proposed: [mcmId, cardtraderId]
+  The Secret Forces - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "96068"
+      mcmId: "272149"
+      cardtraderId: "104030"
+    proposed: [mcmId, cardtraderId]

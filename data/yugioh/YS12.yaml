@@ -1,0 +1,8 @@
+code: YS12
+products:
+  Xyz Symphony Starter Deck:
+    identifiers:
+      tcgplayerProductId: "118774"
+      mcmId: "254069"
+      cardtraderId: "103846"
+    proposed: [mcmId, cardtraderId]

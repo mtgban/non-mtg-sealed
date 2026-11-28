@@ -1,0 +1,8 @@
+code: CROS-AE
+products:
+  'Crossed Souls: Advance Edition Box':
+    identifiers:
+      tcgplayerProductId: "100336"
+  'Crossed Souls: Advance Edition Display':
+    identifiers:
+      tcgplayerProductId: "129388"

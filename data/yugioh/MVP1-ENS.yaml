@@ -1,0 +1,13 @@
+code: MVP1-ENS
+products:
+  'The Dark Side of Dimensions Movie Pack: Secret Edition Box':
+    identifiers:
+      tcgplayerProductId: "205301"
+  'The Dark Side of Dimensions Movie Pack: Secret Edition Display':
+    identifiers:
+      tcgplayerProductId: "205300"
+  'The Dark Side of Dimensions Movie Pack: Secret Edition Pack':
+    identifiers:
+      tcgplayerProductId: "206827"
+      cardtraderId: "104104"
+    proposed: [cardtraderId]

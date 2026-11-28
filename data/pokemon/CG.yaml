@@ -1,0 +1,14 @@
+code: CG
+products:
+  Crystal Guardians Booster Box:
+    identifiers:
+      tcgplayerProductId: "98567"
+      mcmId: "271907"
+      cardtraderId: "105326"
+    proposed: [mcmId, cardtraderId]
+  Crystal Guardians Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98566"
+      mcmId: "271839"
+      cardtraderId: "105325"
+    proposed: [mcmId, cardtraderId]

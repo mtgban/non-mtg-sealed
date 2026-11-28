@@ -1,1 +1,78 @@
-{}
+{
+  "GRFT": {
+    "Gift of the Rift Bundle": {"tcgplayerProductId": "714486", "mcmId": "917164", "cardtraderId": "404544", "scgId": "SLD-RIFT-BUN-GIFTRIFT-EN", "miniaturemarketId": "01a1216eb9e07104a3449b3f0cfbd49a"}
+  },
+  "LGC": {
+    "Legacy - Booster Display": {"tcgplayerProductId": "712806", "mcmId": "917595", "cardtraderId": "404545", "miniaturemarketId": "01a140abed20709cb8a2d3fc217fef3d"},
+    "Legacy - Booster Pack": {"tcgplayerProductId": "712807", "mcmId": "917597", "cardtraderId": "408619", "miniaturemarketId": "01a140abf9537243b02341ff94a10bda"},
+    "Legacy - Vault Bundle": {"tcgplayerProductId": "712813", "miniaturemarketId": "01a140ac330a70af87adbd78e160040e"}
+  },
+  "OGN": {
+    "Origins - Booster Display": {"tcgplayerProductId": "635368", "mcmId": "845721", "cardtraderId": "330791", "scgId": "SLD-RIFT-BBX-OGN-EN", "miniaturemarketId": "5989105374e36f3a63ad1129befe23a5"},
+    "Origins - Booster Display Case": {"tcgplayerProductId": "635369", "mcmId": "848377", "cardtraderId": "330886"},
+    "Origins - Booster Pack": {"tcgplayerProductId": "635366", "mcmId": "845728", "cardtraderId": "330949"},
+    "Origins - Champion Deck (Jinx)": {"tcgplayerProductId": "635371", "mcmId": "845733", "cardtraderId": "330793", "scgId": "SLD-RIFT-INT-OGN-EN-JINX"},
+    "Origins - Champion Deck (Lee Sin)": {"tcgplayerProductId": "635375", "mcmId": "845734", "cardtraderId": "330795", "scgId": "SLD-RIFT-INT-OGN-EN-LEE"},
+    "Origins - Champion Deck (Viktor)": {"tcgplayerProductId": "635374", "mcmId": "845735", "cardtraderId": "330794", "scgId": "SLD-RIFT-INT-OGN-EN-VIKTOR"},
+    "Origins - Nexus Night Promo Pack": {"tcgplayerProductId": "675404", "mcmId": "856097", "cardtraderId": "357554"},
+    "Origins - Sleeved Booster Pack": {"tcgplayerProductId": "635459", "mcmId": "847069", "cardtraderId": "330792"}
+  },
+  "OGS": {
+    "Origins - Proving Grounds Box Set": {"tcgplayerProductId": "635460", "mcmId": "845793", "cardtraderId": "330887"}
+  },
+  "PR": {
+    "Riftbound: League of Legends Arcane Box Set": {"tcgplayerProductId": "655495", "mcmId": "858985", "cardtraderId": "349090"}
+  },
+  "RAD": {
+    "Radiance - Booster Display": {"tcgplayerProductId": "711365", "mcmId": "897515", "cardtraderId": "374965", "scgId": "SLD-RIFT-BBX-RAD-EN", "miniaturemarketId": "019fd3c2d75e71769061cb8847480e8d"},
+    "Radiance - Booster Display Case": {"tcgplayerProductId": "711366", "mcmId": "897516", "cardtraderId": "374966", "scgId": "SLD-RIFT-BBX-RADCASE-EN"},
+    "Radiance - Booster Pack": {"tcgplayerProductId": "711362", "mcmId": "897512", "cardtraderId": "399489", "miniaturemarketId": "019fd3c2e3027048b7cb28dc3b8e2810"},
+    "Radiance - Nexus Night Promo Pack": {"tcgplayerProductId": "732873", "mcmId": "917622", "cardtraderId": "419090"},
+    "Radiance - Pre-Rift Event Kit": {"tcgplayerProductId": "711371", "mcmId": "897519"},
+    "Radiance - Pre-Rift Kit": {"tcgplayerProductId": "711370", "cardtraderId": "399491"},
+    "Radiance - Showdown Decks: Evelynn vs Seraphine": {"tcgplayerProductId": "711368", "mcmId": "897517", "cardtraderId": "399493"},
+    "Radiance - Sleeved Booster Pack": {"tcgplayerProductId": "711363", "mcmId": "897513", "cardtraderId": "399490"},
+    "Radiance - Vault Bundle": {"tcgplayerProductId": "711372", "mcmId": "897518", "cardtraderId": "399492", "miniaturemarketId": "019fd3c2fa6d73ff8ccabbf7da1f9e39"}
+  },
+  "RWB": {
+    "Riftbound: Worlds Bundle 2025": {"tcgplayerProductId": "658333", "mcmId": "862801", "cardtraderId": "353676"}
+  },
+  "SFD": {
+    "Riftbound: Bulk Runes": {"tcgplayerProductId": "678130", "mcmId": "873123", "cardtraderId": "372438", "miniaturemarketId": "019a79b8da107190a3c105389e11d87c"},
+    "Spiritforged - Booster Display": {"tcgplayerProductId": "661934", "mcmId": "860997", "cardtraderId": "346724", "scgId": "SLD-RIFT-BBX-SFD-EN", "miniaturemarketId": "019a79b894fc730385b8cab0ccd7d8ef"},
+    "Spiritforged - Booster Display Case": {"tcgplayerProductId": "661937", "mcmId": "860998", "cardtraderId": "361488"},
+    "Spiritforged - Booster Pack": {"tcgplayerProductId": "661954", "mcmId": "860999", "cardtraderId": "346723", "miniaturemarketId": "019a79b8a10873f8841950de1379ee60"},
+    "Spiritforged - Champion Deck (Fiora)": {"tcgplayerProductId": "661942", "mcmId": "861001", "cardtraderId": "346725", "scgId": "SLD-RIFT-INT-SFD-EN-FIORA"},
+    "Spiritforged - Champion Deck (Rumble)": {"tcgplayerProductId": "661939", "mcmId": "861000", "cardtraderId": "346726", "scgId": "SLD-RIFT-INT-SFD-EN-RUMBLE"},
+    "Spiritforged - Nexus Night Promo Pack": {"tcgplayerProductId": "680454", "mcmId": "872892", "cardtraderId": "374734"},
+    "Spiritforged - Pre-Rift Kit": {"tcgplayerProductId": "679041", "mcmId": "871891", "cardtraderId": "357555"},
+    "Spiritforged - Sleeved Booster Pack": {"tcgplayerProductId": "678766", "mcmId": "897496"}
+  },
+  "SGN": {
+    "Secret Garden Box": {"tcgplayerProductId": "710238", "cardtraderId": "402914"}
+  },
+  "T12025": {
+    "T1 Worlds Champion Player Bundle": {"tcgplayerProductId": "716007", "mcmId": "923937", "cardtraderId": "400776"}
+  },
+  "UNL": {
+    "Unleashed - Booster Display": {"tcgplayerProductId": "678150", "mcmId": "872923", "cardtraderId": "363127", "scgId": "SLD-RIFT-BBX-UNL-EN", "miniaturemarketId": "019c76fba85b717bae24875fe5dab748"},
+    "Unleashed - Booster Display Case": {"tcgplayerProductId": "678152", "mcmId": "879290", "cardtraderId": "363128", "scgId": "SLD-RIFT-BBX-UNLCASE-EN"},
+    "Unleashed - Booster Pack": {"tcgplayerProductId": "678149", "mcmId": "872949", "cardtraderId": "363129", "scgId": "SLD-RIFT-PCK-UNL-EN", "miniaturemarketId": "019c76fbb2237266b56aaaf306c73b41"},
+    "Unleashed - Champion Deck (Vex)": {"tcgplayerProductId": "678155", "mcmId": "877298", "cardtraderId": "363131", "scgId": "SLD-RIFT-STD-UNL-EN-VEX"},
+    "Unleashed - Champion Deck (Vi)": {"tcgplayerProductId": "678157", "mcmId": "877275", "cardtraderId": "363130", "scgId": "SLD-RIFT-STD-UNL-EN-VI"},
+    "Unleashed - Nexus Night Promo Pack": {"tcgplayerProductId": "695122", "mcmId": "889063", "cardtraderId": "389903"},
+    "Unleashed - Pre-Rift Kit": {"tcgplayerProductId": "678898", "mcmId": "872934", "cardtraderId": "363133"},
+    "Unleashed - Sleeved Booster Pack": {"tcgplayerProductId": "696523", "mcmId": "897511", "cardtraderId": "363132"},
+    "Unleashed - Vault Bundle": {"tcgplayerProductId": "678162", "mcmId": "877300", "cardtraderId": "363134"}
+  },
+  "VEN": {
+    "Vendetta - Booster Display": {"tcgplayerProductId": "693380", "mcmId": "888358", "cardtraderId": "374963", "scgId": "SLD-RIFT-BBX-VEN-EN", "miniaturemarketId": "019d683d4a3c71ff97f23bc494605ab3"},
+    "Vendetta - Booster Display Case": {"tcgplayerProductId": "693382", "mcmId": "888359", "cardtraderId": "374964", "scgId": "SLD-RIFT-BBX-VENCASE-EN"},
+    "Vendetta - Booster Pack": {"tcgplayerProductId": "693377", "mcmId": "888357", "cardtraderId": "379017", "miniaturemarketId": "019d683d4fc270a1b6c8abd3238ecc2a"},
+    "Vendetta - Nexus Night Promo Pack": {"tcgplayerProductId": "711001", "mcmId": "898171", "cardtraderId": "408707"},
+    "Vendetta - Pre-Rift Kit": {"tcgplayerProductId": "697969", "mcmId": "888354", "cardtraderId": "379020"},
+    "Vendetta - Showdown Decks: Zed vs Shen": {"tcgplayerProductId": "697971", "mcmId": "888360", "cardtraderId": "379019"},
+    "Vendetta - Sleeved Booster Pack": {"tcgplayerProductId": "710855", "mcmId": "888356"},
+    "Vendetta - Vault Bundle": {"tcgplayerProductId": "697970", "mcmId": "888355", "cardtraderId": "379018", "miniaturemarketId": "019d683d598671fc872ec93fe7b79556"}
+  }
+}

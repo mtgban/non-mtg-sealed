@@ -1,0 +1,76 @@
+code: SFD
+products:
+  'Riftbound: Bulk Runes':
+    identifiers:
+      tcgplayerProductId: "678130"
+      mcmId: "873123"
+      cardtraderId: "372438"
+      miniaturemarketId: "019a79b8da107190a3c105389e11d87c"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  'Riftbound: Bulk Runes Case':
+    identifiers:
+      tcgplayerProductId: "678131"
+  Spiritforged - Booster Display:
+    identifiers:
+      tcgplayerProductId: "661934"
+      mcmId: "860997"
+      cardtraderId: "346724"
+      scgId: "SLD-RIFT-BBX-SFD-EN"
+      miniaturemarketId: "019a79b894fc730385b8cab0ccd7d8ef"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  Spiritforged - Booster Display Case:
+    identifiers:
+      tcgplayerProductId: "661937"
+      mcmId: "860998"
+      cardtraderId: "361488"
+    proposed: [mcmId, cardtraderId]
+  Spiritforged - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "661954"
+      mcmId: "860999"
+      cardtraderId: "346723"
+      miniaturemarketId: "019a79b8a10873f8841950de1379ee60"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Spiritforged - Champion Deck (Fiora):
+    identifiers:
+      tcgplayerProductId: "661942"
+      mcmId: "861001"
+      cardtraderId: "346725"
+      scgId: "SLD-RIFT-INT-SFD-EN-FIORA"
+    proposed: [mcmId, cardtraderId, scgId]
+  Spiritforged - Champion Deck (Fiora) Display:
+    identifiers:
+      tcgplayerProductId: "661949"
+  Spiritforged - Champion Deck (Rumble):
+    identifiers:
+      tcgplayerProductId: "661939"
+      mcmId: "861000"
+      cardtraderId: "346726"
+      scgId: "SLD-RIFT-INT-SFD-EN-RUMBLE"
+    proposed: [mcmId, cardtraderId, scgId]
+  Spiritforged - Champion Deck (Rumble) Display:
+    identifiers:
+      tcgplayerProductId: "661948"
+  Spiritforged - Nexus Night Promo Pack:
+    identifiers:
+      tcgplayerProductId: "680454"
+      mcmId: "872892"
+      cardtraderId: "374734"
+    proposed: [mcmId, cardtraderId]
+  Spiritforged - Pre-Rift Event Kit:
+    identifiers:
+      tcgplayerProductId: "678690"
+  Spiritforged - Pre-Rift Kit:
+    identifiers:
+      tcgplayerProductId: "679041"
+      mcmId: "871891"
+      cardtraderId: "357555"
+    proposed: [mcmId, cardtraderId]
+  Spiritforged - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "678766"
+      mcmId: "897496"
+    proposed: [mcmId]
+  Spiritforged - Sleeved Booster Pack Art Bundle [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "690174"

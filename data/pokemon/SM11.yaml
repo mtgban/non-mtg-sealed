@@ -1,0 +1,107 @@
+code: SM11
+products:
+  Pale Moon GX Box:
+    identifiers:
+      tcgplayerProductId: "198528"
+      mcmId: "399594"
+      cardtraderId: "104741"
+    proposed: [mcmId, cardtraderId]
+  Porygon-Z GX Box:
+    identifiers:
+      tcgplayerProductId: "198521"
+      mcmId: "393962"
+      cardtraderId: "104740"
+    proposed: [mcmId, cardtraderId]
+  Power Partnership Tin [Garchomp & Giratina GX]:
+    identifiers:
+      tcgplayerProductId: "194737"
+  Power Partnership Tin [Lucario & Melmetal GX]:
+    identifiers:
+      tcgplayerProductId: "194736"
+      mcmId: "393977"
+      cardtraderId: "104509"
+    proposed: [mcmId, cardtraderId]
+  Power Partnership Tin [Mewtwo & Mew GX]:
+    identifiers:
+      tcgplayerProductId: "194735"
+      mcmId: "393972"
+      cardtraderId: "104505"
+    proposed: [mcmId, cardtraderId]
+  Power Partnership Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "195611"
+  Unified Minds 3 Pack Blister [Stakataka]:
+    identifiers:
+      tcgplayerProductId: "191884"
+      mcmId: "585910"
+    proposed: [mcmId]
+  Unified Minds 3 Pack Blister [Vikavolt]:
+    identifiers:
+      tcgplayerProductId: "191885"
+      mcmId: "585909"
+    proposed: [mcmId]
+  Unified Minds 3 Pack Hanger Box:
+    identifiers:
+      tcgplayerProductId: "232313"
+  Unified Minds Booster Box:
+    identifiers:
+      tcgplayerProductId: "191882"
+      mcmId: "377487"
+    proposed: [mcmId]
+  Unified Minds Booster Pack:
+    identifiers:
+      tcgplayerProductId: "191883"
+      mcmId: "377490"
+      cardtraderId: "105891"
+    proposed: [mcmId, cardtraderId]
+  Unified Minds Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "267046"
+  Unified Minds Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "193052"
+      mcmId: "377493"
+      cardtraderId: "105896"
+    proposed: [mcmId, cardtraderId]
+  Unified Minds Mini Pack:
+    identifiers:
+      tcgplayerProductId: "686509"
+  Unified Minds Premium Checklane Blister [Espeon]:
+    identifiers:
+      tcgplayerProductId: "229580"
+  Unified Minds Premium Checklane Blister [Umbreon]:
+    identifiers:
+      tcgplayerProductId: "229579"
+  Unified Minds Prerelease Kit:
+    identifiers:
+      tcgplayerProductId: "195612"
+      mcmId: "390202"
+      cardtraderId: "105895"
+    proposed: [mcmId, cardtraderId]
+  Unified Minds Single Pack Blister [Pikachu]:
+    identifiers:
+      tcgplayerProductId: "191886"
+  Unified Minds Single Pack Blister [Sudowoodo]:
+    identifiers:
+      tcgplayerProductId: "191887"
+  Unified Minds Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "656716"
+  Unified Minds Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276586"
+  Unified Minds Theme Deck - "Laser Focus" [Necrozma]:
+    identifiers:
+      tcgplayerProductId: "191889"
+      mcmId: "377481"
+      cardtraderId: "105893"
+    proposed: [mcmId, cardtraderId]
+  Unified Minds Theme Deck - "Soaring Storm" [Dragonite]:
+    identifiers:
+      tcgplayerProductId: "191888"
+      mcmId: "377484"
+      cardtraderId: "105894"
+    proposed: [mcmId, cardtraderId]
+  Unified Minds Theme Deck [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "194708"

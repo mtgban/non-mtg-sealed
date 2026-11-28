@@ -1,0 +1,7 @@
+code: CL-23323
+products:
+  Pokemon Trading Card Game Classic:
+    identifiers:
+      tcgplayerProductId: "518886"
+      cardtraderId: "269385"
+    proposed: [cardtraderId]

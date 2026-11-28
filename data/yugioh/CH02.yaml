@@ -1,0 +1,14 @@
+code: CH02
+products:
+  'THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition) Deck':
+    identifiers:
+      tcgplayerProductId: "663407"
+      mcmId: "864323"
+      cardtraderId: "364887"
+    proposed: [mcmId, cardtraderId]
+  'THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition) Deck Display':
+    identifiers:
+      tcgplayerProductId: "663418"
+      mcmId: "864324"
+      cardtraderId: "364888"
+    proposed: [mcmId, cardtraderId]

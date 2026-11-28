@@ -1,0 +1,17 @@
+code: PGLD
+products:
+  Premium Gold Display [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "81769"
+  Premium Gold Display [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "120448"
+  Premium Gold Mini-Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "79524"
+  Premium Gold Mini-Box Set [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "79523"
+  Premium Gold Mini-Box Set [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "120447"

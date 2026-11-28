@@ -1,0 +1,9 @@
+code: FAI
+products:
+  Uprising Blitz Deck - Fai:
+    identifiers:
+      tcgplayerProductId: "270510"
+      mcmId: "662677"
+      cardtraderId: "210029"
+      scgId: "SLD-FAB-INT-UPRBLITZ-EN-FAI"
+    proposed: [mcmId, cardtraderId, scgId]

@@ -1,0 +1,17 @@
+code: PHHY
+products:
+  Photon Hypernova - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "725267"
+  Photon Hypernova Booster Box:
+    identifiers:
+      tcgplayerProductId: "451303"
+      mcmId: "675892"
+      cardtraderId: "224140"
+    proposed: [mcmId, cardtraderId]
+  Photon Hypernova Booster Pack:
+    identifiers:
+      tcgplayerProductId: "451304"
+      mcmId: "675893"
+      cardtraderId: "224142"
+    proposed: [mcmId, cardtraderId]

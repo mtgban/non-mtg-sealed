@@ -1,0 +1,20 @@
+code: CORE
+products:
+  Clash of Rebellions Booster Box:
+    identifiers:
+      tcgplayerProductId: "101546"
+      mcmId: "283525"
+      cardtraderId: "104053"
+    proposed: [mcmId, cardtraderId]
+  Clash of Rebellions Booster Pack:
+    identifiers:
+      tcgplayerProductId: "101547"
+      mcmId: "283524"
+      cardtraderId: "104052"
+    proposed: [mcmId, cardtraderId]
+  'Clash of Rebellions: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "110438"
+  'Clash of Rebellions: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "170282"

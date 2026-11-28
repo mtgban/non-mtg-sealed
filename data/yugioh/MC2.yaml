@@ -1,0 +1,8 @@
+code: MC2
+products:
+  Master Collection Volume 2 Binder:
+    identifiers:
+      tcgplayerProductId: "173431"
+      mcmId: "262233"
+      cardtraderId: "103445"
+    proposed: [mcmId, cardtraderId]

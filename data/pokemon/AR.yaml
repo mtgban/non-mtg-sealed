@@ -1,0 +1,59 @@
+code: AR
+products:
+  Arceus 3 Pack Blister [Darkrai]:
+    identifiers:
+      tcgplayerProductId: "659591"
+  Arceus Blister Pack:
+    identifiers:
+      tcgplayerProductId: "617025"
+  Arceus Blister Pack (Happiny & Lopunny):
+    identifiers:
+      tcgplayerProductId: "645314"
+  Arceus Booster Box:
+    identifiers:
+      tcgplayerProductId: "98593"
+      mcmId: "271937"
+      cardtraderId: "105432"
+    proposed: [mcmId, cardtraderId]
+  Arceus Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98594"
+      mcmId: "271858"
+      cardtraderId: "105431"
+    proposed: [mcmId, cardtraderId]
+  Arceus Collector's Tin [Blue]:
+    identifiers:
+      tcgplayerProductId: "485830"
+      mcmId: "286913"
+      cardtraderId: "104595"
+    proposed: [mcmId, cardtraderId]
+  Arceus Collector's Tin [Green]:
+    identifiers:
+      tcgplayerProductId: "485829"
+      mcmId: "286912"
+      cardtraderId: "104594"
+    proposed: [mcmId, cardtraderId]
+  Arceus Poster Box:
+    identifiers:
+      tcgplayerProductId: "714416"
+      mcmId: "287082"
+      cardtraderId: "104660"
+    proposed: [mcmId, cardtraderId]
+  Arceus Poster Pack:
+    identifiers:
+      tcgplayerProductId: "714415"
+      mcmId: "287083"
+      cardtraderId: "104661"
+    proposed: [mcmId, cardtraderId]
+  Arceus Theme Deck - "Flamemaster":
+    identifiers:
+      tcgplayerProductId: "678179"
+      mcmId: "286601"
+      cardtraderId: "105433"
+    proposed: [mcmId, cardtraderId]
+  Arceus Theme Deck - "Stormshaper":
+    identifiers:
+      tcgplayerProductId: "678178"
+      mcmId: "286602"
+      cardtraderId: "105434"
+    proposed: [mcmId, cardtraderId]

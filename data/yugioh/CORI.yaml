@@ -1,0 +1,17 @@
+code: CORI
+products:
+  Chaos Origins Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "691167"
+      mcmId: "880078"
+      cardtraderId: "380911"
+    proposed: [mcmId, cardtraderId]
+  Chaos Origins Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "691168"
+      mcmId: "880077"
+      cardtraderId: "380914"
+    proposed: [mcmId, cardtraderId]
+  Chaos Origins Tuck Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "723372"

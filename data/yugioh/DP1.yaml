@@ -1,0 +1,20 @@
+code: DP1
+products:
+  Duelist Jaden Yuki and Chazz Princeton Booster Combo Pack:
+    identifiers:
+      tcgplayerProductId: "213401"
+  'Duelist Pack: Jaden Yuki Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213059"
+      mcmId: "611235"
+      cardtraderId: "208058"
+    proposed: [mcmId, cardtraderId]
+  'Duelist Pack: Jaden Yuki Booster Box [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "213058"
+  'Duelist Pack: Jaden Yuki Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "213056"
+  'Duelist Pack: Jaden Yuki Booster Pack [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "213057"

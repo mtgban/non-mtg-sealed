@@ -1,0 +1,9 @@
+code: G23389
+products:
+  Heavy Hitters Blitz Deck - Rhinar:
+    identifiers:
+      tcgplayerProductId: "532118"
+      mcmId: "760078"
+      cardtraderId: "272599"
+      scgId: "SLD-FAB-INT-HVYBLITZ-EN-RHINAR"
+    proposed: [mcmId, cardtraderId, scgId]

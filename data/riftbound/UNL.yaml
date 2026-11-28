@@ -1,0 +1,78 @@
+code: UNL
+products:
+  Unleashed - Booster Display:
+    identifiers:
+      tcgplayerProductId: "678150"
+      mcmId: "872923"
+      cardtraderId: "363127"
+      scgId: "SLD-RIFT-BBX-UNL-EN"
+      miniaturemarketId: "019c76fba85b717bae24875fe5dab748"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  Unleashed - Booster Display Case:
+    identifiers:
+      tcgplayerProductId: "678152"
+      mcmId: "879290"
+      cardtraderId: "363128"
+      scgId: "SLD-RIFT-BBX-UNLCASE-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Unleashed - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "678149"
+      mcmId: "872949"
+      cardtraderId: "363129"
+      scgId: "SLD-RIFT-PCK-UNL-EN"
+      miniaturemarketId: "019c76fbb2237266b56aaaf306c73b41"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  Unleashed - Champion Deck (Vex):
+    identifiers:
+      tcgplayerProductId: "678155"
+      mcmId: "877298"
+      cardtraderId: "363131"
+      scgId: "SLD-RIFT-STD-UNL-EN-VEX"
+    proposed: [mcmId, cardtraderId, scgId]
+  Unleashed - Champion Deck (Vex) Display:
+    identifiers:
+      tcgplayerProductId: "678153"
+  Unleashed - Champion Deck (Vi):
+    identifiers:
+      tcgplayerProductId: "678157"
+      mcmId: "877275"
+      cardtraderId: "363130"
+      scgId: "SLD-RIFT-STD-UNL-EN-VI"
+    proposed: [mcmId, cardtraderId, scgId]
+  Unleashed - Champion Deck (Vi) Display:
+    identifiers:
+      tcgplayerProductId: "678154"
+  Unleashed - Nexus Night Promo Pack:
+    identifiers:
+      tcgplayerProductId: "695122"
+      mcmId: "889063"
+      cardtraderId: "389903"
+    proposed: [mcmId, cardtraderId]
+  Unleashed - Pre-Rift Event Kit:
+    identifiers:
+      tcgplayerProductId: "678159"
+  Unleashed - Pre-Rift Kit:
+    identifiers:
+      tcgplayerProductId: "678898"
+      mcmId: "872934"
+      cardtraderId: "363133"
+    proposed: [mcmId, cardtraderId]
+  Unleashed - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "696523"
+      mcmId: "897511"
+      cardtraderId: "363132"
+    proposed: [mcmId, cardtraderId]
+  Unleashed - Sleeved Booster Pack Art Bundle [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "690175"
+  Unleashed - Vault Bundle:
+    identifiers:
+      tcgplayerProductId: "678162"
+      mcmId: "877300"
+      cardtraderId: "363134"
+    proposed: [mcmId, cardtraderId]
+  Unleashed - Vault Bundle Case:
+    identifiers:
+      tcgplayerProductId: "711445"

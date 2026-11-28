@@ -1,0 +1,26 @@
+code: CT06
+products:
+  '2009 Collectors Tin: Wave 1 - Ancient Fairy Dragon':
+    identifiers:
+      tcgplayerProductId: "206918"
+  '2009 Collectors Tin: Wave 1 - Power Tool Dragon':
+    identifiers:
+      tcgplayerProductId: "206916"
+  '2009 Collectors Tin: Wave 2 - Earthbound Immortal Wiraqocha Rasca':
+    identifiers:
+      tcgplayerProductId: "206929"
+  '2009 Collectors Tin: Wave 2 - Majestic Star Dragon':
+    identifiers:
+      tcgplayerProductId: "206927"
+  '2009 Exclusive Collectors Tin: Crow Hogan':
+    identifiers:
+      tcgplayerProductId: "206924"
+  '2009 Exclusive Collectors Tin: Jack Atlas':
+    identifiers:
+      tcgplayerProductId: "206923"
+  '2009 Exclusive Collectors Tin: Leo & Luna':
+    identifiers:
+      tcgplayerProductId: "206925"
+  '2009 Exclusive Collectors Tin: Yusei Fudo':
+    identifiers:
+      tcgplayerProductId: "206922"

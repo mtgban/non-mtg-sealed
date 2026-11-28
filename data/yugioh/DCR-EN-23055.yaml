@@ -1,0 +1,8 @@
+code: DCR-EN-23055
+products:
+  Dark Crisis Booster Pack (25th Anniversary Edition):
+    identifiers:
+      tcgplayerProductId: "487270"
+      mcmId: "708256"
+      cardtraderId: "269737"
+    proposed: [mcmId, cardtraderId]

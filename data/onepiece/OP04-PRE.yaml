@@ -1,0 +1,8 @@
+code: OP04-PRE
+products:
+  Kingdoms of Intrigue - Pre-Release Pack:
+    identifiers:
+      tcgplayerProductId: "516961"
+      mcmId: "729847"
+      cardtraderId: "268773"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,24 @@
+code: MPW
+products:
+  Mastery Pack Warrior Booster Box:
+    identifiers:
+      tcgplayerProductId: "690470"
+      mcmId: "883570"
+      cardtraderId: "385262"
+      scgId: "SLD-FAB-BBX-MPW-EN"
+      miniaturemarketId: "019f37fd3b0770dda7af85a7d311b6c0"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+  Mastery Pack Warrior Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "690473"
+      mcmId: "883571"
+      cardtraderId: "385263"
+      scgId: "SLD-FAB-BBX-MPWCASE-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  Mastery Pack Warrior Booster Pack:
+    identifiers:
+      tcgplayerProductId: "690471"
+      mcmId: "883572"
+      cardtraderId: "385261"
+      miniaturemarketId: "019f37fd447970498b8ab67bc939adca"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]

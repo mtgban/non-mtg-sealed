@@ -1,0 +1,14 @@
+code: ST-12
+products:
+  'Starter Deck 12: Zoro and Sanji':
+    identifiers:
+      tcgplayerProductId: "536585"
+      mcmId: "750521"
+      cardtraderId: "280674"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 12: Zoro and Sanji Display':
+    identifiers:
+      tcgplayerProductId: "536586"
+  'Starter Deck 12: Zoro and Sanji Display Case':
+    identifiers:
+      tcgplayerProductId: "536587"

@@ -1,0 +1,42 @@
+code: OP06
+products:
+  Double Pack Set Volume 3:
+    identifiers:
+      tcgplayerProductId: "541542"
+      mcmId: "752999"
+      cardtraderId: "282831"
+    proposed: [mcmId, cardtraderId]
+  Double Pack Set Volume 3 Display:
+    identifiers:
+      tcgplayerProductId: "541543"
+  Double Pack Set Volume 3 Display Case:
+    identifiers:
+      tcgplayerProductId: "541544"
+  Special DON!! Card Pack DP-03:
+    identifiers:
+      tcgplayerProductId: "543906"
+      mcmId: "764460"
+      cardtraderId: "291314"
+    proposed: [mcmId, cardtraderId]
+  Wings of the Captain - Booster Box:
+    identifiers:
+      tcgplayerProductId: "515080"
+      mcmId: "741105"
+    proposed: [mcmId]
+  Wings of the Captain - Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "515081"
+      mcmId: "741106"
+      cardtraderId: "296493"
+    proposed: [mcmId, cardtraderId]
+  Wings of the Captain - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "515077"
+      mcmId: "741104"
+    proposed: [mcmId]
+  Wings of the Captain - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "543371"
+      mcmId: "750519"
+      cardtraderId: "296507"
+    proposed: [mcmId, cardtraderId]

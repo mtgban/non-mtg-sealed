@@ -1,0 +1,7 @@
+code: KSU
+products:
+  'Hero Decks: Welcome to Rathe - Katsu [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "224718"
+      scgId: "SLD-FAB-INT-KSU-EN"
+    proposed: [scgId]

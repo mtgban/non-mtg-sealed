@@ -1,0 +1,20 @@
+code: TLM
+products:
+  The Lost Millennium Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "173423"
+  The Lost Millennium Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "173422"
+  The Lost Millennium Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "158801"
+  The Lost Millennium Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "173424"
+  'The Lost Millennium: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "57214"
+  'The Lost Millennium: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "173425"

@@ -1,0 +1,29 @@
+code: HL
+products:
+  Hidden Legends Booster Box:
+    identifiers:
+      tcgplayerProductId: "98596"
+      mcmId: "271914"
+      cardtraderId: "105265"
+    proposed: [mcmId, cardtraderId]
+  Hidden Legends Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98595"
+      mcmId: "271845"
+      cardtraderId: "105264"
+    proposed: [mcmId, cardtraderId]
+  Hidden Legends Theme Deck - "Forest Guardian" [Dark Celebi]:
+    identifiers:
+      tcgplayerProductId: "215765"
+      mcmId: "286521"
+      cardtraderId: "105267"
+    proposed: [mcmId, cardtraderId]
+  Hidden Legends Theme Deck - "Wish Maker" [Jirachi]:
+    identifiers:
+      tcgplayerProductId: "215766"
+      mcmId: "286520"
+      cardtraderId: "105266"
+    proposed: [mcmId, cardtraderId]
+  Hidden Legends Theme Deck Display:
+    identifiers:
+      tcgplayerProductId: "530143"

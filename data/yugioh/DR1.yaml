@@ -1,0 +1,13 @@
+code: DR1
+products:
+  Dark Revelation 1 - Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "57186"
+      mcmId: "714587"
+    proposed: [mcmId]
+  Dark Revelation 1 - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "216731"
+      mcmId: "230024"
+      cardtraderId: "103414"
+    proposed: [mcmId, cardtraderId]

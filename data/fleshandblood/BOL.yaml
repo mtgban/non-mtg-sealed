@@ -1,0 +1,8 @@
+code: BOL
+products:
+  Monarch Blitz Deck - Boltyn:
+    identifiers:
+      tcgplayerProductId: "237756"
+      mcmId: "605093"
+      scgId: "SLD-FAB-INT-MONBLITZ-EN-BOLTYN"
+    proposed: [mcmId, scgId]

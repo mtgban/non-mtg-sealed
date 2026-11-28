@@ -1,0 +1,56 @@
+code: G22880
+products:
+  Play! Pokemon Prize Pack Series Eight:
+    identifiers:
+      tcgplayerProductId: "670914"
+      mcmId: "864450"
+      cardtraderId: "364858"
+    proposed: [mcmId, cardtraderId]
+  Play! Pokemon Prize Pack Series Five:
+    identifiers:
+      tcgplayerProductId: "577596"
+      mcmId: "781903"
+      cardtraderId: "295803"
+    proposed: [mcmId, cardtraderId]
+  Play! Pokemon Prize Pack Series Four:
+    identifiers:
+      tcgplayerProductId: "551628"
+      mcmId: "754820"
+      cardtraderId: "277449"
+    proposed: [mcmId, cardtraderId]
+  Play! Pokemon Prize Pack Series Nine:
+    identifiers:
+      tcgplayerProductId: "704373"
+      mcmId: "891798"
+      cardtraderId: "402411"
+    proposed: [mcmId, cardtraderId]
+  Play! Pokemon Prize Pack Series One:
+    identifiers:
+      tcgplayerProductId: "482138"
+      mcmId: "684414"
+      cardtraderId: "239994"
+    proposed: [mcmId, cardtraderId]
+  Play! Pokemon Prize Pack Series Seven:
+    identifiers:
+      tcgplayerProductId: "649191"
+      mcmId: "835301"
+      cardtraderId: "341802"
+    proposed: [mcmId, cardtraderId]
+  Play! Pokemon Prize Pack Series Six:
+    identifiers:
+      tcgplayerProductId: "639713"
+      mcmId: "810714"
+      cardtraderId: "321752"
+    proposed: [mcmId, cardtraderId]
+  Play! Pokemon Prize Pack Series Three:
+    identifiers:
+      tcgplayerProductId: "517551"
+      mcmId: "725451"
+      cardtraderId: "258700"
+    proposed: [mcmId, cardtraderId]
+  Play! Pokemon Prize Pack Series Two:
+    identifiers:
+      tcgplayerProductId: "488324"
+      mcmId: "702148"
+      cardtraderId: "243540"
+    proposed: [mcmId, cardtraderId]

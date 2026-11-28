@@ -1,0 +1,14 @@
+code: BLHR
+products:
+  'Battles of Legend: Hero''s Revenge Booster Box':
+    identifiers:
+      tcgplayerProductId: "191344"
+      mcmId: "373182"
+      cardtraderId: "104383"
+    proposed: [mcmId, cardtraderId]
+  'Battles of Legend: Hero''s Revenge Booster Pack':
+    identifiers:
+      tcgplayerProductId: "191345"
+      mcmId: "373185"
+      cardtraderId: "104382"
+    proposed: [mcmId, cardtraderId]

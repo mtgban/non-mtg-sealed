@@ -1,0 +1,8 @@
+code: G23479
+products:
+  Part the Mistveil Blitz Deck - Zen:
+    identifiers:
+      tcgplayerProductId: "543927"
+      mcmId: "773479"
+      cardtraderId: "283388"
+    proposed: [mcmId, cardtraderId]

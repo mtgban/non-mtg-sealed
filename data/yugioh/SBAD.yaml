@@ -1,0 +1,13 @@
+code: SBAD
+products:
+  'Speed Duel: Attack from the Deep Booster Box':
+    identifiers:
+      tcgplayerProductId: "186111"
+      mcmId: "371539"
+    proposed: [mcmId]
+  'Speed Duel: Attack from the Deep Booster Pack':
+    identifiers:
+      tcgplayerProductId: "186112"
+      mcmId: "371540"
+      cardtraderId: "104380"
+    proposed: [mcmId, cardtraderId]

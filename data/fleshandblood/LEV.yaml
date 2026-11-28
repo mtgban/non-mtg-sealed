@@ -1,0 +1,8 @@
+code: LEV
+products:
+  Monarch Blitz Deck - Levia:
+    identifiers:
+      tcgplayerProductId: "237755"
+      mcmId: "605095"
+      scgId: "SLD-FAB-INT-MONBLITZ-EN-LEVIA"
+    proposed: [mcmId, scgId]

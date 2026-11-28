@@ -1,0 +1,20 @@
+code: JOTL
+products:
+  Judgment of the Light - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "725099"
+  Judgment of the Light - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "70752"
+      mcmId: "263269"
+      cardtraderId: "103921"
+    proposed: [mcmId, cardtraderId]
+  Judgment of the Light - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "70753"
+  Judgment of the Light - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "71459"
+  Judgment of the Light - Deluxe Edition Monster Box:
+    identifiers:
+      tcgplayerProductId: "70754"

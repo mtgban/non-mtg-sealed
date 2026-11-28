@@ -1,0 +1,17 @@
+code: BROL
+products:
+  Brothers of Legend Blister Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "270748"
+  Brothers of Legend Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "243710"
+      mcmId: "574175"
+      cardtraderId: "163534"
+    proposed: [mcmId, cardtraderId]
+  Brothers of Legend Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "243711"
+      mcmId: "574177"
+      cardtraderId: "163536"
+    proposed: [mcmId, cardtraderId]

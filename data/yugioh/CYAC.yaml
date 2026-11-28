@@ -1,0 +1,17 @@
+code: CYAC
+products:
+  Cyberstorm Access - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "725261"
+  Cyberstorm Access Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "484142"
+      mcmId: "690505"
+      cardtraderId: "237203"
+    proposed: [mcmId, cardtraderId]
+  Cyberstorm Access Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "484141"
+      mcmId: "690504"
+      cardtraderId: "237204"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,12 @@
+code: AHA
+products:
+  'Armory Deck Origins: Hala':
+    identifiers:
+      tcgplayerProductId: "677329"
+      mcmId: "878700"
+      cardtraderId: "385307"
+      scgId: "SLD-FAB-ARM-AHA-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Armory Deck Origins: Hala Case':
+    identifiers:
+      tcgplayerProductId: "677330"

@@ -1,0 +1,25 @@
+code: MISC
+products:
+  24k Gold Plated Ingot Set - Exodia The Forbidden One (Limited Edition):
+    identifiers:
+      tcgplayerProductId: "616823"
+  'Masterpiece Series: Platinum Blue-Eyes White Dragon':
+    identifiers:
+      tcgplayerProductId: "247327"
+      mcmId: "576923"
+      cardtraderId: "171055"
+    proposed: [mcmId, cardtraderId]
+  'Masterpiece Series: Platinum Dark Magician':
+    identifiers:
+      tcgplayerProductId: "528671"
+      mcmId: "740220"
+    proposed: [mcmId]
+  'Special Card: Dark Magician Girl':
+    identifiers:
+      tcgplayerProductId: "247494"
+  Stainless Steel Egyptian God Cards:
+    identifiers:
+      tcgplayerProductId: "554800"
+      mcmId: "760307"
+      cardtraderId: "282033"
+    proposed: [mcmId, cardtraderId]

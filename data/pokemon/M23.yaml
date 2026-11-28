@@ -1,0 +1,8 @@
+code: M23
+products:
+  McDonald's 2023 Match & Battle Pack:
+    identifiers:
+      tcgplayerProductId: "516527"
+      mcmId: "725417"
+      cardtraderId: "271131"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,14 @@
+code: MIL1
+products:
+  Millennium Pack - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "115951"
+      mcmId: "288432"
+      cardtraderId: "104091"
+    proposed: [mcmId, cardtraderId]
+  Millennium Pack - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "115952"
+      mcmId: "288431"
+      cardtraderId: "104090"
+    proposed: [mcmId, cardtraderId]

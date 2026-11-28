@@ -1,0 +1,17 @@
+code: HISU
+products:
+  Hidden Summoners - Blister Pack:
+    identifiers:
+      tcgplayerProductId: "725259"
+  Hidden Summoners Booster Box:
+    identifiers:
+      tcgplayerProductId: "176961"
+      mcmId: "363253"
+      cardtraderId: "104351"
+    proposed: [mcmId, cardtraderId]
+  Hidden Summoners Booster Pack:
+    identifiers:
+      tcgplayerProductId: "176962"
+      mcmId: "363254"
+      cardtraderId: "104350"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,8 @@
+code: WSUP
+products:
+  Yu-Gi-Oh! World Superstars Booster Box:
+    identifiers:
+      tcgplayerProductId: "97841"
+  Yu-Gi-Oh! World Superstars Booster Pack:
+    identifiers:
+      tcgplayerProductId: "97842"

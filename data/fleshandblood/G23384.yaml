@@ -1,0 +1,9 @@
+code: G23384
+products:
+  Heavy Hitters Blitz Deck - Kassai:
+    identifiers:
+      tcgplayerProductId: "531963"
+      mcmId: "760074"
+      cardtraderId: "270690"
+      scgId: "SLD-FAB-INT-HVYBLITZ-EN-KASSAI"
+    proposed: [mcmId, cardtraderId, scgId]

@@ -1,0 +1,143 @@
+code: SVI
+products:
+  Scarlet & Violet 3 Pack Blister [Arcanine]:
+    identifiers:
+      tcgplayerProductId: "478761"
+      mcmId: "692097"
+      cardtraderId: "237284"
+    proposed: [mcmId, cardtraderId]
+  Scarlet & Violet 3 Pack Blister [Dondozo]:
+    identifiers:
+      tcgplayerProductId: "478762"
+      mcmId: "692098"
+      cardtraderId: "237286"
+    proposed: [mcmId, cardtraderId]
+  Scarlet & Violet 3 Pack Blister [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "478763"
+  Scarlet & Violet Booster Box:
+    identifiers:
+      tcgplayerProductId: "476452"
+      mcmId: "692092"
+    proposed: [mcmId]
+  Scarlet & Violet Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "476453"
+      mcmId: "692095"
+      cardtraderId: "323580"
+    proposed: [mcmId, cardtraderId]
+  Scarlet & Violet Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "478258"
+      mcmId: "692096"
+      cardtraderId: "237241"
+    proposed: [mcmId, cardtraderId]
+  Scarlet & Violet Booster Pack:
+    identifiers:
+      tcgplayerProductId: "476451"
+      mcmId: "692088"
+      cardtraderId: "237243"
+    proposed: [mcmId, cardtraderId]
+  Scarlet & Violet Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "478759"
+  Scarlet & Violet Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "478253"
+      mcmId: "692099"
+      cardtraderId: "417561"
+    proposed: [mcmId, cardtraderId]
+  Scarlet & Violet Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "478254"
+  Scarlet & Violet Build & Battle Stadium:
+    identifiers:
+      tcgplayerProductId: "478257"
+  Scarlet & Violet Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "488776"
+      mcmId: "692105"
+    proposed: [mcmId]
+  Scarlet & Violet Elite Trainer Box [Koraidon]:
+    identifiers:
+      tcgplayerProductId: "478335"
+      mcmId: "692101"
+      cardtraderId: "237251"
+    proposed: [mcmId, cardtraderId]
+  Scarlet & Violet Elite Trainer Box [Miraidon]:
+    identifiers:
+      tcgplayerProductId: "478336"
+      mcmId: "692102"
+      cardtraderId: "237248"
+    proposed: [mcmId, cardtraderId]
+  Scarlet & Violet Elite Trainer Boxes [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "489369"
+  Scarlet & Violet Fun Pack:
+    identifiers:
+      tcgplayerProductId: "530121"
+      mcmId: "692090"
+      cardtraderId: "311949"
+    proposed: [mcmId, cardtraderId]
+  Scarlet & Violet Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "649407"
+  Scarlet & Violet Pokemon Center Elite Trainer Box (Exclusive) [Koraidon]:
+    identifiers:
+      tcgplayerProductId: "478758"
+      mcmId: "692103"
+      cardtraderId: "237253"
+    proposed: [mcmId, cardtraderId]
+  Scarlet & Violet Pokemon Center Elite Trainer Box (Exclusive) [Miraidon]:
+    identifiers:
+      tcgplayerProductId: "478756"
+      mcmId: "692104"
+      cardtraderId: "237255"
+    proposed: [mcmId, cardtraderId]
+  Scarlet & Violet Premium Checklane Blister [Gengar]:
+    identifiers:
+      tcgplayerProductId: "479328"
+      mcmId: "695517"
+      cardtraderId: "237290"
+    proposed: [mcmId, cardtraderId]
+  Scarlet & Violet Premium Checklane Blister [Hisuian Arcanine]:
+    identifiers:
+      tcgplayerProductId: "497166"
+  Scarlet & Violet Premium Checklane Blister [Hisuian Zoroark]:
+    identifiers:
+      tcgplayerProductId: "497167"
+  Scarlet & Violet Premium Checklane Blister [Machamp]:
+    identifiers:
+      tcgplayerProductId: "479330"
+      mcmId: "695518"
+      cardtraderId: "237291"
+    proposed: [mcmId, cardtraderId]
+  Scarlet & Violet Premium Checklane Blister [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "479331"
+  Scarlet & Violet Single Pack Blister [Espathra]:
+    identifiers:
+      tcgplayerProductId: "478766"
+  Scarlet & Violet Single Pack Blister [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "478767"
+  Scarlet & Violet Single Pack Blister [Spidops]:
+    identifiers:
+      tcgplayerProductId: "478765"
+  Scarlet & Violet Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "600076"
+      mcmId: "692094"
+    proposed: [mcmId]
+  Scarlet & Violet Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "478273"
+      mcmId: "692091"
+      cardtraderId: "237246"
+    proposed: [mcmId, cardtraderId]
+  Scarlet & Violet Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "478274"
+  Scarlet & Violet Sleeved Booster Pack Bundle [Set of 8]:
+    identifiers:
+      tcgplayerProductId: "478275"

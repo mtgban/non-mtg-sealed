@@ -1,0 +1,11 @@
+code: PWCP
+products:
+  Pikachu World Collection Promo Set:
+    identifiers:
+      tcgplayerProductId: "161757"
+  Pikachu World Collection Promo Set (2010):
+    identifiers:
+      tcgplayerProductId: "215162"
+  Pikachu World Collection Promo Set (2010) (Green):
+    identifiers:
+      tcgplayerProductId: "215164"

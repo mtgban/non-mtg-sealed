@@ -1,0 +1,21 @@
+code: EVR
+products:
+  Everfest Booster Box Case [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "255918"
+      scgId: "SLD-FAB-BBX-EVRCASE-EN-1ST"
+    proposed: [scgId]
+  Everfest Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "255919"
+      mcmId: "605104"
+      cardtraderId: "200368"
+      scgId: "SLD-FAB-BBX-EVR-EN-1ST"
+    proposed: [mcmId, cardtraderId, scgId]
+  Everfest Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "255920"
+      mcmId: "605105"
+      cardtraderId: "200369"
+      scgId: "SLD-FAB-PCK-EVR-EN-1ST"
+    proposed: [mcmId, cardtraderId, scgId]

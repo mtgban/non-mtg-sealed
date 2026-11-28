@@ -1,0 +1,18 @@
+code: EB01
+products:
+  Memorial Collection - Booster Box:
+    identifiers:
+      tcgplayerProductId: "521161"
+      mcmId: "750063"
+    proposed: [mcmId]
+  Memorial Collection - Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "521162"
+      mcmId: "750065"
+      cardtraderId: "296492"
+    proposed: [mcmId, cardtraderId]
+  Memorial Collection - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "521160"
+      mcmId: "750064"
+    proposed: [mcmId]

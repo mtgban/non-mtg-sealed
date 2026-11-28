@@ -1,0 +1,20 @@
+code: SUDA
+products:
+  Supreme Darkness Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "586046"
+      mcmId: "790024"
+      cardtraderId: "302347"
+    proposed: [mcmId, cardtraderId]
+  Supreme Darkness Booster Box [1st Edition] Mini Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "620233"
+  Supreme Darkness Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "586047"
+      mcmId: "790022"
+      cardtraderId: "302351"
+    proposed: [mcmId, cardtraderId]
+  Supreme Darkness Sleeved Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "620234"

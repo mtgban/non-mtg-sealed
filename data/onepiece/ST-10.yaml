@@ -1,0 +1,14 @@
+code: ST-10
+products:
+  'Ultra Deck: The Three Captains':
+    identifiers:
+      tcgplayerProductId: "502982"
+      mcmId: "714451"
+      cardtraderId: "249394"
+    proposed: [mcmId, cardtraderId]
+  'Ultra Deck: The Three Captains Display':
+    identifiers:
+      tcgplayerProductId: "502983"
+  'Ultra Deck: The Three Captains Display Case':
+    identifiers:
+      tcgplayerProductId: "502984"

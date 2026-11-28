@@ -1,0 +1,29 @@
+code: BS
+products:
+  Base Set Booster Box [Revised Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "185731"
+      mcmId: "271824"
+      cardtraderId: "105161"
+    proposed: [mcmId, cardtraderId]
+  Base Set Booster Pack [Revised Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "138130"
+      mcmId: "271823"
+      cardtraderId: "105159"
+    proposed: [mcmId, cardtraderId]
+  Base Set Theme Deck - "Blackout" (Revised Base Set Reprint Run):
+    identifiers:
+      tcgplayerProductId: "136401"
+  Base Set Theme Deck - "Brushfire" (Revised Base Set Reprint Run):
+    identifiers:
+      tcgplayerProductId: "136403"
+  Base Set Theme Deck - "Overgrowth" (Revised Base Set Reprint Run):
+    identifiers:
+      tcgplayerProductId: "136404"
+  Base Set Theme Deck - "Zap!" (Revised Base Set Reprint Run):
+    identifiers:
+      tcgplayerProductId: "136402"
+  Pokemon 2-Player Starter Set (Revised Base Set Reprint Run):
+    identifiers:
+      tcgplayerProductId: "136400"

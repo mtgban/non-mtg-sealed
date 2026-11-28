@@ -1,0 +1,88 @@
+code: HIF
+products:
+  Hidden Fates Booster Pack:
+    identifiers:
+      tcgplayerProductId: "198634"
+      mcmId: "381201"
+      cardtraderId: "105901"
+    proposed: [mcmId, cardtraderId]
+  Hidden Fates Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "545766"
+  Hidden Fates Collection [Charizard GX]:
+    identifiers:
+      tcgplayerProductId: "205159"
+      mcmId: "560793"
+      cardtraderId: "200806"
+    proposed: [mcmId, cardtraderId]
+  Hidden Fates Collection [Gyarados GX]:
+    identifiers:
+      tcgplayerProductId: "205160"
+      mcmId: "570350"
+      cardtraderId: "200807"
+    proposed: [mcmId, cardtraderId]
+  Hidden Fates Collection [Raichu GX]:
+    identifiers:
+      tcgplayerProductId: "205161"
+      mcmId: "399614"
+      cardtraderId: "105911"
+    proposed: [mcmId, cardtraderId]
+  Hidden Fates Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "194729"
+      mcmId: "381198"
+      cardtraderId: "105912"
+    proposed: [mcmId, cardtraderId]
+  Hidden Fates Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "648466"
+      mcmId: "690875"
+    proposed: [mcmId]
+  Hidden Fates Pin Collection [Mew]:
+    identifiers:
+      tcgplayerProductId: "193439"
+  Hidden Fates Pin Collection [Mewtwo]:
+    identifiers:
+      tcgplayerProductId: "193440"
+  Hidden Fates Poke Ball Collection [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "198525"
+  Hidden Fates Poke Ball Collection [Shiny Metagross]:
+    identifiers:
+      tcgplayerProductId: "198524"
+  Hidden Fates Poke Ball Collection [Shiny Zoroark]:
+    identifiers:
+      tcgplayerProductId: "198523"
+  Hidden Fates Premium Powers Collection:
+    identifiers:
+      tcgplayerProductId: "206302"
+      mcmId: "399599"
+      cardtraderId: "105905"
+    proposed: [mcmId, cardtraderId]
+  Hidden Fates Tin [Charizard GX]:
+    identifiers:
+      tcgplayerProductId: "193437"
+      mcmId: "381213"
+      cardtraderId: "105902"
+    proposed: [mcmId, cardtraderId]
+  Hidden Fates Tin [Gyarados GX]:
+    identifiers:
+      tcgplayerProductId: "193436"
+      mcmId: "381210"
+      cardtraderId: "105903"
+    proposed: [mcmId, cardtraderId]
+  Hidden Fates Tin [Raichu GX]:
+    identifiers:
+      tcgplayerProductId: "193438"
+      mcmId: "381216"
+      cardtraderId: "105904"
+    proposed: [mcmId, cardtraderId]
+  Hidden Fates Tin [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "213476"
+  Hidden Fates Ultra-Premium Collection:
+    identifiers:
+      tcgplayerProductId: "199466"
+      mcmId: "412289"
+      cardtraderId: "105908"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,16 @@
+code: DCR
+products:
+  Double Crisis Booster Pack:
+    identifiers:
+      tcgplayerProductId: "229226"
+      mcmId: "282553"
+      cardtraderId: "105639"
+    proposed: [mcmId, cardtraderId]
+  'Double Crisis: Team Aqua Blister':
+    identifiers:
+      tcgplayerProductId: "97765"
+      mcmId: "586387"
+    proposed: [mcmId]
+  'Double Crisis: Team Magma Blister':
+    identifiers:
+      tcgplayerProductId: "97764"

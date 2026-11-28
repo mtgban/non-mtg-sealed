@@ -1,0 +1,8 @@
+code: SDZW
+products:
+  Zombie World Structure Deck:
+    identifiers:
+      tcgplayerProductId: "158877"
+      mcmId: "254268"
+      cardtraderId: "103573"
+    proposed: [mcmId, cardtraderId]

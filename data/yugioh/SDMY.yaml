@@ -1,0 +1,7 @@
+code: SDMY
+products:
+  Yugi Muto Structure Deck:
+    identifiers:
+      tcgplayerProductId: "123798"
+      mcmId: "293028"
+    proposed: [mcmId]

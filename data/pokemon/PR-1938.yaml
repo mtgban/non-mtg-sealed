@@ -1,0 +1,8 @@
+code: PR-1938
+products:
+  Premium Trainer's XY Collection:
+    identifiers:
+      tcgplayerProductId: "148226"
+      mcmId: "311265"
+      cardtraderId: "104737"
+    proposed: [mcmId, cardtraderId]

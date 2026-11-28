@@ -1,0 +1,23 @@
+code: FOTB
+products:
+  Force of the Breaker - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "27399"
+  Force of the Breaker - Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "189795"
+  Force of the Breaker - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "189796"
+  Force of the Breaker - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "27410"
+  'Force of the Breaker: Special Edition':
+    identifiers:
+      tcgplayerProductId: "528779"
+      mcmId: "254336"
+      cardtraderId: "103501"
+    proposed: [mcmId, cardtraderId]
+  'Force of the Breaker: Special Edition Blister Pack':
+    identifiers:
+      tcgplayerProductId: "528780"

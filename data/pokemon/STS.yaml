@@ -1,0 +1,122 @@
+code: STS
+products:
+  'Battle Arena Decks: Keldeo EX vs Rayquaza EX':
+    identifiers:
+      tcgplayerProductId: "123439"
+  Battle Heart Tin [Magearna EX]:
+    identifiers:
+      tcgplayerProductId: "123440"
+      mcmId: "293306"
+      cardtraderId: "104605"
+    proposed: [mcmId, cardtraderId]
+  Battle Heart Tin [Pikachu EX]:
+    identifiers:
+      tcgplayerProductId: "123441"
+      mcmId: "293305"
+      cardtraderId: "104604"
+    proposed: [mcmId, cardtraderId]
+  Battle Heart Tin [Volcanion EX]:
+    identifiers:
+      tcgplayerProductId: "123442"
+      mcmId: "293307"
+      cardtraderId: "104606"
+    proposed: [mcmId, cardtraderId]
+  Hoopa EX Challenge Box:
+    identifiers:
+      tcgplayerProductId: "693146"
+      cardtraderId: "106820"
+    proposed: [cardtraderId]
+  Legendary Battle Decks [Articuno]:
+    identifiers:
+      tcgplayerProductId: "177155"
+      mcmId: "294701"
+      cardtraderId: "104491"
+    proposed: [mcmId, cardtraderId]
+  Legendary Battle Decks [Moltres]:
+    identifiers:
+      tcgplayerProductId: "177156"
+      mcmId: "294702"
+      cardtraderId: "104492"
+    proposed: [mcmId, cardtraderId]
+  Legendary Battle Decks [Set of 3]:
+    identifiers:
+      tcgplayerProductId: "200569"
+  Legendary Battle Decks [Zapdos]:
+    identifiers:
+      tcgplayerProductId: "177157"
+      mcmId: "294700"
+      cardtraderId: "104490"
+    proposed: [mcmId, cardtraderId]
+  Mega Gyarados Collection Box:
+    identifiers:
+      tcgplayerProductId: "177529"
+  Steam Siege 3 Pack Blister [Azelf]:
+    identifiers:
+      tcgplayerProductId: "120704"
+      mcmId: "586339"
+    proposed: [mcmId]
+  Steam Siege 3 Pack Blister [Rayquaza]:
+    identifiers:
+      tcgplayerProductId: "120705"
+      mcmId: "586338"
+    proposed: [mcmId]
+  Steam Siege Booster Box:
+    identifiers:
+      tcgplayerProductId: "120076"
+      mcmId: "290088"
+      cardtraderId: "105721"
+    proposed: [mcmId, cardtraderId]
+  Steam Siege Booster Pack:
+    identifiers:
+      tcgplayerProductId: "130013"
+      mcmId: "290087"
+      cardtraderId: "105720"
+    proposed: [mcmId, cardtraderId]
+  Steam Siege Collectible Pin 3 Pack Blister [Shiny Mega Gardevoir]:
+    identifiers:
+      tcgplayerProductId: "120707"
+  Steam Siege Collectible Pin 3 Pack Blister [Volcanion]:
+    identifiers:
+      tcgplayerProductId: "120706"
+  Steam Siege Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "120697"
+      mcmId: "290089"
+      cardtraderId: "105725"
+    proposed: [mcmId, cardtraderId]
+  Steam Siege Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "696115"
+  Steam Siege Prerelease Kit:
+    identifiers:
+      tcgplayerProductId: "121393"
+  Steam Siege Single Pack Blister [Floette]:
+    identifiers:
+      tcgplayerProductId: "120703"
+  Steam Siege Single Pack Blister [Lucario]:
+    identifiers:
+      tcgplayerProductId: "120702"
+  Steam Siege Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "656718"
+  Steam Siege Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276599"
+  Steam Siege Theme Deck - "Gears of Fire" [Volcanion]:
+    identifiers:
+      tcgplayerProductId: "120698"
+      mcmId: "293303"
+      cardtraderId: "105722"
+    proposed: [mcmId, cardtraderId]
+  Steam Siege Theme Deck - "Ring of Lightning" [Hoopa]:
+    identifiers:
+      tcgplayerProductId: "120699"
+      mcmId: "293304"
+      cardtraderId: "105723"
+    proposed: [mcmId, cardtraderId]
+  XY Steam Siege Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "268448"
+      mcmId: "926226"
+      cardtraderId: "424064"
+    proposed: [mcmId, cardtraderId]

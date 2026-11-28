@@ -1,0 +1,14 @@
+code: PP02
+products:
+  Premium Pack 2 Booster Box:
+    identifiers:
+      tcgplayerProductId: "57238"
+      mcmId: "263229"
+      cardtraderId: "103553"
+    proposed: [mcmId, cardtraderId]
+  Premium Pack 2 Booster Pack:
+    identifiers:
+      tcgplayerProductId: "177540"
+      mcmId: "230030"
+      cardtraderId: "103552"
+    proposed: [mcmId, cardtraderId]

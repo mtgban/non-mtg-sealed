@@ -1,0 +1,80 @@
+code: "3"
+products:
+  'Disney Lorcana: Into the Inklands Booster Box':
+    identifiers:
+      tcgplayerProductId: "531521"
+      mcmId: "748253"
+      cardtraderId: "272384"
+      scgId: "SLD-LOR-BBX-003-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Into the Inklands Booster Box Case':
+    identifiers:
+      tcgplayerProductId: "531522"
+      mcmId: "748254"
+      cardtraderId: "272386"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Into the Inklands Booster Pack':
+    identifiers:
+      tcgplayerProductId: "531523"
+      mcmId: "748255"
+      cardtraderId: "272392"
+      scgId: "SLD-LOR-PCK-003-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Into the Inklands Bundle':
+    identifiers:
+      tcgplayerProductId: "614148"
+  'Disney Lorcana: Into the Inklands Gift Set':
+    identifiers:
+      tcgplayerProductId: "531528"
+      mcmId: "748257"
+      cardtraderId: "272388"
+      scgId: "SLD-LOR-BXS-003-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Into the Inklands Illumineer''s Trove':
+    identifiers:
+      tcgplayerProductId: "531524"
+      mcmId: "748258"
+      cardtraderId: "272387"
+      scgId: "SLD-LOR-TRV-003-EN"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Into the Inklands Illumineer''s Trove Case':
+    identifiers:
+      tcgplayerProductId: "690738"
+  'Disney Lorcana: Into the Inklands Sleeved Booster Pack':
+    identifiers:
+      tcgplayerProductId: "543932"
+      mcmId: "748256"
+      cardtraderId: "272394"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Into the Inklands Sleeved Booster Pack Art Bundle [Set of 3]':
+    identifiers:
+      tcgplayerProductId: "543931"
+  'Disney Lorcana: Into the Inklands Sleeved Booster Pack Case':
+    identifiers:
+      tcgplayerProductId: "664083"
+  'Disney Lorcana: Into the Inklands Starter Deck (Amber & Emerald)':
+    identifiers:
+      tcgplayerProductId: "531526"
+      mcmId: "748261"
+      cardtraderId: "272390"
+      scgId: "SLD-LOR-INT-003-AMBEREMERALD"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Into the Inklands Starter Deck (Ruby & Sapphire)':
+    identifiers:
+      tcgplayerProductId: "531527"
+      mcmId: "748262"
+      cardtraderId: "272389"
+      scgId: "SLD-LOR-INT-003-RUBYSAPPHIRE"
+    proposed: [mcmId, cardtraderId, scgId]
+  'Disney Lorcana: Into the Inklands Starter Deck Display':
+    identifiers:
+      tcgplayerProductId: "531525"
+      mcmId: "748259"
+      cardtraderId: "272385"
+    proposed: [mcmId, cardtraderId]
+  'Disney Lorcana: Into the Inklands Starter Deck [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "531529"
+      mcmId: "748260"
+      cardtraderId: "272391"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,26 @@
+code: WCD2024
+products:
+  '2024 World Championship Deck: Evan Pavelski (Regidrago VSTAR)':
+    identifiers:
+      tcgplayerProductId: "616300"
+      mcmId: "804352"
+      cardtraderId: "314938"
+    proposed: [mcmId, cardtraderId]
+  '2024 World Championship Deck: Fernando Cifuentes (Crushing Thorn)':
+    identifiers:
+      tcgplayerProductId: "616299"
+      mcmId: "804350"
+      cardtraderId: "314936"
+    proposed: [mcmId, cardtraderId]
+  '2024 World Championship Deck: Jesse Parker (The ''Don)':
+    identifiers:
+      tcgplayerProductId: "616302"
+      mcmId: "804351"
+      cardtraderId: "314937"
+    proposed: [mcmId, cardtraderId]
+  '2024 World Championship Deck: Sakuya Ota (Ancient Toolbox)':
+    identifiers:
+      tcgplayerProductId: "616301"
+      mcmId: "804353"
+      cardtraderId: "314935"
+    proposed: [mcmId, cardtraderId]

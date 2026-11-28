@@ -1,0 +1,23 @@
+code: DRLG
+products:
+  Dragons of Legend Booster Box (24 count):
+    identifiers:
+      tcgplayerProductId: "82542"
+  Dragons of Legend Booster Box Case [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "82543"
+  Dragons of Legend Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "92849"
+      mcmId: "266532"
+      cardtraderId: "103971"
+    proposed: [mcmId, cardtraderId]
+  Dragons of Legend Booster Pack:
+    identifiers:
+      tcgplayerProductId: "82541"
+      mcmId: "266531"
+      cardtraderId: "103970"
+    proposed: [mcmId, cardtraderId]
+  Dragons of Legend Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "92850"

@@ -1,0 +1,14 @@
+code: TTBB
+products:
+  Trick or Trade BOOster Bundle (120 ct):
+    identifiers:
+      tcgplayerProductId: "659627"
+  Trick or Trade BOOster Bundle (40 ct):
+    identifiers:
+      tcgplayerProductId: "280302"
+  Trick or Trade BOOster Bundle - Mini Booster Pack:
+    identifiers:
+      tcgplayerProductId: "280301"
+      mcmId: "669556"
+      cardtraderId: "247276"
+    proposed: [mcmId, cardtraderId]

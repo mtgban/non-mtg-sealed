@@ -1,0 +1,14 @@
+code: DPDG
+products:
+  'Duelist Pack: Dimensional Guardians Booster Box':
+    identifiers:
+      tcgplayerProductId: "131411"
+      mcmId: "296050"
+      cardtraderId: "104163"
+    proposed: [mcmId, cardtraderId]
+  'Duelist Pack: Dimensional Guardians Booster Pack':
+    identifiers:
+      tcgplayerProductId: "131412"
+      mcmId: "296051"
+      cardtraderId: "104162"
+    proposed: [mcmId, cardtraderId]

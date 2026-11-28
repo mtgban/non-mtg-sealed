@@ -1,0 +1,11 @@
+code: LC05
+products:
+  Legendary Collection 5D's Collector Set:
+    identifiers:
+      tcgplayerProductId: "93826"
+  Legendary Collection 5D's Mega Pack:
+    identifiers:
+      tcgplayerProductId: "93828"
+      mcmId: "269778"
+      cardtraderId: "104010"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,44 @@
+code: OP15-EB04
+products:
+  Adventure on Kami's Island - Dash Pack:
+    identifiers:
+      tcgplayerProductId: "686290"
+      mcmId: "883936"
+      cardtraderId: "382654"
+    proposed: [mcmId, cardtraderId]
+  Adventure on Kami's Island - Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "688634"
+      mcmId: "884763"
+      cardtraderId: "388970"
+    proposed: [mcmId, cardtraderId]
+  Adventure on Kami's Island Booster Box:
+    identifiers:
+      tcgplayerProductId: "682057"
+      mcmId: "867939"
+    proposed: [mcmId]
+  Adventure on Kami's Island Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "682058"
+      mcmId: "867936"
+      cardtraderId: "368646"
+    proposed: [mcmId, cardtraderId]
+  Adventure on Kami's Island Booster Pack:
+    identifiers:
+      tcgplayerProductId: "682056"
+      mcmId: "880096"
+    proposed: [mcmId]
+  Double Pack Set Vol. 10:
+    identifiers:
+      tcgplayerProductId: "682789"
+      mcmId: "882448"
+      cardtraderId: "380550"
+    proposed: [mcmId, cardtraderId]
+  Double Pack Set Vol. 10 Display:
+    identifiers:
+      tcgplayerProductId: "682790"
+  Special DON!! Card Pack DP-10:
+    identifiers:
+      tcgplayerProductId: "689162"
+      mcmId: "891012"
+    proposed: [mcmId]

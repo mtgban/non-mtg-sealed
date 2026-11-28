@@ -1,0 +1,17 @@
+code: MZMU
+products:
+  Maze of Muertos Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "668603"
+      mcmId: "864475"
+      cardtraderId: "358710"
+    proposed: [mcmId, cardtraderId]
+  Maze of Muertos Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "668604"
+      mcmId: "864474"
+      cardtraderId: "358709"
+    proposed: [mcmId, cardtraderId]
+  Maze of Muertos Field Center Card Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "723407"

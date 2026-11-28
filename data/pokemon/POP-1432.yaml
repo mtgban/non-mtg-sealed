@@ -1,0 +1,8 @@
+code: POP-1432
+products:
+  POP Series 6 Pack:
+    identifiers:
+      tcgplayerProductId: "141229"
+      mcmId: "282566"
+      cardtraderId: "105371"
+    proposed: [mcmId, cardtraderId]

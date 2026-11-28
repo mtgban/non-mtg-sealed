@@ -1,0 +1,7 @@
+code: RNR
+products:
+  'Hero Decks: Welcome to Rathe - Rhinar [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "224719"
+      scgId: "SLD-FAB-INT-RNR-EN"
+    proposed: [scgId]

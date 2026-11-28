@@ -1,0 +1,11 @@
+code: SKE
+products:
+  Kaiba Evolution Starter Deck [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "212808"
+      mcmId: "254279"
+      cardtraderId: "102459"
+    proposed: [mcmId, cardtraderId]
+  Kaiba Evolution Starter Deck [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "212809"

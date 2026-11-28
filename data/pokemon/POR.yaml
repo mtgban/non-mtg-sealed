@@ -1,0 +1,121 @@
+code: POR
+products:
+  Perfect Order 3 Pack Blister Case [Chikorita]:
+    identifiers:
+      tcgplayerProductId: "706309"
+  Perfect Order 3 Pack Blister [Chikorita]:
+    identifiers:
+      tcgplayerProductId: "672393"
+      mcmId: "865398"
+      cardtraderId: "367216"
+    proposed: [mcmId, cardtraderId]
+  Perfect Order Booster Box:
+    identifiers:
+      tcgplayerProductId: "672394"
+      mcmId: "865408"
+    proposed: [mcmId]
+  Perfect Order Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "672395"
+      mcmId: "865396"
+    proposed: [mcmId]
+  Perfect Order Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "672396"
+      mcmId: "865404"
+      cardtraderId: "367215"
+    proposed: [mcmId, cardtraderId]
+  Perfect Order Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "672397"
+  Perfect Order Booster Pack:
+    identifiers:
+      tcgplayerProductId: "672398"
+      mcmId: "865410"
+      cardtraderId: "367211"
+    proposed: [mcmId, cardtraderId]
+  Perfect Order Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "672399"
+  Perfect Order Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "672400"
+      mcmId: "865397"
+      cardtraderId: "367214"
+    proposed: [mcmId, cardtraderId]
+  Perfect Order Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "690172"
+  Perfect Order Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "672401"
+      mcmId: "865406"
+      cardtraderId: "367212"
+    proposed: [mcmId, cardtraderId]
+  Perfect Order Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "672402"
+      mcmId: "865394"
+      cardtraderId: "377895"
+    proposed: [mcmId, cardtraderId]
+  Perfect Order Fun Pack:
+    identifiers:
+      tcgplayerProductId: "715707"
+      mcmId: "882833"
+    proposed: [mcmId]
+  Perfect Order Half Booster Boxes:
+    identifiers:
+      tcgplayerProductId: "672403"
+  Perfect Order Pokemon Center Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "672404"
+      mcmId: "865405"
+      cardtraderId: "367213"
+    proposed: [mcmId, cardtraderId]
+  Perfect Order Pokemon Center Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "672405"
+  Perfect Order Premium Checklane Blister [Cinderace Line]:
+    identifiers:
+      tcgplayerProductId: "672407"
+      mcmId: "865400"
+      cardtraderId: "367218"
+    proposed: [mcmId, cardtraderId]
+  Perfect Order Premium Checklane Blister [Clawitzer Line]:
+    identifiers:
+      tcgplayerProductId: "672409"
+      mcmId: "865403"
+      cardtraderId: "367221"
+    proposed: [mcmId, cardtraderId]
+  Perfect Order Premium Checklane Blister [Meganium Line]:
+    identifiers:
+      tcgplayerProductId: "672406"
+      mcmId: "865401"
+      cardtraderId: "367219"
+    proposed: [mcmId, cardtraderId]
+  Perfect Order Premium Checklane Blister [Steelix Line]:
+    identifiers:
+      tcgplayerProductId: "672408"
+      mcmId: "865402"
+      cardtraderId: "367220"
+    proposed: [mcmId, cardtraderId]
+  Perfect Order Single Pack Blister [Makuhita]:
+    identifiers:
+      tcgplayerProductId: "672410"
+      mcmId: "865399"
+      cardtraderId: "367217"
+    proposed: [mcmId, cardtraderId]
+  Perfect Order Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "672411"
+      mcmId: "865395"
+    proposed: [mcmId]
+  Perfect Order Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "672412"
+      mcmId: "865409"
+      cardtraderId: "367222"
+    proposed: [mcmId, cardtraderId]
+  Perfect Order Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "672413"

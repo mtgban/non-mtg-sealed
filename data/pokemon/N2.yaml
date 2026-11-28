@@ -1,0 +1,20 @@
+code: N2
+products:
+  Neo Discovery 2-Pack Blister [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "282509"
+  Neo Discovery Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "138144"
+  Neo Discovery Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "138143"
+  Neo Discovery Theme Deck - "Brain Wave":
+    identifiers:
+      tcgplayerProductId: "234510"
+  Neo Discovery Theme Deck - "Wallop":
+    identifiers:
+      tcgplayerProductId: "451097"
+      mcmId: "286567"
+      cardtraderId: "105214"
+    proposed: [mcmId, cardtraderId]

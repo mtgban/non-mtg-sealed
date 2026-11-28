@@ -1,0 +1,20 @@
+code: RA01
+products:
+  25th Anniversary Rarity Collection Booster Box:
+    identifiers:
+      tcgplayerProductId: "501748"
+      mcmId: "719734"
+      cardtraderId: "260250"
+    proposed: [mcmId, cardtraderId]
+  25th Anniversary Rarity Collection Booster Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "526753"
+  25th Anniversary Rarity Collection Booster Pack:
+    identifiers:
+      tcgplayerProductId: "501747"
+      mcmId: "719735"
+      cardtraderId: "260249"
+    proposed: [mcmId, cardtraderId]
+  25th Anniversary Rarity Collection Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "527222"

@@ -1,0 +1,59 @@
+code: BLW
+products:
+  Black & White 3 Pack Booster Blister Special Edition [Wigglytuff]:
+    identifiers:
+      tcgplayerProductId: "454432"
+  Black & White Theme Deck - "Blue Assault" [Samurott]:
+    identifiers:
+      tcgplayerProductId: "98612"
+      mcmId: "286545"
+      cardtraderId: "105480"
+    proposed: [mcmId, cardtraderId]
+  Black & White Theme Deck - "Green Tornado" [Serperior]:
+    identifiers:
+      tcgplayerProductId: "98610"
+      mcmId: "286543"
+      cardtraderId: "105478"
+    proposed: [mcmId, cardtraderId]
+  Black & White Theme Deck - "Red Frenzy" [Emboar]:
+    identifiers:
+      tcgplayerProductId: "98611"
+      mcmId: "286544"
+      cardtraderId: "105479"
+    proposed: [mcmId, cardtraderId]
+  Black and White Booster Box:
+    identifiers:
+      tcgplayerProductId: "98552"
+      mcmId: "271891"
+      cardtraderId: "105477"
+    proposed: [mcmId, cardtraderId]
+  Black and White Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98553"
+      mcmId: "271825"
+      cardtraderId: "105476"
+    proposed: [mcmId, cardtraderId]
+  Black and White Preview Pack:
+    identifiers:
+      tcgplayerProductId: "647775"
+  Collector's Album Box:
+    identifiers:
+      tcgplayerProductId: "98614"
+      mcmId: "287095"
+      cardtraderId: "104679"
+    proposed: [mcmId, cardtraderId]
+  New Legends Tin [Reshiram]:
+    identifiers:
+      tcgplayerProductId: "98615"
+      mcmId: "286851"
+      cardtraderId: "104544"
+    proposed: [mcmId, cardtraderId]
+  New Legends Tin [Zekrom]:
+    identifiers:
+      tcgplayerProductId: "98616"
+      mcmId: "286850"
+      cardtraderId: "104543"
+    proposed: [mcmId, cardtraderId]
+  Victini Box:
+    identifiers:
+      tcgplayerProductId: "98613"

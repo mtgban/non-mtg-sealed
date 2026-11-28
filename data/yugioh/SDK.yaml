@@ -1,0 +1,8 @@
+code: SDK
+products:
+  'Starter Deck: Kaiba [1st Edition North American English]':
+    identifiers:
+      tcgplayerProductId: "153329"
+  'Starter Deck: Kaiba [Unlimited Edition North American English]':
+    identifiers:
+      tcgplayerProductId: "153330"

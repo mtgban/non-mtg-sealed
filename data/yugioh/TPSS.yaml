@@ -1,0 +1,11 @@
+code: TPSS
+products:
+  2-Player Starter Set:
+    identifiers:
+      tcgplayerProductId: "509131"
+      mcmId: "722646"
+      cardtraderId: "273557"
+    proposed: [mcmId, cardtraderId]
+  2-Player Starter Set Display:
+    identifiers:
+      tcgplayerProductId: "514022"

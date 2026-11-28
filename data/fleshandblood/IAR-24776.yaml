@@ -1,0 +1,8 @@
+code: IAR-24776
+products:
+  Usurp the Shadow Throne Pre-release Kit:
+    identifiers:
+      tcgplayerProductId: "705077"
+      mcmId: "910354"
+      cardtraderId: "401929"
+    proposed: [mcmId, cardtraderId]

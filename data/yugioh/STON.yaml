@@ -1,0 +1,17 @@
+code: STON
+products:
+  Strike of Neos - Booster Pack:
+    identifiers:
+      tcgplayerProductId: "27411"
+      mcmId: "230009"
+      cardtraderId: "103494"
+    proposed: [mcmId, cardtraderId]
+  Strike of Neos - Special Edition Blister Pack:
+    identifiers:
+      tcgplayerProductId: "722699"
+  Strike of Neos Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "57159"
+  Strike of Neos Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "182442"

@@ -1,0 +1,14 @@
+code: ST-16
+products:
+  'Starter Deck 16: GREEN Uta':
+    identifiers:
+      tcgplayerProductId: "545036"
+      mcmId: "767017"
+      cardtraderId: "296512"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 16: GREEN Uta Display':
+    identifiers:
+      tcgplayerProductId: "545037"
+  'Starter Deck 16: GREEN Uta Display Case':
+    identifiers:
+      tcgplayerProductId: "545038"

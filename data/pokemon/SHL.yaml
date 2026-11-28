@@ -1,0 +1,72 @@
+code: SHL
+products:
+  Shining Legends Booster Pack:
+    identifiers:
+      tcgplayerProductId: "155880"
+      mcmId: "301163"
+      cardtraderId: "105774"
+    proposed: [mcmId, cardtraderId]
+  'Shining Legends Collection: Shiny Darkrai GX':
+    identifiers:
+      tcgplayerProductId: "600514"
+      mcmId: "315686"
+      cardtraderId: "105783"
+    proposed: [mcmId, cardtraderId]
+  Shining Legends Collector Chest:
+    identifiers:
+      tcgplayerProductId: "152603"
+      mcmId: "371782"
+      cardtraderId: "105775"
+    proposed: [mcmId, cardtraderId]
+  Shining Legends Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "145847"
+      mcmId: "301162"
+      cardtraderId: "105784"
+    proposed: [mcmId, cardtraderId]
+  'Shining Legends Figure Collection: Shiny Darkrai GX':
+    identifiers:
+      tcgplayerProductId: "161257"
+  'Shining Legends Pin Collection: Marshadow':
+    identifiers:
+      tcgplayerProductId: "155596"
+  'Shining Legends Pin Collection: Mewtwo':
+    identifiers:
+      tcgplayerProductId: "145848"
+      mcmId: "301161"
+      cardtraderId: "105777"
+    proposed: [mcmId, cardtraderId]
+  'Shining Legends Pin Collection: Pikachu':
+    identifiers:
+      tcgplayerProductId: "145849"
+      mcmId: "301160"
+      cardtraderId: "105779"
+    proposed: [mcmId, cardtraderId]
+  'Shining Legends Pin Collection: Zoroark':
+    identifiers:
+      tcgplayerProductId: "154717"
+  Shining Legends Premium Powers Collection:
+    identifiers:
+      tcgplayerProductId: "209439"
+      mcmId: "301245"
+    proposed: [mcmId]
+  'Shining Legends Special Collection: Raichu GX':
+    identifiers:
+      tcgplayerProductId: "155062"
+      mcmId: "311204"
+      cardtraderId: "105781"
+    proposed: [mcmId, cardtraderId]
+  'Shining Legends Special Collection: Zoroark GX':
+    identifiers:
+      tcgplayerProductId: "149378"
+      mcmId: "301678"
+      cardtraderId: "105776"
+    proposed: [mcmId, cardtraderId]
+  Shining Legends Super-Premium Collection [Ho-Oh GX]:
+    identifiers:
+      tcgplayerProductId: "148412"
+      mcmId: "577548"
+    proposed: [mcmId]
+  'Shining Legends: Shiny Zygarde GX Box':
+    identifiers:
+      tcgplayerProductId: "169543"

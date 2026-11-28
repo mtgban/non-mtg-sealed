@@ -1,0 +1,28 @@
+code: PLF
+products:
+  Plasma Freeze Booster Box:
+    identifiers:
+      tcgplayerProductId: "98516"
+      mcmId: "271946"
+    proposed: [mcmId]
+  Plasma Freeze Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98517"
+      mcmId: "271880"
+      cardtraderId: "105539"
+    proposed: [mcmId, cardtraderId]
+  Plasma Freeze Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "276602"
+  Plasma Freeze Theme Deck - "Frost Ray" [Glaceon]:
+    identifiers:
+      tcgplayerProductId: "486243"
+      mcmId: "286560"
+      cardtraderId: "105541"
+    proposed: [mcmId, cardtraderId]
+  Plasma Freeze Theme Deck - "Psy Crusher" [Leafeon]:
+    identifiers:
+      tcgplayerProductId: "486245"
+      mcmId: "286561"
+      cardtraderId: "105542"
+    proposed: [mcmId, cardtraderId]

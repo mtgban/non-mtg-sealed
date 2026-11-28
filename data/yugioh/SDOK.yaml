@@ -1,0 +1,8 @@
+code: SDOK
+products:
+  Onslaught of the Fire Kings Structure Deck:
+    identifiers:
+      tcgplayerProductId: "67706"
+      mcmId: "260385"
+      cardtraderId: "103897"
+    proposed: [mcmId, cardtraderId]

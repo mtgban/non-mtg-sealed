@@ -1,0 +1,14 @@
+code: SRL-EN-23053
+products:
+  Spell Ruler Booster Box (25th Anniversary Edition):
+    identifiers:
+      tcgplayerProductId: "488582"
+      mcmId: "690519"
+      cardtraderId: "237215"
+    proposed: [mcmId, cardtraderId]
+  Spell Ruler Booster Pack (25th Anniversary Edition):
+    identifiers:
+      tcgplayerProductId: "478127"
+      mcmId: "690524"
+      cardtraderId: "237208"
+    proposed: [mcmId, cardtraderId]

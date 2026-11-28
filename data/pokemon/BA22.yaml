@@ -1,0 +1,11 @@
+code: BA22
+products:
+  'Pokemon TCG: Battle Academy 2022':
+    identifiers:
+      tcgplayerProductId: "265253"
+      mcmId: "609470"
+      cardtraderId: "350795"
+    proposed: [mcmId, cardtraderId]
+  'Pokemon TCG: Battle Academy 2022 Case':
+    identifiers:
+      tcgplayerProductId: "688727"

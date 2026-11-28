@@ -1,0 +1,23 @@
+code: RA03
+products:
+  Quarter Century Bonanza Booster Box:
+    identifiers:
+      tcgplayerProductId: "575145"
+      mcmId: "781865"
+      cardtraderId: "302321"
+    proposed: [mcmId, cardtraderId]
+  Quarter Century Bonanza Booster Pack:
+    identifiers:
+      tcgplayerProductId: "575144"
+      mcmId: "781864"
+      cardtraderId: "302314"
+    proposed: [mcmId, cardtraderId]
+  Quarter Century Bonanza Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "725289"
+  Quarter Century Bonanza Tuck Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "605130"
+      mcmId: "799217"
+      cardtraderId: "314269"
+    proposed: [mcmId, cardtraderId]

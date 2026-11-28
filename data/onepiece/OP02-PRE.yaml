@@ -1,0 +1,8 @@
+code: OP02-PRE
+products:
+  Paramount War - Pre-Release Pack:
+    identifiers:
+      tcgplayerProductId: "482217"
+      mcmId: "699240"
+      cardtraderId: "268776"
+    proposed: [mcmId, cardtraderId]

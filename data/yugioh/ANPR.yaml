@@ -1,0 +1,20 @@
+code: ANPR
+products:
+  Ancient Prophecy - Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "33246"
+  Ancient Prophecy - Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "57179"
+  Ancient Prophecy - Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "33245"
+  Ancient Prophecy - Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "189798"
+  'Ancient Prophecy: Special Edition':
+    identifiers:
+      tcgplayerProductId: "57204"
+      mcmId: "254345"
+      cardtraderId: "103653"
+    proposed: [mcmId, cardtraderId]

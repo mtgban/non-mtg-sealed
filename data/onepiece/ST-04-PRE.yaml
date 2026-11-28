@@ -1,0 +1,11 @@
+code: ST-04-PRE
+products:
+  'Super Pre-Release Starter Deck 4: Animal Kingdom Pirates':
+    identifiers:
+      tcgplayerProductId: "422137"
+      mcmId: "692260"
+      cardtraderId: "244418"
+    proposed: [mcmId, cardtraderId]
+  'Super Pre-Release Starter Deck 4: Animal Kingdom Pirates Display':
+    identifiers:
+      tcgplayerProductId: "422760"

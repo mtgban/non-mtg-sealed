@@ -1,0 +1,20 @@
+code: DASA
+products:
+  Dark Saviors Booster Box:
+    identifiers:
+      tcgplayerProductId: "165462"
+      mcmId: "319217"
+      cardtraderId: "104322"
+    proposed: [mcmId, cardtraderId]
+  Dark Saviors Booster Box [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "172940"
+  Dark Saviors Booster Pack:
+    identifiers:
+      tcgplayerProductId: "165463"
+      mcmId: "319218"
+      cardtraderId: "104321"
+    proposed: [mcmId, cardtraderId]
+  Dark Saviors Booster Pack [Unlimited Edition]:
+    identifiers:
+      tcgplayerProductId: "172941"

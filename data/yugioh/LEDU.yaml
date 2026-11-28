@@ -1,0 +1,14 @@
+code: LEDU
+products:
+  Legendary Duelists Booster Box:
+    identifiers:
+      tcgplayerProductId: "144981"
+      mcmId: "298648"
+      cardtraderId: "104192"
+    proposed: [mcmId, cardtraderId]
+  Legendary Duelists Booster Pack:
+    identifiers:
+      tcgplayerProductId: "144982"
+      mcmId: "298649"
+      cardtraderId: "104191"
+    proposed: [mcmId, cardtraderId]

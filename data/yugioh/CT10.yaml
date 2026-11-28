@@ -1,0 +1,20 @@
+code: CT10
+products:
+  '2013 Collector Tin: Wave 2 - Redox, Dragon Ruler of Boulders':
+    identifiers:
+      tcgplayerProductId: "70969"
+  '2013 Collector Tin: Wave 2 - Tempest, Dragon Ruler of Storms':
+    identifiers:
+      tcgplayerProductId: "70968"
+  '2013 Collectors Tin: Wave 1 - Blaster, Dragon Ruler of Infernos':
+    identifiers:
+      tcgplayerProductId: "70965"
+  '2013 Collectors Tin: Wave 1 - Tidal, Dragon Ruler of Waterfalls':
+    identifiers:
+      tcgplayerProductId: "70966"
+  '2013 Collectors Tins: Wave 1 [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "70967"
+  '2013 Collectors Tins: Wave 2 [Set of 2]':
+    identifiers:
+      tcgplayerProductId: "70970"

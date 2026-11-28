@@ -1,0 +1,16 @@
+code: ST-07
+products:
+  'Starter Deck 7: Big Mom Pirates':
+    identifiers:
+      tcgplayerProductId: "480236"
+      mcmId: "714445"
+      cardtraderId: "249392"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 7: Big Mom Pirates Display':
+    identifiers:
+      tcgplayerProductId: "480240"
+      cardtraderId: "249393"
+    proposed: [cardtraderId]
+  'Starter Deck 7: Big Mom Pirates Display Case':
+    identifiers:
+      tcgplayerProductId: "480241"

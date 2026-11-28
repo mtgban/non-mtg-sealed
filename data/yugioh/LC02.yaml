@@ -1,0 +1,11 @@
+code: LC02
+products:
+  'Legendary Collection 2: Gameboard Edition':
+    identifiers:
+      tcgplayerProductId: "95051"
+      mcmId: "265379"
+      cardtraderId: "103769"
+    proposed: [mcmId, cardtraderId]
+  'Legendary Collection 2: Portfolio':
+    identifiers:
+      tcgplayerProductId: "56992"

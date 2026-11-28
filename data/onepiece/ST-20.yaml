@@ -1,0 +1,14 @@
+code: ST-20
+products:
+  'Starter Deck 20: YELLOW Charlotte Katakuri':
+    identifiers:
+      tcgplayerProductId: "545048"
+      mcmId: "767026"
+      cardtraderId: "296516"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 20: YELLOW Charlotte Katakuri Display':
+    identifiers:
+      tcgplayerProductId: "545049"
+  'Starter Deck 20: YELLOW Charlotte Katakuri Display Case':
+    identifiers:
+      tcgplayerProductId: "545050"

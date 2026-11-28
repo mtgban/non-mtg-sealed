@@ -1,0 +1,17 @@
+code: PK
+products:
+  EX Power Keepers Single Blister Pack:
+    identifiers:
+      tcgplayerProductId: "616213"
+  Power Keepers Booster Box:
+    identifiers:
+      tcgplayerProductId: "98528"
+      mcmId: "271917"
+      cardtraderId: "105343"
+    proposed: [mcmId, cardtraderId]
+  Power Keepers Booster Pack:
+    identifiers:
+      tcgplayerProductId: "98529"
+      mcmId: "271847"
+      cardtraderId: "105342"
+    proposed: [mcmId, cardtraderId]

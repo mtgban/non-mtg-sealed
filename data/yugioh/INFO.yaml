@@ -1,0 +1,17 @@
+code: INFO
+products:
+  The Infinite Forbidden Booster Box [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "542372"
+      mcmId: "760294"
+      cardtraderId: "282030"
+    proposed: [mcmId, cardtraderId]
+  The Infinite Forbidden Booster Pack [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "542373"
+      mcmId: "760293"
+      cardtraderId: "282032"
+    proposed: [mcmId, cardtraderId]
+  The Infinite Forbidden [1st Edition] Mini Box (Retail Exclusive):
+    identifiers:
+      tcgplayerProductId: "563860"

@@ -1,0 +1,102 @@
+code: CRI
+products:
+  Chaos Rising 3-Pack Blister Case:
+    identifiers:
+      tcgplayerProductId: "695118"
+  Chaos Rising 3-Pack Blister [Charmeleon]:
+    identifiers:
+      tcgplayerProductId: "684458"
+      mcmId: "877290"
+      cardtraderId: "377885"
+    proposed: [mcmId, cardtraderId]
+  Chaos Rising Booster Box:
+    identifiers:
+      tcgplayerProductId: "684444"
+      mcmId: "877295"
+    proposed: [mcmId]
+  Chaos Rising Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "684445"
+      mcmId: "877281"
+    proposed: [mcmId]
+  Chaos Rising Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "684456"
+      mcmId: "877284"
+      cardtraderId: "377884"
+    proposed: [mcmId, cardtraderId]
+  Chaos Rising Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "688949"
+  Chaos Rising Booster Pack:
+    identifiers:
+      tcgplayerProductId: "684446"
+      mcmId: "877296"
+      cardtraderId: "377878"
+    proposed: [mcmId, cardtraderId]
+  Chaos Rising Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "684447"
+  Chaos Rising Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "684454"
+      mcmId: "877282"
+    proposed: [mcmId]
+  Chaos Rising Build & Battle Display:
+    identifiers:
+      tcgplayerProductId: "684455"
+      cardtraderId: "377883"
+    proposed: [cardtraderId]
+  Chaos Rising Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "684450"
+      mcmId: "877294"
+      cardtraderId: "377891"
+    proposed: [mcmId, cardtraderId]
+  Chaos Rising Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "684451"
+      mcmId: "877279"
+      cardtraderId: "377893"
+    proposed: [mcmId, cardtraderId]
+  Chaos Rising Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "695395"
+  Chaos Rising Pokemon Center Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "684452"
+      mcmId: "877293"
+      cardtraderId: "377892"
+    proposed: [mcmId, cardtraderId]
+  Chaos Rising Pokemon Center Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "684453"
+  Chaos Rising Premium Checklane Blister [Flygon Line]:
+    identifiers:
+      tcgplayerProductId: "684460"
+  Chaos Rising Premium Checklane Blister [Pawmot Line]:
+    identifiers:
+      tcgplayerProductId: "684459"
+  Chaos Rising Single Pack Blister [Reshiram/Moltres]:
+    identifiers:
+      tcgplayerProductId: "696150"
+  Chaos Rising Single Pack Blister [Toxel]:
+    identifiers:
+      tcgplayerProductId: "684457"
+  Chaos Rising Single Pack Blister [Zacian/Mimikyu]:
+    identifiers:
+      tcgplayerProductId: "696144"
+  Chaos Rising Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "690684"
+      mcmId: "877280"
+    proposed: [mcmId]
+  Chaos Rising Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "684448"
+      mcmId: "877292"
+      cardtraderId: "377879"
+    proposed: [mcmId, cardtraderId]
+  Chaos Rising Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "684449"

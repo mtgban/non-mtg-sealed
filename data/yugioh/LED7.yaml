@@ -1,0 +1,19 @@
+code: LED7
+products:
+  'Legendary Duelists: Rage of Ra Booster Box Case [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "222967"
+      mcmId: "650561"
+    proposed: [mcmId]
+  'Legendary Duelists: Rage of Ra Booster Box [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "220346"
+  'Legendary Duelists: Rage of Ra Booster Box [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "234965"
+  'Legendary Duelists: Rage of Ra Booster Pack [1st Edition]':
+    identifiers:
+      tcgplayerProductId: "220345"
+  'Legendary Duelists: Rage of Ra Booster Pack [Unlimited Edition]':
+    identifiers:
+      tcgplayerProductId: "234966"

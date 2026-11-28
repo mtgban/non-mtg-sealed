@@ -1,0 +1,140 @@
+code: PAR
+products:
+  Paradox Rift 3 Pack Blister [Arctibax]:
+    identifiers:
+      tcgplayerProductId: "513433"
+      mcmId: "728733"
+      cardtraderId: "258579"
+    proposed: [mcmId, cardtraderId]
+  Paradox Rift 3 Pack Blister [Cetitan]:
+    identifiers:
+      tcgplayerProductId: "513434"
+      mcmId: "728732"
+      cardtraderId: "258581"
+    proposed: [mcmId, cardtraderId]
+  Paradox Rift 3 Pack Blister [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "513437"
+  Paradox Rift Booster Box:
+    identifiers:
+      tcgplayerProductId: "512821"
+      mcmId: "728718"
+    proposed: [mcmId]
+  Paradox Rift Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "512828"
+      mcmId: "729189"
+    proposed: [mcmId]
+  Paradox Rift Booster Bundle:
+    identifiers:
+      tcgplayerProductId: "512820"
+      mcmId: "728731"
+      cardtraderId: "324707"
+    proposed: [mcmId, cardtraderId]
+  Paradox Rift Booster Pack:
+    identifiers:
+      tcgplayerProductId: "512822"
+      mcmId: "728716"
+      cardtraderId: "258249"
+    proposed: [mcmId, cardtraderId]
+  Paradox Rift Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "512831"
+  Paradox Rift Build & Battle Box:
+    identifiers:
+      tcgplayerProductId: "514068"
+      mcmId: "728724"
+    proposed: [mcmId]
+  Paradox Rift Build & Battle Box Display:
+    identifiers:
+      tcgplayerProductId: "514069"
+  Paradox Rift Build & Battle Stadium:
+    identifiers:
+      tcgplayerProductId: "514070"
+  Paradox Rift Build & Battle Stadium Case:
+    identifiers:
+      tcgplayerProductId: "514071"
+  Paradox Rift Elite Trainer Box Case:
+    identifiers:
+      tcgplayerProductId: "513511"
+      mcmId: "729190"
+    proposed: [mcmId]
+  Paradox Rift Elite Trainer Box [Iron Valiant]:
+    identifiers:
+      tcgplayerProductId: "512813"
+      mcmId: "728730"
+      cardtraderId: "258593"
+    proposed: [mcmId, cardtraderId]
+  Paradox Rift Elite Trainer Box [Roaring Moon]:
+    identifiers:
+      tcgplayerProductId: "512815"
+      mcmId: "728727"
+      cardtraderId: "258590"
+    proposed: [mcmId, cardtraderId]
+  Paradox Rift Elite Trainer Boxes [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "512834"
+  Paradox Rift Fun Pack:
+    identifiers:
+      tcgplayerProductId: "607504"
+      mcmId: "729185"
+    proposed: [mcmId]
+  Paradox Rift Half Booster Box:
+    identifiers:
+      tcgplayerProductId: "649417"
+  Paradox Rift Pokemon Center Elite Trainer Box (Exclusive) Case [Iron Valiant]:
+    identifiers:
+      tcgplayerProductId: "657210"
+  Paradox Rift Pokemon Center Elite Trainer Box (Exclusive) [Iron Valiant]:
+    identifiers:
+      tcgplayerProductId: "512801"
+      mcmId: "728729"
+      cardtraderId: "258595"
+    proposed: [mcmId, cardtraderId]
+  Paradox Rift Pokemon Center Elite Trainer Box (Exclusive) [Roaring Moon]:
+    identifiers:
+      tcgplayerProductId: "512809"
+      mcmId: "728728"
+      cardtraderId: "258591"
+    proposed: [mcmId, cardtraderId]
+  Paradox Rift Pokemon Center Elite Trainer Box (Exclusive) [Set of 2]:
+    identifiers:
+      tcgplayerProductId: "524394"
+  Paradox Rift Premium Checklane Blister [Hydreigon]:
+    identifiers:
+      tcgplayerProductId: "546605"
+      mcmId: "728737"
+      cardtraderId: "258574"
+    proposed: [mcmId, cardtraderId]
+  Paradox Rift Premium Checklane Blister [Tinkaton]:
+    identifiers:
+      tcgplayerProductId: "546606"
+      mcmId: "728739"
+      cardtraderId: "258575"
+    proposed: [mcmId, cardtraderId]
+  Paradox Rift Single Pack Blister [Ceruledge]:
+    identifiers:
+      tcgplayerProductId: "625582"
+  Paradox Rift Single Pack Blister [Glimmora]:
+    identifiers:
+      tcgplayerProductId: "625581"
+  Paradox Rift Single Pack Blister [Pineco]:
+    identifiers:
+      tcgplayerProductId: "514224"
+  Paradox Rift Single Pack Blister [Sinistea]:
+    identifiers:
+      tcgplayerProductId: "514223"
+  Paradox Rift Sleeved Booster Case:
+    identifiers:
+      tcgplayerProductId: "641808"
+      mcmId: "729188"
+    proposed: [mcmId]
+  Paradox Rift Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "517210"
+      mcmId: "728743"
+      cardtraderId: "258619"
+    proposed: [mcmId, cardtraderId]
+  Paradox Rift Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "526674"

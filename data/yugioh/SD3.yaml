@@ -1,0 +1,11 @@
+code: SD3
+products:
+  Blaze of Destruction & Fury From the Deep Structure Deck Display Box:
+    identifiers:
+      tcgplayerProductId: "164626"
+  Blaze of Destruction Structure Deck:
+    identifiers:
+      tcgplayerProductId: "164624"
+      mcmId: "254258"
+      cardtraderId: "103419"
+    proposed: [mcmId, cardtraderId]

@@ -1,0 +1,14 @@
+code: ST-23
+products:
+  'Starter Deck 23: RED Shanks':
+    identifiers:
+      tcgplayerProductId: "627669"
+      mcmId: "826846"
+      cardtraderId: "334598"
+    proposed: [mcmId, cardtraderId]
+  'Starter Deck 23: RED Shanks Display':
+    identifiers:
+      tcgplayerProductId: "627670"
+  Starter Decks 23-28 [Set of 6]:
+    identifiers:
+      tcgplayerProductId: "659940"

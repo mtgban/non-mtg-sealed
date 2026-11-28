@@ -1,0 +1,20 @@
+code: CIBR
+products:
+  Circuit Break Booster Box:
+    identifiers:
+      tcgplayerProductId: "145851"
+      mcmId: "299055"
+      cardtraderId: "104198"
+    proposed: [mcmId, cardtraderId]
+  Circuit Break Booster Pack:
+    identifiers:
+      tcgplayerProductId: "145852"
+      mcmId: "299056"
+      cardtraderId: "104197"
+    proposed: [mcmId, cardtraderId]
+  'Circuit Break: Special Edition Box':
+    identifiers:
+      tcgplayerProductId: "149408"
+  'Circuit Break: Special Edition Display':
+    identifiers:
+      tcgplayerProductId: "154676"

@@ -1,0 +1,13 @@
+code: G23548
+products:
+  1st Strike Blitz Deck - Aurora:
+    identifiers:
+      tcgplayerProductId: "557180"
+  1st Strike Blitz Deck - Terra:
+    identifiers:
+      tcgplayerProductId: "557181"
+  1st Strike Blitz Deck Display:
+    identifiers:
+      tcgplayerProductId: "557182"
+      cardtraderId: "297823"
+    proposed: [cardtraderId]

@@ -1,0 +1,100 @@
+code: SM06
+products:
+  Dawn Wings Necrozma Box:
+    identifiers:
+      tcgplayerProductId: "246414"
+      mcmId: "321174"
+      cardtraderId: "104697"
+    proposed: [mcmId, cardtraderId]
+  Dawn Wings Necrozma Premium Collection:
+    identifiers:
+      tcgplayerProductId: "164314"
+      mcmId: "882024"
+      cardtraderId: "382808"
+    proposed: [mcmId, cardtraderId]
+  Dusk Mane Necrozma Box:
+    identifiers:
+      tcgplayerProductId: "246415"
+      mcmId: "321175"
+      cardtraderId: "104698"
+    proposed: [mcmId, cardtraderId]
+  Dusk Mane Necrozma Premium Collection:
+    identifiers:
+      tcgplayerProductId: "164315"
+      mcmId: "882026"
+      cardtraderId: "382809"
+    proposed: [mcmId, cardtraderId]
+  Forbidden Light 3 Pack Blister [Garbodor]:
+    identifiers:
+      tcgplayerProductId: "164298"
+      mcmId: "585978"
+    proposed: [mcmId]
+  Forbidden Light 3 Pack Blister [Regigigas]:
+    identifiers:
+      tcgplayerProductId: "164299"
+      mcmId: "585979"
+    proposed: [mcmId]
+  Forbidden Light 3-Card Booster Pack:
+    identifiers:
+      tcgplayerProductId: "641117"
+  Forbidden Light Booster Box:
+    identifiers:
+      tcgplayerProductId: "164296"
+      mcmId: "316135"
+    proposed: [mcmId]
+  Forbidden Light Booster Pack:
+    identifiers:
+      tcgplayerProductId: "164297"
+      mcmId: "316136"
+      cardtraderId: "105810"
+    proposed: [mcmId, cardtraderId]
+  Forbidden Light Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "267041"
+  Forbidden Light Elite Trainer Box:
+    identifiers:
+      tcgplayerProductId: "164303"
+      mcmId: "316134"
+      cardtraderId: "105815"
+    proposed: [mcmId, cardtraderId]
+  Forbidden Light Prerelease Kit:
+    identifiers:
+      tcgplayerProductId: "166413"
+      mcmId: "355254"
+      cardtraderId: "105814"
+    proposed: [mcmId, cardtraderId]
+  Forbidden Light Prerelease Kit Display:
+    identifiers:
+      tcgplayerProductId: "591049"
+  Forbidden Light Single Pack Blister [Exeggcute]:
+    identifiers:
+      tcgplayerProductId: "164301"
+  Forbidden Light Single Pack Blister [Rockruff]:
+    identifiers:
+      tcgplayerProductId: "164302"
+  Forbidden Light Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "164300"
+      mcmId: "926198"
+      cardtraderId: "424056"
+    proposed: [mcmId, cardtraderId]
+  Forbidden Light Theme Deck - "Tropical Takedown" [Alolan Exeggutor]:
+    identifiers:
+      tcgplayerProductId: "164305"
+      mcmId: "320015"
+      cardtraderId: "105813"
+    proposed: [mcmId, cardtraderId]
+  Forbidden Light Theme Deck - "Twilight Rogue" [Lycanroc]:
+    identifiers:
+      tcgplayerProductId: "164306"
+      mcmId: "320014"
+      cardtraderId: "105812"
+    proposed: [mcmId, cardtraderId]
+  Forbidden Light Theme Deck Display:
+    identifiers:
+      tcgplayerProductId: "164304"
+  Forces of Nature GX Premium Collection:
+    identifiers:
+      tcgplayerProductId: "169414"
+      mcmId: "609602"
+    proposed: [mcmId]

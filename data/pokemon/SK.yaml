@@ -1,0 +1,20 @@
+code: SK
+products:
+  Skyridge Booster Pack:
+    identifiers:
+      tcgplayerProductId: "138153"
+      mcmId: "271860"
+      cardtraderId: "105234"
+    proposed: [mcmId, cardtraderId]
+  Skyridge Theme Deck - "Eeveelution" [Eevee]:
+    identifiers:
+      tcgplayerProductId: "232867"
+      mcmId: "286576"
+      cardtraderId: "105236"
+    proposed: [mcmId, cardtraderId]
+  Skyridge Theme Deck - "Mind Machine" [Xatu]:
+    identifiers:
+      tcgplayerProductId: "232868"
+      mcmId: "286577"
+      cardtraderId: "105237"
+    proposed: [mcmId, cardtraderId]
