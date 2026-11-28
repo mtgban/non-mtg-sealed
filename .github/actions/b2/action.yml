@@ -1,0 +1,33 @@
+name: Install b2
+description: Installs a pinned b2 CLI, cached per runner image, and puts it on the PATH.
+
+runs:
+  using: composite
+  steps:
+    # The venv links the image's Python, so the key moves with the image
+    # and with the pinned version, and b2 is reinstalled when either changes.
+    - name: Name the b2 cache
+      id: key
+      shell: bash
+      env:
+        B2_VERSION: 5.0.3
+      run: |
+        echo "version=$B2_VERSION" >> "$GITHUB_OUTPUT"
+        echo "key=b2-$B2_VERSION-$ImageOS-$ImageVersion" >> "$GITHUB_OUTPUT"
+
+    - name: Restore b2
+      uses: actions/cache@v6
+      with:
+        path: ~/b2
+        key: ${{ steps.key.outputs.key }}
+
+    - name: Install b2
+      shell: bash
+      env:
+        B2_VERSION: ${{ steps.key.outputs.version }}
+      run: |
+        # Anything the restore left that does not run is installed over.
+        if ! "$HOME/b2/bin/b2" version > /dev/null 2>&1; then
+          PIPX_HOME="$HOME/b2/pipx" PIPX_BIN_DIR="$HOME/b2/bin" pipx install --force "b2==$B2_VERSION"
+        fi
+        echo "$HOME/b2/bin" >> "$GITHUB_PATH"
