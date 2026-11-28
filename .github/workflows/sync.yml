@@ -89,7 +89,7 @@ jobs:
       - name: Install b2
         uses: ./.github/actions/b2
 
-      # This key only reads; the upload in the commit job has its own.
+      # The same key uploads the outputs in the commit job.
       - name: Download the datastore
         env:
           B2_APPLICATION_KEY_ID: ${{ secrets.B2_APPLICATION_KEY_ID_DATASTORE }}
@@ -236,8 +236,8 @@ jobs:
       # upload does not stop the games after it. The .xz is not committed.
       - name: Upload the outputs
         env:
-          B2_APPLICATION_KEY_ID: ${{ secrets.B2_APPLICATION_KEY_ID_SEALED_IDS }}
-          B2_APPLICATION_KEY: ${{ secrets.B2_APPLICATION_KEY_SEALED_IDS }}
+          B2_APPLICATION_KEY_ID: ${{ secrets.B2_APPLICATION_KEY_ID_DATASTORE }}
+          B2_APPLICATION_KEY: ${{ secrets.B2_APPLICATION_KEY_DATASTORE }}
         run: |
           set -euo pipefail
           mapfile -t games < "$RUNNER_TEMP/built"
@@ -245,7 +245,7 @@ jobs:
           for game in "${games[@]}"; do
             if ! xz -k -f "outputs/$game.json" ||
               ! b2 file upload --no-progress \
-                mtgban-datastore "outputs/$game.json.xz" "$game/sealed-ids.json.xz"; then
+                mtgban-datastore "outputs/$game.json.xz" "$game/sealed/sealed-ids.json.xz"; then
               echo "::error::uploading $game failed"
               failed+=("$game")
             fi

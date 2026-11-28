@@ -340,7 +340,7 @@ once. For each game it downloads the published datastore, runs `propose` and
 `build`, and a final job makes one commit to `master`, `data: propose store
 ids`, holding what changed, and pushes. After the push it compresses each
 game's `outputs/<game>.json` and uploads it to the B2 bucket
-`mtgban-datastore` as `<game>/sealed-ids.json.xz`, every day, changed or not,
+`mtgban-datastore` as `<game>/sealed/sealed-ids.json.xz`, every day, changed or not,
 so each game's file is always there, `{}` for a game with nothing. Every id
 in the files goes into it, proposed or confirmed, so an id `propose` wrote
 that day is published that day. The `.xz` files are never committed.
@@ -348,12 +348,11 @@ Nothing uploads on a push: a change pushed by hand (after `associate`, for
 example) reaches the bucket on the next daily run, or at once by running
 `sync` by hand.
 
-It needs six repository secrets:
+It needs four repository secrets:
 
 - `B2_APPLICATION_KEY_ID_DATASTORE` and `B2_APPLICATION_KEY_DATASTORE`, a B2
-  key that only needs to read the datastores; every game's job holds it.
-- `B2_APPLICATION_KEY_ID_SEALED_IDS` and `B2_APPLICATION_KEY_SEALED_IDS`, a
-  B2 key that can write to `mtgban-datastore`; only the upload step sees it.
+  key that reads the datastores in `mtgban-datastore` and writes each
+  game's `sealed/` folder there.
 - `CARDTRADER_TOKEN_BEARER` and `SCG_API_KEY`, which only `propose` sees.
 
 A red run means at least one game needs a look; its job's log names the
