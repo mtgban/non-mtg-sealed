@@ -32,7 +32,8 @@ products:
       tcgplayerProductId: "679514"
       mcmId: "925947"
       cardtraderId: "375598"
-    proposed: [mcmId, cardtraderId]
+      miniaturemarketId: "019ab7d5e4cb73a4a2b2d44abd82d0fb"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
   'Premium Card Collection GUNDAM ASSEMBLE - Mobile Suit Gundam: Iron-Blooded Orphans - [PC01A]':
     identifiers:
       tcgplayerProductId: "679506"
