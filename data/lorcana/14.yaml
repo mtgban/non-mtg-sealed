@@ -16,7 +16,8 @@ products:
       mcmId: "902471"
       cardtraderId: "401052"
       scgId: "SLD-LOR-BBX-014-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      miniaturemarketId: "019fd2f1168873d98207f87362c66881"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
   'Disney Lorcana: Hyperia City Booster Box Case':
     identifiers:
       tcgplayerProductId: "706240"

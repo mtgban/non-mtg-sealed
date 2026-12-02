@@ -371,22 +371,6 @@
   name: The Reckoning Booster Box
   reason: unknown card name
 - store: cardtraderId
-  id: "408620"
-  name: 'Legacy: "Ashe" Champion Deck'
-  reason: unknown card name
-- store: cardtraderId
-  id: "408621"
-  name: 'Legacy: "Tryndamere" Champion Deck'
-  reason: unknown card name
-- store: cardtraderId
-  id: "408622"
-  name: 'Legacy: "Lux" Champion Deck'
-  reason: unknown card name
-- store: cardtraderId
-  id: "408623"
-  name: 'Legacy: "Garen" Champion Deck'
-  reason: unknown card name
-- store: cardtraderId
   id: "408687"
   name: Immersive Arcane Promo Pack
   reason: unknown card name
@@ -438,6 +422,18 @@
   id: "424249"
   name: 'K/DA Couture Collection: Card Display Book'
   reason: unknown card name
+- store: cardtraderId
+  id: "425071"
+  name: The Reckoning Vault
+  reason: unknown card name
+- store: cardtraderId
+  id: "425072"
+  name: 'The Reckoning: "Vayne" Champion Deck'
+  reason: unknown card name
+- store: cardtraderId
+  id: "425073"
+  name: 'The Reckoning: "Shyvana" Champion Deck'
+  reason: unknown card name
 - store: scgId
   id: "SLD-RIFT-BXS-OGN-EN"
   name: 'Riftbound: League of Legends TCG - Origins Proving Grounds'
@@ -461,20 +457,4 @@
 - store: scgId
   id: "SLD-RIFT-VLT-VEN-EN"
   name: 'Riftbound: League of Legends TCG - Vendetta Vault'
-  reason: unknown card name
-- store: miniaturemarketId
-  id: "01a140ac02e97097b5d7be8605e1015c"
-  name: 'Riftbound TCG: Legacy - Champion Deck - Ashe (Preorder)'
-  reason: unknown card name
-- store: miniaturemarketId
-  id: "01a140ac0e9570328bd263ff179e90b8"
-  name: 'Riftbound TCG: Legacy - Champion Deck - Garen (Preorder)'
-  reason: unknown card name
-- store: miniaturemarketId
-  id: "01a140ac1c0c700e940888c37af8645e"
-  name: 'Riftbound TCG: Legacy - Champion Deck - Lux (Preorder)'
-  reason: unknown card name
-- store: miniaturemarketId
-  id: "01a140ac256572d9951809bbddbf68c3"
-  name: 'Riftbound TCG: Legacy - Champion Deck - Tryndamere (Preorder)'
   reason: unknown card name

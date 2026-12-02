@@ -227,7 +227,7 @@
   "G24915": {
     "Silver Age: Outbreak Deck - A-01, First Cogwarden": {"tcgplayerProductId": "723453", "miniaturemarketId": "01a1694e047670a09cd2b993e9fd2fb9"},
     "Silver Age: Outbreak Deck - Mortimer, Living Virus": {"tcgplayerProductId": "723452", "miniaturemarketId": "01a1694e0f7572889d5bafbfc8d8d0de"},
-    "Silver Age: Outbreak Deck Display": {"tcgplayerProductId": "723451", "mcmId": "926632"}
+    "Silver Age: Outbreak Deck Display": {"tcgplayerProductId": "723451", "mcmId": "926632", "cardtraderId": "425068"}
   },
   "G24916": {
     "Outbreak Pre-release Kit": {"tcgplayerProductId": "723455", "mcmId": "917391", "cardtraderId": "417575"}
@@ -295,7 +295,7 @@
     "Tales of Aria Blitz Deck - Oldhim": {"tcgplayerProductId": "248244", "mcmId": "605099", "scgId": "SLD-FAB-INT-TOABLITZ-EN-OLDHIM"}
   },
   "OMN": {
-    "Omens of the Third Age Booster Box": {"tcgplayerProductId": "682814", "mcmId": "877661", "cardtraderId": "377935", "scgId": "SLD-FAB-BBX-OMN-EN"},
+    "Omens of the Third Age Booster Box": {"tcgplayerProductId": "682814", "mcmId": "877661", "cardtraderId": "377935", "scgId": "SLD-FAB-BBX-OMN-EN", "miniaturemarketId": "019d01e147277121b1a200ea6c38ab52"},
     "Omens of the Third Age Booster Box Case": {"tcgplayerProductId": "682815", "mcmId": "877662", "cardtraderId": "377949", "scgId": "SLD-FAB-BBX-OMNCASE-EN"},
     "Omens of the Third Age Booster Pack": {"tcgplayerProductId": "682812", "mcmId": "877659", "cardtraderId": "377936", "miniaturemarketId": "019d01e1560d704bbcd66ed2c2962a33"},
     "Omens of the Third Age Pre-release Kit": {"tcgplayerProductId": "682817", "mcmId": "877663", "cardtraderId": "377941"}

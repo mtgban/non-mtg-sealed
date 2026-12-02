@@ -14,7 +14,8 @@ products:
     identifiers:
       tcgplayerProductId: "723451"
       mcmId: "926632"
-    proposed: [mcmId]
+      cardtraderId: "425068"
+    proposed: [mcmId, cardtraderId]
   'Silver Age: Outbreak Deck Display Case':
     identifiers:
       tcgplayerProductId: "723454"

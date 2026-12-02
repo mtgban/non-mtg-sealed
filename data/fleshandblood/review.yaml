@@ -754,6 +754,14 @@
   id: "417576"
   name: Outbreak Case
   reason: unknown card name
+- store: cardtraderId
+  id: "425066"
+  name: 'Silver Age: "Mortimer, Living Virus" Deck'
+  reason: unknown card name
+- store: cardtraderId
+  id: "425067"
+  name: 'Silver Age: "α-01, First Cogwarden" Deck'
+  reason: unknown card name
 - store: scgId
   id: "SLD-FAB-BBX-1HP-EN"
   name: Flesh and Blood - History Pack 1 Booster Box

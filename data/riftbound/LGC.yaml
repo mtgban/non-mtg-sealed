@@ -17,6 +17,33 @@ products:
       cardtraderId: "408619"
       miniaturemarketId: "01a140abf9537243b02341ff94a10bda"
     proposed: [mcmId, cardtraderId, miniaturemarketId]
+  Legacy - Champion Deck (Ashe):
+    identifiers:
+      tcgplayerProductId: "736054"
+      cardtraderId: "408620"
+      miniaturemarketId: "01a140ac02e97097b5d7be8605e1015c"
+    proposed: [cardtraderId, miniaturemarketId]
+  Legacy - Champion Deck (Garen):
+    identifiers:
+      tcgplayerProductId: "736055"
+      cardtraderId: "408623"
+      miniaturemarketId: "01a140ac0e9570328bd263ff179e90b8"
+    proposed: [cardtraderId, miniaturemarketId]
+  Legacy - Champion Deck (Lux):
+    identifiers:
+      tcgplayerProductId: "736056"
+      cardtraderId: "408622"
+      miniaturemarketId: "01a140ac1c0c700e940888c37af8645e"
+    proposed: [cardtraderId, miniaturemarketId]
+  Legacy - Champion Deck (Tryndamere):
+    identifiers:
+      tcgplayerProductId: "736053"
+      cardtraderId: "408621"
+      miniaturemarketId: "01a140ac256572d9951809bbddbf68c3"
+    proposed: [cardtraderId, miniaturemarketId]
+  Legacy - Champion Deck Display:
+    identifiers:
+      tcgplayerProductId: "736008"
   Legacy - Pre-Rift Event Kit:
     identifiers:
       tcgplayerProductId: "712809"

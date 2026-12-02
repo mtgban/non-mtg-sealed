@@ -5,6 +5,10 @@
   "LGC": {
     "Legacy - Booster Display": {"tcgplayerProductId": "712806", "mcmId": "917595", "cardtraderId": "404545", "miniaturemarketId": "01a140abed20709cb8a2d3fc217fef3d"},
     "Legacy - Booster Pack": {"tcgplayerProductId": "712807", "mcmId": "917597", "cardtraderId": "408619", "miniaturemarketId": "01a140abf9537243b02341ff94a10bda"},
+    "Legacy - Champion Deck (Ashe)": {"tcgplayerProductId": "736054", "cardtraderId": "408620", "miniaturemarketId": "01a140ac02e97097b5d7be8605e1015c"},
+    "Legacy - Champion Deck (Garen)": {"tcgplayerProductId": "736055", "cardtraderId": "408623", "miniaturemarketId": "01a140ac0e9570328bd263ff179e90b8"},
+    "Legacy - Champion Deck (Lux)": {"tcgplayerProductId": "736056", "cardtraderId": "408622", "miniaturemarketId": "01a140ac1c0c700e940888c37af8645e"},
+    "Legacy - Champion Deck (Tryndamere)": {"tcgplayerProductId": "736053", "cardtraderId": "408621", "miniaturemarketId": "01a140ac256572d9951809bbddbf68c3"},
     "Legacy - Vault Bundle": {"tcgplayerProductId": "712813", "miniaturemarketId": "01a140ac330a70af87adbd78e160040e"}
   },
   "OGN": {
