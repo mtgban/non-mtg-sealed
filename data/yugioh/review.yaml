@@ -6906,6 +6906,22 @@
   id: "926864"
   name: Speed Duel Demo Deck 2019
   reason: unknown card name
+- store: mcmId
+  id: "927057"
+  name: YCSC Shanghai 2026 ""Witchcrafter Madame Verre"" Duel Set
+  reason: unknown card name
+- store: mcmId
+  id: "927060"
+  name: YCSJ Tokyo 2026 ""Blue-Eyes Ultimate Dragon, the God-Surpassing Servant"" Duel Set
+  reason: unknown card name
+- store: mcmId
+  id: "927178"
+  name: 'Structure Deck: HERO Force'
+  reason: unknown card name
+- store: mcmId
+  id: "927183"
+  name: 'Structure Deck: HERO Force (All-Foil Edition)'
+  reason: unknown card name
 - store: cardtraderId
   id: "88081"
   name: 'Duelist Pack: Yugi & Kaiba: Special Edition'
@@ -10632,11 +10648,11 @@
   reason: unknown card name
 - store: cardtraderId
   id: "424241"
-  name: '"Raise Moon Starter Squeeze" Field Center Card'
+  name: '"Squeeze, the New Moon of Raise Moon" Field Center Card'
   reason: unknown card name
 - store: cardtraderId
   id: "424242"
-  name: '"Raise Moon Sky Cielo - No More Bets" Field Center Card'
+  name: '"Cielo, the Night Sky of Raise Moon - No More Bets!" Field Center Card'
   reason: unknown card name
 - store: cardtraderId
   id: "424243"
@@ -10644,13 +10660,17 @@
   reason: unknown card name
 - store: cardtraderId
   id: "424244"
-  name: '"Raise Moon Hope Squeeze - Jackpot" Field Center Card'
+  name: '"Squeeze, the Full Moon of Raise Moon - JACKPOT!" Field Center Card'
   reason: unknown card name
 - store: cardtraderId
   id: "424245"
-  name: '"Trirealm Rift Territory" Field Center Card'
+  name: '"Trirealm Rift Vilvortex" Field Center Card'
   reason: unknown card name
 - store: cardtraderId
   id: "424323"
   name: Immortal Phoenix Case
+  reason: unknown card name
+- store: cardtraderId
+  id: "425307"
+  name: 'Structure Deck: HERO Force'
   reason: unknown card name

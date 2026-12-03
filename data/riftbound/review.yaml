@@ -162,6 +162,74 @@
   id: "922931"
   name: Worlds Bundle 2026
   reason: unknown card name
+- store: mcmId
+  id: "927122"
+  name: 'Legacy Pre-Rift Kit: Noxus'
+  reason: unknown card name
+- store: mcmId
+  id: "927123"
+  name: 'Legacy Pre-Rift Kit: Ionia'
+  reason: unknown card name
+- store: mcmId
+  id: "927124"
+  name: 'Legacy Pre-Rift Kit: Freljord'
+  reason: unknown card name
+- store: mcmId
+  id: "927125"
+  name: 'Legacy Pre-Rift Kit: Bilgewater'
+  reason: unknown card name
+- store: mcmId
+  id: "927126"
+  name: 'Legacy Pre-Rift Kit: Piltover & Zaun'
+  reason: unknown card name
+- store: mcmId
+  id: "927127"
+  name: 'Legacy Pre-Rift Kit: Demacia'
+  reason: unknown card name
+- store: mcmId
+  id: "927128"
+  name: Garen Champion Deck
+  reason: unknown card name
+- store: mcmId
+  id: "927129"
+  name: Lux Champion Deck
+  reason: unknown card name
+- store: mcmId
+  id: "927130"
+  name: Ashe Champion Deck
+  reason: unknown card name
+- store: mcmId
+  id: "927131"
+  name: Tryndamere Champion Deck
+  reason: unknown card name
+- store: mcmId
+  id: "927140"
+  name: Proving Grounds 2nd Edition
+  reason: unknown card name
+- store: mcmId
+  id: "927148"
+  name: The Reckoning Booster Box
+  reason: unknown card name
+- store: mcmId
+  id: "927150"
+  name: The Reckoning Booster
+  reason: unknown card name
+- store: mcmId
+  id: "927151"
+  name: The Reckoning Vault
+  reason: unknown card name
+- store: mcmId
+  id: "927153"
+  name: The Reckoning Case (6x Booster Box)
+  reason: unknown card name
+- store: mcmId
+  id: "927158"
+  name: Vayne Champion Deck
+  reason: unknown card name
+- store: mcmId
+  id: "927160"
+  name: Shyvana Champion Deck
+  reason: unknown card name
 - store: cardtraderId
   id: "330845"
   name: 'Origins: Jinx Trial Deck'
@@ -434,6 +502,30 @@
   id: "425073"
   name: 'The Reckoning: "Shyvana" Champion Deck'
   reason: unknown card name
+- store: cardtraderId
+  id: "425308"
+  name: Legacy Pre-Rift Kit
+  reason: the store's matching places it on "Legacy - Pre-Rift Kit" (set "LGC"), as it does cardtraderId "425309", "425310", "425311", "425312", "425313"
+- store: cardtraderId
+  id: "425309"
+  name: Legacy Pre-Rift Kit
+  reason: the store's matching places it on "Legacy - Pre-Rift Kit" (set "LGC"), as it does cardtraderId "425308", "425310", "425311", "425312", "425313"
+- store: cardtraderId
+  id: "425310"
+  name: Legacy Pre-Rift Kit
+  reason: the store's matching places it on "Legacy - Pre-Rift Kit" (set "LGC"), as it does cardtraderId "425308", "425309", "425311", "425312", "425313"
+- store: cardtraderId
+  id: "425311"
+  name: Legacy Pre-Rift Kit
+  reason: the store's matching places it on "Legacy - Pre-Rift Kit" (set "LGC"), as it does cardtraderId "425308", "425309", "425310", "425312", "425313"
+- store: cardtraderId
+  id: "425312"
+  name: Legacy Pre-Rift Kit
+  reason: the store's matching places it on "Legacy - Pre-Rift Kit" (set "LGC"), as it does cardtraderId "425308", "425309", "425310", "425311", "425313"
+- store: cardtraderId
+  id: "425313"
+  name: Legacy Pre-Rift Kit
+  reason: the store's matching places it on "Legacy - Pre-Rift Kit" (set "LGC"), as it does cardtraderId "425308", "425309", "425310", "425311", "425312"
 - store: scgId
   id: "SLD-RIFT-BXS-OGN-EN"
   name: 'Riftbound: League of Legends TCG - Origins Proving Grounds'

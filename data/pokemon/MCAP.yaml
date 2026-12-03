@@ -1163,7 +1163,8 @@ products:
     identifiers:
       tcgplayerProductId: "718643"
       mcmId: "904773"
-    proposed: [mcmId]
+      cardtraderId: "425078"
+    proposed: [mcmId, cardtraderId]
   League Battle Deck [Mega Lucario ex]:
     identifiers:
       tcgplayerProductId: "684106"

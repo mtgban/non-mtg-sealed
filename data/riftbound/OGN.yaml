@@ -19,7 +19,8 @@ products:
       tcgplayerProductId: "635366"
       mcmId: "845728"
       cardtraderId: "330949"
-    proposed: [mcmId, cardtraderId]
+      miniaturemarketId: "b51a203b63b4bae3fa0b8b8e05a6600c"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
   Origins - Champion Deck (Jinx):
     identifiers:
       tcgplayerProductId: "635371"

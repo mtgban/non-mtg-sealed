@@ -1713,11 +1713,11 @@
 - store: cardtraderId
   id: "312243"
   name: The Best Premium Booster
-  reason: the store's matching places it on "Premium Booster - Booster Pack" (set "PRB-01"), as it does cardtraderId "312244"
+  reason: the store's matching places it on "Premium Booster - Booster Pack" (set "PRB01"), as it does cardtraderId "312244"
 - store: cardtraderId
   id: "312244"
   name: The Best Premium Booster
-  reason: the store's matching places it on "Premium Booster - Booster Pack" (set "PRB-01"), as it does cardtraderId "312243"
+  reason: the store's matching places it on "Premium Booster - Booster Pack" (set "PRB01"), as it does cardtraderId "312243"
 - store: cardtraderId
   id: "315221"
   name: Royal Blood Booster Box
@@ -2652,23 +2652,23 @@
   reason: unknown card name
 - store: cardtraderId
   id: "414191"
-  name: OP19 Booster Box
+  name: Come in, World Booster Box
   reason: unknown card name
 - store: cardtraderId
   id: "414192"
-  name: OP19 Booster Box Case
+  name: Come in, World Booster Box Case
   reason: unknown card name
 - store: cardtraderId
   id: "414193"
-  name: OP19 Booster Box
+  name: Come in, World Booster Box
   reason: unknown card name
 - store: cardtraderId
   id: "414194"
-  name: OP19 Booster
+  name: Come in, World Booster
   reason: unknown card name
 - store: cardtraderId
   id: "414195"
-  name: OP19 Booster
+  name: Come in, World Booster
   reason: unknown card name
 - store: cardtraderId
   id: "414524"
@@ -2762,6 +2762,22 @@
   id: "424341"
   name: 4th Anniversary Tournament Pack
   reason: the store's matching places it on "The Dominance of God - 4th Anniversary Tournament Pack" (set "OP18-RE"), as it does cardtraderId "423275"
+- store: cardtraderId
+  id: "425300"
+  name: East Blue Booster Box
+  reason: unknown card name
+- store: cardtraderId
+  id: "425301"
+  name: East Blue Booster
+  reason: unknown card name
+- store: cardtraderId
+  id: "425305"
+  name: Premium Extra Booster - The Drawing of Your Dreams
+  reason: unknown card name
+- store: cardtraderId
+  id: "425306"
+  name: Premium Extra Booster - The Drawing of Your Dreams
+  reason: unknown card name
 - store: miniaturemarketId
   id: "019ffbf38011736a88e691a81ab7a25e"
   name: 'One Piece TCG: Heroines Gift Collection (New Arrival)'
