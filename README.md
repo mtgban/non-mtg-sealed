@@ -332,9 +332,9 @@ all eight games and fails if that changes any file or writes a new one under
 `data/` or `outputs/`: an unsorted set file or a stale output does not merge.
 It reads no datastore and no secret.
 
-The `sync` workflow runs every day at 16:17 UTC, a few hours after the
-datastores are published, for all eight games, in this repository only (a
-fork's schedule does nothing). It can also be run by hand from `master`
+The `sync` workflow runs for all eight games when go-tcgplayer's catalog
+dump finishes a full night, and on a daily schedule at 16:17 UTC, in this
+repository only (a fork's schedule does nothing). It can also be run by hand from `master`
 (Actions, `sync`, optionally one game); run from any other branch it fails at
 once. For each game it downloads the published datastore, runs `propose` and
 `build`, and a final job makes one commit to `master`, `data: propose store
@@ -344,6 +344,10 @@ game's `outputs/<game>.json` and uploads it to the B2 bucket
 so each game's file is always there, `{}` for a game with nothing. Every id
 in the files goes into it, proposed or confirmed, so an id `propose` wrote
 that day is published that day. The `.xz` files are never committed.
+A run for all eight games then starts datastore-gen's `publish`, which reads
+those files, with the secret `DATASTORE_GEN_DISPATCH_TOKEN` (a fine-grained
+token with Actions read and write on datastore-gen); `publish` must never
+start `sync` back.
 Nothing uploads on a push: a change pushed by hand (after `associate`, for
 example) reaches the bucket on the next daily run, or at once by running
 `sync` by hand.

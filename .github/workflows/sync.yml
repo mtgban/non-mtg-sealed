@@ -3,8 +3,9 @@ name: sync
 run-name: sync (${{ inputs.game || 'all' }})
 
 on:
-  # Daily, hours after the datastores are published. A scheduled run has no
-  # inputs, so it syncs every game, and it runs on master.
+  # go-tcgplayer's catalog dump starts this after a full night, and its end
+  # starts datastore-gen's publish. A scheduled run has no inputs, so it
+  # syncs every game, and it runs on master.
   schedule:
     - cron: "17 16 * * *"
   workflow_dispatch:
@@ -288,3 +289,26 @@ jobs:
             failed=1
           fi
           exit "$failed"
+
+  # datastore-gen's publish reads the sealed ids this run uploaded, so a run
+  # for every game starts it once they are up. It runs even when a game
+  # failed: that game keeps its previous ids, which the publish reads as
+  # before. A single-game sync starts nothing. Publish must never start this
+  # workflow, or the two would start each other in a loop.
+  publish:
+    needs: [select, commit]
+    if: ${{ !cancelled() && needs.select.result == 'success' && (inputs.game || '') == '' }}
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Start datastore-gen's publish
+        env:
+          # A fine-grained token with Actions read and write on datastore-gen
+          GH_TOKEN: ${{ secrets.DATASTORE_GEN_DISPATCH_TOKEN }}
+        run: |
+          # publish has no schedule of its own, so a missing token is an error
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::DATASTORE_GEN_DISPATCH_TOKEN is not set, so datastore-gen's publish was not started"
+            exit 1
+          fi
+          gh workflow run publish.yml --repo mtgban/datastore-gen --ref master
