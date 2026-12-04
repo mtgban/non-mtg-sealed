@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "723336"
       mcmId: "922980"
       cardtraderId: "418952"
-    proposed: [mcmId, cardtraderId]
+      miniaturemarketId: "01a1694e2919716d9c177eb82a4767ed"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
   'Disney Lorcana: Into the Inkdark Booster Box Case':
     identifiers:
       tcgplayerProductId: "723337"

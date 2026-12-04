@@ -1127,6 +1127,10 @@
   name: 'Lorcana: Winterspell - Scrooge McDuck Gift Set'
   reason: unknown card name
 - store: scgId
+  id: "SLD-LOR-BXS-014-EN"
+  name: 'Lorcana: Hyperia City - Beast Gift Set'
+  reason: unknown card name
+- store: scgId
   id: "SLD-LOR-BXS-D232024-EN"
   name: Disney D23 Expo 2024 - Lorcana Promo Set-of-6
   reason: unknown card name

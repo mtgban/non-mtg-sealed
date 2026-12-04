@@ -35,6 +35,8 @@ products:
   'Disney Lorcana: Hyperia City Gift Box - Beast':
     identifiers:
       tcgplayerProductId: "719729"
+      miniaturemarketId: "019fd2f170767152af4be5eb8d60b146"
+    proposed: [miniaturemarketId]
   'Disney Lorcana: Hyperia City Illumineer''s Trove':
     identifiers:
       tcgplayerProductId: "706243"

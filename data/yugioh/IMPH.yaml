@@ -1,0 +1,14 @@
+code: IMPH
+products:
+  Immortal Phoenix Booster Box  [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "736402"
+      mcmId: "925800"
+      cardtraderId: "418950"
+    proposed: [mcmId, cardtraderId]
+  Immortal Phoenix Booster Pack  [1st Edition]:
+    identifiers:
+      tcgplayerProductId: "736403"
+      mcmId: "925799"
+      cardtraderId: "418949"
+    proposed: [mcmId, cardtraderId]

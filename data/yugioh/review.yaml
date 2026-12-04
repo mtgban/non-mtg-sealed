@@ -6819,10 +6819,6 @@
   name: Original Artwork Collection (OCG) Booster Box
   reason: unknown card name
 - store: mcmId
-  id: "917709"
-  name: 'Structure Deck: Cyber Dragon Revolution Display (8 Structure Decks)'
-  reason: unknown card name
-- store: mcmId
   id: "918987"
   name: Magnificent Maestros Case (4 Displays)
   reason: unknown card name
@@ -6861,14 +6857,6 @@
 - store: mcmId
   id: "924018"
   name: Promotion Pack 2026 Booster
-  reason: unknown card name
-- store: mcmId
-  id: "925799"
-  name: Immortal Phoenix Booster
-  reason: unknown card name
-- store: mcmId
-  id: "925800"
-  name: Immortal Phoenix Booster Box
   reason: unknown card name
 - store: mcmId
   id: "925803"
@@ -10599,10 +10587,6 @@
   name: 2026 Judge "Veidos the Dragon of Endless Darkness" Field Center Card
   reason: unknown card name
 - store: cardtraderId
-  id: "418377"
-  name: 'Structure Deck: Cyber Dragon Revolution Display'
-  reason: unknown card name
-- store: cardtraderId
   id: "418435"
   name: Darkwing Blast Premiere! Field Center Card
   reason: unknown card name
@@ -10613,14 +10597,6 @@
 - store: cardtraderId
   id: "418587"
   name: World Championship 2026 | Duelist Card Case
-  reason: unknown card name
-- store: cardtraderId
-  id: "418949"
-  name: Immortal Phoenix Booster
-  reason: unknown card name
-- store: cardtraderId
-  id: "418950"
-  name: Immortal Phoenix Booster Box
   reason: unknown card name
 - store: cardtraderId
   id: "418951"
@@ -10672,5 +10648,9 @@
   reason: unknown card name
 - store: cardtraderId
   id: "425307"
+  name: 'Structure Deck: HERO Force'
+  reason: unknown card name
+- store: cardtraderId
+  id: "425357"
   name: 'Structure Deck: HERO Force'
   reason: unknown card name

@@ -1940,6 +1940,12 @@ products:
   Pokemon Day 2026 Collection Case:
     identifiers:
       tcgplayerProductId: "668591"
+  Pokemon Day 2027 Collection:
+    identifiers:
+      tcgplayerProductId: "736404"
+  Pokemon Day 2027 Collection Case:
+    identifiers:
+      tcgplayerProductId: "736405"
   'Pokemon Stacking Tin: Dragon':
     identifiers:
       tcgplayerProductId: "541175"

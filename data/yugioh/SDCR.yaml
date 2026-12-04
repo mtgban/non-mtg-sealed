@@ -6,6 +6,9 @@ products:
   Cyber Dragon Revolution Structure Deck Display [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "79521"
+      mcmId: "917709"
+      cardtraderId: "418377"
+    proposed: [mcmId, cardtraderId]
   Cyber Dragon Revolution Structure Deck [1st Edition]:
     identifiers:
       tcgplayerProductId: "79257"

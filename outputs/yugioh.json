@@ -426,6 +426,10 @@
     "Ignition Assault Booster Box": {"tcgplayerProductId": "205305", "mcmId": "413599", "cardtraderId": "198488"},
     "Ignition Assault Booster Pack": {"tcgplayerProductId": "205306", "mcmId": "413604", "cardtraderId": "169294"}
   },
+  "IMPH": {
+    "Immortal Phoenix Booster Box  [1st Edition]": {"tcgplayerProductId": "736402", "mcmId": "925800", "cardtraderId": "418950"},
+    "Immortal Phoenix Booster Pack  [1st Edition]": {"tcgplayerProductId": "736403", "mcmId": "925799", "cardtraderId": "418949"}
+  },
   "INCH": {
     "The Infinity Chasers Booster Box": {"tcgplayerProductId": "184335", "mcmId": "369482", "cardtraderId": "104364"},
     "The Infinity Chasers Booster Pack": {"tcgplayerProductId": "184336", "mcmId": "369483", "cardtraderId": "104363"}
@@ -819,6 +823,9 @@
   },
   "SDCL": {
     "Cyberse Link Structure Deck": {"tcgplayerProductId": "146997", "mcmId": "300250", "cardtraderId": "104201"}
+  },
+  "SDCR": {
+    "Cyber Dragon Revolution Structure Deck Display [Unlimited Edition]": {"tcgplayerProductId": "79521", "mcmId": "917709", "cardtraderId": "418377"}
   },
   "SDFC": {
     "Freezing Chains Structure Deck [1st Edition]": {"tcgplayerProductId": "228253", "mcmId": "509135", "cardtraderId": "150735"}
