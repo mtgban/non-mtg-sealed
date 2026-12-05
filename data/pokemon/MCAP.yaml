@@ -1943,6 +1943,8 @@ products:
   Pokemon Day 2027 Collection:
     identifiers:
       tcgplayerProductId: "736404"
+      mcmId: "923874"
+    proposed: [mcmId]
   Pokemon Day 2027 Collection Case:
     identifiers:
       tcgplayerProductId: "736405"

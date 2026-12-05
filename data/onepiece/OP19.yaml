@@ -1,0 +1,22 @@
+code: OP19
+products:
+  Come In, World Booster Box:
+    identifiers:
+      tcgplayerProductId: "736730"
+  Come In, World Booster Box Case:
+    identifiers:
+      tcgplayerProductId: "736731"
+      cardtraderId: "414192"
+    proposed: [cardtraderId]
+  Come In, World Booster Pack:
+    identifiers:
+      tcgplayerProductId: "736729"
+  Come In, World Sleeved Booster Pack Art Bundle [Set of 4]:
+    identifiers:
+      tcgplayerProductId: "736732"
+  Double Pack Set Vol. 14:
+    identifiers:
+      tcgplayerProductId: "736734"
+  Double Pack Set Vol. 14 Display:
+    identifiers:
+      tcgplayerProductId: "736733"

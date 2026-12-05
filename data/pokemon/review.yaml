@@ -10835,10 +10835,6 @@
   name: Pokémon TCG Valentine's Booster
   reason: unknown card name
 - store: mcmId
-  id: "923874"
-  name: Pokémon Day 2027 Collection
-  reason: unknown card name
-- store: mcmId
   id: "923878"
   name: 'Wonderful Waters: Dragonair Mini Tin'
   reason: unknown card name
@@ -11017,6 +11013,126 @@
 - store: mcmId
   id: "927188"
   name: 'Heroic Charge Tins: Rayquaza ex Tin'
+  reason: unknown card name
+- store: mcmId
+  id: "927198"
+  name: First Impact Booster (Set A)
+  reason: unknown card name
+- store: mcmId
+  id: "927199"
+  name: First Impact Booster (Set B)
+  reason: unknown card name
+- store: mcmId
+  id: "927200"
+  name: Legends Awakened ID/TH Booster (Set A)
+  reason: unknown card name
+- store: mcmId
+  id: "927201"
+  name: Legends Awakened ID/TH Booster (Set B)
+  reason: unknown card name
+- store: mcmId
+  id: "927202"
+  name: Hidden Shadow Booster (Set A)
+  reason: unknown card name
+- store: mcmId
+  id: "927203"
+  name: Hidden Shadow Booster (Set B)
+  reason: unknown card name
+- store: mcmId
+  id: "927204"
+  name: Sky Ruler Booster (Set A)
+  reason: unknown card name
+- store: mcmId
+  id: "927205"
+  name: Sky Ruler Booster (Set B)
+  reason: unknown card name
+- store: mcmId
+  id: "927206"
+  name: Tag Team Collection Booster (Set A)
+  reason: unknown card name
+- store: mcmId
+  id: "927207"
+  name: Tag Team Collection Booster (Set B)
+  reason: unknown card name
+- store: mcmId
+  id: "927208"
+  name: First Impact Booster Box (Set A)
+  reason: unknown card name
+- store: mcmId
+  id: "927209"
+  name: First Impact Booster Box (Set B)
+  reason: unknown card name
+- store: mcmId
+  id: "927210"
+  name: Legends Awakened ID/TH Booster Box (Set A)
+  reason: unknown card name
+- store: mcmId
+  id: "927211"
+  name: Legends Awakened ID/TH Booster Box (Set B)
+  reason: unknown card name
+- store: mcmId
+  id: "927212"
+  name: Hidden Shadow Booster Box (Set A)
+  reason: unknown card name
+- store: mcmId
+  id: "927213"
+  name: Hidden Shadow Booster Box (Set B)
+  reason: unknown card name
+- store: mcmId
+  id: "927214"
+  name: Sky Ruler Booster Box (Set A)
+  reason: unknown card name
+- store: mcmId
+  id: "927215"
+  name: Sky Ruler Booster Box (Set B)
+  reason: unknown card name
+- store: mcmId
+  id: "927216"
+  name: Tag Team Collection Booster Box (Set A)
+  reason: unknown card name
+- store: mcmId
+  id: "927217"
+  name: Tag Team Collection Booster Box (Set B)
+  reason: unknown card name
+- store: mcmId
+  id: "927285"
+  name: Sword & Shield ID/TH Booster (Set A)
+  reason: unknown card name
+- store: mcmId
+  id: "927286"
+  name: Sword & Shield ID/TH Booster (Set B)
+  reason: unknown card name
+- store: mcmId
+  id: "927287"
+  name: Shiny VMAX Collection Booster (Set A)
+  reason: unknown card name
+- store: mcmId
+  id: "927288"
+  name: Shiny VMAX Collection Booster (Set B)
+  reason: unknown card name
+- store: mcmId
+  id: "927289"
+  name: Shiny VMAX Collection Booster Box (Set A)
+  reason: unknown card name
+- store: mcmId
+  id: "927290"
+  name: Shiny VMAX Collection Booster Box (Set B)
+  reason: unknown card name
+- store: mcmId
+  id: "927291"
+  name: Sword & Shield ID/TH Booster Box (Set A)
+  reason: unknown card name
+- store: mcmId
+  id: "927292"
+  name: Sword & Shield ID/TH Booster Box (Set B)
+  reason: unknown card name
+- store: mcmId
+  id: "927303"
+  name: 'Black & White: 3-Pack Blister (Snivy)'
+  reason: unknown card name
+- store: mcmId
+  id: "927304"
+  name: 'Black & White: 3-Pack Blister (Tepig)'
   reason: unknown card name
 - store: cardtraderId
   id: "104441"
@@ -14085,7 +14201,7 @@
 - store: cardtraderId
   id: "106764"
   name: Sword & Shield Booster Box
-  reason: the store's matching places it on "Sword & Shield Booster Box" (set "SWSH01"), as it does cardtraderId "317188"
+  reason: the store's matching places it on "Sword & Shield Booster Box" (set "SSH"), as it does cardtraderId "317188"
 - store: cardtraderId
   id: "106772"
   name: 'Alola Collection: Lunala Collection'
@@ -14185,7 +14301,7 @@
 - store: cardtraderId
   id: "109188"
   name: Rebel Clash Booster Box
-  reason: the store's matching places it on "Rebel Clash Booster Box" (set "SWSH02"), as it does cardtraderId "317180"
+  reason: the store's matching places it on "Rebel Clash Booster Box" (set "RCL"), as it does cardtraderId "317180"
 - store: cardtraderId
   id: "109194"
   name: 'Rebel Clash: Kommo-o Coin'
@@ -14217,7 +14333,7 @@
 - store: cardtraderId
   id: "144700"
   name: Darkness Ablaze Booster Box
-  reason: the store's matching places it on "Darkness Ablaze Booster Box" (set "SWSH03"), as it does cardtraderId "317178"
+  reason: the store's matching places it on "Darkness Ablaze Booster Box" (set "DAA"), as it does cardtraderId "317178"
 - store: cardtraderId
   id: "144701"
   name: 'Ablaze: Galarian Darmanitan Theme Deck'
@@ -14233,11 +14349,11 @@
 - store: cardtraderId
   id: "146319"
   name: Snorlax Pin Collection
-  reason: the store's matching places it on "Snorlax Pin Collection" (set "SWSH01"), as it does cardtraderId "380348"
+  reason: the store's matching places it on "Snorlax Pin Collection" (set "SSH"), as it does cardtraderId "380348"
 - store: cardtraderId
   id: "146320"
   name: Morpeko Pin Collection
-  reason: the store's matching places it on "Morpeko Pin Collection" (set "SWSH01"), as it does cardtraderId "311928"
+  reason: the store's matching places it on "Morpeko Pin Collection" (set "SSH"), as it does cardtraderId "311928"
 - store: cardtraderId
   id: "147775"
   name: Demo Game Booster Pack
@@ -14465,7 +14581,7 @@
 - store: cardtraderId
   id: "149517"
   name: Vivid Voltage Booster Box
-  reason: the store's matching places it on "Vivid Voltage Booster Box" (set "SWSH04"), as it does cardtraderId "317179"
+  reason: the store's matching places it on "Vivid Voltage Booster Box" (set "VIV"), as it does cardtraderId "317179"
 - store: cardtraderId
   id: "149519"
   name: 'Vivid Voltage: Build & Battle Kit'
@@ -14553,7 +14669,7 @@
 - store: cardtraderId
   id: "151641"
   name: Battle Styles Booster Box
-  reason: the store's matching places it on "Battle Styles Booster Box" (set "SWSH05"), as it does cardtraderId "325419"
+  reason: the store's matching places it on "Battle Styles Booster Box" (set "BST-2765"), as it does cardtraderId "325419"
 - store: cardtraderId
   id: "151644"
   name: Moonlight Pursuit Booster
@@ -14617,7 +14733,7 @@
 - store: cardtraderId
   id: "155356"
   name: Chilling Reign Booster Box
-  reason: the store's matching places it on "Chilling Reign Booster Box" (set "SWSH06"), as it does cardtraderId "317184"
+  reason: the store's matching places it on "Chilling Reign Booster Box" (set "CRE"), as it does cardtraderId "317184"
 - store: cardtraderId
   id: "155357"
   name: 'Chilling Reign: Build & Battle Kit'
@@ -14697,7 +14813,7 @@
 - store: cardtraderId
   id: "161018"
   name: Evolving Skies Booster Box
-  reason: the store's matching places it on "Evolving Skies Booster Box" (set "SWSH07"), as it does cardtraderId "317182"
+  reason: the store's matching places it on "Evolving Skies Booster Box" (set "EVS"), as it does cardtraderId "317182"
 - store: cardtraderId
   id: "161021"
   name: 'Evolving Skies: Build & Battle Kit'
@@ -14813,7 +14929,7 @@
 - store: cardtraderId
   id: "167196"
   name: Fusion Strike Booster Box
-  reason: the store's matching places it on "Fusion Strike Booster Box" (set "SWSH08"), as it does cardtraderId "200490"
+  reason: the store's matching places it on "Fusion Strike Booster Box" (set "FST"), as it does cardtraderId "200490"
 - store: cardtraderId
   id: "167197"
   name: 'Fusion Strike: Build & Battle Stadium Box'
@@ -14873,7 +14989,7 @@
 - store: cardtraderId
   id: "200490"
   name: Fusion Strike Booster Box
-  reason: the store's matching places it on "Fusion Strike Booster Box" (set "SWSH08"), as it does cardtraderId "167196"
+  reason: the store's matching places it on "Fusion Strike Booster Box" (set "FST"), as it does cardtraderId "167196"
 - store: cardtraderId
   id: "200491"
   name: Rebellion Crash Booster Box
@@ -15329,7 +15445,7 @@
 - store: cardtraderId
   id: "219704"
   name: Lost Origin Booster Box
-  reason: the store's matching places it on "Lost Origin Booster Box" (set "SWSH11"), as it does cardtraderId "317186"
+  reason: the store's matching places it on "Lost Origin Booster Box" (set "LOR"), as it does cardtraderId "317186"
 - store: cardtraderId
   id: "219760"
   name: Lost Origin | Scorbunny 1-Pack Blister
@@ -15377,7 +15493,7 @@
 - store: cardtraderId
   id: "224160"
   name: Silver Tempest Booster Box
-  reason: the store's matching places it on "Silver Tempest Booster Box" (set "SWSH12"), as it does cardtraderId "317173"
+  reason: the store's matching places it on "Silver Tempest Booster Box" (set "SIT"), as it does cardtraderId "317173"
 - store: cardtraderId
   id: "224164"
   name: 'Silver Tempest: Empty Elite Trainer Box'
@@ -17961,7 +18077,7 @@
 - store: cardtraderId
   id: "311928"
   name: Morpeko Pin Collection
-  reason: the store's matching places it on "Morpeko Pin Collection" (set "SWSH01"), as it does cardtraderId "146320"
+  reason: the store's matching places it on "Morpeko Pin Collection" (set "SSH"), as it does cardtraderId "146320"
 - store: cardtraderId
   id: "311929"
   name: Angry Morpeko Pin
@@ -18485,7 +18601,7 @@
 - store: cardtraderId
   id: "317173"
   name: Silver Tempest Booster Box
-  reason: the store's matching places it on "Silver Tempest Booster Box" (set "SWSH12"), as it does cardtraderId "224160"
+  reason: the store's matching places it on "Silver Tempest Booster Box" (set "SIT"), as it does cardtraderId "224160"
 - store: cardtraderId
   id: "317174"
   name: Obsidian Flames Booster Box
@@ -18501,15 +18617,15 @@
 - store: cardtraderId
   id: "317178"
   name: Darkness Ablaze Booster Box
-  reason: the store's matching places it on "Darkness Ablaze Booster Box" (set "SWSH03"), as it does cardtraderId "144700"
+  reason: the store's matching places it on "Darkness Ablaze Booster Box" (set "DAA"), as it does cardtraderId "144700"
 - store: cardtraderId
   id: "317179"
   name: Vivid Voltage Booster Box
-  reason: the store's matching places it on "Vivid Voltage Booster Box" (set "SWSH04"), as it does cardtraderId "149517"
+  reason: the store's matching places it on "Vivid Voltage Booster Box" (set "VIV"), as it does cardtraderId "149517"
 - store: cardtraderId
   id: "317180"
   name: Rebel Clash Booster Box
-  reason: the store's matching places it on "Rebel Clash Booster Box" (set "SWSH02"), as it does cardtraderId "109188"
+  reason: the store's matching places it on "Rebel Clash Booster Box" (set "RCL"), as it does cardtraderId "109188"
 - store: cardtraderId
   id: "317181"
   name: Scarlet & Violet Booster Box
@@ -18517,7 +18633,7 @@
 - store: cardtraderId
   id: "317182"
   name: Evolving Skies Booster Box
-  reason: the store's matching places it on "Evolving Skies Booster Box" (set "SWSH07"), as it does cardtraderId "161018"
+  reason: the store's matching places it on "Evolving Skies Booster Box" (set "EVS"), as it does cardtraderId "161018"
 - store: cardtraderId
   id: "317183"
   name: Forbidden Light Booster Box
@@ -18525,7 +18641,7 @@
 - store: cardtraderId
   id: "317184"
   name: Chilling Reign Booster Box
-  reason: the store's matching places it on "Chilling Reign Booster Box" (set "SWSH06"), as it does cardtraderId "155356"
+  reason: the store's matching places it on "Chilling Reign Booster Box" (set "CRE"), as it does cardtraderId "155356"
 - store: cardtraderId
   id: "317185"
   name: Flashfire Booster Box
@@ -18533,7 +18649,7 @@
 - store: cardtraderId
   id: "317186"
   name: Lost Origin Booster Box
-  reason: the store's matching places it on "Lost Origin Booster Box" (set "SWSH11"), as it does cardtraderId "219704"
+  reason: the store's matching places it on "Lost Origin Booster Box" (set "LOR"), as it does cardtraderId "219704"
 - store: cardtraderId
   id: "317187"
   name: Sun & Moon Booster Booster Box
@@ -18541,7 +18657,7 @@
 - store: cardtraderId
   id: "317188"
   name: Sword & Shield Booster Box
-  reason: the store's matching places it on "Sword & Shield Booster Box" (set "SWSH01"), as it does cardtraderId "106764"
+  reason: the store's matching places it on "Sword & Shield Booster Box" (set "SSH"), as it does cardtraderId "106764"
 - store: cardtraderId
   id: "317618"
   name: Nine Colors Gathering | Set A
@@ -19253,7 +19369,7 @@
 - store: cardtraderId
   id: "325419"
   name: Battle Styles Booster Box
-  reason: the store's matching places it on "Battle Styles Booster Box" (set "SWSH05"), as it does cardtraderId "151641"
+  reason: the store's matching places it on "Battle Styles Booster Box" (set "BST-2765"), as it does cardtraderId "151641"
 - store: cardtraderId
   id: "325420"
   name: Guardians Rising Booster Box
@@ -21461,7 +21577,7 @@
 - store: cardtraderId
   id: "380348"
   name: Snorlax Pin Collection
-  reason: the store's matching places it on "Snorlax Pin Collection" (set "SWSH01"), as it does cardtraderId "146319"
+  reason: the store's matching places it on "Snorlax Pin Collection" (set "SSH"), as it does cardtraderId "146319"
 - store: cardtraderId
   id: "380549"
   name: 'Ascended Heroes: Tepig, Totodile & Chikorita Pin'

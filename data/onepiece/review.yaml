@@ -2653,23 +2653,19 @@
 - store: cardtraderId
   id: "414191"
   name: Come in, World Booster Box
-  reason: unknown card name
-- store: cardtraderId
-  id: "414192"
-  name: Come in, World Booster Box Case
-  reason: unknown card name
+  reason: the store's matching places it on "Come In, World Booster Box" (set "OP19"), as it does cardtraderId "414193"
 - store: cardtraderId
   id: "414193"
   name: Come in, World Booster Box
-  reason: unknown card name
+  reason: the store's matching places it on "Come In, World Booster Box" (set "OP19"), as it does cardtraderId "414191"
 - store: cardtraderId
   id: "414194"
   name: Come in, World Booster
-  reason: unknown card name
+  reason: the store's matching places it on "Come In, World Booster Pack" (set "OP19"), as it does cardtraderId "414195"
 - store: cardtraderId
   id: "414195"
   name: Come in, World Booster
-  reason: unknown card name
+  reason: the store's matching places it on "Come In, World Booster Pack" (set "OP19"), as it does cardtraderId "414194"
 - store: cardtraderId
   id: "414524"
   name: Double Pack Set Vol.1 Case
