@@ -3,9 +3,13 @@ products:
   Dark Explorers 3 Pack Blister [Krookodile]:
     identifiers:
       tcgplayerProductId: "477180"
+      mcmId: "927420"
+    proposed: [mcmId]
   Dark Explorers 3 Pack Blister [Luxray]:
     identifiers:
       tcgplayerProductId: "477179"
+      mcmId: "927419"
+    proposed: [mcmId]
   Dark Explorers Booster Box:
     identifiers:
       tcgplayerProductId: "98520"

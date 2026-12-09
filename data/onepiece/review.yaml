@@ -1239,10 +1239,6 @@
   name: OP19 Booster Box Case
   reason: unknown card name
 - store: mcmId
-  id: "910986"
-  name: Special DON!! Card Pack DP-12
-  reason: unknown card name
-- store: mcmId
   id: "911340"
   name: Common Set - The World's Strongest Warriors (OP17)
   reason: unknown card name
@@ -2777,6 +2773,14 @@
 - store: miniaturemarketId
   id: "019ffbf38011736a88e691a81ab7a25e"
   name: 'One Piece TCG: Heroines Gift Collection (New Arrival)'
+  reason: unknown card name
+- store: miniaturemarketId
+  id: "019ffbf3991a70dd9903da04c81721a7"
+  name: 'One Piece TCG: Illustration Box Volume 10 [IB-10] - Shanks/Benn.Beckman (Preorder)'
+  reason: unknown card name
+- store: miniaturemarketId
+  id: "019ffbf3ae7372baad4540484db33f81"
+  name: 'One Piece TCG: Illustration Box Volume 9 [IB-09] - Vinsmoke Sanji/Charlotte Pudding (Preorder)'
   reason: unknown card name
 - store: miniaturemarketId
   id: "019ffbf3dcc873ff965e94103555259c"

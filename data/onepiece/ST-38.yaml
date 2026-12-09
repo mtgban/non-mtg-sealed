@@ -3,6 +3,8 @@ products:
   'Starter Deck 38: Baroque Works':
     identifiers:
       tcgplayerProductId: "735364"
+      miniaturemarketId: "019ffbf33c2b738195ed41ba76b42932"
+    proposed: [miniaturemarketId]
   'Starter Deck 38: Baroque Works Display':
     identifiers:
       tcgplayerProductId: "735365"

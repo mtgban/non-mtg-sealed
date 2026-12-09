@@ -336,6 +336,7 @@
   },
   "OP17": {
     "Double Pack Set Vol. 12": {"tcgplayerProductId": "704757", "mcmId": "875688", "cardtraderId": "399837"},
+    "Special DON!! Card Pack DP-12": {"tcgplayerProductId": "737871", "mcmId": "910986"},
     "The World's Strongest Warriors Booster Box": {"tcgplayerProductId": "704752", "mcmId": "873067", "cardtraderId": "399833", "miniaturemarketId": "019cd43fbfde736bbaff8ff98f15648a"},
     "The World's Strongest Warriors Booster Box Case": {"tcgplayerProductId": "704754", "mcmId": "873066", "cardtraderId": "399842"},
     "The World's Strongest Warriors Booster Pack": {"tcgplayerProductId": "704756", "mcmId": "873068", "miniaturemarketId": "019cd43fc8757205a031da5d7e5c4b69"},
@@ -489,5 +490,11 @@
   },
   "ST-36": {
     "Starter Deck 36: YELLOW Eustass\"Captain\"Kid": {"tcgplayerProductId": "704897", "mcmId": "897435", "cardtraderId": "400458", "miniaturemarketId": "019cbf3ba52470a88308a1f68cf0ad58"}
+  },
+  "ST-37": {
+    "Starter Deck 37: The Desert Princess and the Pirates": {"tcgplayerProductId": "735362", "miniaturemarketId": "019ffbf3300471cfa9f90d5835827787"}
+  },
+  "ST-38": {
+    "Starter Deck 38: Baroque Works": {"tcgplayerProductId": "735364", "miniaturemarketId": "019ffbf33c2b738195ed41ba76b42932"}
   }
 }

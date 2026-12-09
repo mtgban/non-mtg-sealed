@@ -3,6 +3,8 @@ products:
   'Starter Deck 37: The Desert Princess and the Pirates':
     identifiers:
       tcgplayerProductId: "735362"
+      miniaturemarketId: "019ffbf3300471cfa9f90d5835827787"
+    proposed: [miniaturemarketId]
   'Starter Deck 37: The Desert Princess and the Pirates Display':
     identifiers:
       tcgplayerProductId: "735363"
