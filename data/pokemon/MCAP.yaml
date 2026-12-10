@@ -378,6 +378,42 @@ products:
   Costco Pokemon Surging Sparks 2-Pack Trainer Box and Booster Bundle:
     identifiers:
       tcgplayerProductId: "650397"
+  'Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Flareon V Tin':
+    identifiers:
+      tcgplayerProductId: "738008"
+  'Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Galarian Slowbro V Tin':
+    identifiers:
+      tcgplayerProductId: "738007"
+  'Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Jolteon V Tin':
+    identifiers:
+      tcgplayerProductId: "738010"
+  'Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Lucario V Tin':
+    identifiers:
+      tcgplayerProductId: "738009"
+  'Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Mew V Tin':
+    identifiers:
+      tcgplayerProductId: "738012"
+  'Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Jolteon, Flareon, Umbreon & Leafeon) + Vaporeon V Tin':
+    identifiers:
+      tcgplayerProductId: "738011"
+  'Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Flareon V Tin':
+    identifiers:
+      tcgplayerProductId: "738000"
+  'Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Galarian Slowbro V Tin':
+    identifiers:
+      tcgplayerProductId: "737995"
+  'Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Jolteon V Tin':
+    identifiers:
+      tcgplayerProductId: "737997"
+  'Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Lucario V Tin':
+    identifiers:
+      tcgplayerProductId: "737998"
+  'Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Mew V Tin':
+    identifiers:
+      tcgplayerProductId: "737999"
+  'Costco Pokemon TCG 2-Pack: Evolving Skies Elite Trainer Box (Vaporeon, Espeon, Glaceon & Sylveon) + Vaporeon V Tin':
+    identifiers:
+      tcgplayerProductId: "737996"
   Costco Prismatic Evolutions 8-Pack Mini Tins:
     identifiers:
       tcgplayerProductId: "653892"
