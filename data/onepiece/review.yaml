@@ -1315,10 +1315,6 @@
   name: 10x Gold Don!! (Heroines EB03) Set
   reason: unknown card name
 - store: mcmId
-  id: "923830"
-  name: Gift Collection - Heriones (GC-2026)
-  reason: unknown card name
-- store: mcmId
   id: "925549"
   name: Common Set - Heroines Edition Vol.2 (EB05)
   reason: unknown card name
@@ -2737,10 +2733,6 @@
 - store: cardtraderId
   id: "417585"
   name: Ultimate Guard | Netflix Onepiece Flip'n'Tray Xenoskin 80+
-  reason: unknown card name
-- store: cardtraderId
-  id: "423253"
-  name: Gift Collection 2026 Heriones
   reason: unknown card name
 - store: cardtraderId
   id: "423275"

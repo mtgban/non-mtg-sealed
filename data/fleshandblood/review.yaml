@@ -326,18 +326,6 @@
   id: "920111"
   name: Faith & Torment Convention Exclusive 2026
   reason: unknown card name
-- store: mcmId
-  id: "920116"
-  name: 'Smash Palace: Chorus of Steel Box'
-  reason: unknown card name
-- store: mcmId
-  id: "926630"
-  name: Silver Age Deck - α-01, First Cogwarden
-  reason: unknown card name
-- store: mcmId
-  id: "926631"
-  name: Silver Age Deck - Mortimer, Living Virus
-  reason: unknown card name
 - store: cardtraderId
   id: "157306"
   name: Rhinar Hero Deck
@@ -749,18 +737,6 @@
 - store: cardtraderId
   id: "417573"
   name: GEM Pack Promos Booster 7
-  reason: unknown card name
-- store: cardtraderId
-  id: "417576"
-  name: Outbreak Case
-  reason: unknown card name
-- store: cardtraderId
-  id: "425066"
-  name: 'Silver Age: "Mortimer, Living Virus" Deck'
-  reason: unknown card name
-- store: cardtraderId
-  id: "425067"
-  name: 'Silver Age: "α-01, First Cogwarden" Deck'
   reason: unknown card name
 - store: scgId
   id: "SLD-FAB-BBX-1HP-EN"

@@ -10967,10 +10967,6 @@
   name: Lost Thunder Sleeved Booster
   reason: unknown card name
 - store: mcmId
-  id: "926203"
-  name: Unified Minds Sleeved Booster
-  reason: unknown card name
-- store: mcmId
   id: "926205"
   name: Crimson Invasion Sleeved Booster
   reason: unknown card name
@@ -22747,10 +22743,6 @@
   name: Crimson Invasion Sleeved Booster
   reason: unknown card name
 - store: cardtraderId
-  id: "424074"
-  name: Unified Minds Sleeved Booster
-  reason: unknown card name
-- store: cardtraderId
   id: "424075"
   name: Ultra Prism Sleeved Booster
   reason: unknown card name
@@ -22857,4 +22849,16 @@
 - store: cardtraderId
   id: "425084"
   name: 'Wonderful Waters: Mini Tin Display'
+  reason: unknown card name
+- store: cardtraderId
+  id: "426038"
+  name: 'McDonald''s Match Battle 2022: Smeargle Coin'
+  reason: unknown card name
+- store: cardtraderId
+  id: "426041"
+  name: 'McDonald''s Match Battle 2022: Rowlet Coin'
+  reason: unknown card name
+- store: cardtraderId
+  id: "426044"
+  name: 'Perfect Order: Zygarde Core Coin'
   reason: unknown card name

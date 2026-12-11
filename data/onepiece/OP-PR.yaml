@@ -196,6 +196,9 @@ products:
   Gift Collection -ONE PIECE Heroines- Set:
     identifiers:
       tcgplayerProductId: "727129"
+      mcmId: "923830"
+      cardtraderId: "423253"
+    proposed: [mcmId, cardtraderId]
   Gift Collection -ONE PIECE Heroines- Set Display:
     identifiers:
       tcgplayerProductId: "727130"

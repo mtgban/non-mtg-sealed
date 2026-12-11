@@ -3,13 +3,17 @@ products:
   'Silver Age: Outbreak Deck - A-01, First Cogwarden':
     identifiers:
       tcgplayerProductId: "723453"
+      mcmId: "926630"
+      cardtraderId: "425067"
       miniaturemarketId: "01a1694e047670a09cd2b993e9fd2fb9"
-    proposed: [miniaturemarketId]
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
   'Silver Age: Outbreak Deck - Mortimer, Living Virus':
     identifiers:
       tcgplayerProductId: "723452"
+      mcmId: "926631"
+      cardtraderId: "425066"
       miniaturemarketId: "01a1694e0f7572889d5bafbfc8d8d0de"
-    proposed: [miniaturemarketId]
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
   'Silver Age: Outbreak Deck Display':
     identifiers:
       tcgplayerProductId: "723451"

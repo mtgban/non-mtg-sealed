@@ -30,9 +30,6 @@ products:
       mcmId: "570893"
       cardtraderId: "161198"
     proposed: [mcmId, cardtraderId]
-  Celebrations Collection [Pikachu V-UNION]:
-    identifiers:
-      tcgplayerProductId: "244726"
   Celebrations Collector Chest:
     identifiers:
       tcgplayerProductId: "244727"
@@ -92,6 +89,12 @@ products:
   Celebrations Mini Tin [Unova]:
     identifiers:
       tcgplayerProductId: "242817"
+  Celebrations Pikachu V-Union Collection:
+    identifiers:
+      tcgplayerProductId: "244726"
+  Celebrations Pikachu V-Union Collection Case:
+    identifiers:
+      tcgplayerProductId: "737917"
   Celebrations Pokemon Center Elite Trainer Box (Exclusive):
     identifiers:
       tcgplayerProductId: "251199"

@@ -38,15 +38,15 @@ products:
   Prismatic Evolutions Booster Bundle + Surprise Box Bundle (Sam's Club):
     identifiers:
       tcgplayerProductId: "678555"
-  Prismatic Evolutions Booster Bundle Case:
-    identifiers:
-      tcgplayerProductId: "615027"
   Prismatic Evolutions Booster Bundle Display:
     identifiers:
       tcgplayerProductId: "610317"
       mcmId: "798925"
       cardtraderId: "310226"
     proposed: [mcmId, cardtraderId]
+  Prismatic Evolutions Booster Bundle Display Case:
+    identifiers:
+      tcgplayerProductId: "615027"
   Prismatic Evolutions Booster Pack:
     identifiers:
       tcgplayerProductId: "593294"

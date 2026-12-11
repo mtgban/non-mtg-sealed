@@ -6910,6 +6910,10 @@
   id: "927183"
   name: 'Structure Deck: HERO Force (All-Foil Edition)'
   reason: unknown card name
+- store: mcmId
+  id: "927948"
+  name: 'THE CHRONICLES DECK DX: Magistus (OCG)'
+  reason: unknown card name
 - store: cardtraderId
   id: "88081"
   name: 'Duelist Pack: Yugi & Kaiba: Special Edition'

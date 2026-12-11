@@ -225,8 +225,8 @@
     "Silver Age Chapter 3 Deck Display": {"tcgplayerProductId": "694715", "cardtraderId": "377950", "scgId": "SLD-FAB-INT-SAGE3-EN-DISPLAY", "miniaturemarketId": "019d01e167bf7380a8594837d5e3d176"}
   },
   "G24915": {
-    "Silver Age: Outbreak Deck - A-01, First Cogwarden": {"tcgplayerProductId": "723453", "miniaturemarketId": "01a1694e047670a09cd2b993e9fd2fb9"},
-    "Silver Age: Outbreak Deck - Mortimer, Living Virus": {"tcgplayerProductId": "723452", "miniaturemarketId": "01a1694e0f7572889d5bafbfc8d8d0de"},
+    "Silver Age: Outbreak Deck - A-01, First Cogwarden": {"tcgplayerProductId": "723453", "mcmId": "926630", "cardtraderId": "425067", "miniaturemarketId": "01a1694e047670a09cd2b993e9fd2fb9"},
+    "Silver Age: Outbreak Deck - Mortimer, Living Virus": {"tcgplayerProductId": "723452", "mcmId": "926631", "cardtraderId": "425066", "miniaturemarketId": "01a1694e0f7572889d5bafbfc8d8d0de"},
     "Silver Age: Outbreak Deck Display": {"tcgplayerProductId": "723451", "mcmId": "926632", "cardtraderId": "425068"}
   },
   "G24916": {
@@ -288,7 +288,7 @@
   },
   "OBK": {
     "Outbreak Booster Box": {"tcgplayerProductId": "723448", "mcmId": "917388", "cardtraderId": "417572"},
-    "Outbreak Booster Box Case": {"tcgplayerProductId": "723450", "mcmId": "917389"},
+    "Outbreak Booster Box Case": {"tcgplayerProductId": "723450", "mcmId": "917389", "cardtraderId": "417576"},
     "Outbreak Booster Pack": {"tcgplayerProductId": "723449", "mcmId": "917384", "cardtraderId": "417574", "miniaturemarketId": "01a1694ded037283be59db818987e481"}
   },
   "OLD": {
@@ -349,7 +349,7 @@
     "Silver Age: Usurp the Shadow Throne Deck Display": {"tcgplayerProductId": "706591", "scgId": "SLD-FAB-SAD-SAGEUSURP-EN-DISPLAY"}
   },
   "SPW": {
-    "Smash Palace: Chorus of Steel Box Set": {"tcgplayerProductId": "709988", "cardtraderId": "409189"},
+    "Smash Palace: Chorus of Steel Box Set": {"tcgplayerProductId": "709988", "mcmId": "920116", "cardtraderId": "409189"},
     "Smash Palace: Chorus of Steel Event Deck": {"tcgplayerProductId": "710111", "cardtraderId": "409196"}
   },
   "SUP": {

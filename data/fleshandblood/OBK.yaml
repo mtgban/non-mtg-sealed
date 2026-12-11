@@ -10,7 +10,8 @@ products:
     identifiers:
       tcgplayerProductId: "723450"
       mcmId: "917389"
-    proposed: [mcmId]
+      cardtraderId: "417576"
+    proposed: [mcmId, cardtraderId]
   Outbreak Booster Pack:
     identifiers:
       tcgplayerProductId: "723449"

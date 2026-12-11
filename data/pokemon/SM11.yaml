@@ -87,6 +87,12 @@ products:
   Unified Minds Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "656716"
+  Unified Minds Sleeved Booster Pack:
+    identifiers:
+      tcgplayerProductId: "738013"
+      mcmId: "926203"
+      cardtraderId: "424074"
+    proposed: [mcmId, cardtraderId]
   Unified Minds Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "276586"

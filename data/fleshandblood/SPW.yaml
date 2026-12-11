@@ -3,8 +3,9 @@ products:
   'Smash Palace: Chorus of Steel Box Set':
     identifiers:
       tcgplayerProductId: "709988"
+      mcmId: "920116"
       cardtraderId: "409189"
-    proposed: [cardtraderId]
+    proposed: [mcmId, cardtraderId]
   'Smash Palace: Chorus of Steel Box Set Case':
     identifiers:
       tcgplayerProductId: "709989"

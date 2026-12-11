@@ -98,6 +98,9 @@ products:
       mcmId: "770966"
       cardtraderId: "287991"
     proposed: [mcmId, cardtraderId]
+  Shrouded Fable Mini Tin Display Case:
+    identifiers:
+      tcgplayerProductId: "737873"
   Shrouded Fable Mini Tin [Set of 5]:
     identifiers:
       tcgplayerProductId: "553009"

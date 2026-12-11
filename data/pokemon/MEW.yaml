@@ -159,6 +159,9 @@ products:
       mcmId: "807118"
       cardtraderId: "315107"
     proposed: [mcmId, cardtraderId]
+  Blooming Waters Premium Collection Case:
+    identifiers:
+      tcgplayerProductId: "737883"
   Costco Scarlet & Violet 151 Zapdos ex & Alakazam ex Bundle:
     identifiers:
       tcgplayerProductId: "692583"
