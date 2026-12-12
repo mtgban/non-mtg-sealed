@@ -11983,10 +11983,6 @@
   name: Silvally Collection
   reason: unknown card name
 - store: cardtraderId
-  id: "104710"
-  name: Alolan Raichu Box
-  reason: the store's matching places it on "Alolan Raichu Box" (set "MCAP"), as it does cardtraderId "200804"
-- store: cardtraderId
   id: "104713"
   name: Tsareena Box
   reason: unknown card name
@@ -14260,7 +14256,7 @@
   reason: unknown card name
 - store: cardtraderId
   id: "105837"
-  name: 'Dragon MajestyDragon Majesty: Ultra Necrozma GX Box'
+  name: 'Dragon Majesty: Ultra Necrozma GX Box'
   reason: unknown card name
 - store: cardtraderId
   id: "105838"
@@ -22804,7 +22800,7 @@
   reason: unknown card name
 - store: cardtraderId
   id: "424345"
-  name: The Glory of Team Rocket Attaché CaseThe
+  name: The Glory of Team Rocket Attaché Case
   reason: unknown card name
 - store: cardtraderId
   id: "424943"

@@ -230,6 +230,10 @@
   id: "927160"
   name: Shyvana Champion Deck
   reason: unknown card name
+- store: mcmId
+  id: "928430"
+  name: Gift of the Rift Rune Pack (36 Runes)
+  reason: unknown card name
 - store: cardtraderId
   id: "330845"
   name: 'Origins: Jinx Trial Deck'

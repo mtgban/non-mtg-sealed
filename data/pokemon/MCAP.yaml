@@ -76,6 +76,8 @@ products:
   Alolan Raichu Box:
     identifiers:
       tcgplayerProductId: "264259"
+      cardtraderId: "104710"
+    proposed: [cardtraderId]
   Alolan Sandslash GX Box:
     identifiers:
       tcgplayerProductId: "205384"

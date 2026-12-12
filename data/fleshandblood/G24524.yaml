@@ -34,4 +34,5 @@ products:
       tcgplayerProductId: "662575"
       cardtraderId: "359435"
       scgId: "SLD-FAB-INT-SAGE1-EN-DISPLAY"
-    proposed: [cardtraderId, scgId]
+      miniaturemarketId: "019ac22425c6732dbb776e8dbb58ac25"
+    proposed: [cardtraderId, scgId, miniaturemarketId]

@@ -19,10 +19,10 @@ products:
       tcgplayerProductId: "553001"
       mcmId: "770968"
     proposed: [mcmId]
-  Shrouded Fable 3 Pack Blister Case:
+  Shrouded Fable 3-Pack Blister Case:
     identifiers:
       tcgplayerProductId: "665643"
-  Shrouded Fable 3 Pack Blister [Pecharunt]:
+  Shrouded Fable 3-Pack Blister [Pecharunt]:
     identifiers:
       tcgplayerProductId: "553007"
       mcmId: "770957"
