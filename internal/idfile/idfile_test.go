@@ -703,12 +703,12 @@ func TestNormIdentifier(t *testing.T) {
 		{"csiId", " a", "", false},
 		{"bogusId", "1", "", false},
 	} {
-		got, err := NormIdentifier(c.name, c.id)
+		got, err := NormIdentifier("", c.name, c.id)
 		if got != c.want || (err == nil) != c.ok {
 			t.Errorf("NormIdentifier(%s, %q) = %q, %v", c.name, c.id, got, err)
 		}
 	}
-	if _, err := NormID("tcgplayerProductId", "1"); err == nil {
+	if _, err := NormID("", "tcgplayerProductId", "1"); err == nil {
 		t.Error("NormID took tcgplayerProductId as a store")
 	}
 }
@@ -918,5 +918,100 @@ func TestRefString(t *testing.T) {
 	}
 	if got := QuoteAll([]string{"a", `b"c`}); got != `"a", "b\"c"` {
 		t.Errorf("QuoteAll = %s", got)
+	}
+}
+
+func TestMagicSetFileRoundTrips(t *testing.T) {
+	dir := filepath.Join(t.TempDir(), Magic)
+	if err := os.Mkdir(dir, 0o755); err != nil {
+		t.Fatal(err)
+	}
+	writeSet(t, dir, "DSK.yaml", `code: DSK
+products:
+  Duskmourn Booster Box:
+    identifiers:
+      miniaturemarketId: "0190f59c6a527129ae699ea1102c503c"
+      scgId: SGL-MTG-DSK-1
+      csiId: "390123"
+      cardtraderId: "5"
+      mcmId: "4"
+      hareruyaId: "3"
+      abuId: "2"
+      cardKingdomId: "1"
+      tcgplayerProductId: "9"
+`)
+	g, err := Load(dir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if g.Name != Magic {
+		t.Fatalf("Name = %q", g.Name)
+	}
+	if err := g.Save(dir); err != nil {
+		t.Fatal(err)
+	}
+	b, err := os.ReadFile(filepath.Join(dir, "DSK.yaml"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	want := `code: DSK
+products:
+  Duskmourn Booster Box:
+    identifiers:
+      tcgplayerProductId: "9"
+      cardKingdomId: "1"
+      abuId: "2"
+      hareruyaId: "3"
+      mcmId: "4"
+      cardtraderId: "5"
+      csiId: "390123"
+      scgId: "SGL-MTG-DSK-1"
+      miniaturemarketId: "0190f59c6a527129ae699ea1102c503c"
+`
+	if got := strings.ReplaceAll(string(b), "\r\n", "\n"); got != want {
+		t.Fatalf("got:\n%s\nwant:\n%s", got, want)
+	}
+}
+
+func TestMagicNumericIDs(t *testing.T) {
+	load := func(line string) error {
+		dir := filepath.Join(t.TempDir(), Magic)
+		if err := os.Mkdir(dir, 0o755); err != nil {
+			t.Fatal(err)
+		}
+		writeSet(t, dir, "DSK.yaml", "code: DSK\nproducts:\n  a:\n    identifiers:\n      "+line+"\n")
+		_, err := Load(dir)
+		return err
+	}
+	for _, line := range []string{`cardKingdomId: "12a"`, `abuId: "0"`, `hareruyaId: "x"`} {
+		if load(line) == nil {
+			t.Errorf("%s loaded", line)
+		}
+	}
+	for _, line := range []string{`miniaturemarketId: "0190f59c6a527129ae699ea1102c503c"`, `csiId: "007"`, `cardKingdomId: "12"`} {
+		if err := load(line); err != nil {
+			t.Errorf("%s: %v", line, err)
+		}
+	}
+}
+
+func TestOtherGamesRefuseMagicNames(t *testing.T) {
+	dir := filepath.Join(t.TempDir(), "lorcana")
+	if err := os.Mkdir(dir, 0o755); err != nil {
+		t.Fatal(err)
+	}
+	writeSet(t, dir, "X.yaml", "code: X\nproducts:\n  a:\n    identifiers:\n      cardKingdomId: \"1\"\n")
+	if _, err := Load(dir); err == nil {
+		t.Fatal("lorcana took cardKingdomId")
+	}
+}
+
+func TestStoresFor(t *testing.T) {
+	if !slices.Equal(StoresFor("lorcana"), Stores) || !slices.Equal(IDNamesFor("lorcana"), IDNames) {
+		t.Error("another game's names changed")
+	}
+	want := []string{"tcgplayerProductId", "cardKingdomId", "abuId", "hareruyaId", "mcmId", "cardtraderId", "csiId", "scgId", "miniaturemarketId"}
+	if !slices.Equal(IDNamesFor(Magic), want) || !slices.Equal(StoresFor(Magic), want[1:]) {
+		t.Errorf("magic names = %v", IDNamesFor(Magic))
 	}
 }

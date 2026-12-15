@@ -419,7 +419,7 @@ func storeIDsLeft(b *matcher.Backend) error {
 		if err != nil {
 			return fmt.Errorf("sealed product %s: %w", uuid, err)
 		}
-		for _, store := range idfile.Stores {
+		for _, store := range idfile.StoresFor(string(b.Game)) {
 			if id := co.Identifiers[store]; id != "" {
 				return fmt.Errorf("sealed product %s (%s) still holds %s %q after the store ids were dropped", uuid, co.Name, store, id)
 			}

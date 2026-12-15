@@ -323,7 +323,7 @@ func (s *session) apply(r idfile.Review, change func()) (result, error) {
 // clone copies g deep enough to undo a change: a change replaces a
 // product's maps and lists, never writing into them.
 func clone(g *idfile.Game) *idfile.Game {
-	c := &idfile.Game{Ignore: slices.Clone(g.Ignore), Review: slices.Clone(g.Review)}
+	c := &idfile.Game{Name: g.Name, Ignore: slices.Clone(g.Ignore), Review: slices.Clone(g.Review)}
 	if g.Sets != nil {
 		c.Sets = make(map[string]map[string]idfile.Product, len(g.Sets))
 		for code, products := range g.Sets {

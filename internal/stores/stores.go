@@ -131,7 +131,7 @@ func Answers(b *matcher.Backend, matches []mtgban.SealedMatch) []propose.Answer 
 		out[i].ProductName = co.Name
 		if id := co.Identifiers[idfile.TCGplayerID]; id != "" {
 			// An id the files could not hold stays as it is and matches nothing.
-			if n, err := idfile.NormIdentifier(idfile.TCGplayerID, id); err == nil {
+			if n, err := idfile.NormIdentifier(string(b.Game), idfile.TCGplayerID, id); err == nil {
 				id = n
 			}
 			out[i].TCGplayerID = id

@@ -20,7 +20,7 @@ func Build(g *idfile.Game) ([]byte, error) {
 	for _, code := range slices.Sorted(maps.Keys(g.Sets)) {
 		var lines []string
 		for _, name := range slices.Sorted(maps.Keys(g.Sets[code])) {
-			line, err := product(g.Sets[code][name].Identifiers)
+			line, err := product(g.Name, g.Sets[code][name].Identifiers)
 			if err != nil {
 				return nil, fmt.Errorf("product %q of set %q: %w", name, code, err)
 			}
@@ -40,20 +40,20 @@ func Build(g *idfile.Game) ([]byte, error) {
 
 // product renders one product's identifiers as a JSON object on one line,
 // or "" when it holds no store id.
-func product(ids map[string]string) (string, error) {
+func product(game string, ids map[string]string) (string, error) {
 	for idName := range ids {
-		if !slices.Contains(idfile.IDNames, idName) {
+		if !slices.Contains(idfile.IDNamesFor(game), idName) {
 			return "", fmt.Errorf("unknown identifier %q", idName)
 		}
 	}
 	var parts []string
 	stores := 0
-	for _, idName := range idfile.IDNames {
+	for _, idName := range idfile.IDNamesFor(game) {
 		id, ok := ids[idName]
 		if !ok {
 			continue
 		}
-		n, err := idfile.NormIdentifier(idName, id)
+		n, err := idfile.NormIdentifier(game, idName, id)
 		if err != nil {
 			return "", err
 		}

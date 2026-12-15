@@ -389,3 +389,45 @@ func TestCreatedSlug(t *testing.T) {
 		}
 	}
 }
+
+func magicGame(p idfile.Product) *idfile.Game {
+	return &idfile.Game{Name: idfile.Magic, Sets: sets{"DSK": {"Duskmourn Booster Box": p}}}
+}
+
+func TestVerifyMagicHasNoCreatedProducts(t *testing.T) {
+	if got := Verify(magicGame(made("csiId", "390123"))); len(got) != 0 {
+		t.Errorf("csiId only: %v", got)
+	}
+	// A name no slug could be minted from is fine: nothing is created here.
+	g := &idfile.Game{Name: idfile.Magic, Sets: sets{"DSK": {"12345": made("csiId", "1")}}}
+	if got := Verify(g); len(got) != 0 {
+		t.Errorf("all-digit name: %v", got)
+	}
+	if got := Verify(magicGame(idfile.Product{})); len(got) != 1 || !strings.Contains(got[0], "has no id") {
+		t.Errorf("no ids: %v", got)
+	}
+	got := Verify(magicGame(withProposed(made("csiId", "390123"), "csiId")))
+	if len(got) != 1 || !strings.Contains(got[0], "proposed") {
+		t.Errorf("proposed: %v", got)
+	}
+}
+
+func TestVerifyOtherGamesRefuseMagicNames(t *testing.T) {
+	g := &idfile.Game{Name: "lorcana", Sets: sets{"1": {"Booster Box": tcg("5", "cardKingdomId", "7")}}}
+	got := Verify(g)
+	if len(got) != 1 || !strings.Contains(got[0], `has unknown identifier "cardKingdomId"`) {
+		t.Errorf("got %v", got)
+	}
+}
+
+func TestVerifyMagicRefusesIgnoreAndReview(t *testing.T) {
+	g := magicGame(made("csiId", "1"))
+	g.Ignore = []idfile.Ignored{{Store: "csiId", ID: "9", Name: "x", Reason: "r"}}
+	g.Review = []idfile.Review{{Store: "csiId", ID: "8", Name: "y", Reason: "r"}}
+	got := strings.Join(Verify(g), "\n")
+	for _, f := range []string{"ignore.yaml", "review.yaml"} {
+		if !strings.Contains(got, f+" is not used for magic") {
+			t.Errorf("%s not reported: %q", f, got)
+		}
+	}
+}

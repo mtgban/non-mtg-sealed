@@ -73,11 +73,11 @@ func sameDecision(a, b outcome) bool {
 }
 
 // Apply folds one store's answers into g, in place. store is one of
-// idfile.Stores. A proposed id on a product in absent, which the datastore
-// does not hold today, is left as it is.
+// idfile.StoresFor(g.Name). A proposed id on a product in absent, which the
+// datastore does not hold today, is left as it is.
 func Apply(g *idfile.Game, store string, answers []Answer, absent map[idfile.Ref]bool) Stats {
 	var st Stats
-	if !slices.Contains(idfile.Stores, store) {
+	if !slices.Contains(idfile.StoresFor(g.Name), store) {
 		return st
 	}
 	byTCG := map[string]idfile.Ref{} // TCGplayer id -> product, first as Find answers
@@ -117,7 +117,7 @@ func Apply(g *idfile.Game, store string, answers []Answer, absent map[idfile.Ref
 	unwritable := map[string]bool{}
 	for _, a := range answers {
 		// review.yaml cannot hold an id NormID refuses either.
-		id, err := idfile.NormID(store, a.StoreID)
+		id, err := idfile.NormID(g.Name, store, a.StoreID)
 		if err != nil {
 			if a.StoreID != "" {
 				unwritable[a.StoreID] = true
@@ -289,7 +289,7 @@ func ShortPull(g *idfile.Game, store string, answers []Answer, floor int) error 
 	}
 	seen := map[string]bool{}
 	for _, a := range answers {
-		id, err := idfile.NormID(store, a.StoreID)
+		id, err := idfile.NormID(g.Name, store, a.StoreID)
 		if err == nil && held[id] {
 			seen[id] = true
 		}
@@ -402,7 +402,7 @@ func propose(g *idfile.Game, ref idfile.Ref, store, id string) {
 	}
 	p.Identifiers[store] = id
 	if !slices.Contains(p.Proposed, store) {
-		i := slices.IndexFunc(p.Proposed, func(s string) bool { return idfile.StoreIndex(s) > idfile.StoreIndex(store) })
+		i := slices.IndexFunc(p.Proposed, func(s string) bool { return idfile.StoreIndex(g.Name, s) > idfile.StoreIndex(g.Name, store) })
 		if i < 0 {
 			i = len(p.Proposed)
 		}

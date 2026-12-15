@@ -494,3 +494,10 @@ func TestRunWalksInFileOrder(t *testing.T) {
 		t.Errorf("entries not walked by store then id:\n%s", r.out)
 	}
 }
+
+func TestCloneKeepsName(t *testing.T) {
+	g := &idfile.Game{Name: idfile.Magic}
+	if got := clone(g).Name; got != idfile.Magic {
+		t.Fatalf("clone Name = %q, want %q", got, idfile.Magic)
+	}
+}
