@@ -353,8 +353,8 @@ all eight games and fails if that changes any file or writes a new one under
 It reads no datastore and no secret.
 
 The `sync` workflow runs every day at 16:17 UTC, a few hours after the
-datastores are published, for all eight games, in this repository only (a
-fork's schedule does nothing). It can also be run by hand from `master`
+datastores are published, for the eight non-Magic games, in this repository
+only (a fork's schedule does nothing). It can also be run by hand from `master`
 (Actions, `sync`, optionally one game); run from any other branch it fails at
 once. For each game it downloads the published datastore, runs `propose` and
 `build`, and a final job makes one commit to `master`, `data: propose store
@@ -368,7 +368,15 @@ Nothing uploads on a push: a change pushed by hand (after `associate`, for
 example) reaches the bucket on the next daily run, or at once by running
 `sync` by hand.
 
-It needs four repository secrets:
+Magic is a separate job of the same run, and `sync` with the game `magic`
+runs only it. It proposes nothing and needs no store secret. It downloads
+`AllPrintings.json` from the repository variable `DATASTORE_MAGIC`, if one is
+set, or else from `https://mtgjson.com/api/v5/AllPrintings.json.xz`, runs
+`validate -game magic` and `build -game magic -datastore`, and hands the
+result to the same final job, which commits and uploads `outputs/magic.json`
+like the others'.
+
+The eight games need four repository secrets:
 
 - `B2_APPLICATION_KEY_ID_DATASTORE` and `B2_APPLICATION_KEY_DATASTORE`, a B2
   key that reads the datastores in `mtgban-datastore` and writes each
@@ -384,7 +392,11 @@ failed, `propose` was given a bad flag or could not save its files, or the
 game's job ran past its 90 minutes, that game kept its files and its
 uploaded file from before, and the other games went ahead. If the push was
 refused, nothing was uploaded. If one game's upload failed, the others were
-still uploaded.
+still uploaded. If the Magic job failed, because the datastore could not be
+downloaded, or a product's set and name are not in it, or a file gave an id
+that another product already holds, the run is red, the previous
+`outputs/magic.json` and its B2 object stayed as they were, and the other
+games went ahead.
 
 The commit is pushed with the workflow's own token, so CI does not run on it,
 and a protected `master` must let the Actions bot push. A run works on the
