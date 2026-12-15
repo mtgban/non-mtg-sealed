@@ -1362,11 +1362,65 @@ func TestProposeRefusesMagic(t *testing.T) {
 	for _, args := range [][]string{
 		{"propose", "-game", "magic", "-datastore", "x"},
 		{"associate", "-game", "magic"},
-		{"build", "-game", "magic"},
 	} {
 		var stdout, stderr bytes.Buffer
 		if got := run(args, &stdout, &stderr); got != 2 {
 			t.Errorf("%v: exit %d, want 2", args, got)
 		}
+	}
+}
+
+func TestBuildMagicCommand(t *testing.T) {
+	var stdout, stderr bytes.Buffer
+	if got := run([]string{"build", "-game", "magic"}, &stdout, &stderr); got != 2 {
+		t.Errorf("without -datastore: exit %d, want 2", got)
+	}
+	if !strings.Contains(stderr.String(), "-datastore") {
+		t.Errorf("stderr %q", stderr.String())
+	}
+}
+
+const magicAllPrintings = `{"meta":{},"data":{"DSK":{"sealedProduct":[` +
+	`{"name":"Duskmourn Booster Box","uuid":"u1","identifiers":{"csiId":"5"}},` +
+	`{"name":"Duskmourn Bundle","uuid":"u2"}]}}}`
+
+func buildMagicRun(t *testing.T, setFile string) (code int, outFile, stdout, stderr string) {
+	t.Helper()
+	root := t.TempDir()
+	dir := filepath.Join(root, "data", "magic")
+	if err := os.MkdirAll(dir, 0o755); err != nil {
+		t.Fatal(err)
+	}
+	writeFile(t, filepath.Join(dir, "DSK.yaml"), setFile)
+	store := filepath.Join(root, "AllPrintings.json")
+	writeFile(t, store, magicAllPrintings)
+	var o, e bytes.Buffer
+	code = run([]string{"build", "-game", "magic", "-datastore", store,
+		"-data", filepath.Join(root, "data"), "-out", filepath.Join(root, "outputs")}, &o, &e)
+	b, _ := os.ReadFile(filepath.Join(root, "outputs", "magic.json"))
+	return code, string(b), o.String(), e.String()
+}
+
+func TestBuildMagicWrites(t *testing.T) {
+	code, out, stdout, stderr := buildMagicRun(t,
+		"code: DSK\nproducts:\n  Duskmourn Booster Box:\n    identifiers:\n      csiId: \"5\"\n  Duskmourn Bundle:\n    identifiers:\n      csiId: \"6\"\n")
+	if code != 0 {
+		t.Fatalf("exit %d, stderr %q", code, stderr)
+	}
+	if want := "{\n  \"u1\": {\"csiId\": \"5\"},\n  \"u2\": {\"csiId\": \"6\"}\n}\n"; out != want {
+		t.Errorf("out %q", out)
+	}
+	if !strings.Contains(stdout, `"Duskmourn Booster Box"`) {
+		t.Errorf("stdout %q lacks the redundant line", stdout)
+	}
+}
+
+func TestBuildMagicUnknownProductFails(t *testing.T) {
+	code, out, _, stderr := buildMagicRun(t, "code: DSK\nproducts:\n  Booster Box:\n    identifiers:\n      csiId: \"5\"\n")
+	if code != 1 || out != "" {
+		t.Errorf("exit %d, out %q", code, out)
+	}
+	if !strings.Contains(stderr, `product "Booster Box" of set "DSK" is not a sealed product of the datastore`) {
+		t.Errorf("stderr %q", stderr)
 	}
 }
