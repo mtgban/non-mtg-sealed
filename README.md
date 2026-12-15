@@ -4,8 +4,14 @@ The store ids of non-Magic sealed products, proposed every day from each
 store's catalog, published the same day, and corrected by people in the
 files here.
 
-Magic sealed products reach the scrapers with every store's id already
-attached. The other eight games (riftbound, lorcana, onepiece, yugioh,
+Magic sealed products reach the scrapers through MTGJSON, which carries most
+stores' ids; the files under `data/magic/` fill its gaps, one set file per
+set, with the ids MTGJSON lacks. They differ from the other games' files:
+nothing is created here (every product is MTGJSON's, by name), nothing is
+proposed (no `proposed` list, no `propose`, no `review.yaml`), and each
+product needs at least one id. `sealedids validate -game magic` checks and
+sorts them; it takes no `-datastore`, as Magic is not synced from one. The
+uuid-keyed output is built by sync, not by hand. The other eight games (riftbound, lorcana, onepiece, yugioh,
 fleshandblood, pokemon, gundam, palworld) carry one outside id only, the
 TCGplayer product id, so every other store's sealed product used to be matched
 by its name while the scrape ran: unreviewed, redone on every scrape, and a

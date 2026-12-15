@@ -1321,3 +1321,52 @@ func TestAssociateSaveFailure(t *testing.T) {
 		t.Errorf("stderr %q does not name the entry", errs)
 	}
 }
+
+const magicSet = "code: DSK\nproducts:\n  Zed Box:\n    identifiers:\n      csiId: \"2\"\n  Alpha Box:\n    identifiers:\n      csiId: \"1\"\n"
+
+func TestValidateMagic(t *testing.T) {
+	data := filepath.Join(t.TempDir(), "data")
+	dir := filepath.Join(data, "magic")
+	if err := os.MkdirAll(dir, 0o755); err != nil {
+		t.Fatal(err)
+	}
+	writeFile(t, filepath.Join(dir, "DSK.yaml"), magicSet)
+	var stdout, stderr bytes.Buffer
+	if got := run([]string{"validate", "-game", "magic", "-data", data}, &stdout, &stderr); got != 0 {
+		t.Fatalf("exit %d, stderr %q", got, stderr.String())
+	}
+	b, err := os.ReadFile(filepath.Join(dir, "DSK.yaml"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if got := string(b); strings.Index(got, "Alpha Box") > strings.Index(got, "Zed Box") || got == magicSet {
+		t.Errorf("file not rewritten sorted: %q", got)
+	}
+}
+
+func TestValidateMagicRefusesADatastore(t *testing.T) {
+	data := filepath.Join(t.TempDir(), "data")
+	var stdout, stderr bytes.Buffer
+	if got := run([]string{"validate", "-game", "magic", "-datastore", "x", "-data", data}, &stdout, &stderr); got != 2 {
+		t.Errorf("exit %d, want 2", got)
+	}
+	if !strings.Contains(stderr.String(), "magic is not synced from a datastore") {
+		t.Errorf("stderr %q", stderr.String())
+	}
+	if _, err := os.Stat(data); !os.IsNotExist(err) {
+		t.Errorf("data directory was created: %v", err)
+	}
+}
+
+func TestProposeRefusesMagic(t *testing.T) {
+	for _, args := range [][]string{
+		{"propose", "-game", "magic", "-datastore", "x"},
+		{"associate", "-game", "magic"},
+		{"build", "-game", "magic"},
+	} {
+		var stdout, stderr bytes.Buffer
+		if got := run(args, &stdout, &stderr); got != 2 {
+			t.Errorf("%v: exit %d, want 2", args, got)
+		}
+	}
+}
