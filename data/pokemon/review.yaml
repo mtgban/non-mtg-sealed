@@ -243,10 +243,6 @@
   name: 'Plasma Blast: Red Genesect Collection'
   reason: unknown card name
 - store: mcmId
-  id: "286799"
-  name: DP Trainer Kit
-  reason: unknown card name
-- store: mcmId
   id: "286802"
   name: HS Trainer Kit
   reason: unknown card name
@@ -12124,7 +12120,7 @@
   reason: unknown card name
 - store: cardtraderId
   id: "104790"
-  name: Victini Box
+  name: Black & White Victini Box
   reason: the store's matching places it on "Victini Box" (set "BLW"), as it does cardtraderId "200851"
 - store: cardtraderId
   id: "104793"
@@ -12452,7 +12448,7 @@
   reason: unknown card name
 - store: cardtraderId
   id: "104939"
-  name: Charizard & Braixen Coin (TAG TEAM Generations Collection)
+  name: Charizard & Braixen Coin
   reason: unknown card name
 - store: cardtraderId
   id: "104940"
@@ -13269,10 +13265,6 @@
 - store: cardtraderId
   id: "105368"
   name: 'Mysterious Treasures: Cranidos Coin (Blisters)'
-  reason: unknown card name
-- store: cardtraderId
-  id: "105369"
-  name: DP Trainer Kit
   reason: unknown card name
 - store: cardtraderId
   id: "105370"
@@ -20048,7 +20040,7 @@
   reason: unknown card name
 - store: cardtraderId
   id: "331949"
-  name: Return of the Dragon Gift Box | Rayquaza
+  name: Return of the Dragon Rayquaza Gift Box
   reason: unknown card name
 - store: cardtraderId
   id: "331952"
@@ -20124,7 +20116,7 @@
   reason: unknown card name
 - store: cardtraderId
   id: "332018"
-  name: Return of the Dragon Gift Box Rayquaza
+  name: Return of the Dragon Advanced Rayquaza Gift Box
   reason: unknown card name
 - store: cardtraderId
   id: "332025"
@@ -22857,4 +22849,8 @@
 - store: cardtraderId
   id: "426044"
   name: 'Perfect Order: Zygarde Core Coin'
+  reason: unknown card name
+- store: cardtraderId
+  id: "426141"
+  name: '30th Celebration: Ditto Premium Collection Display Frame'
   reason: unknown card name

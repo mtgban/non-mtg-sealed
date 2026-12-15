@@ -2580,7 +2580,7 @@
   reason: unknown card name
 - store: cardtraderId
   id: "406346"
-  name: Premium Card Collection - One Piece Day 2025
+  name: Premium Card Collection - One Piece Day 2026
   reason: unknown card name
 - store: cardtraderId
   id: "406509"
@@ -2786,17 +2786,25 @@
   id: "425306"
   name: Premium Extra Booster - The Drawing of Your Dreams
   reason: unknown card name
+- store: cardtraderId
+  id: "426317"
+  name: Supply Set A "Saint Gunko"
+  reason: unknown card name
+- store: cardtraderId
+  id: "426320"
+  name: Supply Set A "Gunko" Storage Box
+  reason: unknown card name
 - store: miniaturemarketId
   id: "019ffbf38011736a88e691a81ab7a25e"
   name: 'One Piece TCG: Heroines Gift Collection (New Arrival)'
   reason: unknown card name
 - store: miniaturemarketId
   id: "019ffbf3991a70dd9903da04c81721a7"
-  name: 'One Piece TCG: Illustration Box Volume 10 [IB-10] - Shanks/Benn.Beckman (Preorder)'
+  name: 'One Piece TCG: Illustration Box Volume 10 [IB-10] - Shanks/Benn.Beckman (New Arrival)'
   reason: unknown card name
 - store: miniaturemarketId
   id: "019ffbf3ae7372baad4540484db33f81"
-  name: 'One Piece TCG: Illustration Box Volume 9 [IB-09] - Vinsmoke Sanji/Charlotte Pudding (Preorder)'
+  name: 'One Piece TCG: Illustration Box Volume 9 [IB-09] - Vinsmoke Sanji/Charlotte Pudding (New Arrival)'
   reason: unknown card name
 - store: miniaturemarketId
   id: "019ffbf3dcc873ff965e94103555259c"

@@ -876,6 +876,7 @@
     "Eevee Evolutions Premium Collection": {"tcgplayerProductId": "286470", "mcmId": "675849"},
     "Elemental Power Tin [Jolteon GX]": {"tcgplayerProductId": "199789", "mcmId": "370309", "cardtraderId": "104504"},
     "Elemental Power Tin [Vaporeon GX]": {"tcgplayerProductId": "199788", "mcmId": "370310", "cardtraderId": "104521"},
+    "Enhanced 2-Pack Blister Pack [Gengar, Marshadow, Team Rocket's Mimikyu]": {"tcgplayerProductId": "714361", "cardtraderId": "426140"},
     "Enhanced 2-Pack Blister Pack [Latios, Zekrom & Palkia]": {"tcgplayerProductId": "616951", "mcmId": "789509", "cardtraderId": "304639"},
     "Enhanced 2-Pack Blister Pack [Palafin, Baxcalibur & Garganacl]": {"tcgplayerProductId": "616940", "mcmId": "765799"},
     "Epic Collection ex Deck [Feraligatr]": {"tcgplayerProductId": "552236", "cardtraderId": "147826"},
@@ -1469,6 +1470,9 @@
   },
   "PR-1536": {
     "XY Trainer Kit: Latias & Latios": {"tcgplayerProductId": "98317", "mcmId": "286957", "cardtraderId": "105644"}
+  },
+  "PR-1541": {
+    "DP Trainer Kit [Manaphy & Lucario]": {"tcgplayerProductId": "98949", "mcmId": "286799", "cardtraderId": "105369"}
   },
   "PR-1542": {
     "EX Trainer Kit 2 [Plusle & Minun]": {"tcgplayerProductId": "98951", "mcmId": "286801", "cardtraderId": "105289"}

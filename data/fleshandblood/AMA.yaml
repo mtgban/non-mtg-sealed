@@ -6,7 +6,8 @@ products:
       mcmId: "902275"
       cardtraderId: "401934"
       scgId: "SLD-FAB-ARM-AMA-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      miniaturemarketId: "019f6be0461d7101866e3fd76dc96fe6"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
   'Armory Deck: Malice Case':
     identifiers:
       tcgplayerProductId: "705076"

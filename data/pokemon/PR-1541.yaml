@@ -3,3 +3,6 @@ products:
   DP Trainer Kit [Manaphy & Lucario]:
     identifiers:
       tcgplayerProductId: "98949"
+      mcmId: "286799"
+      cardtraderId: "105369"
+    proposed: [mcmId, cardtraderId]

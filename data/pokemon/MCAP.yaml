@@ -647,6 +647,8 @@ products:
   Enhanced 2-Pack Blister Pack [Gengar, Marshadow, Team Rocket's Mimikyu]:
     identifiers:
       tcgplayerProductId: "714361"
+      cardtraderId: "426140"
+    proposed: [cardtraderId]
   Enhanced 2-Pack Blister Pack [Latios, Zekrom & Palkia]:
     identifiers:
       tcgplayerProductId: "616951"
