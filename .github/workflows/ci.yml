@@ -65,13 +65,15 @@ jobs:
 
       # The set files are sorted and the outputs are current, or the pull
       # request changes what a run would write. No datastore and no secret
-      # is read here.
+      # is read here. Magic is only validated: its build reads the MTGJSON
+      # datastore, so outputs/magic.json is written by sync, not checked here.
       - name: Check the data files
         run: |
           for game in riftbound lorcana onepiece yugioh fleshandblood pokemon gundam palworld; do
             go run ./cmd/sealedids validate -game "$game"
             go run ./cmd/sealedids build -game "$game"
           done
+          go run ./cmd/sealedids validate -game magic
           git diff --exit-code
           untracked=$(git status --porcelain -- data outputs | grep '^??' || true)
           if [ -n "$untracked" ]; then
