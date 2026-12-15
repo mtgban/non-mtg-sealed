@@ -28,7 +28,7 @@ import (
 const usage = `usage: sealedids <command> [flags]
 
 commands:
-  validate   check the set files of a game
+  validate   check the set files of a game (magic too)
   build      write a game's output file from its set files
   propose    propose store ids from each store's sealed catalog
   associate  settle review.yaml's entries by hand
@@ -65,9 +65,14 @@ func runIn(args []string, stdin io.Reader, stdout, stderr io.Writer) int {
 	return 2
 }
 
+// validateGames are the games validate accepts: the datastore's games and
+// Magic, whose files are kept by hand. build, propose and associate keep to
+// datastore.Games until Magic's build exists.
+var validateGames = append(slices.Clone(datastore.Games), idfile.Magic)
+
 // parseFlags parses args into set, which reports to stderr. It returns the
-// exit code to stop with, or -1 to go on.
-func parseFlags(set *flag.FlagSet, args []string, stderr io.Writer, game *string) int {
+// exit code to stop with, or -1 to go on. game must be one of games.
+func parseFlags(set *flag.FlagSet, args []string, stderr io.Writer, game *string, games []string) int {
 	set.SetOutput(stderr)
 	if err := set.Parse(args); err != nil {
 		if errors.Is(err, flag.ErrHelp) {
@@ -80,8 +85,8 @@ func parseFlags(set *flag.FlagSet, args []string, stderr io.Writer, game *string
 		fmt.Fprint(stderr, usage)
 		return 2
 	}
-	if !slices.Contains(datastore.Games, *game) {
-		fmt.Fprintf(stderr, "sealedids: -game must be one of %v, got %q\n", datastore.Games, *game)
+	if !slices.Contains(games, *game) {
+		fmt.Fprintf(stderr, "sealedids: -game must be one of %v, got %q\n", games, *game)
 		return 2
 	}
 	return -1
@@ -93,8 +98,12 @@ func validate(args []string, stdout, stderr io.Writer) int {
 	game := set.String("game", "", "the game to check")
 	store := set.String("datastore", "", "a datastore file to sync from")
 	data := set.String("data", "data", "the directory holding each game's set files")
-	if code := parseFlags(set, args, stderr, game); code >= 0 {
+	if code := parseFlags(set, args, stderr, game, validateGames); code >= 0 {
 		return code
+	}
+	if *game == idfile.Magic && *store != "" {
+		fmt.Fprintf(stderr, "sealedids: %s is not synced from a datastore\n", idfile.Magic)
+		return 2
 	}
 	dir := filepath.Join(*data, *game)
 	// Only a sync may start a game's directory; otherwise a typo in -data
@@ -179,7 +188,7 @@ func build(args []string, _, stderr io.Writer) int {
 	game := set.String("game", "", "the game to build")
 	data := set.String("data", "data", "the directory holding each game's set files")
 	out := set.String("out", "outputs", "the directory to write the output file in")
-	if code := parseFlags(set, args, stderr, game); code >= 0 {
+	if code := parseFlags(set, args, stderr, game, datastore.Games); code >= 0 {
 		return code
 	}
 	dir := filepath.Join(*data, *game)
@@ -235,7 +244,7 @@ func proposeIDs(args []string, stdout, stderr io.Writer) int {
 	data := set.String("data", "data", "the directory holding each game's set files")
 	only := set.String("stores", "", "a comma list of the stores to ask, by id name (default: every store with the game)")
 	floor := set.Int("floor", propose.DefaultFloor, "the percent of a complete store's ids on products its catalog must mention, 0 for no check")
-	if code := parseFlags(set, args, stderr, game); code >= 0 {
+	if code := parseFlags(set, args, stderr, game, datastore.Games); code >= 0 {
 		return code
 	}
 	if *store == "" {
@@ -444,7 +453,7 @@ func associateIDs(args []string, stdin io.Reader, stdout, stderr io.Writer) int 
 	data := set.String("data", "data", "the directory holding each game's set files")
 	only := set.String("store", "", "the one store to settle, by id name (default: every store)")
 	store := set.String("datastore", "", "a datastore file; a created product then takes only a set code it has")
-	if code := parseFlags(set, args, stderr, game); code >= 0 {
+	if code := parseFlags(set, args, stderr, game, datastore.Games); code >= 0 {
 		return code
 	}
 	if *only != "" && !slices.Contains(idfile.Stores, *only) {
