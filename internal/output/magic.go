@@ -1,0 +1,132 @@
+package output
+
+import (
+	"fmt"
+	"maps"
+	"slices"
+	"strings"
+
+	"github.com/mtgban/non-mtg-sealed/internal/check"
+	"github.com/mtgban/non-mtg-sealed/internal/datastore"
+	"github.com/mtgban/non-mtg-sealed/internal/idfile"
+)
+
+// MagicReport lists what the files say that MTGJSON already says, or says
+// differently; both are still written, go-mtgban decides at load.
+type MagicReport struct {
+	Redundant, Conflicts []string
+}
+
+type idKey struct{ idName, id string }
+
+// BuildMagic is outputs/magic.json: each product of g's files found in
+// products by set and name, keyed by uuid, with its identifiers in file
+// order. It fails on a product MTGJSON does not have and on an id the files
+// give to one product while MTGJSON or another file product gives it to
+// another; every such line is listed.
+func BuildMagic(g *idfile.Game, products []datastore.MagicProduct) ([]byte, MagicReport, error) {
+	type ref struct{ set, name string }
+	byRef := map[ref]datastore.MagicProduct{}
+	names := map[string][]string{}
+	holders := map[idKey]map[string]string{} // uuid -> label
+	label := func(set, name string) string { return fmt.Sprintf("product %q of set %q", name, set) }
+	for _, p := range products {
+		n := check.PlainQuotes(p.Name)
+		byRef[ref{p.SetCode, n}] = p
+		names[p.SetCode] = append(names[p.SetCode], n)
+		for idName, id := range p.Identifiers {
+			k := idKey{idName, id}
+			if holders[k] == nil {
+				holders[k] = map[string]string{}
+			}
+			holders[k][p.UUID] = label(p.SetCode, p.Name)
+		}
+	}
+	var rep MagicReport
+	var errs []string
+	lines := map[string]string{}
+	for _, code := range slices.Sorted(maps.Keys(g.Sets)) {
+		for _, name := range slices.Sorted(maps.Keys(g.Sets[code])) {
+			p, ok := byRef[ref{code, check.PlainQuotes(name)}]
+			if !ok {
+				errs = append(errs, fmt.Sprintf("%s is not a sealed product of the datastore%s", label(code, name), closest(names[code], check.PlainQuotes(name))))
+				continue
+			}
+			ids := g.Sets[code][name].Identifiers
+			norm := map[string]string{}
+			for _, idName := range idfile.IDNamesFor(g.Name) {
+				id, ok := ids[idName]
+				if !ok {
+					continue
+				}
+				n, err := idfile.NormIdentifier(g.Name, idName, id)
+				if err != nil {
+					errs = append(errs, fmt.Sprintf("%s: %v", label(code, name), err))
+					continue
+				}
+				norm[idName] = n
+				k := idKey{idName, n}
+				for uuid, other := range holders[k] {
+					// An id MTGJSON itself gives this product is redundant,
+					// not a new duplicate, whoever else MTGJSON gave it to.
+					if uuid != p.UUID && p.Identifiers[idName] != n {
+						errs = append(errs, fmt.Sprintf("%s: %s %q is also held by %s (%s)", label(code, name), idName, n, other, uuid))
+					}
+				}
+				if holders[k] == nil {
+					holders[k] = map[string]string{}
+				}
+				holders[k][p.UUID] = label(code, name)
+				switch have := p.Identifiers[idName]; {
+				case have == n:
+					rep.Redundant = append(rep.Redundant, fmt.Sprintf("%s: %s %q is already in the datastore", label(code, name), idName, n))
+				case have != "":
+					rep.Conflicts = append(rep.Conflicts, fmt.Sprintf("%s: %s %q, the datastore has %q", label(code, name), idName, n, have))
+				}
+			}
+			if len(norm) > 0 {
+				line, _, err := fields(g.Name, norm)
+				if err != nil {
+					errs = append(errs, fmt.Sprintf("%s: %v", label(code, name), err))
+					continue
+				}
+				lines[p.UUID] = line
+			}
+		}
+	}
+	slices.Sort(rep.Redundant)
+	slices.Sort(rep.Conflicts)
+	if len(errs) > 0 {
+		slices.Sort(errs)
+		return nil, rep, fmt.Errorf("%s", strings.Join(slices.Compact(errs), "\n"))
+	}
+	if len(lines) == 0 {
+		return []byte("{}\n"), rep, nil
+	}
+	var out []string
+	for _, uuid := range slices.Sorted(maps.Keys(lines)) {
+		out = append(out, "  "+quote(uuid)+": "+lines[uuid])
+	}
+	return []byte("{\n" + strings.Join(out, ",\n") + "\n}\n"), rep, nil
+}
+
+// closest lists up to three of names sharing the longest prefix with name.
+func closest(names []string, name string) string {
+	prefix := func(s string) int {
+		n := 0
+		for n < len(s) && n < len(name) && s[n] == name[n] {
+			n++
+		}
+		return n
+	}
+	sorted := slices.Clone(names)
+	slices.Sort(sorted)
+	slices.SortStableFunc(sorted, func(a, b string) int { return prefix(b) - prefix(a) })
+	if len(sorted) > 3 {
+		sorted = sorted[:3]
+	}
+	if len(sorted) == 0 {
+		return ""
+	}
+	return " (closest: " + strings.Join(sorted, "; ") + ")"
+}

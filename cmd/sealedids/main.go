@@ -65,10 +65,10 @@ func runIn(args []string, stdin io.Reader, stdout, stderr io.Writer) int {
 	return 2
 }
 
-// validateGames are the games validate accepts: the datastore's games and
-// Magic, whose files are kept by hand. build, propose and associate keep to
-// datastore.Games until Magic's build exists.
-var validateGames = append(slices.Clone(datastore.Games), idfile.Magic)
+// idGames are the games validate and build accept: the datastore's games and
+// Magic, whose files are kept by hand. propose and associate keep to
+// datastore.Games.
+var idGames = append(slices.Clone(datastore.Games), idfile.Magic)
 
 // parseFlags parses args into set, which reports to stderr. It returns the
 // exit code to stop with, or -1 to go on. game must be one of games.
@@ -98,7 +98,7 @@ func validate(args []string, stdout, stderr io.Writer) int {
 	game := set.String("game", "", "the game to check")
 	store := set.String("datastore", "", "a datastore file to sync from")
 	data := set.String("data", "data", "the directory holding each game's set files")
-	if code := parseFlags(set, args, stderr, game, validateGames); code >= 0 {
+	if code := parseFlags(set, args, stderr, game, idGames); code >= 0 {
 		return code
 	}
 	if *game == idfile.Magic && *store != "" {
@@ -183,13 +183,22 @@ func printProblems(stderr io.Writer, problems []string) {
 }
 
 // build writes a game's output file from its set files.
-func build(args []string, _, stderr io.Writer) int {
+func build(args []string, stdout, stderr io.Writer) int {
 	set := flag.NewFlagSet("build", flag.ContinueOnError)
 	game := set.String("game", "", "the game to build")
 	data := set.String("data", "data", "the directory holding each game's set files")
 	out := set.String("out", "outputs", "the directory to write the output file in")
-	if code := parseFlags(set, args, stderr, game, datastore.Games); code >= 0 {
+	store := set.String("datastore", "", "magic only: the AllPrintings file whose products the output is keyed by")
+	if code := parseFlags(set, args, stderr, game, idGames); code >= 0 {
 		return code
+	}
+	if *game == idfile.Magic && *store == "" {
+		fmt.Fprintf(stderr, "sealedids: build -game %s needs -datastore\n", idfile.Magic)
+		return 2
+	}
+	if *game != idfile.Magic && *store != "" {
+		fmt.Fprintf(stderr, "sealedids: -datastore is for -game %s only\n", idfile.Magic)
+		return 2
 	}
 	dir := filepath.Join(*data, *game)
 	if err := checkDir(dir); err != nil {
@@ -205,9 +214,14 @@ func build(args []string, _, stderr io.Writer) int {
 		printProblems(stderr, problems)
 		return 1
 	}
-	body, err := output.Build(g)
+	var body []byte
+	if *game == idfile.Magic {
+		body, err = buildMagic(g, *store, stdout)
+	} else {
+		body, err = output.Build(g)
+	}
 	if err != nil {
-		fmt.Fprintf(stderr, "sealedids: %v\n", err)
+		printProblems(stderr, strings.Split(err.Error(), "\n"))
 		return 1
 	}
 	if err := writeOutput(filepath.Join(*out, *game+".json"), body); err != nil {
@@ -215,6 +229,31 @@ func build(args []string, _, stderr io.Writer) int {
 		return 1
 	}
 	return 0
+}
+
+// buildMagic keys Magic's files by the uuids of the AllPrintings file at
+// path, printing what the files repeat of it or contradict to stdout.
+func buildMagic(g *idfile.Game, path string, stdout io.Writer) ([]byte, error) {
+	f, err := os.Open(path)
+	if err != nil {
+		return nil, err
+	}
+	defer f.Close()
+	products, err := datastore.ReadMagic(f)
+	if err != nil {
+		return nil, fmt.Errorf("%s: %w", path, err)
+	}
+	if len(products) == 0 {
+		return nil, fmt.Errorf("%s: the datastore lists no sealed products", path)
+	}
+	body, rep, err := output.BuildMagic(g, products)
+	for _, line := range rep.Redundant {
+		fmt.Fprintf(stdout, "redundant: %s\n", line)
+	}
+	for _, line := range rep.Conflicts {
+		fmt.Fprintf(stdout, "conflict: %s\n", line)
+	}
+	return body, err
 }
 
 // checkDir reports a game directory that is missing or not a directory.

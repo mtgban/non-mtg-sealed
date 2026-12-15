@@ -1,8 +1,9 @@
 # non-mtg-sealed
 
-The store ids of non-Magic sealed products, proposed every day from each
-store's catalog, published the same day, and corrected by people in the
-files here.
+The store ids of sealed products: for the eight non-Magic games, proposed
+every day from each store's catalog, published the same day, and corrected by
+people in the files here; for Magic, the few ids MTGJSON lacks, kept by hand
+in the same kind of files.
 
 Magic sealed products reach the scrapers through MTGJSON, which carries most
 stores' ids; the files under `data/magic/` fill its gaps, one set file per
@@ -11,12 +12,15 @@ nothing is created here (every product is MTGJSON's, by name), nothing is
 proposed (no `proposed` list, no `propose`, no `review.yaml`), and each
 product needs at least one id. `sealedids validate -game magic` checks and
 sorts them; it takes no `-datastore`, as Magic is not synced from one. The
-uuid-keyed output is built by sync, not by hand. The other eight games (riftbound, lorcana, onepiece, yugioh,
-fleshandblood, pokemon, gundam, palworld) carry one outside id only, the
-TCGplayer product id, so every other store's sealed product used to be matched
-by its name while the scrape ran: unreviewed, redone on every scrape, and a
-wrong answer silently put one product's prices on another. This repository
-holds the match for each product, so a scraper looks a product up by id.
+output, keyed by MTGJSON's uuids, is built by `sealedids build -game magic
+-datastore <AllPrintings.json>`, which sync runs every day.
+
+The other eight games (riftbound, lorcana, onepiece, yugioh, fleshandblood,
+pokemon, gundam, palworld) carry one outside id only, the TCGplayer product
+id, so every other store's sealed product used to be matched by its name
+while the scrape ran: unreviewed, redone on every scrape, and a wrong answer
+silently put one product's prices on another. This repository holds the match
+for each product, so a scraper looks a product up by id.
 
 ## Layout
 
@@ -116,10 +120,12 @@ Run them from the repository root, for example
 `go run ./cmd/sealedids validate -game lorcana`.
 
 All take `-game` (required) and `-data` (default `data`); `build` also takes
-`-out` (default `outputs`). Exit codes: 0 success; 1 a problem with the
-files or the datastore, a store that failed, or for `associate` input that
-could not be read; 2 a usage error; and for `propose` and `associate` only
-3, the files could not all be saved and may be partly written. A
+`-out` (default `outputs`), and for `-game magic` a required `-datastore
+<AllPrintings.json>`, MTGJSON's file. Exit codes: 0 success; 1 a problem
+with the files or the datastore, a store that failed, or for `associate`
+input that could not be read; 2 a usage error; and for `propose` and
+`associate` only 3, the files could not all be saved and may be partly
+written. A
 `<data>/<game>` directory that does not exist is a problem, except for
 `validate -datastore` and `propose`, which create it.
 
@@ -141,7 +147,15 @@ could not be read; 2 a usage error; and for `propose` and `associate` only
   holds them, sets and names sorted, and only products that hold a store
   id. A game with nothing is `{}`. Every id is in it, proposed or confirmed,
   so a proposed id is published like a confirmed one; only the `proposed`
-  field itself is left out.
+  field itself is left out. For `-game magic` it reads MTGJSON's
+  `AllPrintings.json` (the `-datastore` file) and finds each product by set
+  and name; the output is keyed by MTGJSON's uuid, `{"<uuid>": {"<idName>":
+  "<id>"}}`, holding only the ids the files give. It fails on a product
+  MTGJSON does not list, and on an id the files give to a product when
+  MTGJSON or another file product has it on another one. On stdout it
+  prints a `redundant:` line for each id MTGJSON already has and a
+  `conflict:` line for each one it has differently; both are still written,
+  and go-mtgban decides at load.
 
   ```json
   {

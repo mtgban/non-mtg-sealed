@@ -41,9 +41,19 @@ func Build(g *idfile.Game) ([]byte, error) {
 // product renders one product's identifiers as a JSON object on one line,
 // or "" when it holds no store id.
 func product(game string, ids map[string]string) (string, error) {
+	line, stores, err := fields(game, ids)
+	if err != nil || stores == 0 {
+		return "", err
+	}
+	return line, nil
+}
+
+// fields renders ids as a JSON object on one line, with how many store ids
+// it holds; "" when it holds no identifier.
+func fields(game string, ids map[string]string) (string, int, error) {
 	for idName := range ids {
 		if !slices.Contains(idfile.IDNamesFor(game), idName) {
-			return "", fmt.Errorf("unknown identifier %q", idName)
+			return "", 0, fmt.Errorf("unknown identifier %q", idName)
 		}
 	}
 	var parts []string
@@ -55,17 +65,17 @@ func product(game string, ids map[string]string) (string, error) {
 		}
 		n, err := idfile.NormIdentifier(game, idName, id)
 		if err != nil {
-			return "", err
+			return "", 0, err
 		}
 		if idName != idfile.TCGplayerID {
 			stores++
 		}
 		parts = append(parts, quote(idName)+": "+quote(n))
 	}
-	if stores == 0 {
-		return "", nil
+	if len(parts) == 0 {
+		return "", 0, nil
 	}
-	return "{" + strings.Join(parts, ", ") + "}", nil
+	return "{" + strings.Join(parts, ", ") + "}", stores, nil
 }
 
 // quote writes s as a JSON string, leaving <, > and & as they are.
