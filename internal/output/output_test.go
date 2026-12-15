@@ -4,6 +4,7 @@ import (
 	"bytes"
 	"encoding/json"
 	"os"
+	"path/filepath"
 	"strings"
 	"testing"
 
@@ -123,6 +124,56 @@ func TestBuildRefusesWhatItCannotWrite(t *testing.T) {
 			got, err := Build(g)
 			if err == nil || got != nil || !strings.Contains(err.Error(), tc.want) {
 				t.Errorf("got %q, err = %v, want one containing %q", got, err, tc.want)
+			}
+		})
+	}
+}
+
+// TestOtherGamesUnchanged holds the eight non-Magic games to what they
+// were: Load then Save rewrites every file as it is, and Build gives the
+// published output.
+func TestOtherGamesUnchanged(t *testing.T) {
+	for _, game := range []string{"fleshandblood", "gundam", "lorcana", "onepiece", "palworld", "pokemon", "riftbound", "yugioh"} {
+		t.Run(game, func(t *testing.T) {
+			src := filepath.Join("..", "..", "data", game)
+			g, err := idfile.Load(src)
+			if err != nil {
+				t.Fatal(err)
+			}
+			dst := filepath.Join(t.TempDir(), game)
+			if err := g.Save(dst); err != nil {
+				t.Fatal(err)
+			}
+			ents, err := os.ReadDir(src)
+			if err != nil {
+				t.Fatal(err)
+			}
+			for _, e := range ents {
+				if !strings.HasSuffix(e.Name(), ".yaml") {
+					continue
+				}
+				want, err := os.ReadFile(filepath.Join(src, e.Name()))
+				if err != nil {
+					t.Fatal(err)
+				}
+				got, err := os.ReadFile(filepath.Join(dst, e.Name()))
+				if err != nil {
+					t.Fatalf("%s: %v", e.Name(), err)
+				}
+				if !bytes.Equal(bytes.ReplaceAll(got, []byte("\r\n"), []byte("\n")), bytes.ReplaceAll(want, []byte("\r\n"), []byte("\n"))) {
+					t.Errorf("%s changed by Load and Save", e.Name())
+				}
+			}
+			out, err := Build(g)
+			if err != nil {
+				t.Fatal(err)
+			}
+			want, err := os.ReadFile(filepath.Join("..", "..", "outputs", game+".json"))
+			if err != nil {
+				t.Fatal(err)
+			}
+			if !bytes.Equal(out, bytes.ReplaceAll(want, []byte("\r\n"), []byte("\n"))) {
+				t.Errorf("Build differs from outputs/%s.json", game)
 			}
 		})
 	}
