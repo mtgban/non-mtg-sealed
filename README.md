@@ -350,7 +350,9 @@ created product's own id is no longer published.
 On every pull request CI runs the Go gates, then `validate` and `build` for
 all eight games and fails if that changes any file or writes a new one under
 `data/` or `outputs/`: an unsorted set file or a stale output does not merge.
-It reads no datastore and no secret.
+Magic gets only its `validate` line: its `build` needs MTGJSON's
+`AllPrintings.json`, which CI does not download, so a Magic output is checked
+by the `sync` workflow instead. It reads no datastore and no secret.
 
 The `sync` workflow runs every day at 16:17 UTC, a few hours after the
 datastores are published, for the eight non-Magic games, in this repository
