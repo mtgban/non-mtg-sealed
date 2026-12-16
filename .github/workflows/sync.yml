@@ -13,10 +13,6 @@ on:
         description: Which game to sync (magic included), or empty for all nine
         type: string
         default: ""
-      floor:
-        description: Percent of a store's known ids a pull must show (0 to 100), or empty for the default
-        type: string
-        default: ""
 
 permissions:
   contents: read
@@ -72,8 +68,7 @@ jobs:
     # An empty matrix is an error, so a run for magic alone skips the job.
     if: ${{ needs.select.outputs.matrix != '[]' }}
     runs-on: ubuntu-latest
-    # A store that hangs ends its game, not the whole run's six hours.
-    timeout-minutes: 90
+    timeout-minutes: 30
     strategy:
       # A game that fails does not stop the others.
       fail-fast: false
@@ -104,6 +99,19 @@ jobs:
             "b2://mtgban-datastore/$GAME/$GAME.json.xz" "$GAME.json.xz"
           xz -d "$GAME.json.xz"
 
+      # The sealed scrapers' files only, as bantool published them.
+      - name: Download the prices
+        env:
+          B2_APPLICATION_KEY_ID: ${{ secrets.B2_APPLICATION_KEY_ID_DUMPS }}
+          B2_APPLICATION_KEY: ${{ secrets.B2_APPLICATION_KEY_DUMPS }}
+          GAME: ${{ matrix.game }}
+        run: |
+          set -euo pipefail
+          mkdir prices
+          b2 sync --no-progress --exclude-regex '.*' --include-regex '.*_sealed/.*\.json\.xz' \
+            "b2://mtgban-dumps/$GAME" prices
+          find prices -name '*.xz' -exec xz -d {} +
+
       # Built rather than run with go run, which reports every failure as
       # exit 1 and so hides propose's usage error.
       - name: Build the tool
@@ -117,17 +125,10 @@ jobs:
         continue-on-error: true
         env:
           GAME: ${{ matrix.game }}
-          FLOOR: ${{ inputs.floor }}
-          CARDTRADER_TOKEN_BEARER: ${{ secrets.CARDTRADER_TOKEN_BEARER }}
-          SCG_API_KEY: ${{ secrets.SCG_API_KEY }}
         run: |
           set -euo pipefail
-          args=(-game "$GAME" -datastore "$GAME.json")
-          if [ -n "${FLOOR:-}" ]; then
-            args+=(-floor "$FLOOR")
-          fi
           code=0
-          ./sealedids propose "${args[@]}" || code=$?
+          ./sealedids propose -game "$GAME" -datastore "$GAME.json" -prices prices || code=$?
           echo "code=$code" >> "$GITHUB_OUTPUT"
           exit "$code"
 
@@ -176,7 +177,7 @@ jobs:
           exit 1
 
   # Magic has no store ids to propose: its set files are curated by hand, so
-  # this job needs no store secrets and no b2, and builds from the public
+  # this job needs no secrets and no b2, and builds from the public
   # datastore. It hands its files to the commit job as sync-magic, the same
   # artifact the matrix games use, so the commit and the upload need no
   # special case. Its failure is its own: nothing is staged, so the commit job

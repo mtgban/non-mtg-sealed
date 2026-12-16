@@ -412,14 +412,6 @@ func TestVerifyMagicHasNoCreatedProducts(t *testing.T) {
 	}
 }
 
-func TestVerifyOtherGamesRefuseMagicNames(t *testing.T) {
-	g := &idfile.Game{Name: "lorcana", Sets: sets{"1": {"Booster Box": tcg("5", "cardKingdomId", "7")}}}
-	got := Verify(g)
-	if len(got) != 1 || !strings.Contains(got[0], `has unknown identifier "cardKingdomId"`) {
-		t.Errorf("got %v", got)
-	}
-}
-
 func TestVerifyMagicRefusesIgnoreAndReview(t *testing.T) {
 	g := magicGame(made("csiId", "1"))
 	g.Ignore = []idfile.Ignored{{Store: "csiId", ID: "9", Name: "x", Reason: "r"}}

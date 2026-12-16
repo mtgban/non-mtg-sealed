@@ -256,11 +256,8 @@ func TestLoadRejects(t *testing.T) {
 		"list for name":        {"X.yaml", "code: X\nproducts:\n  - a\n"},
 		"list for code":        {"X.yaml", "code: [X]\nproducts: {}\n"},
 		"string for proposed":  {"X.yaml", head + "    identifiers:\n      mcmId: \"1\"\n    proposed: mcmId\n"},
-		"bad mcm":              {"X.yaml", head + "    identifiers:\n      mcmId: \"abc\"\n"},
 		"bad tcgplayer":        {"X.yaml", head + "    identifiers:\n      tcgplayerProductId: \"x1\"\n"},
 		"zero tcgplayer":       {"X.yaml", head + "    identifiers:\n      tcgplayerProductId: \"0\"\n"},
-		"zero id":              {"X.yaml", head + "    identifiers:\n      mcmId: \"0\"\n"},
-		"negative id":          {"X.yaml", head + "    identifiers:\n      cardtraderId: \"-3\"\n"},
 		"leading space":        {"X.yaml", head + "    identifiers:\n      csiId: \" 390123\"\n"},
 		"trailing space":       {"X.yaml", head + "    identifiers:\n      scgId: \"390123 \"\n"},
 		"empty":                {"X.yaml", head + "    identifiers:\n      miniaturemarketId: \"\"\n"},
@@ -315,13 +312,13 @@ func TestLoadDuplicateSet(t *testing.T) {
 
 func TestLoadNormalizes(t *testing.T) {
 	dir := t.TempDir()
-	writeSet(t, dir, "X.yaml", "code: X\nproducts:\n  a:\n    identifiers:\n      tcgplayerProductId: 0042\n      mcmId: \"007\"\n      cardtraderId: +9\n      csiId: 12\n    proposed: [csiId, mcmId, csiId]\n")
+	writeSet(t, dir, "X.yaml", "code: X\nproducts:\n  a:\n    identifiers:\n      tcgplayerProductId: 0042\n      mcmId: 7\n      csiId: \"007\"\n    proposed: [csiId, mcmId, csiId]\n")
 	g, err := Load(dir)
 	if err != nil {
 		t.Fatal(err)
 	}
 	p := g.Sets["X"]["a"]
-	want := map[string]string{"tcgplayerProductId": "42", "mcmId": "7", "cardtraderId": "9", "csiId": "12"}
+	want := map[string]string{"tcgplayerProductId": "42", "mcmId": "7", "csiId": "007"}
 	if !maps.Equal(p.Identifiers, want) {
 		t.Fatalf("load: %v", p.Identifiers)
 	}
@@ -332,7 +329,7 @@ func TestLoadNormalizes(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	wantFile := "code: X\nproducts:\n  a:\n    identifiers:\n      tcgplayerProductId: \"42\"\n      mcmId: \"7\"\n      cardtraderId: \"9\"\n      csiId: \"12\"\n    proposed: [mcmId, csiId]\n"
+	wantFile := "code: X\nproducts:\n  a:\n    identifiers:\n      tcgplayerProductId: \"42\"\n      mcmId: \"7\"\n      csiId: \"007\"\n    proposed: [mcmId, csiId]\n"
 	if string(b) != wantFile {
 		t.Fatalf("got\n%s\nwant\n%s", b, wantFile)
 	}
@@ -340,7 +337,6 @@ func TestLoadNormalizes(t *testing.T) {
 
 func TestSaveRefusesWhatItCannotWrite(t *testing.T) {
 	cases := map[string]Product{
-		"zero id":          {Identifiers: map[string]string{"mcmId": "0"}},
 		"padded id":        {Identifiers: map[string]string{"csiId": "7 "}},
 		"empty id":         {Identifiers: map[string]string{"scgId": ""}},
 		"bad tcgplayer":    {Identifiers: map[string]string{"tcgplayerProductId": "x"}},
@@ -684,9 +680,35 @@ func TestSlug(t *testing.T) {
 }
 
 func TestIDNames(t *testing.T) {
-	want := []string{"tcgplayerProductId", "mcmId", "cardtraderId", "csiId", "scgId", "miniaturemarketId", "gamenerdzId"}
-	if !slices.Equal(IDNames, want) {
+	if len(IDNames) != len(StoreList)+1 || IDNames[0] != TCGplayerID || !slices.Equal(IDNames[1:], Stores) {
 		t.Fatalf("IDNames = %v", IDNames)
+	}
+}
+
+func TestParseStoresRefuses(t *testing.T) {
+	const ok = "- id: aId\n  scraper: a_sealed\n"
+	if list, err := parseStores([]byte(ok)); err != nil || len(list) != 1 || list[0] != (Store{"aId", "a_sealed"}) {
+		t.Fatalf("parseStores = %v, %v", list, err)
+	}
+	for name, more := range map[string]string{
+		"no scraper":         "- id: bId\n",
+		"no id":              "- scraper: b_sealed\n",
+		"an id twice":        "- id: aId\n  scraper: b_sealed\n",
+		"a scraper twice":    "- id: bId\n  scraper: a_sealed\n",
+		"the TCGplayer id":   "- id: tcgplayerProductId\n  scraper: b_sealed\n",
+		"an unknown setting": "- id: bId\n  scraper: b_sealed\n  color: red\n",
+	} {
+		if list, err := parseStores([]byte(ok + more)); err == nil {
+			t.Errorf("%s: %v", name, list)
+		}
+	}
+}
+
+func TestCompareIDs(t *testing.T) {
+	got := []string{"b", "10", "9", "a", "09"}
+	slices.SortFunc(got, CompareIDs)
+	if want := []string{"09", "9", "10", "a", "b"}; !slices.Equal(got, want) {
+		t.Errorf("sorted = %v, want %v", got, want)
 	}
 }
 
@@ -698,17 +720,17 @@ func TestNormIdentifier(t *testing.T) {
 		{"tcgplayerProductId", "0042", "42", true},
 		{"tcgplayerProductId", "0", "", false},
 		{"tcgplayerProductId", "a", "", false},
-		{"mcmId", "+7", "7", true},
+		{"mcmId", "7", "7", true},
 		{"csiId", "007", "007", true},
 		{"csiId", " a", "", false},
 		{"bogusId", "1", "", false},
 	} {
-		got, err := NormIdentifier("", c.name, c.id)
+		got, err := NormIdentifier(c.name, c.id)
 		if got != c.want || (err == nil) != c.ok {
 			t.Errorf("NormIdentifier(%s, %q) = %q, %v", c.name, c.id, got, err)
 		}
 	}
-	if _, err := NormID("", "tcgplayerProductId", "1"); err == nil {
+	if _, err := NormID("tcgplayerProductId", "1"); err == nil {
 		t.Error("NormID took tcgplayerProductId as a store")
 	}
 }
@@ -731,11 +753,11 @@ const goldenReview = `- store: mcmId
   name: Box
   reason: not sealed
 - store: miniaturemarketId
-  id: "10"
+  id: "9"
   name: Deck
   reason: r
 - store: miniaturemarketId
-  id: "9"
+  id: "10"
   name: Deck
   reason: r
 `
@@ -747,7 +769,7 @@ func TestSaveReviewSortsAndIsStable(t *testing.T) {
 		{Store: "csiId", ID: "a", Name: "Box", Reason: "not sealed"},
 		{Store: "mcmId", ID: "10", Name: "b", Reason: "two candidates"},
 		{Store: "miniaturemarketId", ID: "10", Name: "Deck", Reason: "r"},
-		{Store: "mcmId", ID: "010", Name: "a", Reason: "two candidates", Hold: true},
+		{Store: "mcmId", ID: "10", Name: "a", Reason: "two candidates", Hold: true},
 		{Store: "mcmId", ID: "9", Name: "Tin", Reason: "no product matches"},
 	}}
 	if err := g.Save(dir); err != nil {
@@ -785,8 +807,8 @@ func TestCompareReview(t *testing.T) {
 		{Store: "mcmId", ID: "9", Name: "b"},
 		{Store: "mcmId", ID: "10", Name: "a"},
 		{Store: "mcmId", ID: "10", Name: "b"},
-		{Store: "csiId", ID: "10", Name: "a"},
 		{Store: "csiId", ID: "9", Name: "a"},
+		{Store: "csiId", ID: "10", Name: "a"},
 		{Store: "miniaturemarketId", ID: "1", Name: "a"},
 	}
 	got := slices.Clone(want)
@@ -832,8 +854,6 @@ func TestLoadRejectsBadReview(t *testing.T) {
 		"unknown key":   "- store: csiId\n  id: \"a\"\n  name: n\n  reason: r\n  bogus: 1\n",
 		"padded":        "- store: csiId\n  id: \"a \"\n  name: n\n  reason: r\n",
 		"empty":         "- store: scgId\n  id: \"\"\n  name: n\n  reason: r\n",
-		"zero":          "- store: mcmId\n  id: 0\n  name: n\n  reason: r\n",
-		"not a number":  "- store: cardtraderId\n  id: abc\n  name: n\n  reason: r\n",
 	}
 	for name, body := range cases {
 		t.Run(name, func(t *testing.T) {
@@ -853,22 +873,6 @@ func TestLoadRejectsHoldInIgnore(t *testing.T) {
 	_, err := Load(dir)
 	if err == nil || !strings.Contains(err.Error(), "ignore.yaml") {
 		t.Fatalf("want error naming ignore.yaml, got %v", err)
-	}
-}
-
-func TestLoadNormalizesReviewID(t *testing.T) {
-	dir := t.TempDir()
-	writeSet(t, dir, "review.yaml", "- store: mcmId\n  id: 007\n  name: n\n  reason: r\n")
-	g, err := Load(dir)
-	if err != nil {
-		t.Fatal(err)
-	}
-	if len(g.Review) != 1 || g.Review[0].ID != "7" {
-		t.Fatalf("review: %+v", g.Review)
-	}
-	g.Review[0].ID = "-1"
-	if err := g.Save(dir); err == nil {
-		t.Fatal("Save wrote a negative id")
 	}
 }
 
@@ -970,48 +974,5 @@ products:
 `
 	if got := strings.ReplaceAll(string(b), "\r\n", "\n"); got != want {
 		t.Fatalf("got:\n%s\nwant:\n%s", got, want)
-	}
-}
-
-func TestMagicNumericIDs(t *testing.T) {
-	load := func(line string) error {
-		dir := filepath.Join(t.TempDir(), Magic)
-		if err := os.Mkdir(dir, 0o755); err != nil {
-			t.Fatal(err)
-		}
-		writeSet(t, dir, "DSK.yaml", "code: DSK\nproducts:\n  a:\n    identifiers:\n      "+line+"\n")
-		_, err := Load(dir)
-		return err
-	}
-	for _, line := range []string{`cardKingdomId: "12a"`, `abuId: "0"`, `hareruyaId: "x"`} {
-		if load(line) == nil {
-			t.Errorf("%s loaded", line)
-		}
-	}
-	for _, line := range []string{`miniaturemarketId: "0190f59c6a527129ae699ea1102c503c"`, `csiId: "007"`, `cardKingdomId: "12"`} {
-		if err := load(line); err != nil {
-			t.Errorf("%s: %v", line, err)
-		}
-	}
-}
-
-func TestOtherGamesRefuseMagicNames(t *testing.T) {
-	dir := filepath.Join(t.TempDir(), "lorcana")
-	if err := os.Mkdir(dir, 0o755); err != nil {
-		t.Fatal(err)
-	}
-	writeSet(t, dir, "X.yaml", "code: X\nproducts:\n  a:\n    identifiers:\n      cardKingdomId: \"1\"\n")
-	if _, err := Load(dir); err == nil {
-		t.Fatal("lorcana took cardKingdomId")
-	}
-}
-
-func TestStoresFor(t *testing.T) {
-	if !slices.Equal(StoresFor("lorcana"), Stores) || !slices.Equal(IDNamesFor("lorcana"), IDNames) {
-		t.Error("another game's names changed")
-	}
-	want := []string{"tcgplayerProductId", "cardKingdomId", "abuId", "hareruyaId", "mcmId", "cardtraderId", "csiId", "scgId", "miniaturemarketId", "gamenerdzId"}
-	if !slices.Equal(IDNamesFor(Magic), want) || !slices.Equal(StoresFor(Magic), want[1:]) {
-		t.Errorf("magic names = %v", IDNamesFor(Magic))
 	}
 }

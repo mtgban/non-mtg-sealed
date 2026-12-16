@@ -17,44 +17,71 @@ import (
 	"unicode"
 	"unicode/utf8"
 
+	sealed "github.com/mtgban/non-mtg-sealed"
 	"github.com/mtgban/non-mtg-sealed/internal/atomicfile"
 
 	"go.yaml.in/yaml/v3"
 )
 
-// Stores are the store id names a product may carry, in file order.
-var Stores = []string{"mcmId", "cardtraderId", "csiId", "scgId", "miniaturemarketId", "gamenerdzId"}
-
 // TCGplayerID is the identifier name of a product's TCGplayer product id.
 const TCGplayerID = "tcgplayerProductId"
 
-// IDNames are the identifier names a product can hold, in file order:
-// tcgplayerProductId, then Stores.
-var IDNames = append([]string{TCGplayerID}, Stores...)
-
-// Magic is the name of the Magic game, whose id names differ from the
-// other games'.
+// Magic is the name of the Magic game, whose ids are only kept by hand.
 const Magic = "magic"
 
-var (
-	magicStores  = []string{"cardKingdomId", "abuId", "hareruyaId", "mcmId", "cardtraderId", "csiId", "scgId", "miniaturemarketId", "gamenerdzId"}
-	magicIDNames = append([]string{TCGplayerID}, magicStores...)
-)
-
-// StoresFor are the store id names a product of game may carry, in file order.
-func StoresFor(game string) []string {
-	if game == Magic {
-		return magicStores
-	}
-	return Stores
+// Store is one entry of stores.yaml.
+type Store struct {
+	ID      string `yaml:"id"`      // the identifier name its ids go under
+	Scraper string `yaml:"scraper"` // the bantool scraper whose prices carry them
 }
 
-// IDNamesFor are the identifier names a product of game can hold, in file order.
-func IDNamesFor(game string) []string {
-	if game == Magic {
-		return magicIDNames
+var (
+	// StoreList is stores.yaml, in file order.
+	StoreList = mustParseStores(sealed.StoresYAML)
+	// Stores are the store id names a product may carry, in file order.
+	Stores = storeIDs(StoreList)
+	// IDNames are the identifier names a product can hold, in file order:
+	// tcgplayerProductId, then Stores.
+	IDNames = append([]string{TCGplayerID}, Stores...)
+)
+
+// mustParseStores panics on a broken stores.yaml, which is compiled in.
+func mustParseStores(data []byte) []Store {
+	list, err := parseStores(data)
+	if err != nil {
+		panic("stores.yaml: " + err.Error())
 	}
-	return IDNames
+	return list
+}
+
+// parseStores reads a stores.yaml, refusing an entry that lacks either name
+// or repeats one.
+func parseStores(data []byte) ([]Store, error) {
+	var list []Store
+	if err := decodeStrict(data, &list); err != nil {
+		return nil, err
+	}
+	seen := map[string]bool{TCGplayerID: true}
+	for _, s := range list {
+		if s.ID == "" || s.Scraper == "" {
+			return nil, fmt.Errorf("entry %q needs both an id and a scraper", s.ID+s.Scraper)
+		}
+		for _, name := range []string{s.ID, s.Scraper} {
+			if seen[name] {
+				return nil, fmt.Errorf("%q is already taken", name)
+			}
+			seen[name] = true
+		}
+	}
+	return list, nil
+}
+
+func storeIDs(list []Store) []string {
+	ids := make([]string, len(list))
+	for i, s := range list {
+		ids[i] = s.ID
+	}
+	return ids
 }
 
 // Product is one sealed product of a set, keyed in its set by name.
@@ -106,11 +133,11 @@ type Ignored struct {
 
 // Review is a store product the tool could not place, left for a person.
 type Review struct {
-	Store  string // one of StoresFor the game
+	Store  string // one of Stores
 	ID     string
 	Name   string // the store's name for it
 	Reason string
-	Hold   bool // taken back from a product; only a person clears it
+	Hold   bool // replaced on a product by hand; only a person clears it
 }
 
 // Game is everything under one data/<game> directory.
@@ -160,15 +187,6 @@ const (
 	fileSuffix = ".yaml"
 )
 
-// numericStore reports whether a store's ids are positive whole numbers.
-func numericStore(store string) bool {
-	switch store {
-	case "mcmId", "cardtraderId", "cardKingdomId", "abuId", "hareruyaId", "gamenerdzId":
-		return true
-	}
-	return false
-}
-
 // FileName is the file a set code is kept in, without directory.
 func FileName(setCode string) string { return fileName(setCode) }
 
@@ -207,26 +225,23 @@ func reserved(base string) bool {
 	return false
 }
 
-// CompareIDs orders ids numerically for the number stores, as strings otherwise.
-func CompareIDs(store, a, b string) int {
-	if numericStore(store) {
-		x, errX := strconv.Atoi(a)
-		y, errY := strconv.Atoi(b)
-		if errX == nil && errY == nil {
-			return cmp.Compare(x, y)
-		}
+// CompareIDs orders whole numbers by value, anything else as strings.
+func CompareIDs(a, b string) int {
+	x, errX := strconv.Atoi(a)
+	y, errY := strconv.Atoi(b)
+	if errX == nil && errY == nil {
+		return cmp.Or(cmp.Compare(x, y), strings.Compare(a, b))
 	}
 	return strings.Compare(a, b)
 }
 
-// StoreIndex is a store's place in StoresFor(game), the order files list
-// stores in; an unknown store sorts last.
-func StoreIndex(game, store string) int {
-	list := StoresFor(game)
-	if i := slices.Index(list, store); i >= 0 {
+// StoreIndex is a store's place in Stores, the order files list stores in;
+// an unknown store sorts last.
+func StoreIndex(store string) int {
+	if i := slices.Index(Stores, store); i >= 0 {
 		return i
 	}
-	return len(list)
+	return len(Stores)
 }
 
 // setDoc, productDoc, ignoreDoc and reviewDoc are the decoded shapes of the
@@ -272,15 +287,11 @@ func decodeStrict(data []byte, out any) error {
 	return nil
 }
 
-// NormID checks the store and returns the id in canonical form: a number
-// store's id must be a positive integer and loses any padding or sign; a
-// string store's id must be non-empty with no surrounding space.
-func NormID(game, store, id string) (string, error) {
-	if !slices.Contains(StoresFor(game), store) {
+// NormID checks a store's id: one of Stores, and an id that is not empty and
+// has no surrounding space.
+func NormID(store, id string) (string, error) {
+	if !slices.Contains(Stores, store) {
 		return "", fmt.Errorf("unknown store %q", store)
-	}
-	if numericStore(store) {
-		return normNumber(store, id)
 	}
 	if id == "" || strings.TrimSpace(id) != id {
 		return "", fmt.Errorf("%s %q is empty or has surrounding space", store, id)
@@ -288,16 +299,16 @@ func NormID(game, store, id string) (string, error) {
 	return id, nil
 }
 
-// NormIdentifier is NormID for every name of IDNamesFor(game): a TCGplayer
-// product id is a positive integer, as a number store's id is.
-func NormIdentifier(game, idName, id string) (string, error) {
+// NormIdentifier is NormID for every name of IDNames: a TCGplayer product id
+// is a positive whole number, and loses any padding or sign.
+func NormIdentifier(idName, id string) (string, error) {
 	if idName == TCGplayerID {
 		return normNumber(idName, id)
 	}
-	if !slices.Contains(StoresFor(game), idName) {
+	if !slices.Contains(Stores, idName) {
 		return "", fmt.Errorf("unknown identifier %q", idName)
 	}
-	return NormID(game, idName, id)
+	return NormID(idName, id)
 }
 
 func normNumber(idName, id string) (string, error) {
@@ -341,16 +352,16 @@ func Load(dir string) (*Game, error) {
 		}
 		if name == ignoreFile || name == reviewFile {
 			if name == ignoreFile {
-				g.Ignore, err = parseIgnore(g.Name, data)
+				g.Ignore, err = parseIgnore(data)
 			} else {
-				g.Review, err = parseReview(g.Name, data)
+				g.Review, err = parseReview(data)
 			}
 			if err != nil {
 				return nil, fmt.Errorf("%s: %w", path, err)
 			}
 			continue
 		}
-		code, products, err := parseSet(g.Name, data)
+		code, products, err := parseSet(data)
 		if err != nil {
 			return nil, fmt.Errorf("%s: %w", path, err)
 		}
@@ -369,7 +380,7 @@ func Load(dir string) (*Game, error) {
 	return g, nil
 }
 
-func parseSet(game string, data []byte) (string, map[string]Product, error) {
+func parseSet(data []byte) (string, map[string]Product, error) {
 	var doc setDoc
 	if err := decodeStrict(data, &doc); err != nil {
 		return "", nil, err
@@ -387,7 +398,7 @@ func parseSet(game string, data []byte) (string, map[string]Product, error) {
 		}
 		p := Product{}
 		for idName, id := range d.Identifiers {
-			n, err := NormIdentifier(game, idName, id)
+			n, err := NormIdentifier(idName, id)
 			if err != nil {
 				return "", nil, fmt.Errorf("product %q: %w", name, err)
 			}
@@ -397,7 +408,7 @@ func parseSet(game string, data []byte) (string, map[string]Product, error) {
 			p.Identifiers[idName] = n
 		}
 		for _, s := range d.Proposed {
-			if !slices.Contains(StoresFor(game), s) {
+			if !slices.Contains(Stores, s) {
 				return "", nil, fmt.Errorf("product %q: proposed names unknown store %q", name, s)
 			}
 		}
@@ -482,14 +493,14 @@ func checkComments(data []byte) error {
 	return commentError(doc.Line)
 }
 
-func parseIgnore(game string, data []byte) ([]Ignored, error) {
+func parseIgnore(data []byte) ([]Ignored, error) {
 	var docs []ignoreDoc
 	if err := decodeStrict(data, &docs); err != nil {
 		return nil, err
 	}
 	var out []Ignored
 	for _, d := range docs {
-		id, err := NormID(game, d.Store, d.ID)
+		id, err := NormID(d.Store, d.ID)
 		if err != nil {
 			return nil, err
 		}
@@ -499,14 +510,14 @@ func parseIgnore(game string, data []byte) ([]Ignored, error) {
 	return out, nil
 }
 
-func parseReview(game string, data []byte) ([]Review, error) {
+func parseReview(data []byte) ([]Review, error) {
 	var docs []reviewDoc
 	if err := decodeStrict(data, &docs); err != nil {
 		return nil, err
 	}
 	var out []Review
 	for _, d := range docs {
-		id, err := NormID(game, d.Store, d.ID)
+		id, err := NormID(d.Store, d.ID)
 		if err != nil {
 			return nil, err
 		}
@@ -535,20 +546,20 @@ func (g *Game) Save(dir string) error {
 			return fmt.Errorf("sets %q and %q both map to %s", prev, code, name)
 		}
 		taken[key] = code
-		data, err := encodeSet(g.Name, code, g.Sets[code])
+		data, err := encodeSet(code, g.Sets[code])
 		if err != nil {
 			return fmt.Errorf("%s: %w", filepath.Join(dir, name), err)
 		}
 		files = append(files, file{name, data})
 	}
-	ignoreData, err := encodeIgnore(g.Name, g.Ignore)
+	ignoreData, err := encodeIgnore(g.Ignore)
 	if err != nil {
 		return fmt.Errorf("%s: %w", filepath.Join(dir, ignoreFile), err)
 	}
 	if ignoreData != nil {
 		files = append(files, file{ignoreFile, ignoreData})
 	}
-	reviewData, err := encodeReview(g.Name, g.Review)
+	reviewData, err := encodeReview(g.Review)
 	if err != nil {
 		return fmt.Errorf("%s: %w", filepath.Join(dir, reviewFile), err)
 	}
@@ -636,8 +647,8 @@ func quoted(v string) *yaml.Node {
 }
 
 // idNode is a store id in canonical form, quoted as in a set file.
-func idNode(game, store, id string) (*yaml.Node, error) {
-	id, err := NormID(game, store, id)
+func idNode(store, id string) (*yaml.Node, error) {
+	id, err := NormID(store, id)
 	if err != nil {
 		return nil, err
 	}
@@ -665,7 +676,7 @@ func render(n *yaml.Node) ([]byte, error) {
 	return buf.Bytes(), nil
 }
 
-func encodeSet(game, code string, products map[string]Product) ([]byte, error) {
+func encodeSet(code string, products map[string]Product) ([]byte, error) {
 	if code == "" {
 		return nil, errors.New("a set has an empty code")
 	}
@@ -676,18 +687,18 @@ func encodeSet(game, code string, products map[string]Product) ([]byte, error) {
 		}
 		p := products[name]
 		for idName := range p.Identifiers {
-			if !slices.Contains(IDNamesFor(game), idName) {
+			if !slices.Contains(IDNames, idName) {
 				return nil, fmt.Errorf("product %q: unknown identifier %q", name, idName)
 			}
 		}
 		m := mapping()
 		var ids []*yaml.Node
-		for _, idName := range IDNamesFor(game) {
+		for _, idName := range IDNames {
 			id, ok := p.Identifiers[idName]
 			if !ok {
 				continue
 			}
-			n, err := NormIdentifier(game, idName, id)
+			n, err := NormIdentifier(idName, id)
 			if err != nil {
 				return nil, fmt.Errorf("product %q: %w", name, err)
 			}
@@ -699,11 +710,11 @@ func encodeSet(game, code string, products map[string]Product) ([]byte, error) {
 		if len(p.Proposed) > 0 {
 			prop := slices.Clone(p.Proposed)
 			for _, s := range prop {
-				if !slices.Contains(StoresFor(game), s) {
+				if !slices.Contains(Stores, s) {
 					return nil, fmt.Errorf("product %q: proposed names unknown store %q", name, s)
 				}
 			}
-			slices.SortFunc(prop, func(a, b string) int { return cmp.Compare(StoreIndex(game, a), StoreIndex(game, b)) })
+			slices.SortFunc(prop, func(a, b string) int { return cmp.Compare(StoreIndex(a), StoreIndex(b)) })
 			prop = slices.Compact(prop)
 			items := make([]*yaml.Node, len(prop))
 			for i, s := range prop {
@@ -717,48 +728,45 @@ func encodeSet(game, code string, products map[string]Product) ([]byte, error) {
 }
 
 // encodeIgnore returns nil when there is nothing to write.
-func encodeIgnore(game string, list []Ignored) ([]byte, error) {
+func encodeIgnore(list []Ignored) ([]byte, error) {
 	rows := make([]Review, len(list))
 	for i, ig := range list {
 		rows[i] = Review{Store: ig.Store, ID: ig.ID, Name: ig.Name, Reason: ig.Reason}
 	}
-	return encodeRows(game, rows, false)
+	return encodeRows(rows, false)
 }
 
 // encodeReview returns nil when there is nothing to write.
-func encodeReview(game string, list []Review) ([]byte, error) {
-	return encodeRows(game, list, true)
+func encodeReview(list []Review) ([]byte, error) {
+	return encodeRows(list, true)
 }
 
-// CompareReview orders review.yaml rows of the eight non-Magic games as Save
-// writes them: by store, id, then name.
-func CompareReview(a, b Review) int { return CompareReviewFor("", a, b) }
-
-// CompareReviewFor is CompareReview for the rows of game.
-func CompareReviewFor(game string, a, b Review) int {
-	return cmp.Or(compareStoreID(game, a, b), strings.Compare(a.Name, b.Name))
+// CompareReview orders review.yaml rows as Save writes them: by store, id,
+// then name.
+func CompareReview(a, b Review) int {
+	return cmp.Or(compareStoreID(a, b), strings.Compare(a.Name, b.Name))
 }
 
 // compareStoreID orders rows by store, then id; ignore.yaml stops there.
-func compareStoreID(game string, a, b Review) int {
-	return cmp.Or(cmp.Compare(StoreIndex(game, a.Store), StoreIndex(game, b.Store)), CompareIDs(a.Store, a.ID, b.ID))
+func compareStoreID(a, b Review) int {
+	return cmp.Or(cmp.Compare(StoreIndex(a.Store), StoreIndex(b.Store)), CompareIDs(a.ID, b.ID))
 }
 
 // encodeRows writes ignore.yaml or review.yaml, sorted by store, id and,
 // for review.yaml, name. Hold is written only when true.
-func encodeRows(game string, list []Review, byName bool) ([]byte, error) {
+func encodeRows(list []Review, byName bool) ([]byte, error) {
 	if len(list) == 0 {
 		return nil, nil
 	}
 	sorted := slices.Clone(list)
 	if byName {
-		slices.SortStableFunc(sorted, func(a, b Review) int { return CompareReviewFor(game, a, b) })
+		slices.SortStableFunc(sorted, CompareReview)
 	} else {
-		slices.SortStableFunc(sorted, func(a, b Review) int { return compareStoreID(game, a, b) })
+		slices.SortStableFunc(sorted, compareStoreID)
 	}
 	seq := &yaml.Node{Kind: yaml.SequenceNode, Tag: "!!seq"}
 	for _, r := range sorted {
-		id, err := idNode(game, r.Store, r.ID)
+		id, err := idNode(r.Store, r.ID)
 		if err != nil {
 			return nil, err
 		}

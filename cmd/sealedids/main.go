@@ -3,7 +3,6 @@
 package main
 
 import (
-	"context"
 	"errors"
 	"flag"
 	"fmt"
@@ -13,16 +12,14 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/mtgban/go-mtgban/matcher"
-
 	"github.com/mtgban/non-mtg-sealed/internal/associate"
 	"github.com/mtgban/non-mtg-sealed/internal/atomicfile"
 	"github.com/mtgban/non-mtg-sealed/internal/check"
 	"github.com/mtgban/non-mtg-sealed/internal/datastore"
 	"github.com/mtgban/non-mtg-sealed/internal/idfile"
 	"github.com/mtgban/non-mtg-sealed/internal/output"
+	"github.com/mtgban/non-mtg-sealed/internal/prices"
 	"github.com/mtgban/non-mtg-sealed/internal/propose"
-	"github.com/mtgban/non-mtg-sealed/internal/stores"
 )
 
 const usage = `usage: sealedids <command> [flags]
@@ -30,7 +27,7 @@ const usage = `usage: sealedids <command> [flags]
 commands:
   validate   check the set files of a game (magic too)
   build      write a game's output file from its set files
-  propose    propose store ids from each store's sealed catalog
+  propose    propose the store ids found in the published prices
   associate  settle review.yaml's entries by hand
 `
 
@@ -260,7 +257,7 @@ func buildMagic(g *idfile.Game, path string, stdout io.Writer) ([]byte, error) {
 func checkDir(dir string) error {
 	info, err := os.Stat(dir)
 	if errors.Is(err, os.ErrNotExist) {
-		return fmt.Errorf("%s does not exist (check -data and -game)", dir)
+		return fmt.Errorf("%s does not exist (check -data, -prices and -game)", dir)
 	}
 	if err != nil {
 		return err
@@ -271,34 +268,19 @@ func checkDir(dir string) error {
 	return nil
 }
 
-// storeList is the stores propose walks; tests swap it for fakes.
-var storeList = stores.All
-
-// proposeIDs syncs a game's files to its datastore, then folds in what each
-// store's matching answers for its sealed catalog.
+// proposeIDs syncs a game's files to its datastore, then adds the store ids
+// found in the price files under -prices.
 func proposeIDs(args []string, stdout, stderr io.Writer) int {
 	set := flag.NewFlagSet("propose", flag.ContinueOnError)
 	game := set.String("game", "", "the game to propose ids for")
-	store := set.String("datastore", "", "the datastore file to sync from and match against")
+	store := set.String("datastore", "", "the datastore file to sync from and find the priced products in")
 	data := set.String("data", "data", "the directory holding each game's set files")
-	only := set.String("stores", "", "a comma list of the stores to ask, by id name (default: every store with the game)")
-	floor := set.Int("floor", propose.DefaultFloor, "the percent of a complete store's ids on products its catalog must mention, 0 for no check")
+	from := set.String("prices", "", "the directory holding the game's price files, one directory per scraper")
 	if code := parseFlags(set, args, stderr, game, datastore.Games); code >= 0 {
 		return code
 	}
-	if *store == "" {
-		fmt.Fprintln(stderr, "sealedids: propose needs -datastore")
-		return 2
-	}
-	if *floor < 0 || *floor > 100 {
-		fmt.Fprintf(stderr, "sealedids: -floor must be 0 to 100, got %d\n", *floor)
-		return 2
-	}
-	given := false
-	set.Visit(func(f *flag.Flag) { given = given || f.Name == "stores" })
-	asked, err := pickStores(*game, *only, given)
-	if err != nil {
-		fmt.Fprintf(stderr, "sealedids: %v\n", err)
+	if *store == "" || *from == "" {
+		fmt.Fprintln(stderr, "sealedids: propose needs -datastore and -prices")
 		return 2
 	}
 	dir := filepath.Join(*data, *game)
@@ -312,37 +294,37 @@ func proposeIDs(args []string, stdout, stderr io.Writer) int {
 		fmt.Fprintf(stderr, "sealedids: %v\n", err)
 		return 1
 	}
-	report := check.Sync(g, products)
-	printSync(stdout, *game, report)
-	absent := absentProducts(g, report, products)
+	// A directory that is not there would read as a day with no prices.
+	if err := checkDir(*from); err != nil {
+		fmt.Fprintf(stderr, "sealedids: %v\n", err)
+		return 1
+	}
+	printSync(stdout, *game, check.Sync(g, products))
 
+	byID := make(map[string]datastore.Product, len(products))
+	for _, p := range products {
+		byID[p.ID] = p
+	}
 	failed := false
-	if len(asked) > 0 {
-		b, err := openBackend(*store, *game)
+	for _, s := range idfile.StoreList {
+		listings, err := prices.Read(filepath.Join(*from, s.Scraper))
 		if err != nil {
-			fmt.Fprintf(stderr, "sealedids: %v\n", err)
-			return 1
+			fmt.Fprintf(stderr, "sealedids: %s failed: %v\n", s.ID, err)
+			failed = true
+			continue
 		}
-		ctx := context.Background()
-		for _, s := range asked {
-			matches, err := s.Match(ctx, b, os.Getenv)
-			if err != nil {
-				fmt.Fprintf(stderr, "sealedids: %s failed: %v\n", s.IDName, err)
-				failed = true
-				continue
-			}
-			answers := stores.Answers(b, matches)
-			if s.Complete {
-				if err := propose.ShortPull(g, s.IDName, answers, *floor); err != nil {
-					fmt.Fprintf(stderr, "sealedids: %s failed: %v\n", s.IDName, err)
-					failed = true
-					continue
-				}
-			}
-			st := propose.Apply(g, s.IDName, answers, absent)
-			fmt.Fprintf(stdout, "%s: %d answers, %d proposed, %d known, %d in review, %d withdrawn, %d unwritable\n",
-				s.IDName, len(matches), st.Proposed, st.Known, st.Reviewed, st.Withdrawn, st.Unwritable)
+		if len(listings) == 0 {
+			continue
 		}
+		var answers []propose.Answer
+		for _, l := range listings {
+			// Prices older than the datastore may name a product it dropped.
+			if p, ok := byID[l.ProductID]; ok {
+				answers = append(answers, propose.Answer{StoreID: l.StoreID, Product: p})
+			}
+		}
+		st := propose.Apply(g, s.ID, answers)
+		fmt.Fprintf(stdout, "%s: %d proposed, %d known, %d new in review\n", s.ID, st.Proposed, st.Known, st.Reviewed)
 	}
 
 	if problems := check.Verify(g); len(problems) > 0 {
@@ -359,121 +341,6 @@ func proposeIDs(args []string, stdout, stderr io.Writer) int {
 		return 1
 	}
 	return 0
-}
-
-// absentProducts are the products of g whose proposed ids the stores cannot
-// judge today: gone from the datastore, created and not published, or
-// adopted, this run or while the datastore still publishes the created entry.
-func absentProducts(g *idfile.Game, report check.Report, products []datastore.Product) map[idfile.Ref]bool {
-	absent := map[idfile.Ref]bool{}
-	for _, id := range report.Gone {
-		set, name, ok := g.Find(idfile.TCGplayerID, id)
-		if ok {
-			absent[idfile.Ref{SetCode: set, Name: name}] = true
-		}
-	}
-	for _, ref := range report.Adopted {
-		absent[ref] = true
-	}
-	published := map[idfile.Ref]bool{} // datastore entries with no TCGplayer id
-	for _, p := range products {
-		if p.TCGplayerID == 0 {
-			published[idfile.Ref{SetCode: p.SetCode, Name: p.Name}] = true
-		}
-	}
-	for code, list := range g.Sets {
-		for name, p := range list {
-			ref := idfile.Ref{SetCode: code, Name: name}
-			if _, catalog := p.Identifiers[idfile.TCGplayerID]; catalog == published[ref] {
-				absent[ref] = true
-			}
-		}
-	}
-	return absent
-}
-
-// pickStores returns the stores to ask, in store order: those named in the
-// comma list only, or with no list given every store that has game.
-func pickStores(game, only string, given bool) ([]stores.Store, error) {
-	var named []string
-	for _, name := range strings.Split(only, ",") {
-		name = strings.TrimSpace(name)
-		if name == "" {
-			continue
-		}
-		if !slices.Contains(idfile.Stores, name) {
-			return nil, fmt.Errorf("-stores: unknown store %q, want some of %v", name, idfile.Stores)
-		}
-		named = append(named, name)
-	}
-	if given && len(named) == 0 {
-		return nil, fmt.Errorf("-stores names no store, want some of %v", idfile.Stores)
-	}
-	var out []stores.Store
-	for _, s := range storeList {
-		if len(named) > 0 && !slices.Contains(named, s.IDName) {
-			continue
-		}
-		if slices.Contains(s.Games, game) {
-			out = append(out, s)
-		}
-	}
-	for _, name := range named {
-		if !slices.ContainsFunc(out, func(s stores.Store) bool { return s.IDName == name }) {
-			return nil, fmt.Errorf("-stores: %s has no %s products", name, game)
-		}
-	}
-	return out, nil
-}
-
-// openBackend loads the datastore into the matcher with its store ids
-// dropped, so every store's matching answers afresh rather than from them.
-func openBackend(path, game string) (*matcher.Backend, error) {
-	f, err := os.Open(path)
-	if err != nil {
-		return nil, err
-	}
-	defer f.Close()
-	// The stripped copy is streamed, never held whole. CloseWithError on a
-	// pipe always returns nil.
-	pr, pw := io.Pipe()
-	copied := make(chan error, 1)
-	go func() {
-		err := stores.WithoutStoreIDs(f, pw)
-		_ = pw.CloseWithError(err)
-		copied <- err
-	}()
-	b, err := matcher.Open(matcher.Game(game), pr)
-	// Unblocks the copy if the loader stopped reading early.
-	_ = pr.CloseWithError(errors.New("the loader stopped reading"))
-	copyErr := <-copied
-	if err != nil {
-		return nil, fmt.Errorf("%s: loading the %s datastore: %w", path, game, err)
-	}
-	if copyErr != nil {
-		return nil, fmt.Errorf("%s: %w", path, copyErr)
-	}
-	if err := storeIDsLeft(b); err != nil {
-		return nil, fmt.Errorf("%s: %w", path, err)
-	}
-	return b, nil
-}
-
-// storeIDsLeft names a sealed product that still holds a store id once the
-// copy dropped them, as a key spelled in another case would leave it.
-func storeIDsLeft(b *matcher.Backend) error {
-	for _, uuid := range b.GetSealedUUIDs() {
-		co, err := b.GetUUID(uuid)
-		if err != nil {
-			return fmt.Errorf("sealed product %s: %w", uuid, err)
-		}
-		for _, store := range idfile.StoresFor(string(b.Game)) {
-			if id := co.Identifiers[store]; id != "" {
-				return fmt.Errorf("sealed product %s (%s) still holds %s %q after the store ids were dropped", uuid, co.Name, store, id)
-			}
-		}
-	}
-	return nil
 }
 
 // writeOutput writes the output file, creating its directory first.

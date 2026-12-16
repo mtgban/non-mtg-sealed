@@ -24,8 +24,8 @@ func TestReadPlain(t *testing.T) {
 		t.Fatal(err)
 	}
 	want := []Product{
-		{200, "Scarlet & Violet Booster Pack", "SV1"},
-		{500, "Scarlet & Violet Elite Trainer Box", "SV1"},
+		{"sv1-200", 200, "Scarlet & Violet Booster Pack", "SV1"},
+		{"sv1-500", 500, "Scarlet & Violet Elite Trainer Box", "SV1"},
 	}
 	if !slices.Equal(got, want) {
 		t.Errorf("got %v, want %v", got, want)
@@ -38,8 +38,8 @@ func TestReadRiftbound(t *testing.T) {
 		t.Fatal(err)
 	}
 	want := []Product{
-		{678149, "Unleashed - Booster Pack", "UNL"},
-		{678150, "Unleashed - Booster Box", "UNL"},
+		{"unl-678149", 678149, "Unleashed - Booster Pack", "UNL"},
+		{"unl-678150", 678150, "Unleashed - Booster Box", "UNL"},
 	}
 	if !slices.Equal(got, want) {
 		t.Errorf("got %v, want %v", got, want)
@@ -52,8 +52,8 @@ func TestReadLorcana(t *testing.T) {
 		t.Fatal(err)
 	}
 	want := []Product{
-		{482406, "Disney Lorcana: The First Chapter Booster Pack", "1"},
-		{482407, "Disney Lorcana: The First Chapter Booster Box", "1"},
+		{"1-482406", 482406, "Disney Lorcana: The First Chapter Booster Pack", "1"},
+		{"1-482407", 482407, "Disney Lorcana: The First Chapter Booster Box", "1"},
 	}
 	if !slices.Equal(got, want) {
 		t.Errorf("got %v, want %v", got, want)
@@ -89,7 +89,7 @@ func TestReadZeroID(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	want := []Product{{9, "Booster Box", "ST01"}, {0, "Another", "AA"}, {0, "Also", "ST01"}, {0, "Starter Deck", "ST01"}}
+	want := []Product{{"", 9, "Booster Box", "ST01"}, {"", 0, "Another", "AA"}, {"", 0, "Also", "ST01"}, {"", 0, "Starter Deck", "ST01"}}
 	if !slices.Equal(got, want) {
 		t.Errorf("got %v, want %v", got, want)
 	}
@@ -120,7 +120,7 @@ func TestReadCreated(t *testing.T) {
 			if len(got) != 3 {
 				t.Fatalf("got %v, want 3 products", got)
 			}
-			if last := got[2]; last != (Product{0, "Made Here", c.set}) {
+			if last := got[2]; last != (Product{"x-created", 0, "Made Here", c.set}) {
 				t.Errorf("created product = %v, want it last with no TCGplayer id", last)
 			}
 		})
@@ -159,7 +159,7 @@ func TestReadIdentifiersTCGplayerID(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	want := []Product{{7, "Links", "S"}, {8, "Ids", "S"}, {9, "Both", "S"}, {10, "Empty", "S"}}
+	want := []Product{{"", 7, "Links", "S"}, {"", 8, "Ids", "S"}, {"", 9, "Both", "S"}, {"", 10, "Empty", "S"}}
 	if !slices.Equal(got, want) {
 		t.Errorf("got %v, want %v", got, want)
 	}

@@ -6,18 +6,12 @@ updates:
     directory: /
     schedule:
       interval: weekly
-    # A release has a week to be yanked before it is proposed; our own
-    # libraries are tagged when we need them.
+    # A release has a week to be yanked before it is proposed.
     cooldown:
       default-days: 7
-      exclude:
-        - github.com/mtgban/*
     commit-message:
       prefix: go.mod
     groups:
-      mtgban:
-        patterns:
-          - github.com/mtgban/*
       modules:
         patterns:
           - "*"
