@@ -35,7 +35,8 @@ products:
     identifiers:
       tcgplayerProductId: "129888"
       mcmId: "296850"
-    proposed: [mcmId]
+      cardtraderId: "105757"
+    proposed: [mcmId, cardtraderId]
   Guardians Rising Booster Box Case:
     identifiers:
       tcgplayerProductId: "618840"

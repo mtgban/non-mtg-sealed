@@ -5,13 +5,15 @@ products:
       tcgplayerProductId: "712752"
       mcmId: "915883"
       cardtraderId: "412637"
-    proposed: [mcmId, cardtraderId]
+      csiId: "451834"
+    proposed: [mcmId, cardtraderId, csiId]
   'Disney Lorcana: Curator''s Collection: Heroines Edition':
     identifiers:
       tcgplayerProductId: "702474"
       mcmId: "894265"
       cardtraderId: "397686"
-    proposed: [mcmId, cardtraderId]
+      csiId: "451835"
+    proposed: [mcmId, cardtraderId, csiId]
   'Disney Lorcana: Portfolio Bundle':
     identifiers:
       tcgplayerProductId: "666352"

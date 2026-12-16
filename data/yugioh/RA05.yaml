@@ -11,7 +11,8 @@ products:
       tcgplayerProductId: "668523"
       mcmId: "863265"
       cardtraderId: "364432"
-    proposed: [mcmId, cardtraderId]
+      csiId: "430416"
+    proposed: [mcmId, cardtraderId, csiId]
   Rarity Collection 5 Mini Booster Box (Retail Exclusive):
     identifiers:
       tcgplayerProductId: "694075"

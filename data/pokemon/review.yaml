@@ -71,10 +71,6 @@
   name: 'EX FireRed & LeafGreen: FireRed Theme Deck'
   reason: the store's matching places it on "FireRed & LeafGreen Theme Deck - \"LeafGreen\" [Ivysaur]" (set "RG"), as it does mcmId "286523"
 - store: mcmId
-  id: "286523"
-  name: 'EX FireRed & LeafGreen: LeafGreen Theme Deck'
-  reason: the store's matching places it on "FireRed & LeafGreen Theme Deck - \"LeafGreen\" [Ivysaur]" (set "RG"), as it does mcmId "286522"
-- store: mcmId
   id: "286524"
   name: 'EX Team Rocket Returns: Jessie Theme Deck'
   reason: unknown card name
@@ -571,10 +567,6 @@
   name: Rayquaza Box
   reason: unknown card name
 - store: mcmId
-  id: "287011"
-  name: Black & White Victini Box
-  reason: the store's matching places it on "Victini Box" (set "BLW"), as it does mcmId "569132"
-- store: mcmId
   id: "287014"
   name: Xerneas Collection
   reason: unknown card name
@@ -1027,10 +1019,6 @@
   name: 'Battle Arena Decks: Black Kyurem vs White Kyurem'
   reason: unknown card name
 - store: mcmId
-  id: "300361"
-  name: Alolan Raichu Box
-  reason: the store's matching places it on "Alolan Raichu Box" (set "MCAP"), as it does mcmId "311973"
-- store: mcmId
   id: "301242"
   name: 'Mysterious Powers Tins: Ho-Oh GX Tin'
   reason: unknown card name
@@ -1062,10 +1050,6 @@
   id: "301677"
   name: 'Ultra Beasts GX Premium Collections: Buzzwole GX Collection'
   reason: unknown card name
-- store: mcmId
-  id: "301684"
-  name: Charizard GX Premium Collection
-  reason: the store's matching places it on "Charizard GX Premium Collection" (set "SM03"), as it does mcmId "297722"
 - store: mcmId
   id: "311201"
   name: Marshadow Collection
@@ -6759,10 +6743,6 @@
   name: Pokémon Card 151 Booster Box
   reason: unknown card name
 - store: mcmId
-  id: "719694"
-  name: 151 Booster
-  reason: the store's matching places it on "151 Booster Pack" (set "MEW"), as it does mcmId "704498"
-- store: mcmId
   id: "719775"
   name: Trick or Trade 2023 BOOster
   reason: unknown card name
@@ -6926,10 +6906,6 @@
   id: "733803"
   name: YU NAGABA × Pokémon Card Game Eeveelution Full Promo Set
   reason: unknown card name
-- store: mcmId
-  id: "737598"
-  name: Pokémon Trading Card Game Classic
-  reason: the store's matching places it on "Pokemon Trading Card Game Classic" (set "CL-23323"), as it does mcmId "740476"
 - store: mcmId
   id: "738984"
   name: Mega Sableye & Tyranitar GX Box
@@ -11951,10 +11927,6 @@
   name: 'EX Value Box: Typhlosion Box'
   reason: unknown card name
 - store: cardtraderId
-  id: "104676"
-  name: Charizard GX Premium Collection
-  reason: the store's matching places it on "Charizard GX Premium Collection" (set "SM03"), as it does cardtraderId "104756"
-- store: cardtraderId
   id: "104677"
   name: EX Bonus Box
   reason: unknown card name
@@ -13067,10 +13039,6 @@
   name: 'EX FireRed & LeafGreen: LeafGreen Theme Deck'
   reason: the store's matching places it on "FireRed & LeafGreen Theme Deck - \"LeafGreen\" [Ivysaur]" (set "RG"), as it does cardtraderId "105273"
 - store: cardtraderId
-  id: "105273"
-  name: 'EX FireRed & LeafGreen: FireRed Theme Deck'
-  reason: the store's matching places it on "FireRed & LeafGreen Theme Deck - \"LeafGreen\" [Ivysaur]" (set "RG"), as it does cardtraderId "105272"
-- store: cardtraderId
   id: "105274"
   name: 'EX FireRed & LeafGreen: Bulbasaur Coin (LeafGreen Theme Deck)'
   reason: unknown card name
@@ -14079,10 +14047,6 @@
   name: 'Evolutions: Chansey Coin (Pikachu Power Theme Deck)'
   reason: unknown card name
 - store: cardtraderId
-  id: "105742"
-  name: Sun & Moon Booster Box
-  reason: the store's matching places it on "Sun & Moon Booster Box" (set "SM01"), as it does cardtraderId "317187"
-- store: cardtraderId
   id: "105749"
   name: 'Sun & Moon: Litten Coin (Roaring Heat Theme Deck)'
   reason: unknown card name
@@ -14111,10 +14075,6 @@
   name: Alolan Raichu Coin
   reason: unknown card name
 - store: cardtraderId
-  id: "105757"
-  name: Guardians Rising Booster Box
-  reason: the store's matching places it on "Guardians Rising Booster Box" (set "SM02"), as it does cardtraderId "325420"
-- store: cardtraderId
   id: "105760"
   name: Guardians Rising Prerelease Pack
   reason: unknown card name
@@ -14131,10 +14091,6 @@
   name: 'Guardians Rising: Metagross Coin (Blisters)'
   reason: unknown card name
 - store: cardtraderId
-  id: "105766"
-  name: Burning Shadows Booster Box
-  reason: the store's matching places it on "Burning Shadows Booster Box" (set "SM03"), as it does cardtraderId "325425"
-- store: cardtraderId
   id: "105772"
   name: 'Burning Shadows: Alolan Ninetales Coin (Luminous Frost Theme Deck)'
   reason: unknown card name
@@ -14146,10 +14102,6 @@
   id: "105778"
   name: 'Shining Legends: Zoroark Collection'
   reason: unknown card name
-- store: cardtraderId
-  id: "105780"
-  name: 'Shining Legends: Super Premium Collection'
-  reason: the store's matching places it on "Shining Legends Super-Premium Collection [Ho-Oh GX]" (set "SHL"), as it does cardtraderId "200818"
 - store: cardtraderId
   id: "105782"
   name: 'Shining Legends: Marshadow Collection'
@@ -14395,10 +14347,6 @@
   name: 'Cosmic Eclipse: Kyogre Coin (Unseen Depths Theme Deck)'
   reason: unknown card name
 - store: cardtraderId
-  id: "106764"
-  name: Sword & Shield Booster Box
-  reason: the store's matching places it on "Sword & Shield Booster Box" (set "SSH"), as it does cardtraderId "317188"
-- store: cardtraderId
   id: "106772"
   name: 'Alola Collection: Lunala Collection'
   reason: the store's matching places it on "Alola Collection [Lunala]" (set "EVO"), as it does cardtraderId "104806"
@@ -14526,10 +14474,6 @@
   id: "134925"
   name: Trainer's Toolkit
   reason: unknown card name
-- store: cardtraderId
-  id: "144700"
-  name: Darkness Ablaze Booster Box
-  reason: the store's matching places it on "Darkness Ablaze Booster Box" (set "DAA"), as it does cardtraderId "317178"
 - store: cardtraderId
   id: "144701"
   name: 'Ablaze: Galarian Darmanitan Theme Deck'
@@ -14775,10 +14719,6 @@
   name: Fall 2020 Collector Chest
   reason: unknown card name
 - store: cardtraderId
-  id: "149517"
-  name: Vivid Voltage Booster Box
-  reason: the store's matching places it on "Vivid Voltage Booster Box" (set "VIV"), as it does cardtraderId "317179"
-- store: cardtraderId
   id: "149519"
   name: 'Vivid Voltage: Build & Battle Kit'
   reason: unknown card name
@@ -14863,10 +14803,6 @@
   name: 'Shiny Star V: Crobat V Shiny Box'
   reason: unknown card name
 - store: cardtraderId
-  id: "151641"
-  name: Battle Styles Booster Box
-  reason: the store's matching places it on "Battle Styles Booster Box" (set "BST-2765"), as it does cardtraderId "325419"
-- store: cardtraderId
   id: "151644"
   name: Moonlight Pursuit Booster
   reason: unknown card name
@@ -14926,10 +14862,6 @@
   id: "155354"
   name: Silver Lance Booster
   reason: unknown card name
-- store: cardtraderId
-  id: "155356"
-  name: Chilling Reign Booster Box
-  reason: the store's matching places it on "Chilling Reign Booster Box" (set "CRE"), as it does cardtraderId "317184"
 - store: cardtraderId
   id: "155357"
   name: 'Chilling Reign: Build & Battle Kit'
@@ -15006,10 +14938,6 @@
   id: "161000"
   name: 25th Anniversary Edition Booster
   reason: unknown card name
-- store: cardtraderId
-  id: "161018"
-  name: Evolving Skies Booster Box
-  reason: the store's matching places it on "Evolving Skies Booster Box" (set "EVS"), as it does cardtraderId "317182"
 - store: cardtraderId
   id: "161021"
   name: 'Evolving Skies: Build & Battle Kit'
@@ -15182,10 +15110,6 @@
   id: "182298"
   name: Legendary Shine Collection Booster Box
   reason: unknown card name
-- store: cardtraderId
-  id: "200490"
-  name: Fusion Strike Booster Box
-  reason: the store's matching places it on "Fusion Strike Booster Box" (set "FST"), as it does cardtraderId "167196"
 - store: cardtraderId
   id: "200491"
   name: Rebellion Crash Booster Box
@@ -15639,10 +15563,6 @@
   name: Alter Genesis Booster Box
   reason: unknown card name
 - store: cardtraderId
-  id: "219704"
-  name: Lost Origin Booster Box
-  reason: the store's matching places it on "Lost Origin Booster Box" (set "LOR"), as it does cardtraderId "317186"
-- store: cardtraderId
   id: "219760"
   name: Lost Origin | Scorbunny 1-Pack Blister
   reason: unknown card name
@@ -15686,10 +15606,6 @@
   id: "219776"
   name: 'Lost Origin: Origin Forme Giratina Pin'
   reason: unknown card name
-- store: cardtraderId
-  id: "224160"
-  name: Silver Tempest Booster Box
-  reason: the store's matching places it on "Silver Tempest Booster Box" (set "SIT"), as it does cardtraderId "317173"
 - store: cardtraderId
   id: "224164"
   name: 'Silver Tempest: Empty Elite Trainer Box'
@@ -15806,10 +15722,6 @@
   id: "237222"
   name: Triplet Beat Booster
   reason: unknown card name
-- store: cardtraderId
-  id: "237238"
-  name: Scarlet & Violet Booster Box
-  reason: the store's matching places it on "Scarlet & Violet Booster Box" (set "SVI"), as it does cardtraderId "317181"
 - store: cardtraderId
   id: "237257"
   name: Scarlet & Violet Build & Battle Stadium Box
@@ -16099,10 +16011,6 @@
   name: Snow Hazard & Clay Burst Pokémon Center Gym Set
   reason: unknown card name
 - store: cardtraderId
-  id: "243552"
-  name: Paldea Evolved Booster Box
-  reason: the store's matching places it on "Paldea Evolved Booster Box" (set "PAL"), as it does cardtraderId "317177"
-- store: cardtraderId
   id: "243556"
   name: 'Paldea Evolved: Smoliv 1-Pack Blister'
   reason: unknown card name
@@ -16375,10 +16283,6 @@
   name: Trick or Trade 2023 BOOster Bundle Display
   reason: unknown card name
 - store: cardtraderId
-  id: "258248"
-  name: Paradox Rift Booster Box
-  reason: the store's matching places it on "Paradox Rift Booster Box" (set "PAR"), as it does cardtraderId "317176"
-- store: cardtraderId
   id: "258531"
   name: 'Obsidian Flames: Paldean Wooper 1-Pack Blister'
   reason: unknown card name
@@ -16418,14 +16322,6 @@
   id: "258614"
   name: 'Paradox Rift: Empty Roaring Moon Elite Trainer Box'
   reason: unknown card name
-- store: cardtraderId
-  id: "258625"
-  name: 151 Booster
-  reason: the store's matching places it on "151 Booster Pack" (set "MEW"), as it does cardtraderId "249794"
-- store: cardtraderId
-  id: "258651"
-  name: 151 Alakazam ex Collection
-  reason: 'the store''s matching places it on "151: Alakazam ex Collection" (set "MEW"), as it does cardtraderId "323786"'
 - store: cardtraderId
   id: "258664"
   name: '151: Empty Elite Trainer Box'
@@ -16935,10 +16831,6 @@
   name: 'Crown Zenith: Empty Elite Trainer Box'
   reason: unknown card name
 - store: cardtraderId
-  id: "275351"
-  name: Temporal Forces Booster Box
-  reason: the store's matching places it on "Temporal Forces Booster Box" (set "TEF"), as it does cardtraderId "289480"
-- store: cardtraderId
   id: "275754"
   name: Darkness Ablaze Mini Portfolio
   reason: unknown card name
@@ -17031,17 +16923,9 @@
   name: 'Paradox Clash: Walking Wake ex Tin'
   reason: the store's matching places it on "Paradox Clash Tin [Walking Wake ex]" (set "MCAP"), as it does cardtraderId "281475"
 - store: cardtraderId
-  id: "281475"
-  name: 'Paradox Clash: Walking Wake ex Tin'
-  reason: the store's matching places it on "Paradox Clash Tin [Walking Wake ex]" (set "MCAP"), as it does cardtraderId "281472"
-- store: cardtraderId
   id: "281476"
   name: 'Paradox Clash: Iron Leaves ex Tin'
   reason: the store's matching places it on "Paradox Clash Tin [Iron Leaves ex]" (set "MCAP"), as it does cardtraderId "281477"
-- store: cardtraderId
-  id: "281477"
-  name: 'Paradox Clash: Iron Leaves ex Tin'
-  reason: the store's matching places it on "Paradox Clash Tin [Iron Leaves ex]" (set "MCAP"), as it does cardtraderId "281476"
 - store: cardtraderId
   id: "281478"
   name: 'Scarlet & Violet: Acrylic Damage Counter & Case Set'
@@ -17179,21 +17063,9 @@
   name: Night Wanderer Booster Box
   reason: unknown card name
 - store: cardtraderId
-  id: "287985"
-  name: Shrouded Fable Booster Bundle
-  reason: the store's matching places it on "Shrouded Fable Booster Bundle" (set "SFA"), as it does cardtraderId "287986"
-- store: cardtraderId
   id: "287986"
   name: Shrouded Fable Booster Bundle
   reason: the store's matching places it on "Shrouded Fable Booster Bundle" (set "SFA"), as it does cardtraderId "287985"
-- store: cardtraderId
-  id: "287988"
-  name: 'Shrouded Fable: Kingdra ex Special Illustration Collection'
-  reason: the store's matching places it on "Kingdra ex Special Illustration Collection" (set "SFA"), as it does cardtraderId "323793"
-- store: cardtraderId
-  id: "287989"
-  name: 'Shrouded Fable: Greninja ex Special Illustration Collection'
-  reason: the store's matching places it on "Greninja ex Special Illustration Collection" (set "SFA"), as it does cardtraderId "323794"
 - store: cardtraderId
   id: "287999"
   name: 'Shrouded Fable: 9-Pocket Binder'
@@ -17362,10 +17234,6 @@
   id: "292089"
   name: Trick or Trade BOOster Bundle
   reason: unknown card name
-- store: cardtraderId
-  id: "292090"
-  name: Stellar Crown Booster Box
-  reason: the store's matching places it on "Stellar Crown Booster Box" (set "SCR"), as it does cardtraderId "292091"
 - store: cardtraderId
   id: "292091"
   name: Stellar Crown Booster Box
@@ -18462,14 +18330,6 @@
   id: "315093"
   name: 'Azure Legends: Kyogre ex Tin'
   reason: the store's matching places it on "Azure Legends Tin [Kyogre ex]" (set "MCAP"), as it does cardtraderId "315087"
-- store: cardtraderId
-  id: "315094"
-  name: 'Azure Legends: Dialga ex Tin'
-  reason: the store's matching places it on "Azure Legends Tin [Dialga ex]" (set "MCAP"), as it does cardtraderId "315088"
-- store: cardtraderId
-  id: "315095"
-  name: 'Azure Legends: Xerneas ex Tin'
-  reason: the store's matching places it on "Azure Legends Tin [Xerneas ex]" (set "MCAP"), as it does cardtraderId "315089"
 - store: cardtraderId
   id: "315096"
   name: Tinkaton 4-Pocket Binder
@@ -19943,14 +19803,6 @@
   name: 'White Flare: 9-Pocket Binder'
   reason: unknown card name
 - store: cardtraderId
-  id: "331816"
-  name: Black Bolt Booster
-  reason: the store's matching places it on "Black Bolt Booster Pack" (set "BLK"), as it does cardtraderId "331673"
-- store: cardtraderId
-  id: "331817"
-  name: White Flare Booster
-  reason: the store's matching places it on "White Flare Booster Pack" (set "WHT"), as it does cardtraderId "331674"
-- store: cardtraderId
   id: "331826"
   name: Unova Garbodor Mini Tin
   reason: unknown card name
@@ -20191,25 +20043,13 @@
   name: 'Enhanced 2-Pack Blister: Galarian Birds'
   reason: unknown card name
 - store: cardtraderId
-  id: "338931"
-  name: Team Rocket’s Mewtwo ex Tin
-  reason: the store's matching places it on "Team Rocket Tin [Team Rocket's Mewtwo ex]" (set "MCAP"), as it does cardtraderId "338937"
-- store: cardtraderId
   id: "338937"
   name: Team Rocket’s Mewtwo ex Tin
   reason: the store's matching places it on "Team Rocket Tin [Team Rocket's Mewtwo ex]" (set "MCAP"), as it does cardtraderId "338931"
 - store: cardtraderId
-  id: "338938"
-  name: Team Rocket’s Nidoking ex Tin
-  reason: the store's matching places it on "Team Rocket Tin [Team Rocket's Nidoking ex]" (set "MCAP"), as it does cardtraderId "338943"
-- store: cardtraderId
   id: "338943"
   name: Team Rocket’s Nidoking ex Tin
   reason: the store's matching places it on "Team Rocket Tin [Team Rocket's Nidoking ex]" (set "MCAP"), as it does cardtraderId "338938"
-- store: cardtraderId
-  id: "338944"
-  name: Team Rocket’s Persian ex Tin
-  reason: the store's matching places it on "Team Rocket Tin [Team Rocket's Persian ex]" (set "MCAP"), as it does cardtraderId "338945"
 - store: cardtraderId
   id: "338945"
   name: Team Rocket’s Persian ex Tin
@@ -20478,10 +20318,6 @@
   id: "349485"
   name: 'Happy Combination: Happy Combo Lucario & Greninja & Zamazenta & Mabosstiff Deck'
   reason: unknown card name
-- store: cardtraderId
-  id: "349984"
-  name: Phantasmal Flames Booster Box
-  reason: the store's matching places it on "Phantasmal Flames Booster Box" (set "PFL"), as it does cardtraderId "349985"
 - store: cardtraderId
   id: "349985"
   name: Phantasmal Flames Booster Box
@@ -21418,10 +21254,6 @@
   id: "364988"
   name: Collect 151 Gathering Jumbo Booster Box
   reason: unknown card name
-- store: cardtraderId
-  id: "367209"
-  name: Perfect Order Booster Box
-  reason: the store's matching places it on "Perfect Order Booster Box" (set "POR"), as it does cardtraderId "367210"
 - store: cardtraderId
   id: "367210"
   name: Perfect Order Booster Box
@@ -22535,10 +22367,6 @@
   name: 30th Celebration Charizard Collector’s Figure Box
   reason: unknown card name
 - store: cardtraderId
-  id: "408229"
-  name: Delta Reign Build & Battle Box
-  reason: the store's matching places it on "Delta Reign Build & Battle Box" (set "DLR"), as it does cardtraderId "408230"
-- store: cardtraderId
   id: "408230"
   name: Delta Reign Build & Battle Box Display
   reason: the store's matching places it on "Delta Reign Build & Battle Box" (set "DLR"), as it does cardtraderId "408229"
@@ -22854,3 +22682,15 @@
   id: "426141"
   name: '30th Celebration: Ditto Premium Collection Display Frame'
   reason: unknown card name
+- store: csiId
+  id: "324442"
+  name: Pokemon Trading Card Game Classic
+  reason: the store's prices file it under "Pokemon Trading Card Game Classic" (set "CL-23323"), as they do csiId "324445", "448730"
+- store: csiId
+  id: "324445"
+  name: Pokemon Trading Card Game Classic
+  reason: the store's prices file it under "Pokemon Trading Card Game Classic" (set "CL-23323"), as they do csiId "324442", "448730"
+- store: csiId
+  id: "448730"
+  name: Pokemon Trading Card Game Classic
+  reason: the store's prices file it under "Pokemon Trading Card Game Classic" (set "CL-23323"), as they do csiId "324442", "324445"

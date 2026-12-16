@@ -10,7 +10,9 @@ products:
     identifiers:
       tcgplayerProductId: "620180"
       mcmId: "812462"
-    proposed: [mcmId]
+      cardtraderId: "325394"
+      csiId: "413783"
+    proposed: [mcmId, cardtraderId, csiId]
   A Fist of Divine Speed Booster Box Case:
     identifiers:
       tcgplayerProductId: "620181"
@@ -21,8 +23,9 @@ products:
     identifiers:
       tcgplayerProductId: "620179"
       mcmId: "812459"
+      cardtraderId: "325393"
       gamenerdzId: "354780"
-    proposed: [mcmId]
+    proposed: [mcmId, cardtraderId]
   Double Pack Set Volume 7:
     identifiers:
       tcgplayerProductId: "606561"

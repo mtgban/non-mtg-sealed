@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "516299"
       mcmId: "722719"
       cardtraderId: "266546"
-    proposed: [mcmId, cardtraderId]
+      csiId: "375083"
+    proposed: [mcmId, cardtraderId, csiId]
   Devil Fruits Collection Vol. 1 Case:
     identifiers:
       tcgplayerProductId: "516301"
@@ -14,7 +15,8 @@ products:
       tcgplayerProductId: "593446"
       mcmId: "795444"
       cardtraderId: "297927"
-    proposed: [mcmId, cardtraderId]
+      csiId: "386527"
+    proposed: [mcmId, cardtraderId, csiId]
   Devil Fruits Collection Vol. 2 Case:
     identifiers:
       tcgplayerProductId: "593447"
@@ -23,7 +25,8 @@ products:
       tcgplayerProductId: "649748"
       mcmId: "837879"
       cardtraderId: "357949"
-    proposed: [mcmId, cardtraderId]
+      csiId: "428544"
+    proposed: [mcmId, cardtraderId, csiId]
   Devil Fruits Collection Vol. 3 (Retail Box Version):
     identifiers:
       tcgplayerProductId: "714385"

@@ -3,6 +3,8 @@ products:
   'Premium Gold: Infinite Gold Display':
     identifiers:
       tcgplayerProductId: "115020"
+      mcmId: "288429"
+    proposed: [mcmId]
   'Premium Gold: Infinite Gold Mini-Box Set':
     identifiers:
       tcgplayerProductId: "115019"

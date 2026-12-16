@@ -49,7 +49,7 @@
   },
   "BETB": {
     "Beyond the Brave Booster Box [1st Edition]": {"tcgplayerProductId": "711263", "mcmId": "902999", "cardtraderId": "401040"},
-    "Beyond the Brave Booster Pack [1st Edition]": {"tcgplayerProductId": "711264", "mcmId": "902998", "cardtraderId": "401039"}
+    "Beyond the Brave Booster Pack [1st Edition]": {"tcgplayerProductId": "711264", "mcmId": "902998", "cardtraderId": "401039", "csiId": "442965"}
   },
   "BLAR": {
     "Battles of Legend: Armageddon Booster Box [1st Edition]": {"tcgplayerProductId": "214993", "mcmId": "453263", "cardtraderId": "109207"},
@@ -66,7 +66,7 @@
   },
   "BLGG": {
     "Battles of Legend: Glorious Gallery Booster Box [1st Edition]": {"tcgplayerProductId": "678649", "mcmId": "880079", "cardtraderId": "380907"},
-    "Battles of Legend: Glorious Gallery Booster Pack [1st Edition]": {"tcgplayerProductId": "678648", "mcmId": "880076", "cardtraderId": "380908"}
+    "Battles of Legend: Glorious Gallery Booster Pack [1st Edition]": {"tcgplayerProductId": "678648", "mcmId": "880076", "cardtraderId": "380908", "csiId": "437517"}
   },
   "BLHR": {
     "Battles of Legend: Hero's Revenge Booster Box": {"tcgplayerProductId": "191344", "mcmId": "373182", "cardtraderId": "104383"},
@@ -157,7 +157,7 @@
   },
   "CORI": {
     "Chaos Origins Booster Box [1st Edition]": {"tcgplayerProductId": "691167", "mcmId": "880078", "cardtraderId": "380911"},
-    "Chaos Origins Booster Pack [1st Edition]": {"tcgplayerProductId": "691168", "mcmId": "880077", "cardtraderId": "380914"}
+    "Chaos Origins Booster Pack [1st Edition]": {"tcgplayerProductId": "691168", "mcmId": "880077", "cardtraderId": "380914", "csiId": "437514"}
   },
   "COTD": {
     "Code of the Duelist Booster Box": {"tcgplayerProductId": "138115", "mcmId": "297734", "cardtraderId": "104171"},
@@ -371,7 +371,7 @@
     "Genesis Impact Booster Pack [1st Edition]": {"tcgplayerProductId": "224346", "mcmId": "491119", "cardtraderId": "146300"}
   },
   "GFP2": {
-    "Ghosts From the Past: The 2nd Haunting Display [1st Edition]": {"tcgplayerProductId": "260911", "mcmId": "582939"},
+    "Ghosts From the Past: The 2nd Haunting Display [1st Edition]": {"tcgplayerProductId": "260911", "mcmId": "582939", "cardtraderId": "202550"},
     "Ghosts From the Past: The 2nd Haunting Pack [1st Edition]": {"tcgplayerProductId": "260853", "mcmId": "582938", "cardtraderId": "202549"}
   },
   "GFTP": {
@@ -464,7 +464,7 @@
     "Legendary Modern Decks: Box Set": {"tcgplayerProductId": "668392", "mcmId": "872881", "cardtraderId": "358712"}
   },
   "LAVD": {
-    "Legendary Arc-V Decks: Box Set": {"tcgplayerProductId": "693164", "mcmId": "897514", "cardtraderId": "401044"}
+    "Legendary Arc-V Decks: Box Set": {"tcgplayerProductId": "693164", "mcmId": "897514", "cardtraderId": "401044", "csiId": "439112"}
   },
   "LC01": {
     "Legendary Collection: Gameboard Edition": {"tcgplayerProductId": "95050", "mcmId": "265378", "cardtraderId": "103828"}
@@ -520,7 +520,7 @@
     "Legendary Duelists: Rage of Ra Booster Box Case [1st Edition]": {"tcgplayerProductId": "222967", "mcmId": "650561"}
   },
   "LED8": {
-    "Legendary Duelists: Synchro Storm Booster Box [1st Edition]": {"tcgplayerProductId": "240556", "mcmId": "562127"},
+    "Legendary Duelists: Synchro Storm Booster Box [1st Edition]": {"tcgplayerProductId": "240556", "mcmId": "562127", "cardtraderId": "155794"},
     "Legendary Duelists: Synchro Storm Booster Pack [1st Edition]": {"tcgplayerProductId": "240555", "mcmId": "562128", "cardtraderId": "155793"}
   },
   "LED9": {
@@ -624,7 +624,7 @@
     "The Dark Side of Dimensions Movie Pack Booster Pack": {"tcgplayerProductId": "120693", "mcmId": "290077", "cardtraderId": "104101"}
   },
   "MVP1-ENS": {
-    "The Dark Side of Dimensions Movie Pack: Secret Edition Pack": {"tcgplayerProductId": "206827", "cardtraderId": "104104"}
+    "The Dark Side of Dimensions Movie Pack: Secret Edition Pack": {"tcgplayerProductId": "206827", "mcmId": "406579", "cardtraderId": "104104"}
   },
   "MYFI": {
     "Mystic Fighters Booster Box": {"tcgplayerProductId": "198516", "mcmId": "406949", "cardtraderId": "104428"},
@@ -661,6 +661,9 @@
   "PEVO": {
     "Pendulum Evolution Booster Box": {"tcgplayerProductId": "131452", "mcmId": "296052", "cardtraderId": "104165"},
     "Pendulum Evolution Booster Pack": {"tcgplayerProductId": "131453", "mcmId": "296053", "cardtraderId": "104164"}
+  },
+  "PGL3": {
+    "Premium Gold: Infinite Gold Display": {"tcgplayerProductId": "115020", "mcmId": "288429"}
   },
   "PHHY": {
     "Photon Hypernova Booster Box": {"tcgplayerProductId": "451303", "mcmId": "675892", "cardtraderId": "224140"},
@@ -716,6 +719,7 @@
     "25th Anniversary Rarity Collection Booster Pack": {"tcgplayerProductId": "501747", "mcmId": "719735", "cardtraderId": "260249"}
   },
   "RA02": {
+    "25th Anniversary Rarity Collection II Booster Box": {"tcgplayerProductId": "534532", "cardtraderId": "279057"},
     "25th Anniversary Rarity Collection II Booster Pack": {"tcgplayerProductId": "534539", "mcmId": "751946", "cardtraderId": "287154"}
   },
   "RA03": {
@@ -729,7 +733,7 @@
   },
   "RA05": {
     "Rarity Collection 5 Booster Box": {"tcgplayerProductId": "668522", "mcmId": "863266", "cardtraderId": "364431"},
-    "Rarity Collection 5 Booster Pack": {"tcgplayerProductId": "668523", "mcmId": "863265", "cardtraderId": "364432"}
+    "Rarity Collection 5 Booster Pack": {"tcgplayerProductId": "668523", "mcmId": "863265", "cardtraderId": "364432", "csiId": "430416"}
   },
   "RATE": {
     "Raging Tempest Booster Box": {"tcgplayerProductId": "127066", "mcmId": "293019", "cardtraderId": "104142"},
@@ -762,7 +766,7 @@
     "Retro Pack Box (4-Pack)": {"tcgplayerProductId": "564136", "mcmId": "782525", "cardtraderId": "298773"}
   },
   "RP02": {
-    "Retro Pack 2 Booster Pack": {"tcgplayerProductId": "166470", "mcmId": "230066", "cardtraderId": "103629"}
+    "Retro Pack 2 Booster Pack": {"tcgplayerProductId": "166470", "mcmId": "230066", "cardtraderId": "103629", "csiId": "446966"}
   },
   "RYMP": {
     "Ra Yellow Mega Pack: Special Edition Pack": {"tcgplayerProductId": "116354", "mcmId": "264354", "cardtraderId": "103840"},
@@ -842,7 +846,7 @@
     "Gates of the Underworld Structure Deck": {"tcgplayerProductId": "57361", "mcmId": "251493", "cardtraderId": "103819"}
   },
   "SDLI": {
-    "Realm of Light Structure Deck": {"tcgplayerProductId": "91027", "mcmId": "267620"}
+    "Realm of Light Structure Deck": {"tcgplayerProductId": "91027", "mcmId": "267620", "cardtraderId": "103980"}
   },
   "SDLS": {
     "Lost Sanctuary Structure Deck [1st Edition]": {"tcgplayerProductId": "57362", "mcmId": "254274", "cardtraderId": "103749"}
@@ -854,7 +858,7 @@
     "Master of Pendulum Structure Deck": {"tcgplayerProductId": "108780", "mcmId": "286754", "cardtraderId": "104070"}
   },
   "SDMY": {
-    "Yugi Muto Structure Deck": {"tcgplayerProductId": "123798", "mcmId": "293028"}
+    "Yugi Muto Structure Deck": {"tcgplayerProductId": "123798", "mcmId": "293028", "cardtraderId": "418953"}
   },
   "SDOK": {
     "Onslaught of the Fire Kings Structure Deck": {"tcgplayerProductId": "67706", "mcmId": "260385", "cardtraderId": "103897"}
@@ -978,7 +982,7 @@
     "Mechanized Madness Structure Deck [1st Edition]": {"tcgplayerProductId": "209433", "mcmId": "435984", "cardtraderId": "108577"}
   },
   "SR13": {
-    "Dark World Structure Deck Display [1st Edition]": {"tcgplayerProductId": "283526", "mcmId": "669460"},
+    "Dark World Structure Deck Display [1st Edition]": {"tcgplayerProductId": "283526", "mcmId": "669460", "csiId": "348355"},
     "Dark World Structure Deck [1st Edition]": {"tcgplayerProductId": "283525", "mcmId": "669459", "cardtraderId": "230628"}
   },
   "SR14": {
@@ -1030,7 +1034,7 @@
   },
   "SUDA": {
     "Supreme Darkness Booster Box [1st Edition]": {"tcgplayerProductId": "586046", "mcmId": "790024", "cardtraderId": "302347"},
-    "Supreme Darkness Booster Pack [1st Edition]": {"tcgplayerProductId": "586047", "mcmId": "790022", "cardtraderId": "302351"}
+    "Supreme Darkness Booster Pack [1st Edition]": {"tcgplayerProductId": "586047", "mcmId": "790022", "cardtraderId": "302351", "csiId": "398481"}
   },
   "TAEV-ENSE": {
     "Tactical Evolution Special Edition": {"tcgplayerProductId": "213494", "mcmId": "254337", "cardtraderId": "103507"}

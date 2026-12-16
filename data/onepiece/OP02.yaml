@@ -10,7 +10,8 @@ products:
     identifiers:
       tcgplayerProductId: "455866"
       mcmId: "696241"
-    proposed: [mcmId]
+      cardtraderId: "244179"
+    proposed: [mcmId, cardtraderId]
   Paramount War - Booster Box Case:
     identifiers:
       tcgplayerProductId: "455867"
@@ -21,8 +22,9 @@ products:
     identifiers:
       tcgplayerProductId: "455865"
       mcmId: "696230"
+      cardtraderId: "244181"
       gamenerdzId: "354774"
-    proposed: [mcmId]
+    proposed: [mcmId, cardtraderId]
   Paramount War - Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "531775"

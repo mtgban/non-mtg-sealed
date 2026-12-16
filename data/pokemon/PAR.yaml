@@ -19,8 +19,9 @@ products:
     identifiers:
       tcgplayerProductId: "512821"
       mcmId: "728718"
+      cardtraderId: "258248"
       gamenerdzId: "161676"
-    proposed: [mcmId]
+    proposed: [mcmId, cardtraderId]
   Paradox Rift Booster Box Case:
     identifiers:
       tcgplayerProductId: "512828"

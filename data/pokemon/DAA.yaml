@@ -14,7 +14,8 @@ products:
     identifiers:
       tcgplayerProductId: "216853"
       mcmId: "462239"
-    proposed: [mcmId]
+      cardtraderId: "144700"
+    proposed: [mcmId, cardtraderId]
   Darkness Ablaze Booster Box Case:
     identifiers:
       tcgplayerProductId: "256971"

@@ -10,8 +10,9 @@ products:
     identifiers:
       tcgplayerProductId: "586671"
       mcmId: "802153"
+      cardtraderId: "315221"
       gamenerdzId: "262619"
-    proposed: [mcmId]
+    proposed: [mcmId, cardtraderId]
   Royal Blood Booster Box Case:
     identifiers:
       tcgplayerProductId: "586673"
@@ -22,4 +23,5 @@ products:
     identifiers:
       tcgplayerProductId: "586670"
       mcmId: "802152"
-    proposed: [mcmId]
+      cardtraderId: "315223"
+    proposed: [mcmId, cardtraderId]

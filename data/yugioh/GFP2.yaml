@@ -4,7 +4,8 @@ products:
     identifiers:
       tcgplayerProductId: "260911"
       mcmId: "582939"
-    proposed: [mcmId]
+      cardtraderId: "202550"
+    proposed: [mcmId, cardtraderId]
   'Ghosts From the Past: The 2nd Haunting Mini Box [1st Edition]':
     identifiers:
       tcgplayerProductId: "260854"

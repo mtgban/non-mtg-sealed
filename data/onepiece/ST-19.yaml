@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "545045"
       mcmId: "767024"
       cardtraderId: "296515"
-    proposed: [mcmId, cardtraderId]
+      csiId: "398865"
+    proposed: [mcmId, cardtraderId, csiId]
   'Starter Deck 19: BLACK Smoker Display':
     identifiers:
       tcgplayerProductId: "545046"

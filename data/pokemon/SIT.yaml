@@ -27,7 +27,8 @@ products:
     identifiers:
       tcgplayerProductId: "283389"
       mcmId: "672333"
-    proposed: [mcmId]
+      cardtraderId: "224160"
+    proposed: [mcmId, cardtraderId]
   Silver Tempest Booster Box Case:
     identifiers:
       tcgplayerProductId: "283391"

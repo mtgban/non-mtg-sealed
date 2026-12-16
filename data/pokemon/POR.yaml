@@ -13,7 +13,8 @@ products:
     identifiers:
       tcgplayerProductId: "672394"
       mcmId: "865408"
-    proposed: [mcmId]
+      cardtraderId: "367209"
+    proposed: [mcmId, cardtraderId]
   Perfect Order Booster Box Case:
     identifiers:
       tcgplayerProductId: "672395"

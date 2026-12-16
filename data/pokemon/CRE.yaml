@@ -19,7 +19,8 @@ products:
     identifiers:
       tcgplayerProductId: "236258"
       mcmId: "557968"
-    proposed: [mcmId]
+      cardtraderId: "155356"
+    proposed: [mcmId, cardtraderId]
   Chilling Reign Booster Box Case:
     identifiers:
       tcgplayerProductId: "236259"

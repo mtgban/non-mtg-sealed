@@ -28,7 +28,8 @@ products:
     identifiers:
       tcgplayerProductId: "247654"
       mcmId: "574592"
-    proposed: [mcmId]
+      cardtraderId: "200490"
+    proposed: [mcmId, cardtraderId]
   Fusion Strike Booster Box Case:
     identifiers:
       tcgplayerProductId: "247655"

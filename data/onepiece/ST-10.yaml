@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "502982"
       mcmId: "714451"
       cardtraderId: "249394"
-    proposed: [mcmId, cardtraderId]
+      csiId: "375819"
+    proposed: [mcmId, cardtraderId, csiId]
   'Ultra Deck: The Three Captains Display':
     identifiers:
       tcgplayerProductId: "502983"

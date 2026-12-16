@@ -44,15 +44,17 @@ products:
       tcgplayerProductId: "623058"
       mcmId: "816987"
       cardtraderId: "326493"
+      csiId: "410738"
       scgId: "SLD-LOR-INT-008-AMBERAMETHYST"
-    proposed: [mcmId, cardtraderId, scgId]
+    proposed: [mcmId, cardtraderId, csiId, scgId]
   'Disney Lorcana: Reign of Jafar Starter Deck (Ruby & Steel)':
     identifiers:
       tcgplayerProductId: "623059"
       mcmId: "816988"
       cardtraderId: "326494"
+      csiId: "410740"
       scgId: "SLD-LOR-INT-008-RUBYSTEEL"
-    proposed: [mcmId, cardtraderId, scgId]
+    proposed: [mcmId, cardtraderId, csiId, scgId]
   'Disney Lorcana: Reign of Jafar Starter Deck Display':
     identifiers:
       tcgplayerProductId: "623060"

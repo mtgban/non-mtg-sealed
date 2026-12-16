@@ -8,8 +8,9 @@ products:
   3rd Anniversary One Piece Card Game Treasure Campaign Pack:
     identifiers:
       tcgplayerProductId: "661447"
+      mcmId: "857713"
       cardtraderId: "354997"
-    proposed: [cardtraderId]
+    proposed: [mcmId, cardtraderId]
   4th Anniversary One Piece Card Game Treasure Campaign Pack:
     identifiers:
       tcgplayerProductId: "714348"
@@ -126,7 +127,8 @@ products:
     identifiers:
       tcgplayerProductId: "493339"
       mcmId: "696674"
-    proposed: [mcmId]
+      cardtraderId: "268779"
+    proposed: [mcmId, cardtraderId]
   DON!! Card Pack Vol. 2:
     identifiers:
       tcgplayerProductId: "483165"
@@ -314,7 +316,8 @@ products:
       tcgplayerProductId: "610116"
       mcmId: "820961"
       cardtraderId: "345856"
-    proposed: [mcmId, cardtraderId]
+      csiId: "412484"
+    proposed: [mcmId, cardtraderId, csiId]
   One Piece Card Game Illustration Box Vol. 10:
     identifiers:
       tcgplayerProductId: "733414"
@@ -335,7 +338,8 @@ products:
       tcgplayerProductId: "646591"
       mcmId: "841980"
       cardtraderId: "345859"
-    proposed: [mcmId, cardtraderId]
+      csiId: "434753"
+    proposed: [mcmId, cardtraderId, csiId]
   One Piece Card Game Illustration Box Vol. 4:
     identifiers:
       tcgplayerProductId: "646592"
@@ -347,7 +351,8 @@ products:
       tcgplayerProductId: "669241"
       mcmId: "866426"
       cardtraderId: "364833"
-    proposed: [mcmId, cardtraderId]
+      csiId: "442735"
+    proposed: [mcmId, cardtraderId, csiId]
   One Piece Card Game Illustration Box Vol. 5 Case:
     identifiers:
       tcgplayerProductId: "672601"
@@ -375,7 +380,8 @@ products:
       tcgplayerProductId: "694722"
       mcmId: "897418"
       cardtraderId: "395090"
-    proposed: [mcmId, cardtraderId]
+      csiId: "447359"
+    proposed: [mcmId, cardtraderId, csiId]
   One Piece Card Game Illustration Box Vol. 8 Case:
     identifiers:
       tcgplayerProductId: "711512"
@@ -527,12 +533,14 @@ products:
       tcgplayerProductId: "606589"
       mcmId: "823239"
       cardtraderId: "315244"
-    proposed: [mcmId, cardtraderId]
+      csiId: "445075"
+    proposed: [mcmId, cardtraderId, csiId]
   Premium Card Collection -Best Selection Vol. 4-:
     identifiers:
       tcgplayerProductId: "649681"
       mcmId: "850918"
-    proposed: [mcmId]
+      csiId: "445078"
+    proposed: [mcmId, csiId]
   Premium Card Collection -Best Selection Vol. 5-:
     identifiers:
       tcgplayerProductId: "657215"
@@ -544,7 +552,8 @@ products:
       tcgplayerProductId: "694874"
       mcmId: "897457"
       cardtraderId: "374940"
-    proposed: [mcmId, cardtraderId]
+      csiId: "445082"
+    proposed: [mcmId, cardtraderId, csiId]
   Premium Card Collection -Flame-Flame Fruit Coliseum Edition-:
     identifiers:
       tcgplayerProductId: "717026"
@@ -555,7 +564,8 @@ products:
     identifiers:
       tcgplayerProductId: "566951"
       mcmId: "787251"
-    proposed: [mcmId]
+      cardtraderId: "295852"
+    proposed: [mcmId, cardtraderId]
   Premium Card Collection -Live Action Edition Vol.2 Baroque Works-:
     identifiers:
       tcgplayerProductId: "690659"
@@ -573,7 +583,8 @@ products:
       tcgplayerProductId: "527128"
       mcmId: "750523"
       cardtraderId: "272156"
-    proposed: [mcmId, cardtraderId]
+      csiId: "446073"
+    proposed: [mcmId, cardtraderId, csiId]
   Premium Card Collection -ONE PIECE FILM RED Edition-:
     identifiers:
       tcgplayerProductId: "504466"
@@ -596,7 +607,8 @@ products:
     identifiers:
       tcgplayerProductId: "457043"
       mcmId: "693903"
-    proposed: [mcmId]
+      cardtraderId: "244185"
+    proposed: [mcmId, cardtraderId]
   Promotion Pack 2023 Vol. 1:
     identifiers:
       tcgplayerProductId: "483109"
@@ -811,8 +823,9 @@ products:
   Winner Pack 2025 Vol. 3:
     identifiers:
       tcgplayerProductId: "641167"
+      mcmId: "828446"
       cardtraderId: "365874"
-    proposed: [cardtraderId]
+    proposed: [mcmId, cardtraderId]
   Winner Pack 2025 Vol. 4:
     identifiers:
       tcgplayerProductId: "655959"

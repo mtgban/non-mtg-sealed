@@ -18,8 +18,9 @@ products:
     identifiers:
       tcgplayerProductId: "689336"
       mcmId: "867938"
+      cardtraderId: "379023"
       miniaturemarketId: "019cbf3aade9710597b030aad89f9e37"
-    proposed: [mcmId, miniaturemarketId]
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
   The Time of Battle Booster Box Case:
     identifiers:
       tcgplayerProductId: "689338"
@@ -30,8 +31,10 @@ products:
     identifiers:
       tcgplayerProductId: "689341"
       mcmId: "891007"
+      cardtraderId: "377917"
+      csiId: "429299"
       miniaturemarketId: "019cbf3ab66e72c9b0a7253de55f004a"
-    proposed: [mcmId, miniaturemarketId]
+    proposed: [mcmId, cardtraderId, csiId, miniaturemarketId]
   The Time of Battle Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "689347"

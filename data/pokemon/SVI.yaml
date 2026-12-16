@@ -19,8 +19,9 @@ products:
     identifiers:
       tcgplayerProductId: "476452"
       mcmId: "692092"
+      cardtraderId: "237238"
       gamenerdzId: "66338"
-    proposed: [mcmId]
+    proposed: [mcmId, cardtraderId]
   Scarlet & Violet Booster Box Case:
     identifiers:
       tcgplayerProductId: "476453"
@@ -47,7 +48,8 @@ products:
       tcgplayerProductId: "478253"
       mcmId: "692099"
       cardtraderId: "417561"
-    proposed: [mcmId, cardtraderId]
+      csiId: "357124"
+    proposed: [mcmId, cardtraderId, csiId]
   Scarlet & Violet Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "478254"
@@ -64,13 +66,15 @@ products:
       tcgplayerProductId: "478335"
       mcmId: "692101"
       cardtraderId: "237251"
-    proposed: [mcmId, cardtraderId]
+      csiId: "357121"
+    proposed: [mcmId, cardtraderId, csiId]
   Scarlet & Violet Elite Trainer Box [Miraidon]:
     identifiers:
       tcgplayerProductId: "478336"
       mcmId: "692102"
       cardtraderId: "237248"
-    proposed: [mcmId, cardtraderId]
+      csiId: "357122"
+    proposed: [mcmId, cardtraderId, csiId]
   Scarlet & Violet Elite Trainer Boxes [Set of 2]:
     identifiers:
       tcgplayerProductId: "489369"

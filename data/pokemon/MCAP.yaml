@@ -76,8 +76,9 @@ products:
   Alolan Raichu Box:
     identifiers:
       tcgplayerProductId: "264259"
+      mcmId: "300361"
       cardtraderId: "104710"
-    proposed: [cardtraderId]
+    proposed: [mcmId, cardtraderId]
   Alolan Sandslash GX Box:
     identifiers:
       tcgplayerProductId: "205384"
@@ -108,6 +109,8 @@ products:
   Azure Legends Tin [Dialga ex]:
     identifiers:
       tcgplayerProductId: "616291"
+      cardtraderId: "315094"
+    proposed: [cardtraderId]
   Azure Legends Tin [Dialga ex] (International Version):
     identifiers:
       tcgplayerProductId: "628094"
@@ -120,6 +123,8 @@ products:
   Azure Legends Tin [Xerneas ex]:
     identifiers:
       tcgplayerProductId: "616293"
+      cardtraderId: "315095"
+    proposed: [cardtraderId]
   Azure Legends Tin [Xerneas ex] (International Version):
     identifiers:
       tcgplayerProductId: "633083"
@@ -232,7 +237,8 @@ products:
       tcgplayerProductId: "616305"
       mcmId: "807398"
       cardtraderId: "320533"
-    proposed: [mcmId, cardtraderId]
+      csiId: "412480"
+    proposed: [mcmId, cardtraderId, csiId]
   Charizard ex Special Collection Case:
     identifiers:
       tcgplayerProductId: "639446"
@@ -478,7 +484,8 @@ products:
     identifiers:
       tcgplayerProductId: "710570"
       mcmId: "903002"
-    proposed: [mcmId]
+      csiId: "451927"
+    proposed: [mcmId, csiId]
   Deluxe Battle Deck [Koraidon ex]:
     identifiers:
       tcgplayerProductId: "564146"
@@ -1430,7 +1437,8 @@ products:
       tcgplayerProductId: "629647"
       mcmId: "822319"
       cardtraderId: "331616"
-    proposed: [mcmId, cardtraderId]
+      csiId: "413828"
+    proposed: [mcmId, cardtraderId, csiId]
   Meddling Sparks Premium Collection:
     identifiers:
       tcgplayerProductId: "606605"
@@ -1475,7 +1483,8 @@ products:
       tcgplayerProductId: "654213"
       mcmId: "846718"
       cardtraderId: "352969"
-    proposed: [mcmId, cardtraderId]
+      csiId: "425001"
+    proposed: [mcmId, cardtraderId, csiId]
   Mega Charizard X ex Ultra Premium Collection Case:
     identifiers:
       tcgplayerProductId: "664895"
@@ -1548,18 +1557,23 @@ products:
       mcmId: "878504"
       cardtraderId: "380380"
     proposed: [mcmId, cardtraderId]
+  Mega Rayquaza ex Premium Tournament Collection:
+    identifiers:
+      tcgplayerProductId: "739092"
   Mega Venusaur ex Premium Collection:
     identifiers:
       tcgplayerProductId: "654212"
       mcmId: "848362"
       cardtraderId: "352974"
-    proposed: [mcmId, cardtraderId]
+      csiId: "425003"
+    proposed: [mcmId, cardtraderId, csiId]
   Mega Zygarde ex Premium Collection:
     identifiers:
       tcgplayerProductId: "682939"
       mcmId: "873312"
       cardtraderId: "374638"
-    proposed: [mcmId, cardtraderId]
+      csiId: "434500"
+    proposed: [mcmId, cardtraderId, csiId]
   Mega Zygarde ex Premium Collection Case:
     identifiers:
       tcgplayerProductId: "682940"
@@ -1772,12 +1786,16 @@ products:
   Paradox Clash Tin [Iron Leaves ex]:
     identifiers:
       tcgplayerProductId: "544241"
+      cardtraderId: "281477"
+    proposed: [cardtraderId]
   Paradox Clash Tin [Iron Leaves ex] (International):
     identifiers:
       tcgplayerProductId: "549432"
   Paradox Clash Tin [Walking Wake ex]:
     identifiers:
       tcgplayerProductId: "544239"
+      cardtraderId: "281475"
+    proposed: [cardtraderId]
   Paradox Clash Tin [Walking Wake ex] (International):
     identifiers:
       tcgplayerProductId: "549433"
@@ -2383,18 +2401,24 @@ products:
   Team Rocket Tin [Team Rocket's Mewtwo ex]:
     identifiers:
       tcgplayerProductId: "649193"
+      cardtraderId: "338931"
+    proposed: [cardtraderId]
   Team Rocket Tin [Team Rocket's Mewtwo ex] (International Version):
     identifiers:
       tcgplayerProductId: "649200"
   Team Rocket Tin [Team Rocket's Nidoking ex]:
     identifiers:
       tcgplayerProductId: "649194"
+      cardtraderId: "338938"
+    proposed: [cardtraderId]
   Team Rocket Tin [Team Rocket's Nidoking ex] (International Version):
     identifiers:
       tcgplayerProductId: "649199"
   Team Rocket Tin [Team Rocket's Persian ex]:
     identifiers:
       tcgplayerProductId: "649195"
+      cardtraderId: "338944"
+    proposed: [cardtraderId]
   Team Rocket Tin [Team Rocket's Persian ex] (International Version):
     identifiers:
       tcgplayerProductId: "649197"

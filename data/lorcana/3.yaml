@@ -19,8 +19,9 @@ products:
       tcgplayerProductId: "531523"
       mcmId: "748255"
       cardtraderId: "272392"
+      csiId: "378096"
       scgId: "SLD-LOR-PCK-003-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+    proposed: [mcmId, cardtraderId, csiId, scgId]
   'Disney Lorcana: Into the Inklands Bundle':
     identifiers:
       tcgplayerProductId: "614148"

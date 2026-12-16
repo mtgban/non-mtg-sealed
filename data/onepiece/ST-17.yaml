@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "545039"
       mcmId: "767018"
       cardtraderId: "296513"
-    proposed: [mcmId, cardtraderId]
+      csiId: "398863"
+    proposed: [mcmId, cardtraderId, csiId]
   'Starter Deck 17: BLUE Donquixote Doflamingo Display':
     identifiers:
       tcgplayerProductId: "545040"

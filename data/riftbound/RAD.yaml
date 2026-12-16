@@ -5,9 +5,10 @@ products:
       tcgplayerProductId: "711365"
       mcmId: "897515"
       cardtraderId: "374965"
+      csiId: "448237"
       scgId: "SLD-RIFT-BBX-RAD-EN"
       miniaturemarketId: "019fd3c2d75e71769061cb8847480e8d"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+    proposed: [mcmId, cardtraderId, csiId, scgId, miniaturemarketId]
   Radiance - Booster Display Case:
     identifiers:
       tcgplayerProductId: "711366"
@@ -20,8 +21,9 @@ products:
       tcgplayerProductId: "711362"
       mcmId: "897512"
       cardtraderId: "399489"
+      csiId: "448238"
       miniaturemarketId: "019fd3c2e3027048b7cb28dc3b8e2810"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+    proposed: [mcmId, cardtraderId, csiId, miniaturemarketId]
   Radiance - Nexus Night Promo Pack:
     identifiers:
       tcgplayerProductId: "732873"
@@ -43,7 +45,8 @@ products:
       tcgplayerProductId: "711368"
       mcmId: "897517"
       cardtraderId: "399493"
-    proposed: [mcmId, cardtraderId]
+      csiId: "448305"
+    proposed: [mcmId, cardtraderId, csiId]
   'Radiance - Showdown Decks: Evelynn vs Seraphine Display':
     identifiers:
       tcgplayerProductId: "711369"

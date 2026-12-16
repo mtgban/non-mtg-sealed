@@ -19,7 +19,8 @@ products:
     identifiers:
       tcgplayerProductId: "242436"
       mcmId: "568765"
-    proposed: [mcmId]
+      cardtraderId: "161018"
+    proposed: [mcmId, cardtraderId]
   Evolving Skies Booster Box Case:
     identifiers:
       tcgplayerProductId: "248124"

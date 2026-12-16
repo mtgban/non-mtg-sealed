@@ -168,7 +168,8 @@ products:
       tcgplayerProductId: "622770"
       mcmId: "813966"
       cardtraderId: "323060"
-    proposed: [mcmId, cardtraderId]
+      csiId: "410036"
+    proposed: [mcmId, cardtraderId, csiId]
   Prismatic Evolutions Super-Premium Collection Case:
     identifiers:
       tcgplayerProductId: "638058"

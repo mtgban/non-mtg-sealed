@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "515294"
       mcmId: "732332"
       cardtraderId: "275345"
-    proposed: [mcmId, cardtraderId]
+      csiId: "370502"
+    proposed: [mcmId, cardtraderId, csiId]
   'Starter Deck 11: Uta Display':
     identifiers:
       tcgplayerProductId: "515296"

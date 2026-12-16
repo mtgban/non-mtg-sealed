@@ -16,7 +16,8 @@ products:
     identifiers:
       tcgplayerProductId: "545398"
       mcmId: "799449"
-    proposed: [mcmId]
+      cardtraderId: "312243"
+    proposed: [mcmId, cardtraderId]
   Premium Booster - Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "622980"

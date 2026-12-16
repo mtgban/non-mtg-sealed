@@ -42,7 +42,8 @@ products:
       tcgplayerProductId: "697971"
       mcmId: "888360"
       cardtraderId: "379019"
-    proposed: [mcmId, cardtraderId]
+      csiId: "442172"
+    proposed: [mcmId, cardtraderId, csiId]
   'Vendetta - Showdown Decks: Zed vs Shen Display':
     identifiers:
       tcgplayerProductId: "706237"

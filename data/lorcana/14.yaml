@@ -5,8 +5,9 @@ products:
       tcgplayerProductId: "717854"
       mcmId: "916346"
       cardtraderId: "415367"
+      csiId: "447918"
       scgId: "SLD-LOR-STD-014-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+    proposed: [mcmId, cardtraderId, csiId, scgId]
   'Disney Lorcana: Hyperia City 2-Player Starter Set Case':
     identifiers:
       tcgplayerProductId: "717855"

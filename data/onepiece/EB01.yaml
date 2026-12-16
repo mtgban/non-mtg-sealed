@@ -4,7 +4,8 @@ products:
     identifiers:
       tcgplayerProductId: "521161"
       mcmId: "750063"
-    proposed: [mcmId]
+      cardtraderId: "283720"
+    proposed: [mcmId, cardtraderId]
   Memorial Collection - Booster Box Case:
     identifiers:
       tcgplayerProductId: "521162"
@@ -15,5 +16,6 @@ products:
     identifiers:
       tcgplayerProductId: "521160"
       mcmId: "750064"
+      cardtraderId: "285220"
       gamenerdzId: "364611"
-    proposed: [mcmId]
+    proposed: [mcmId, cardtraderId]

@@ -40,7 +40,8 @@ products:
     identifiers:
       tcgplayerProductId: "277324"
       mcmId: "665526"
-    proposed: [mcmId]
+      cardtraderId: "219704"
+    proposed: [mcmId, cardtraderId]
   Lost Origin Booster Box Case:
     identifiers:
       tcgplayerProductId: "278793"

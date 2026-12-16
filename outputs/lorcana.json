@@ -20,7 +20,7 @@
     "Disney Lorcana: Whispers in the Well Booster Pack": {"tcgplayerProductId": "652701", "mcmId": "852848", "cardtraderId": "352663", "scgId": "SLD-LOR-PCK-010-EN"},
     "Disney Lorcana: Whispers in the Well Illumineer's Trove": {"tcgplayerProductId": "652709", "mcmId": "852857", "cardtraderId": "352721", "scgId": "SLD-LOR-TRV-010-EN"},
     "Disney Lorcana: Whispers in the Well Sleeved Booster Pack": {"tcgplayerProductId": "652705", "mcmId": "852849", "cardtraderId": "352664"},
-    "Disney Lorcana: Whispers in the Well Starter Deck (Amber & Emerald)": {"tcgplayerProductId": "652707", "mcmId": "852854", "cardtraderId": "352718", "scgId": "SLD-LOR-INT-010-AMBEREMERALD"},
+    "Disney Lorcana: Whispers in the Well Starter Deck (Amber & Emerald)": {"tcgplayerProductId": "652707", "mcmId": "852854", "cardtraderId": "352718", "csiId": "425260", "scgId": "SLD-LOR-INT-010-AMBEREMERALD"},
     "Disney Lorcana: Whispers in the Well Starter Deck (Sapphire & Steel)": {"tcgplayerProductId": "652706", "mcmId": "852853", "cardtraderId": "352719", "scgId": "SLD-LOR-INT-010-SAPPHIRESTEEL"},
     "Disney Lorcana: Whispers in the Well Starter Deck Display": {"tcgplayerProductId": "652708", "mcmId": "852856", "cardtraderId": "352720"},
     "Disney Lorcana: Whispers in the Well Starter Deck [Set of 2]": {"tcgplayerProductId": "655174", "mcmId": "852855", "gamenerdzId": "329083"}
@@ -35,7 +35,7 @@
     "Disney Lorcana: Winterspell Sleeved Booster Pack": {"tcgplayerProductId": "664822", "mcmId": "861852", "cardtraderId": "360588"}
   },
   "12": {
-    "Disney Lorcana: Wilds Unknown 2-Player Starter Set": {"tcgplayerProductId": "682038", "mcmId": "882162", "cardtraderId": "379253", "scgId": "SLD-LOR-STD-012-EN"},
+    "Disney Lorcana: Wilds Unknown 2-Player Starter Set": {"tcgplayerProductId": "682038", "mcmId": "882162", "cardtraderId": "379253", "csiId": "434772", "scgId": "SLD-LOR-STD-012-EN"},
     "Disney Lorcana: Wilds Unknown Best Buddies Bundle": {"tcgplayerProductId": "719823", "mcmId": "917437", "cardtraderId": "417631"},
     "Disney Lorcana: Wilds Unknown Booster Box": {"tcgplayerProductId": "678165", "mcmId": "882157", "cardtraderId": "379251", "scgId": "SLD-LOR-BBX-012-EN"},
     "Disney Lorcana: Wilds Unknown Booster Box Case": {"tcgplayerProductId": "678166", "mcmId": "882159", "cardtraderId": "415519"},
@@ -47,13 +47,13 @@
     "Disney Lorcana: Attack of the Vine! Booster Box": {"tcgplayerProductId": "690384", "mcmId": "888292", "cardtraderId": "394860", "scgId": "SLD-LOR-BBX-013-EN", "miniaturemarketId": "019e0885f592731a94cd05ca4f3ebd18", "gamenerdzId": "355872"},
     "Disney Lorcana: Attack of the Vine! Booster Box Case": {"tcgplayerProductId": "690385", "mcmId": "889384", "cardtraderId": "394865"},
     "Disney Lorcana: Attack of the Vine! Booster Pack": {"tcgplayerProductId": "690386", "mcmId": "888294", "cardtraderId": "394863", "miniaturemarketId": "019e0886055b70cc99c9ee5b8d4a2273"},
-    "Disney Lorcana: Attack of the Vine! Collection Starter Set - Rapunzel Edition": {"tcgplayerProductId": "696136", "mcmId": "898817", "cardtraderId": "394866", "scgId": "SLD-LOR-BUN-013-EN", "gamenerdzId": "360384"},
+    "Disney Lorcana: Attack of the Vine! Collection Starter Set - Rapunzel Edition": {"tcgplayerProductId": "696136", "mcmId": "898817", "cardtraderId": "394866", "csiId": "442194", "scgId": "SLD-LOR-BUN-013-EN", "gamenerdzId": "360384"},
     "Disney Lorcana: Attack of the Vine! Illumineer's Trove": {"tcgplayerProductId": "690388", "mcmId": "888293", "cardtraderId": "394861", "scgId": "SLD-LOR-TRV-013-EN", "gamenerdzId": "355875"},
     "Disney Lorcana: Attack of the Vine! Prerelease Box": {"tcgplayerProductId": "690389", "mcmId": "888296", "cardtraderId": "394862"},
     "Disney Lorcana: Attack of the Vine! Sleeved Booster Pack": {"tcgplayerProductId": "690387", "mcmId": "888295", "cardtraderId": "394864"}
   },
   "14": {
-    "Disney Lorcana: Hyperia City 2-Player Starter Set": {"tcgplayerProductId": "717854", "mcmId": "916346", "cardtraderId": "415367", "scgId": "SLD-LOR-STD-014-EN"},
+    "Disney Lorcana: Hyperia City 2-Player Starter Set": {"tcgplayerProductId": "717854", "mcmId": "916346", "cardtraderId": "415367", "csiId": "447918", "scgId": "SLD-LOR-STD-014-EN"},
     "Disney Lorcana: Hyperia City Booster Box": {"tcgplayerProductId": "706239", "mcmId": "902471", "cardtraderId": "401052", "scgId": "SLD-LOR-BBX-014-EN", "miniaturemarketId": "019fd2f1168873d98207f87362c66881", "gamenerdzId": "366158"},
     "Disney Lorcana: Hyperia City Booster Box Case": {"tcgplayerProductId": "706240", "mcmId": "902475", "cardtraderId": "401055", "scgId": "SLD-LOR-BBX-014CASE-EN"},
     "Disney Lorcana: Hyperia City Booster Pack": {"tcgplayerProductId": "706241", "mcmId": "902468", "cardtraderId": "401053", "miniaturemarketId": "019fd2f125e1707d8be0130107f7910e", "gamenerdzId": "366160"},
@@ -86,7 +86,7 @@
   "3": {
     "Disney Lorcana: Into the Inklands Booster Box": {"tcgplayerProductId": "531521", "mcmId": "748253", "cardtraderId": "272384", "scgId": "SLD-LOR-BBX-003-EN", "gamenerdzId": "181087"},
     "Disney Lorcana: Into the Inklands Booster Box Case": {"tcgplayerProductId": "531522", "mcmId": "748254", "cardtraderId": "272386"},
-    "Disney Lorcana: Into the Inklands Booster Pack": {"tcgplayerProductId": "531523", "mcmId": "748255", "cardtraderId": "272392", "scgId": "SLD-LOR-PCK-003-EN"},
+    "Disney Lorcana: Into the Inklands Booster Pack": {"tcgplayerProductId": "531523", "mcmId": "748255", "cardtraderId": "272392", "csiId": "378096", "scgId": "SLD-LOR-PCK-003-EN"},
     "Disney Lorcana: Into the Inklands Gift Set": {"tcgplayerProductId": "531528", "mcmId": "748257", "cardtraderId": "272388", "scgId": "SLD-LOR-BXS-003-EN", "gamenerdzId": "326100"},
     "Disney Lorcana: Into the Inklands Illumineer's Trove": {"tcgplayerProductId": "531524", "mcmId": "748258", "cardtraderId": "272387", "scgId": "SLD-LOR-TRV-003-EN"},
     "Disney Lorcana: Into the Inklands Sleeved Booster Pack": {"tcgplayerProductId": "543932", "mcmId": "748256", "cardtraderId": "272394"},
@@ -148,8 +148,8 @@
     "Disney Lorcana: Reign of Jafar Booster Pack": {"tcgplayerProductId": "623063", "mcmId": "816982", "cardtraderId": "326496", "scgId": "SLD-LOR-PCK-008-EN"},
     "Disney Lorcana: Reign of Jafar Illumineer's Trove": {"tcgplayerProductId": "623061", "mcmId": "816991", "cardtraderId": "326491", "scgId": "SLD-LOR-BXS-008-EN", "miniaturemarketId": "e5f7d8e6aa01e73f96997a96ddf71796", "gamenerdzId": "307523"},
     "Disney Lorcana: Reign of Jafar Sleeved Booster Pack": {"tcgplayerProductId": "623062", "mcmId": "816983", "cardtraderId": "326497"},
-    "Disney Lorcana: Reign of Jafar Starter Deck (Amber & Amethyst)": {"tcgplayerProductId": "623058", "mcmId": "816987", "cardtraderId": "326493", "scgId": "SLD-LOR-INT-008-AMBERAMETHYST"},
-    "Disney Lorcana: Reign of Jafar Starter Deck (Ruby & Steel)": {"tcgplayerProductId": "623059", "mcmId": "816988", "cardtraderId": "326494", "scgId": "SLD-LOR-INT-008-RUBYSTEEL"},
+    "Disney Lorcana: Reign of Jafar Starter Deck (Amber & Amethyst)": {"tcgplayerProductId": "623058", "mcmId": "816987", "cardtraderId": "326493", "csiId": "410738", "scgId": "SLD-LOR-INT-008-AMBERAMETHYST"},
+    "Disney Lorcana: Reign of Jafar Starter Deck (Ruby & Steel)": {"tcgplayerProductId": "623059", "mcmId": "816988", "cardtraderId": "326494", "csiId": "410740", "scgId": "SLD-LOR-INT-008-RUBYSTEEL"},
     "Disney Lorcana: Reign of Jafar Starter Deck Display": {"tcgplayerProductId": "623060", "mcmId": "816990", "cardtraderId": "326495"},
     "Disney Lorcana: Reign of Jafar Starter Deck [Set of 2]": {"tcgplayerProductId": "630012", "mcmId": "816989", "cardtraderId": "326492"}
   },
@@ -159,7 +159,7 @@
     "Disney Lorcana: Fabled Booster Pack": {"tcgplayerProductId": "649927", "mcmId": "830055", "cardtraderId": "346025", "scgId": "SLD-LOR-PCK-009-EN"},
     "Disney Lorcana: Fabled Collection Starter Set": {"tcgplayerProductId": "646033", "mcmId": "830063", "cardtraderId": "332058", "scgId": "SLD-LOR-BUN-009-EN"},
     "Disney Lorcana: Fabled Gift Box - Elsa": {"tcgplayerProductId": "645308", "mcmId": "830064", "cardtraderId": "346033"},
-    "Disney Lorcana: Fabled Illumineer's Trove": {"tcgplayerProductId": "645299", "mcmId": "830065", "cardtraderId": "346032", "scgId": "SLD-LOR-TRV-009-EN", "gamenerdzId": "308110"},
+    "Disney Lorcana: Fabled Illumineer's Trove": {"tcgplayerProductId": "645299", "mcmId": "830065", "cardtraderId": "346032", "csiId": "417619", "scgId": "SLD-LOR-TRV-009-EN", "gamenerdzId": "308110"},
     "Disney Lorcana: Fabled Sleeved Booster Pack": {"tcgplayerProductId": "652306", "mcmId": "830056", "cardtraderId": "346026"},
     "Disney Lorcana: Fabled Starter Deck (Amber & Sapphire)": {"tcgplayerProductId": "645306", "mcmId": "830060", "cardtraderId": "346029", "scgId": "SLD-LOR-INT-009-EN-AMBERSAPPHIRE"},
     "Disney Lorcana: Fabled Starter Deck (Emerald & Ruby)": {"tcgplayerProductId": "645305", "mcmId": "830059", "cardtraderId": "346030", "scgId": "SLD-LOR-INT-009-EN-EMERALDRUBY"},
@@ -172,8 +172,8 @@
     "Disney Lorcana: D23 Collection - 2026": {"tcgplayerProductId": "711071", "mcmId": "902809", "cardtraderId": "406306"}
   },
   "DLPC": {
-    "Disney Lorcana: Curator's Collection: Beauty and the Beast Edition": {"tcgplayerProductId": "712752", "mcmId": "915883", "cardtraderId": "412637"},
-    "Disney Lorcana: Curator's Collection: Heroines Edition": {"tcgplayerProductId": "702474", "mcmId": "894265", "cardtraderId": "397686"},
+    "Disney Lorcana: Curator's Collection: Beauty and the Beast Edition": {"tcgplayerProductId": "712752", "mcmId": "915883", "cardtraderId": "412637", "csiId": "451834"},
+    "Disney Lorcana: Curator's Collection: Heroines Edition": {"tcgplayerProductId": "702474", "mcmId": "894265", "cardtraderId": "397686", "csiId": "451835"},
     "Disney Lorcana: Portfolio Bundle": {"tcgplayerProductId": "666352", "mcmId": "917429", "cardtraderId": "417638"}
   },
   "Q1": {

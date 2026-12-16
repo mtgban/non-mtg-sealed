@@ -507,10 +507,6 @@
   name: 'The Reckoning: "Shyvana" Champion Deck'
   reason: unknown card name
 - store: cardtraderId
-  id: "425308"
-  name: Legacy Pre-Rift Kit
-  reason: the store's matching places it on "Legacy - Pre-Rift Kit" (set "LGC"), as it does cardtraderId "425309", "425310", "425311", "425312", "425313"
-- store: cardtraderId
   id: "425309"
   name: Legacy Pre-Rift Kit
   reason: the store's matching places it on "Legacy - Pre-Rift Kit" (set "LGC"), as it does cardtraderId "425308", "425310", "425311", "425312", "425313"

@@ -4,7 +4,8 @@ products:
     identifiers:
       tcgplayerProductId: "283526"
       mcmId: "669460"
-    proposed: [mcmId]
+      csiId: "348355"
+    proposed: [mcmId, csiId]
   Dark World Structure Deck [1st Edition]:
     identifiers:
       tcgplayerProductId: "283525"

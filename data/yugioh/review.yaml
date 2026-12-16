@@ -1215,10 +1215,6 @@
   name: 'Premium Gold: Infinite Gold Booster Box (10 cards boosters)'
   reason: 'the store''s matching places it on "Premium Gold: Infinite Gold Display" (set "PGL3"), as it does mcmId "288429"'
 - store: mcmId
-  id: "288429"
-  name: 'Premium Gold: Infinite Gold Booster Box (15 cards boosters)'
-  reason: 'the store''s matching places it on "Premium Gold: Infinite Gold Display" (set "PGL3"), as it does mcmId "288428"'
-- store: mcmId
   id: "288430"
   name: OTS Tournament Pack 1 Booster
   reason: subsumed by another listing
@@ -1646,10 +1642,6 @@
   id: "401654"
   name: 6x Duel Devastator
   reason: unknown card name
-- store: mcmId
-  id: "406579"
-  name: 'The Dark Side of Dimensions Movie Pack: Secret Edition'
-  reason: 'the store''s matching places it on "The Dark Side of Dimensions Movie Pack: Secret Edition Pack" (set "MVP1-ENS"), as it does mcmId "870975"'
 - store: mcmId
   id: "409894"
   name: Mystic Fighters Booster Box (18 Booster)
@@ -8403,10 +8395,6 @@
   name: 'Primal Origin: "Gladiator Beast" Card Box'
   reason: unknown card name
 - store: cardtraderId
-  id: "103980"
-  name: 'Structure Deck: Realm of Light'
-  reason: the store's matching places it on "Realm of Light Structure Deck" (set "SDLI"), as it does cardtraderId "290784"
-- store: cardtraderId
   id: "103981"
   name: 'Structure Deck: Realm of Light Card Pack'
   reason: subsumed by another listing
@@ -9163,10 +9151,6 @@
   name: 'Egyptian God Deck: Obelisk the Tormentor'
   reason: unknown card name
 - store: cardtraderId
-  id: "155794"
-  name: 'Legendary Duelists: Synchro Storm Booster Box'
-  reason: 'the store''s matching places it on "Legendary Duelists: Synchro Storm Booster Box [1st Edition]" (set "LED8"), as it does cardtraderId "201580"'
-- store: cardtraderId
   id: "155795"
   name: 'Structure Deck: Cyber Strike'
   reason: unknown card name
@@ -9643,10 +9627,6 @@
   name: Ritual Spell Die
   reason: unknown card name
 - store: cardtraderId
-  id: "202550"
-  name: 'Ghosts From the Past : The 2nd Haunting Box'
-  reason: 'the store''s matching places it on "Ghosts From the Past: The 2nd Haunting Display [1st Edition]" (set "GFP2"), as it does cardtraderId "225307"'
-- store: cardtraderId
   id: "202563"
   name: 'Legendary Decks II: Joey Deck Card Pack'
   reason: unknown card name
@@ -9930,10 +9910,6 @@
   id: "279055"
   name: Legacy of Destruction Case
   reason: unknown card name
-- store: cardtraderId
-  id: "279057"
-  name: 25th Anniversary Rarity Collection II Booster Box
-  reason: the store's matching places it on "25th Anniversary Rarity Collection II Booster Box" (set "RA02"), as it does cardtraderId "287153"
 - store: cardtraderId
   id: "279059"
   name: 25th Anniversary Rarity Collection | Special 3-Pack Tuckbox
@@ -10606,10 +10582,6 @@
   id: "418951"
   name: 'Structure Deck: Seto Kaiba'
   reason: unknown card name
-- store: cardtraderId
-  id: "418953"
-  name: 'Structure Deck: Yugi Muto'
-  reason: the store's matching places it on "Yugi Muto Structure Deck" (set "SDMY"), as it does cardtraderId "104129"
 - store: cardtraderId
   id: "418956"
   name: Ultimate Tournament Pack 2 Booster

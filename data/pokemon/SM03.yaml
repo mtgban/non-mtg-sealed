@@ -20,7 +20,8 @@ products:
     identifiers:
       tcgplayerProductId: "133773"
       mcmId: "298776"
-    proposed: [mcmId]
+      cardtraderId: "105766"
+    proposed: [mcmId, cardtraderId]
   Burning Shadows Booster Box Case:
     identifiers:
       tcgplayerProductId: "475436"
@@ -75,6 +76,9 @@ products:
   Charizard GX Premium Collection:
     identifiers:
       tcgplayerProductId: "148154"
+      mcmId: "301684"
+      cardtraderId: "104676"
+    proposed: [mcmId, cardtraderId]
   Kommo-o GX Box:
     identifiers:
       tcgplayerProductId: "153454"

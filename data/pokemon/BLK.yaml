@@ -31,7 +31,8 @@ products:
     identifiers:
       tcgplayerProductId: "630434"
       mcmId: "824086"
-    proposed: [mcmId]
+      cardtraderId: "331816"
+    proposed: [mcmId, cardtraderId]
   Black Bolt Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "630686"

@@ -4,7 +4,8 @@ products:
     identifiers:
       tcgplayerProductId: "532645"
       mcmId: "696451"
-    proposed: [mcmId]
+      cardtraderId: "276166"
+    proposed: [mcmId, cardtraderId]
   Romance Dawn - Booster Box (Wave 1 - Blue):
     identifiers:
       tcgplayerProductId: "450086"
@@ -31,8 +32,9 @@ products:
     identifiers:
       tcgplayerProductId: "450085"
       mcmId: "691243"
+      cardtraderId: "244182"
       gamenerdzId: "361315"
-    proposed: [mcmId]
+    proposed: [mcmId, cardtraderId]
   Romance Dawn - Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "531774"

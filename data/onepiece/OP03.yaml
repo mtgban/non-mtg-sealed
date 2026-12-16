@@ -4,7 +4,9 @@ products:
     identifiers:
       tcgplayerProductId: "477176"
       mcmId: "714443"
-    proposed: [mcmId]
+      cardtraderId: "249390"
+      csiId: "354464"
+    proposed: [mcmId, cardtraderId, csiId]
   Pillars of Strength - Booster Box Case:
     identifiers:
       tcgplayerProductId: "477177"
@@ -15,7 +17,8 @@ products:
     identifiers:
       tcgplayerProductId: "477175"
       mcmId: "714456"
-    proposed: [mcmId]
+      cardtraderId: "249401"
+    proposed: [mcmId, cardtraderId]
   Pillars of Strength - Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "531776"

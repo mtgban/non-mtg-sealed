@@ -87,7 +87,8 @@ products:
     identifiers:
       tcgplayerProductId: "206027"
       mcmId: "427146"
-    proposed: [mcmId]
+      cardtraderId: "106764"
+    proposed: [mcmId, cardtraderId]
   Sword & Shield Booster Box Case:
     identifiers:
       tcgplayerProductId: "530142"

@@ -9,5 +9,6 @@ products:
   'The Dark Side of Dimensions Movie Pack: Secret Edition Pack':
     identifiers:
       tcgplayerProductId: "206827"
+      mcmId: "406579"
       cardtraderId: "104104"
-    proposed: [cardtraderId]
+    proposed: [mcmId, cardtraderId]

@@ -4,7 +4,8 @@ products:
     identifiers:
       tcgplayerProductId: "553002"
       mcmId: "770969"
-    proposed: [mcmId]
+      cardtraderId: "287989"
+    proposed: [mcmId, cardtraderId]
   Kingambit Illustration Collection:
     identifiers:
       tcgplayerProductId: "553000"
@@ -19,7 +20,8 @@ products:
     identifiers:
       tcgplayerProductId: "553001"
       mcmId: "770968"
-    proposed: [mcmId]
+      cardtraderId: "287988"
+    proposed: [mcmId, cardtraderId]
   Shrouded Fable 3-Pack Blister Case:
     identifiers:
       tcgplayerProductId: "665643"
@@ -33,7 +35,8 @@ products:
     identifiers:
       tcgplayerProductId: "553031"
       mcmId: "770955"
-    proposed: [mcmId]
+      cardtraderId: "287985"
+    proposed: [mcmId, cardtraderId]
   Shrouded Fable Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "635736"

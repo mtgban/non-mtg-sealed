@@ -1,8 +1,8 @@
 {
   "EB01": {
-    "Memorial Collection - Booster Box": {"tcgplayerProductId": "521161", "mcmId": "750063"},
+    "Memorial Collection - Booster Box": {"tcgplayerProductId": "521161", "mcmId": "750063", "cardtraderId": "283720"},
     "Memorial Collection - Booster Box Case": {"tcgplayerProductId": "521162", "mcmId": "750065", "cardtraderId": "296492"},
-    "Memorial Collection - Booster Pack": {"tcgplayerProductId": "521160", "mcmId": "750064", "gamenerdzId": "364611"}
+    "Memorial Collection - Booster Pack": {"tcgplayerProductId": "521160", "mcmId": "750064", "cardtraderId": "285220", "gamenerdzId": "364611"}
   },
   "EB02": {
     "Extra Booster: Anime 25th Collection Box": {"tcgplayerProductId": "594069", "mcmId": "809496", "cardtraderId": "323575"},
@@ -23,15 +23,15 @@
     "Learn Together Deck Set": {"tcgplayerProductId": "628478", "mcmId": "852789", "cardtraderId": "350031", "gamenerdzId": "329277"}
   },
   "OP-CS": {
-    "Devil Fruits Collection Vol. 1": {"tcgplayerProductId": "516299", "mcmId": "722719", "cardtraderId": "266546"},
-    "Devil Fruits Collection Vol. 2": {"tcgplayerProductId": "593446", "mcmId": "795444", "cardtraderId": "297927"},
-    "Devil Fruits Collection Vol. 3": {"tcgplayerProductId": "649748", "mcmId": "837879", "cardtraderId": "357949"},
+    "Devil Fruits Collection Vol. 1": {"tcgplayerProductId": "516299", "mcmId": "722719", "cardtraderId": "266546", "csiId": "375083"},
+    "Devil Fruits Collection Vol. 2": {"tcgplayerProductId": "593446", "mcmId": "795444", "cardtraderId": "297927", "csiId": "386527"},
+    "Devil Fruits Collection Vol. 3": {"tcgplayerProductId": "649748", "mcmId": "837879", "cardtraderId": "357949", "csiId": "428544"},
     "One Piece Card Game: English Version 1st Anniversary Set (Sealed Promotional Bundle)": {"tcgplayerProductId": "536588", "cardtraderId": "282190"},
     "One Piece Card Game: Japanese 1st Anniversary Set (Sealed Promotional Bundle)": {"tcgplayerProductId": "536154", "cardtraderId": "282193"}
   },
   "OP-PR": {
     "1st Anniversary DON!! Card Pack": {"tcgplayerProductId": "545700", "mcmId": "749447"},
-    "3rd Anniversary One Piece Card Game Treasure Campaign Pack": {"tcgplayerProductId": "661447", "cardtraderId": "354997"},
+    "3rd Anniversary One Piece Card Game Treasure Campaign Pack": {"tcgplayerProductId": "661447", "mcmId": "857713", "cardtraderId": "354997"},
     "4th Anniversary One Piece Card Game Treasure Campaign Pack": {"tcgplayerProductId": "714348", "mcmId": "909793", "cardtraderId": "406351"},
     "Beginners Deck Party [ST-23] - [ST-28] Participation Pack": {"tcgplayerProductId": "636531", "mcmId": "828443", "cardtraderId": "335961"},
     "Beginners Deck Party [ST-23] - [ST-28] Winner Pack": {"tcgplayerProductId": "636532", "mcmId": "828444", "cardtraderId": "335962"},
@@ -50,7 +50,7 @@
     "CS 26-27 Event Pack": {"tcgplayerProductId": "710211", "mcmId": "911887", "cardtraderId": "414655"},
     "CS 26-27 Event Pack Finalist Ver.": {"tcgplayerProductId": "710256", "mcmId": "911885", "cardtraderId": "414652"},
     "CS 26-27 Top Player Pack Vol. 1": {"tcgplayerProductId": "710247", "mcmId": "911889", "cardtraderId": "414654"},
-    "DON!! Card Pack Vol. 1": {"tcgplayerProductId": "493339", "mcmId": "696674"},
+    "DON!! Card Pack Vol. 1": {"tcgplayerProductId": "493339", "mcmId": "696674", "cardtraderId": "268779"},
     "DON!! Card Pack Vol. 2": {"tcgplayerProductId": "483165", "mcmId": "696696", "cardtraderId": "268783"},
     "Dash Pack 2025": {"tcgplayerProductId": "660407", "mcmId": "821469", "cardtraderId": "328149"},
     "Event Pack Vol. 1": {"tcgplayerProductId": "483166", "mcmId": "696725", "cardtraderId": "255443"},
@@ -80,15 +80,15 @@
     "Offline Regional Participation Pack 2025 Vol. 2": {"tcgplayerProductId": "646715", "mcmId": "840838", "cardtraderId": "337367"},
     "Offline Regional Participation Pack Vol. 2": {"tcgplayerProductId": "514200", "mcmId": "729845", "cardtraderId": "268775"},
     "One Piece Card Game Illustration Box EX": {"tcgplayerProductId": "610118", "mcmId": "820963"},
-    "One Piece Card Game Illustration Box Vol. 1": {"tcgplayerProductId": "610116", "mcmId": "820961", "cardtraderId": "345856"},
+    "One Piece Card Game Illustration Box Vol. 1": {"tcgplayerProductId": "610116", "mcmId": "820961", "cardtraderId": "345856", "csiId": "412484"},
     "One Piece Card Game Illustration Box Vol. 10": {"tcgplayerProductId": "733414", "mcmId": "926610", "cardtraderId": "423268"},
     "One Piece Card Game Illustration Box Vol. 2": {"tcgplayerProductId": "610117", "mcmId": "820962", "cardtraderId": "345858"},
-    "One Piece Card Game Illustration Box Vol. 3": {"tcgplayerProductId": "646591", "mcmId": "841980", "cardtraderId": "345859"},
+    "One Piece Card Game Illustration Box Vol. 3": {"tcgplayerProductId": "646591", "mcmId": "841980", "cardtraderId": "345859", "csiId": "434753"},
     "One Piece Card Game Illustration Box Vol. 4": {"tcgplayerProductId": "646592", "mcmId": "841981", "cardtraderId": "345860"},
-    "One Piece Card Game Illustration Box Vol. 5": {"tcgplayerProductId": "669241", "mcmId": "866426", "cardtraderId": "364833"},
+    "One Piece Card Game Illustration Box Vol. 5": {"tcgplayerProductId": "669241", "mcmId": "866426", "cardtraderId": "364833", "csiId": "442735"},
     "One Piece Card Game Illustration Box Vol. 6": {"tcgplayerProductId": "669242", "mcmId": "866427", "cardtraderId": "364834"},
     "One Piece Card Game Illustration Box Vol. 7": {"tcgplayerProductId": "694721", "mcmId": "897417", "cardtraderId": "395089", "gamenerdzId": "346582"},
-    "One Piece Card Game Illustration Box Vol. 8": {"tcgplayerProductId": "694722", "mcmId": "897418", "cardtraderId": "395090"},
+    "One Piece Card Game Illustration Box Vol. 8": {"tcgplayerProductId": "694722", "mcmId": "897418", "cardtraderId": "395090", "csiId": "447359"},
     "One Piece Card Game Illustration Box Vol. 9": {"tcgplayerProductId": "733411", "mcmId": "926609", "cardtraderId": "423266"},
     "One Piece Film Red Uta Promo Pack": {"tcgplayerProductId": "488903", "cardtraderId": "244191"},
     "One Piece Tin Pack Set Vol. 1 -Gol.D.Roger-": {"tcgplayerProductId": "620278", "mcmId": "821348", "cardtraderId": "325390"},
@@ -108,19 +108,19 @@
     "Premium Card Collection -BANDAI CARD GAMES Fest. 23-24 Edition-": {"tcgplayerProductId": "536278", "mcmId": "750599", "cardtraderId": "277390"},
     "Premium Card Collection -Best Selection Vol. 1-": {"tcgplayerProductId": "525294", "mcmId": "740378", "cardtraderId": "266509"},
     "Premium Card Collection -Best Selection Vol. 2-": {"tcgplayerProductId": "587220", "mcmId": "765986", "cardtraderId": "297922"},
-    "Premium Card Collection -Best Selection Vol. 3-": {"tcgplayerProductId": "606589", "mcmId": "823239", "cardtraderId": "315244"},
-    "Premium Card Collection -Best Selection Vol. 4-": {"tcgplayerProductId": "649681", "mcmId": "850918"},
+    "Premium Card Collection -Best Selection Vol. 3-": {"tcgplayerProductId": "606589", "mcmId": "823239", "cardtraderId": "315244", "csiId": "445075"},
+    "Premium Card Collection -Best Selection Vol. 4-": {"tcgplayerProductId": "649681", "mcmId": "850918", "csiId": "445078"},
     "Premium Card Collection -Best Selection Vol. 5-": {"tcgplayerProductId": "657215", "mcmId": "873744", "cardtraderId": "374943"},
-    "Premium Card Collection -Best Selection Vol. 6-": {"tcgplayerProductId": "694874", "mcmId": "897457", "cardtraderId": "374940"},
+    "Premium Card Collection -Best Selection Vol. 6-": {"tcgplayerProductId": "694874", "mcmId": "897457", "cardtraderId": "374940", "csiId": "445082"},
     "Premium Card Collection -Flame-Flame Fruit Coliseum Edition-": {"tcgplayerProductId": "717026", "mcmId": "906853", "cardtraderId": "402310"},
-    "Premium Card Collection -Leader Collection-": {"tcgplayerProductId": "566951", "mcmId": "787251"},
+    "Premium Card Collection -Leader Collection-": {"tcgplayerProductId": "566951", "mcmId": "787251", "cardtraderId": "295852"},
     "Premium Card Collection -Live Action Edition Vol.2 Baroque Works-": {"tcgplayerProductId": "690659", "mcmId": "912144", "cardtraderId": "388155"},
     "Premium Card Collection -Live Action Edition Vol.2 Straw Hat Crew-": {"tcgplayerProductId": "690658", "mcmId": "912142", "cardtraderId": "388163"},
-    "Premium Card Collection -Live Action Edition-": {"tcgplayerProductId": "527128", "mcmId": "750523", "cardtraderId": "272156"},
+    "Premium Card Collection -Live Action Edition-": {"tcgplayerProductId": "527128", "mcmId": "750523", "cardtraderId": "272156", "csiId": "446073"},
     "Premium Card Collection -ONE PIECE FILM RED Edition-": {"tcgplayerProductId": "504466", "mcmId": "703017", "cardtraderId": "265130"},
     "Premium Card Collection -Uta-": {"tcgplayerProductId": "538837", "mcmId": "756232", "cardtraderId": "266510"},
     "Premium Card Collection 25th Edition": {"tcgplayerProductId": "485271", "mcmId": "698058", "cardtraderId": "255413"},
-    "Promotion Pack 2022": {"tcgplayerProductId": "457043", "mcmId": "693903"},
+    "Promotion Pack 2022": {"tcgplayerProductId": "457043", "mcmId": "693903", "cardtraderId": "244185"},
     "Promotion Pack 2023 Vol. 1": {"tcgplayerProductId": "483109", "mcmId": "696704", "cardtraderId": "244190"},
     "Regional Participation Pack 2026 Vol. 1": {"tcgplayerProductId": "732640", "mcmId": "888268", "cardtraderId": "391167"},
     "ST15 - ST20 Release Event Pack": {"tcgplayerProductId": "588184", "mcmId": "794695", "cardtraderId": "406507"},
@@ -154,7 +154,7 @@
     "Winner Pack 2024 Oct.-Dec.": {"tcgplayerProductId": "583732", "mcmId": "794733", "cardtraderId": "317161"},
     "Winner Pack 2025 Vol. 1": {"tcgplayerProductId": "609715", "mcmId": "804907", "cardtraderId": "325900"},
     "Winner Pack 2025 Vol. 2": {"tcgplayerProductId": "622590", "mcmId": "817590", "cardtraderId": "325901"},
-    "Winner Pack 2025 Vol. 3": {"tcgplayerProductId": "641167", "cardtraderId": "365874"},
+    "Winner Pack 2025 Vol. 3": {"tcgplayerProductId": "641167", "mcmId": "828446", "cardtraderId": "365874"},
     "Winner Pack 2025 Vol. 4": {"tcgplayerProductId": "655959", "mcmId": "858542", "cardtraderId": "365875"},
     "Winner Pack 2026 Vol. 1": {"tcgplayerProductId": "668184", "mcmId": "870122", "cardtraderId": "385291"},
     "Winner Pack 2026 Vol. 2": {"tcgplayerProductId": "684301", "mcmId": "884258", "cardtraderId": "385290"},
@@ -169,19 +169,19 @@
     "Winner Pack Vol. 7": {"tcgplayerProductId": "548441", "mcmId": "777157", "cardtraderId": "304783"}
   },
   "OP01": {
-    "Box Promotion Pack": {"tcgplayerProductId": "532645", "mcmId": "696451"},
+    "Box Promotion Pack": {"tcgplayerProductId": "532645", "mcmId": "696451", "cardtraderId": "276166"},
     "Romance Dawn - Booster Box (Wave 1 - Blue)": {"tcgplayerProductId": "450086", "mcmId": "755369", "cardtraderId": "244177"},
     "Romance Dawn - Booster Box (Wave 2 - White)": {"tcgplayerProductId": "557280", "mcmId": "691244"},
     "Romance Dawn - Booster Box Case (Wave 1 - Blue)": {"tcgplayerProductId": "650853", "mcmId": "755371"},
     "Romance Dawn - Booster Box Case (Wave 2 - White)": {"tcgplayerProductId": "450087", "mcmId": "696228", "cardtraderId": "296491"},
-    "Romance Dawn - Booster Pack": {"tcgplayerProductId": "450085", "mcmId": "691243", "gamenerdzId": "361315"},
+    "Romance Dawn - Booster Pack": {"tcgplayerProductId": "450085", "mcmId": "691243", "cardtraderId": "244182", "gamenerdzId": "361315"},
     "Romance Dawn - Sleeved Booster Pack": {"tcgplayerProductId": "531774", "mcmId": "749903", "cardtraderId": "296509"}
   },
   "OP02": {
     "Box Promotion Pack": {"tcgplayerProductId": "488298", "mcmId": "701568", "cardtraderId": "353022"},
-    "Paramount War - Booster Box": {"tcgplayerProductId": "455866", "mcmId": "696241"},
+    "Paramount War - Booster Box": {"tcgplayerProductId": "455866", "mcmId": "696241", "cardtraderId": "244179"},
     "Paramount War - Booster Box Case": {"tcgplayerProductId": "455867", "mcmId": "696240", "cardtraderId": "296494"},
-    "Paramount War - Booster Pack": {"tcgplayerProductId": "455865", "mcmId": "696230", "gamenerdzId": "354774"},
+    "Paramount War - Booster Pack": {"tcgplayerProductId": "455865", "mcmId": "696230", "cardtraderId": "244181", "gamenerdzId": "354774"},
     "Paramount War - Sleeved Booster Pack": {"tcgplayerProductId": "531775", "mcmId": "749904", "cardtraderId": "296508"},
     "Revision Pack": {"tcgplayerProductId": "487126", "mcmId": "701269", "cardtraderId": "268778"}
   },
@@ -189,9 +189,9 @@
     "Paramount War - Pre-Release Pack": {"tcgplayerProductId": "482217", "mcmId": "699240", "cardtraderId": "268776"}
   },
   "OP03": {
-    "Pillars of Strength - Booster Box": {"tcgplayerProductId": "477176", "mcmId": "714443"},
+    "Pillars of Strength - Booster Box": {"tcgplayerProductId": "477176", "mcmId": "714443", "cardtraderId": "249390", "csiId": "354464"},
     "Pillars of Strength - Booster Box Case": {"tcgplayerProductId": "477177", "mcmId": "720217", "cardtraderId": "296495"},
-    "Pillars of Strength - Booster Pack": {"tcgplayerProductId": "477175", "mcmId": "714456"},
+    "Pillars of Strength - Booster Pack": {"tcgplayerProductId": "477175", "mcmId": "714456", "cardtraderId": "249401"},
     "Pillars of Strength - Sleeved Booster Pack": {"tcgplayerProductId": "531776", "mcmId": "749905", "cardtraderId": "296510"}
   },
   "OP03-PRE": {
@@ -199,9 +199,9 @@
   },
   "OP04": {
     "Double Pack Set Volume 1": {"tcgplayerProductId": "493752", "mcmId": "734682", "cardtraderId": "259814"},
-    "Kingdoms of Intrigue - Booster Box": {"tcgplayerProductId": "485833", "mcmId": "714444"},
+    "Kingdoms of Intrigue - Booster Box": {"tcgplayerProductId": "485833", "mcmId": "714444", "cardtraderId": "249397", "csiId": "358359"},
     "Kingdoms of Intrigue - Booster Box Case": {"tcgplayerProductId": "485834", "mcmId": "733132", "cardtraderId": "296496"},
-    "Kingdoms of Intrigue - Booster Pack": {"tcgplayerProductId": "485832", "mcmId": "733131", "gamenerdzId": "354776"},
+    "Kingdoms of Intrigue - Booster Pack": {"tcgplayerProductId": "485832", "mcmId": "733131", "cardtraderId": "291131", "gamenerdzId": "354776"},
     "Kingdoms of Intrigue - Dash Pack": {"tcgplayerProductId": "516954", "mcmId": "733067", "cardtraderId": "264370"},
     "Kingdoms of Intrigue - Sleeved Booster Pack": {"tcgplayerProductId": "531777", "mcmId": "749906", "cardtraderId": "291132"},
     "Special DON!! Card Pack DP-01": {"tcgplayerProductId": "521201", "mcmId": "750073", "cardtraderId": "268780"}
@@ -210,9 +210,9 @@
     "Kingdoms of Intrigue - Pre-Release Pack": {"tcgplayerProductId": "516961", "mcmId": "729847", "cardtraderId": "268773"}
   },
   "OP05": {
-    "Awakening of the New Era - Booster Box": {"tcgplayerProductId": "498734", "mcmId": "725745"},
+    "Awakening of the New Era - Booster Box": {"tcgplayerProductId": "498734", "mcmId": "725745", "cardtraderId": "256557"},
     "Awakening of the New Era - Booster Box Case": {"tcgplayerProductId": "498735", "mcmId": "733135", "cardtraderId": "296490"},
-    "Awakening of the New Era - Booster Pack": {"tcgplayerProductId": "498733", "mcmId": "725748", "gamenerdzId": "176784"},
+    "Awakening of the New Era - Booster Pack": {"tcgplayerProductId": "498733", "mcmId": "725748", "cardtraderId": "268771", "gamenerdzId": "176784"},
     "Awakening of the New Era - Sleeved Booster Pack": {"tcgplayerProductId": "531575", "mcmId": "749907", "cardtraderId": "296506"},
     "Double Pack Set Volume 2": {"tcgplayerProductId": "527060", "mcmId": "748063", "cardtraderId": "268770"},
     "Special DON!! Card Pack DP-02": {"tcgplayerProductId": "531974", "mcmId": "750074", "cardtraderId": "275753"}
@@ -220,9 +220,9 @@
   "OP06": {
     "Double Pack Set Volume 3": {"tcgplayerProductId": "541542", "mcmId": "752999", "cardtraderId": "282831"},
     "Special DON!! Card Pack DP-03": {"tcgplayerProductId": "543906", "mcmId": "764460", "cardtraderId": "291314"},
-    "Wings of the Captain - Booster Box": {"tcgplayerProductId": "515080", "mcmId": "741105", "gamenerdzId": "179980"},
+    "Wings of the Captain - Booster Box": {"tcgplayerProductId": "515080", "mcmId": "741105", "cardtraderId": "272175", "gamenerdzId": "179980"},
     "Wings of the Captain - Booster Box Case": {"tcgplayerProductId": "515081", "mcmId": "741106", "cardtraderId": "296493"},
-    "Wings of the Captain - Booster Pack": {"tcgplayerProductId": "515077", "mcmId": "741104", "gamenerdzId": "179981"},
+    "Wings of the Captain - Booster Pack": {"tcgplayerProductId": "515077", "mcmId": "741104", "cardtraderId": "272179", "gamenerdzId": "179981"},
     "Wings of the Captain - Sleeved Booster Pack": {"tcgplayerProductId": "543371", "mcmId": "750519", "cardtraderId": "296507"}
   },
   "OP06-PRE": {
@@ -241,9 +241,9 @@
   "OP08": {
     "Double Pack Set Volume 5": {"tcgplayerProductId": "561689", "mcmId": "753275", "cardtraderId": "299850"},
     "Special DON!! Card Pack DP-05": {"tcgplayerProductId": "586061", "mcmId": "789237"},
-    "Two Legends - Booster Box": {"tcgplayerProductId": "542504", "mcmId": "753001", "gamenerdzId": "243577"},
+    "Two Legends - Booster Box": {"tcgplayerProductId": "542504", "mcmId": "753001", "cardtraderId": "295737", "gamenerdzId": "243577"},
     "Two Legends - Booster Box Case": {"tcgplayerProductId": "542505", "mcmId": "753277", "cardtraderId": "296488"},
-    "Two Legends - Booster Pack": {"tcgplayerProductId": "542502", "mcmId": "753002"},
+    "Two Legends - Booster Pack": {"tcgplayerProductId": "542502", "mcmId": "753002", "cardtraderId": "304615"},
     "Two Legends - Sleeved Booster Pack": {"tcgplayerProductId": "542503", "mcmId": "788107", "cardtraderId": "408545"}
   },
   "OP08-PRE": {
@@ -251,9 +251,9 @@
   },
   "OP09": {
     "Double Pack Set Volume 6": {"tcgplayerProductId": "563842", "mcmId": "802850", "cardtraderId": "322840"},
-    "Emperors in the New World - Booster Box": {"tcgplayerProductId": "563834", "mcmId": "768727"},
+    "Emperors in the New World - Booster Box": {"tcgplayerProductId": "563834", "mcmId": "768727", "cardtraderId": "296501", "csiId": "403506"},
     "Emperors in the New World - Booster Box Case": {"tcgplayerProductId": "563835", "mcmId": "768728", "cardtraderId": "296502"},
-    "Emperors in the New World - Booster Pack": {"tcgplayerProductId": "563833", "mcmId": "768726", "gamenerdzId": "354779"},
+    "Emperors in the New World - Booster Pack": {"tcgplayerProductId": "563833", "mcmId": "768726", "cardtraderId": "311723", "gamenerdzId": "354779"},
     "Emperors in the New World - Sleeved Booster Pack": {"tcgplayerProductId": "606604", "mcmId": "804897", "cardtraderId": "408550"},
     "Special DON!! Card Pack DP-06": {"tcgplayerProductId": "617844", "mcmId": "858805"}
   },
@@ -262,18 +262,18 @@
   },
   "OP10": {
     "Royal Blood - Sleeved Booster Pack": {"tcgplayerProductId": "624523", "mcmId": "826291", "cardtraderId": "408547"},
-    "Royal Blood Booster Box": {"tcgplayerProductId": "586671", "mcmId": "802153", "gamenerdzId": "262619"},
+    "Royal Blood Booster Box": {"tcgplayerProductId": "586671", "mcmId": "802153", "cardtraderId": "315221", "gamenerdzId": "262619"},
     "Royal Blood Booster Box Case": {"tcgplayerProductId": "586673", "mcmId": "802155", "cardtraderId": "315225"},
-    "Royal Blood Booster Pack": {"tcgplayerProductId": "586670", "mcmId": "802152"}
+    "Royal Blood Booster Pack": {"tcgplayerProductId": "586670", "mcmId": "802152", "cardtraderId": "315223"}
   },
   "OP10-RE": {
     "Royal Blood - Release Event Pack": {"tcgplayerProductId": "620841", "mcmId": "817580", "cardtraderId": "331914"}
   },
   "OP11": {
     "A Fist of Divine Speed - Sleeved Booster Pack": {"tcgplayerProductId": "636741", "mcmId": "850404", "cardtraderId": "408546"},
-    "A Fist of Divine Speed Booster Box": {"tcgplayerProductId": "620180", "mcmId": "812462"},
+    "A Fist of Divine Speed Booster Box": {"tcgplayerProductId": "620180", "mcmId": "812462", "cardtraderId": "325394", "csiId": "413783"},
     "A Fist of Divine Speed Booster Box Case": {"tcgplayerProductId": "620181", "mcmId": "812463", "cardtraderId": "325395"},
-    "A Fist of Divine Speed Booster Pack": {"tcgplayerProductId": "620179", "mcmId": "812459", "gamenerdzId": "354780"},
+    "A Fist of Divine Speed Booster Pack": {"tcgplayerProductId": "620179", "mcmId": "812459", "cardtraderId": "325393", "gamenerdzId": "354780"},
     "Double Pack Set Volume 7": {"tcgplayerProductId": "606561", "mcmId": "829473", "cardtraderId": "337054"},
     "Special DON!! Card Pack DP-07": {"tcgplayerProductId": "636743", "mcmId": "858803"}
   },
@@ -283,18 +283,18 @@
   "OP12": {
     "Double Pack Set Vol. 8": {"tcgplayerProductId": "628348", "mcmId": "845308", "cardtraderId": "348428"},
     "Legacy of the Master - Sleeved Booster Pack": {"tcgplayerProductId": "650645", "mcmId": "850405"},
-    "Legacy of the Master Booster Box": {"tcgplayerProductId": "628346", "mcmId": "830647"},
+    "Legacy of the Master Booster Box": {"tcgplayerProductId": "628346", "mcmId": "830647", "cardtraderId": "339305"},
     "Legacy of the Master Booster Box Case": {"tcgplayerProductId": "628347", "mcmId": "830648", "cardtraderId": "339315"},
-    "Legacy of the Master Booster Pack": {"tcgplayerProductId": "628345", "mcmId": "830649", "gamenerdzId": "354781"},
+    "Legacy of the Master Booster Pack": {"tcgplayerProductId": "628345", "mcmId": "830649", "cardtraderId": "339310", "gamenerdzId": "354781"},
     "Special DON!! Card Pack DP-08": {"tcgplayerProductId": "651980", "mcmId": "874410"}
   },
   "OP12-RE": {
     "Legacy of the Master - Release Event Pack": {"tcgplayerProductId": "649244", "mcmId": "843121", "cardtraderId": "388515"}
   },
   "OP13": {
-    "Carrying On His Will Booster Box": {"tcgplayerProductId": "628352", "mcmId": "830651"},
+    "Carrying On His Will Booster Box": {"tcgplayerProductId": "628352", "mcmId": "830651", "cardtraderId": "339322"},
     "Carrying On His Will Booster Box Case": {"tcgplayerProductId": "628353", "mcmId": "830652", "cardtraderId": "339327"},
-    "Carrying On His Will Booster Pack": {"tcgplayerProductId": "628351", "mcmId": "830650"},
+    "Carrying On His Will Booster Pack": {"tcgplayerProductId": "628351", "mcmId": "830650", "cardtraderId": "339328"},
     "Carrying On His Will Sleeved Booster Pack": {"tcgplayerProductId": "652643", "mcmId": "865139", "cardtraderId": "408548"}
   },
   "OP13-ANN": {
@@ -307,7 +307,7 @@
     "The Azure Sea's Seven - Dash Pack": {"tcgplayerProductId": "672372", "mcmId": "867188", "cardtraderId": "372223"},
     "The Azure Sea's Seven Booster Box": {"tcgplayerProductId": "665598", "mcmId": "864452", "cardtraderId": "363143"},
     "The Azure Sea's Seven Booster Box Case": {"tcgplayerProductId": "665599", "mcmId": "864453", "cardtraderId": "363144"},
-    "The Azure Sea's Seven Booster Pack": {"tcgplayerProductId": "666577", "mcmId": "864451", "gamenerdzId": "335025"},
+    "The Azure Sea's Seven Booster Pack": {"tcgplayerProductId": "666577", "mcmId": "864451", "cardtraderId": "363145", "gamenerdzId": "335025"},
     "The Azure Sea's Seven Sleeved Booster Pack": {"tcgplayerProductId": "666576", "mcmId": "874408", "cardtraderId": "408549"}
   },
   "OP14-RE": {
@@ -316,9 +316,9 @@
   "OP15-EB04": {
     "Adventure on Kami's Island - Dash Pack": {"tcgplayerProductId": "686290", "mcmId": "883936", "cardtraderId": "382654"},
     "Adventure on Kami's Island - Sleeved Booster Pack": {"tcgplayerProductId": "688634", "mcmId": "884763", "cardtraderId": "388970"},
-    "Adventure on Kami's Island Booster Box": {"tcgplayerProductId": "682057", "mcmId": "867939"},
+    "Adventure on Kami's Island Booster Box": {"tcgplayerProductId": "682057", "mcmId": "867939", "cardtraderId": "368642"},
     "Adventure on Kami's Island Booster Box Case": {"tcgplayerProductId": "682058", "mcmId": "867936", "cardtraderId": "368646"},
-    "Adventure on Kami's Island Booster Pack": {"tcgplayerProductId": "682056", "mcmId": "880096"},
+    "Adventure on Kami's Island Booster Pack": {"tcgplayerProductId": "682056", "mcmId": "880096", "cardtraderId": "368644"},
     "Double Pack Set Vol. 10": {"tcgplayerProductId": "682789", "mcmId": "882448", "cardtraderId": "380550"},
     "Special DON!! Card Pack DP-10": {"tcgplayerProductId": "689162", "mcmId": "891012"}
   },
@@ -328,9 +328,9 @@
   "OP16": {
     "Double Pack Set Vol. 11": {"tcgplayerProductId": "693364", "mcmId": "891014", "cardtraderId": "394848"},
     "Special DON!! Card Pack DP-11": {"tcgplayerProductId": "701593", "mcmId": "891013"},
-    "The Time of Battle Booster Box": {"tcgplayerProductId": "689336", "mcmId": "867938", "miniaturemarketId": "019cbf3aade9710597b030aad89f9e37"},
+    "The Time of Battle Booster Box": {"tcgplayerProductId": "689336", "mcmId": "867938", "cardtraderId": "379023", "miniaturemarketId": "019cbf3aade9710597b030aad89f9e37"},
     "The Time of Battle Booster Box Case": {"tcgplayerProductId": "689338", "mcmId": "867937", "cardtraderId": "380846"},
-    "The Time of Battle Booster Pack": {"tcgplayerProductId": "689341", "mcmId": "891007", "miniaturemarketId": "019cbf3ab66e72c9b0a7253de55f004a"},
+    "The Time of Battle Booster Pack": {"tcgplayerProductId": "689341", "mcmId": "891007", "cardtraderId": "377917", "csiId": "429299", "miniaturemarketId": "019cbf3ab66e72c9b0a7253de55f004a"},
     "The Time of Battle Sleeved Booster Pack": {"tcgplayerProductId": "689347", "mcmId": "894417", "cardtraderId": "408544"}
   },
   "OP16-RE": {
@@ -341,7 +341,7 @@
     "Special DON!! Card Pack DP-12": {"tcgplayerProductId": "737871", "mcmId": "910986"},
     "The World's Strongest Warriors Booster Box": {"tcgplayerProductId": "704752", "mcmId": "873067", "cardtraderId": "399833", "miniaturemarketId": "019cd43fbfde736bbaff8ff98f15648a", "gamenerdzId": "346674"},
     "The World's Strongest Warriors Booster Box Case": {"tcgplayerProductId": "704754", "mcmId": "873066", "cardtraderId": "399842"},
-    "The World's Strongest Warriors Booster Pack": {"tcgplayerProductId": "704756", "mcmId": "873068", "miniaturemarketId": "019cd43fc8757205a031da5d7e5c4b69"},
+    "The World's Strongest Warriors Booster Pack": {"tcgplayerProductId": "704756", "mcmId": "873068", "cardtraderId": "399835", "miniaturemarketId": "019cd43fc8757205a031da5d7e5c4b69"},
     "The World's Strongest Warriors Sleeved Booster Pack": {"tcgplayerProductId": "704755", "mcmId": "911352", "cardtraderId": "408543"}
   },
   "OP17-RE": {
@@ -349,18 +349,20 @@
   },
   "OP18": {
     "Double Pack Set Vol. 13": {"tcgplayerProductId": "712907", "mcmId": "923827", "cardtraderId": "415848"},
-    "The Dominance of God Booster Box": {"tcgplayerProductId": "712901", "mcmId": "910146", "miniaturemarketId": "019ffbf3fb14706c9db6add1c97416ab"},
+    "The Dominance of God Booster Box": {"tcgplayerProductId": "712901", "mcmId": "910146", "cardtraderId": "406520", "miniaturemarketId": "019ffbf3fb14706c9db6add1c97416ab"},
     "The Dominance of God Booster Box Case": {"tcgplayerProductId": "712902", "mcmId": "910145", "cardtraderId": "406594"},
-    "The Dominance of God Booster Pack": {"tcgplayerProductId": "712904", "mcmId": "910147", "miniaturemarketId": "019ffbf411d9703d8fd66dd516bf203c"},
+    "The Dominance of God Booster Pack": {"tcgplayerProductId": "712904", "mcmId": "910147", "cardtraderId": "406522", "miniaturemarketId": "019ffbf411d9703d8fd66dd516bf203c"},
     "The Dominance of God Sleeved Booster Pack": {"tcgplayerProductId": "712903", "cardtraderId": "415849"}
   },
   "OP19": {
-    "Come In, World Booster Box Case": {"tcgplayerProductId": "736731", "cardtraderId": "414192"}
+    "Come In, World Booster Box": {"tcgplayerProductId": "736730", "cardtraderId": "414191"},
+    "Come In, World Booster Box Case": {"tcgplayerProductId": "736731", "cardtraderId": "414192"},
+    "Come In, World Booster Pack": {"tcgplayerProductId": "736729", "cardtraderId": "414194"}
   },
   "PRB01": {
     "Premium Booster - Booster Box": {"tcgplayerProductId": "545399", "mcmId": "776438", "cardtraderId": "296499"},
     "Premium Booster - Booster Box Case": {"tcgplayerProductId": "545400", "mcmId": "804898", "cardtraderId": "296500"},
-    "Premium Booster - Booster Pack": {"tcgplayerProductId": "545398", "mcmId": "799449"},
+    "Premium Booster - Booster Pack": {"tcgplayerProductId": "545398", "mcmId": "799449", "cardtraderId": "312243"},
     "Premium Booster - Sleeved Booster Pack": {"tcgplayerProductId": "622980", "mcmId": "824428", "cardtraderId": "332930"}
   },
   "PRB02": {
@@ -370,7 +372,7 @@
     "Premium Booster Vol. 2 - Sleeved Booster Pack": {"tcgplayerProductId": "657211", "mcmId": "855015", "cardtraderId": "374358"}
   },
   "SD01": {
-    "Set Sail Deck Set": {"tcgplayerProductId": "694893", "mcmId": "909945", "cardtraderId": "408332", "gamenerdzId": "353360"}
+    "Set Sail Deck Set": {"tcgplayerProductId": "694893", "mcmId": "909945", "cardtraderId": "408332", "csiId": "442736", "gamenerdzId": "353360"}
   },
   "ST-01": {
     "Starter Deck 1: Straw Hat Crew": {"tcgplayerProductId": "288221", "mcmId": "692262", "cardtraderId": "244401"},
@@ -414,10 +416,10 @@
     "Starter Deck 9: Yamato": {"tcgplayerProductId": "502978", "mcmId": "714447", "cardtraderId": "249395"}
   },
   "ST-10": {
-    "Ultra Deck: The Three Captains": {"tcgplayerProductId": "502982", "mcmId": "714451", "cardtraderId": "249394"}
+    "Ultra Deck: The Three Captains": {"tcgplayerProductId": "502982", "mcmId": "714451", "cardtraderId": "249394", "csiId": "375819"}
   },
   "ST-11": {
-    "Starter Deck 11: Uta": {"tcgplayerProductId": "515294", "mcmId": "732332", "cardtraderId": "275345"}
+    "Starter Deck 11: Uta": {"tcgplayerProductId": "515294", "mcmId": "732332", "cardtraderId": "275345", "csiId": "370502"}
   },
   "ST-12": {
     "Starter Deck 12: Zoro and Sanji": {"tcgplayerProductId": "536585", "mcmId": "750521", "cardtraderId": "280674"}
@@ -428,45 +430,48 @@
   "ST-14": {
     "Starter Deck 14: 3D2Y": {"tcgplayerProductId": "545026", "mcmId": "753287", "cardtraderId": "295249"}
   },
+  "ST-15": {
+    "Starter Deck 15: RED Edward.Newgate": {"tcgplayerProductId": "545033", "csiId": "398861"}
+  },
   "ST-16": {
     "Starter Deck 16: GREEN Uta": {"tcgplayerProductId": "545036", "mcmId": "767017", "cardtraderId": "296512"}
   },
   "ST-17": {
-    "Starter Deck 17: BLUE Donquixote Doflamingo": {"tcgplayerProductId": "545039", "mcmId": "767018", "cardtraderId": "296513"}
+    "Starter Deck 17: BLUE Donquixote Doflamingo": {"tcgplayerProductId": "545039", "mcmId": "767018", "cardtraderId": "296513", "csiId": "398863"}
   },
   "ST-18": {
-    "Starter Deck 18: PURPLE Monkey.D.Luffy": {"tcgplayerProductId": "545042", "mcmId": "767021", "cardtraderId": "296514"}
+    "Starter Deck 18: PURPLE Monkey.D.Luffy": {"tcgplayerProductId": "545042", "mcmId": "767021", "cardtraderId": "296514", "csiId": "398864"}
   },
   "ST-19": {
-    "Starter Deck 19: BLACK Smoker": {"tcgplayerProductId": "545045", "mcmId": "767024", "cardtraderId": "296515"}
+    "Starter Deck 19: BLACK Smoker": {"tcgplayerProductId": "545045", "mcmId": "767024", "cardtraderId": "296515", "csiId": "398865"}
   },
   "ST-20": {
     "Starter Deck 20: YELLOW Charlotte Katakuri": {"tcgplayerProductId": "545048", "mcmId": "767026", "cardtraderId": "296516"}
   },
   "ST-21": {
-    "Starter Deck EX: Gear 5": {"tcgplayerProductId": "606575", "mcmId": "804909", "gamenerdzId": "267088"},
+    "Starter Deck EX: Gear 5": {"tcgplayerProductId": "606575", "mcmId": "804909", "cardtraderId": "321704", "gamenerdzId": "267088"},
     "Starter Deck EX: Gear 5 Bonus Pack": {"tcgplayerProductId": "628485", "mcmId": "817932"}
   },
   "ST-22": {
     "Starter Deck 22: Ace & Newgate": {"tcgplayerProductId": "628448", "cardtraderId": "348088"}
   },
   "ST-23": {
-    "Starter Deck 23: RED Shanks": {"tcgplayerProductId": "627669", "mcmId": "826846", "cardtraderId": "334598"}
+    "Starter Deck 23: RED Shanks": {"tcgplayerProductId": "627669", "mcmId": "826846", "cardtraderId": "334598", "csiId": "413785"}
   },
   "ST-24": {
-    "Starter Deck 24: GREEN Jewelry Bonney": {"tcgplayerProductId": "627672", "mcmId": "826847", "cardtraderId": "334719", "gamenerdzId": "306269"}
+    "Starter Deck 24: GREEN Jewelry Bonney": {"tcgplayerProductId": "627672", "mcmId": "826847", "cardtraderId": "334719", "csiId": "403167", "gamenerdzId": "306269"}
   },
   "ST-25": {
     "Starter Deck 25: BLUE Buggy": {"tcgplayerProductId": "627674", "mcmId": "826848", "cardtraderId": "334711", "gamenerdzId": "306270"}
   },
   "ST-26": {
-    "Starter Deck 26: PURPLE/BLACK Monkey.D.Luffy": {"tcgplayerProductId": "627677", "mcmId": "826849", "cardtraderId": "334721"}
+    "Starter Deck 26: PURPLE/BLACK Monkey.D.Luffy": {"tcgplayerProductId": "627677", "mcmId": "826849", "cardtraderId": "334721", "csiId": "403174"}
   },
   "ST-27": {
-    "Starter Deck 27: BLACK Marshall.D.Teach": {"tcgplayerProductId": "627678", "mcmId": "826850", "cardtraderId": "334706"}
+    "Starter Deck 27: BLACK Marshall.D.Teach": {"tcgplayerProductId": "627678", "mcmId": "826850", "cardtraderId": "334706", "csiId": "403179"}
   },
   "ST-28": {
-    "Starter Deck 28: GREEN/YELLOW Yamato": {"tcgplayerProductId": "627681", "mcmId": "826851", "cardtraderId": "334713"}
+    "Starter Deck 28: GREEN/YELLOW Yamato": {"tcgplayerProductId": "627681", "mcmId": "826851", "cardtraderId": "334713", "csiId": "403183"}
   },
   "ST-29": {
     "Starter Deck 29: Egghead": {"tcgplayerProductId": "671479", "mcmId": "865560", "cardtraderId": "366331"}

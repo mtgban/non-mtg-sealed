@@ -49,8 +49,9 @@ products:
     identifiers:
       tcgplayerProductId: "221313"
       mcmId: "494509"
+      cardtraderId: "149517"
       gamenerdzId: "43220"
-    proposed: [mcmId]
+    proposed: [mcmId, cardtraderId]
   Vivid Voltage Booster Box Case:
     identifiers:
       tcgplayerProductId: "243051"
@@ -87,6 +88,12 @@ products:
   Vivid Voltage Premium Checklane Blister [Appletun]:
     identifiers:
       tcgplayerProductId: "230087"
+  Vivid Voltage Premium Checklane Blister [Chandelure Line]:
+    identifiers:
+      tcgplayerProductId: "739089"
+  Vivid Voltage Premium Checklane Blister [Luxray Line]:
+    identifiers:
+      tcgplayerProductId: "739090"
   Vivid Voltage Premium Checklane Blister [Weezing]:
     identifiers:
       tcgplayerProductId: "230088"

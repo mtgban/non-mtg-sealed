@@ -37,8 +37,9 @@ products:
     identifiers:
       tcgplayerProductId: "666577"
       mcmId: "864451"
+      cardtraderId: "363145"
       gamenerdzId: "335025"
-    proposed: [mcmId]
+    proposed: [mcmId, cardtraderId]
   The Azure Sea's Seven Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "666576"

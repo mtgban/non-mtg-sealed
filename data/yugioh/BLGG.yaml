@@ -11,4 +11,5 @@ products:
       tcgplayerProductId: "678648"
       mcmId: "880076"
       cardtraderId: "380908"
-    proposed: [mcmId, cardtraderId]
+      csiId: "437517"
+    proposed: [mcmId, cardtraderId, csiId]

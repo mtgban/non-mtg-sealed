@@ -94,7 +94,8 @@ products:
       tcgplayerProductId: "275827"
       mcmId: "664335"
       cardtraderId: "218095"
-    proposed: [mcmId, cardtraderId]
+      csiId: "342454"
+    proposed: [mcmId, cardtraderId, csiId]
   Pokemon GO Poke Ball Tin - Great Ball:
     identifiers:
       tcgplayerProductId: "270733"

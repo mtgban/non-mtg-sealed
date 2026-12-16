@@ -29,6 +29,9 @@ products:
   151 Booster Pack:
     identifiers:
       tcgplayerProductId: "504467"
+      mcmId: "719694"
+      cardtraderId: "258625"
+    proposed: [mcmId, cardtraderId]
   151 Collection Alakazam ex Case:
     identifiers:
       tcgplayerProductId: "518781"
@@ -146,7 +149,8 @@ products:
     identifiers:
       tcgplayerProductId: "502006"
       mcmId: "719699"
-    proposed: [mcmId]
+      cardtraderId: "258651"
+    proposed: [mcmId, cardtraderId]
   '151: Zapdos ex Collection':
     identifiers:
       tcgplayerProductId: "502007"

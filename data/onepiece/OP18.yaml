@@ -13,8 +13,9 @@ products:
     identifiers:
       tcgplayerProductId: "712901"
       mcmId: "910146"
+      cardtraderId: "406520"
       miniaturemarketId: "019ffbf3fb14706c9db6add1c97416ab"
-    proposed: [mcmId, miniaturemarketId]
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
   The Dominance of God Booster Box Case:
     identifiers:
       tcgplayerProductId: "712902"
@@ -25,8 +26,9 @@ products:
     identifiers:
       tcgplayerProductId: "712904"
       mcmId: "910147"
+      cardtraderId: "406522"
       miniaturemarketId: "019ffbf411d9703d8fd66dd516bf203c"
-    proposed: [mcmId, miniaturemarketId]
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
   The Dominance of God Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "712903"

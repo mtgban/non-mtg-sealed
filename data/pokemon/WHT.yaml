@@ -31,7 +31,8 @@ products:
     identifiers:
       tcgplayerProductId: "630699"
       mcmId: "824087"
-    proposed: [mcmId]
+      cardtraderId: "331817"
+    proposed: [mcmId, cardtraderId]
   White Flare Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "630689"

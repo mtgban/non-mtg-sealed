@@ -3,6 +3,8 @@ products:
   Come In, World Booster Box:
     identifiers:
       tcgplayerProductId: "736730"
+      cardtraderId: "414191"
+    proposed: [cardtraderId]
   Come In, World Booster Box Case:
     identifiers:
       tcgplayerProductId: "736731"
@@ -11,6 +13,8 @@ products:
   Come In, World Booster Pack:
     identifiers:
       tcgplayerProductId: "736729"
+      cardtraderId: "414194"
+    proposed: [cardtraderId]
   Come In, World Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "736732"

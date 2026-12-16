@@ -8,7 +8,8 @@ products:
       tcgplayerProductId: "166470"
       mcmId: "230066"
       cardtraderId: "103629"
-    proposed: [mcmId, cardtraderId]
+      csiId: "446966"
+    proposed: [mcmId, cardtraderId, csiId]
   Retro Pack 2 Box (3-Pack):
     identifiers:
       tcgplayerProductId: "166472"

@@ -21,8 +21,9 @@ products:
     identifiers:
       tcgplayerProductId: "542504"
       mcmId: "753001"
+      cardtraderId: "295737"
       gamenerdzId: "243577"
-    proposed: [mcmId]
+    proposed: [mcmId, cardtraderId]
   Two Legends - Booster Box Case:
     identifiers:
       tcgplayerProductId: "542505"
@@ -33,7 +34,8 @@ products:
     identifiers:
       tcgplayerProductId: "542502"
       mcmId: "753002"
-    proposed: [mcmId]
+      cardtraderId: "304615"
+    proposed: [mcmId, cardtraderId]
   Two Legends - Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "542503"

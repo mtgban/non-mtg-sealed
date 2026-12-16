@@ -4,7 +4,8 @@ products:
     identifiers:
       tcgplayerProductId: "91027"
       mcmId: "267620"
-    proposed: [mcmId]
+      cardtraderId: "103980"
+    proposed: [mcmId, cardtraderId]
   Realm of Light Structure Deck Display Box:
     identifiers:
       tcgplayerProductId: "91028"

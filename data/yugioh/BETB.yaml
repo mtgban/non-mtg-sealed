@@ -11,7 +11,8 @@ products:
       tcgplayerProductId: "711264"
       mcmId: "902998"
       cardtraderId: "401039"
-    proposed: [mcmId, cardtraderId]
+      csiId: "442965"
+    proposed: [mcmId, cardtraderId, csiId]
   Beyond the Brave Tuck Box (Retail Exclusive):
     identifiers:
       tcgplayerProductId: "725351"

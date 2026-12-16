@@ -60,7 +60,8 @@ products:
       tcgplayerProductId: "501264"
       mcmId: "715464"
       cardtraderId: "248443"
-    proposed: [mcmId, cardtraderId]
+      csiId: "365948"
+    proposed: [mcmId, cardtraderId, csiId]
   Obsidian Flames Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "501265"

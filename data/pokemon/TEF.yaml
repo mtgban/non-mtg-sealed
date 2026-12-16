@@ -19,7 +19,8 @@ products:
     identifiers:
       tcgplayerProductId: "536225"
       mcmId: "750403"
-    proposed: [mcmId]
+      cardtraderId: "275351"
+    proposed: [mcmId, cardtraderId]
   Temporal Forces Booster Box Case:
     identifiers:
       tcgplayerProductId: "537417"

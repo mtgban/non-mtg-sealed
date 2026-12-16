@@ -16,7 +16,8 @@ products:
     identifiers:
       tcgplayerProductId: "557354"
       mcmId: "776325"
-    proposed: [mcmId]
+      cardtraderId: "292090"
+    proposed: [mcmId, cardtraderId]
   Stellar Crown Booster Box Case:
     identifiers:
       tcgplayerProductId: "557365"
@@ -55,7 +56,8 @@ products:
       tcgplayerProductId: "557350"
       mcmId: "776336"
       cardtraderId: "292101"
-    proposed: [mcmId, cardtraderId]
+      csiId: "392015"
+    proposed: [mcmId, cardtraderId, csiId]
   Stellar Crown Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "559102"

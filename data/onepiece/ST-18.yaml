@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "545042"
       mcmId: "767021"
       cardtraderId: "296514"
-    proposed: [mcmId, cardtraderId]
+      csiId: "398864"
+    proposed: [mcmId, cardtraderId, csiId]
   'Starter Deck 18: PURPLE Monkey.D.Luffy Display':
     identifiers:
       tcgplayerProductId: "545043"

@@ -13,7 +13,9 @@ products:
     identifiers:
       tcgplayerProductId: "485833"
       mcmId: "714444"
-    proposed: [mcmId]
+      cardtraderId: "249397"
+      csiId: "358359"
+    proposed: [mcmId, cardtraderId, csiId]
   Kingdoms of Intrigue - Booster Box Case:
     identifiers:
       tcgplayerProductId: "485834"
@@ -24,8 +26,9 @@ products:
     identifiers:
       tcgplayerProductId: "485832"
       mcmId: "733131"
+      cardtraderId: "291131"
       gamenerdzId: "354776"
-    proposed: [mcmId]
+    proposed: [mcmId, cardtraderId]
   Kingdoms of Intrigue - Dash Pack:
     identifiers:
       tcgplayerProductId: "516954"

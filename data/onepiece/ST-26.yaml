@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "627677"
       mcmId: "826849"
       cardtraderId: "334721"
-    proposed: [mcmId, cardtraderId]
+      csiId: "403174"
+    proposed: [mcmId, cardtraderId, csiId]
   'Starter Deck 26: PURPLE/BLACK Monkey.D.Luffy Display':
     identifiers:
       tcgplayerProductId: "627676"

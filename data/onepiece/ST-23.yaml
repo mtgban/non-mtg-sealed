@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "627669"
       mcmId: "826846"
       cardtraderId: "334598"
-    proposed: [mcmId, cardtraderId]
+      csiId: "413785"
+    proposed: [mcmId, cardtraderId, csiId]
   'Starter Deck 23: RED Shanks Display':
     identifiers:
       tcgplayerProductId: "627670"

@@ -50,6 +50,8 @@ products:
   Legacy - Pre-Rift Kit:
     identifiers:
       tcgplayerProductId: "712810"
+      cardtraderId: "425308"
+    proposed: [cardtraderId]
   Legacy - Vault Bundle:
     identifiers:
       tcgplayerProductId: "712813"

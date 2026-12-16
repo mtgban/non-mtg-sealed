@@ -3,6 +3,8 @@ products:
   'Starter Deck 15: RED Edward.Newgate':
     identifiers:
       tcgplayerProductId: "545033"
+      csiId: "398861"
+    proposed: [csiId]
   'Starter Deck 15: RED Edward.Newgate Display':
     identifiers:
       tcgplayerProductId: "545034"

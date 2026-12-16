@@ -16,7 +16,8 @@ products:
     identifiers:
       tcgplayerProductId: "682057"
       mcmId: "867939"
-    proposed: [mcmId]
+      cardtraderId: "368642"
+    proposed: [mcmId, cardtraderId]
   Adventure on Kami's Island Booster Box Case:
     identifiers:
       tcgplayerProductId: "682058"
@@ -27,7 +28,8 @@ products:
     identifiers:
       tcgplayerProductId: "682056"
       mcmId: "880096"
-    proposed: [mcmId]
+      cardtraderId: "368644"
+    proposed: [mcmId, cardtraderId]
   Double Pack Set Vol. 10:
     identifiers:
       tcgplayerProductId: "682789"

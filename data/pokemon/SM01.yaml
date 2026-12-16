@@ -90,7 +90,8 @@ products:
     identifiers:
       tcgplayerProductId: "126048"
       mcmId: "294124"
-    proposed: [mcmId]
+      cardtraderId: "105742"
+    proposed: [mcmId, cardtraderId]
   Sun & Moon Booster Pack:
     identifiers:
       tcgplayerProductId: "129385"

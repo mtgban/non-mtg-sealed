@@ -32,8 +32,9 @@ products:
     identifiers:
       tcgplayerProductId: "704756"
       mcmId: "873068"
+      cardtraderId: "399835"
       miniaturemarketId: "019cd43fc8757205a031da5d7e5c4b69"
-    proposed: [mcmId, miniaturemarketId]
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
   The World's Strongest Warriors Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "704755"

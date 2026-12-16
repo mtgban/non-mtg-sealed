@@ -5,8 +5,9 @@ products:
       tcgplayerProductId: "682038"
       mcmId: "882162"
       cardtraderId: "379253"
+      csiId: "434772"
       scgId: "SLD-LOR-STD-012-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+    proposed: [mcmId, cardtraderId, csiId, scgId]
   'Disney Lorcana: Wilds Unknown 2-Player Starter Set Display':
     identifiers:
       tcgplayerProductId: "680711"

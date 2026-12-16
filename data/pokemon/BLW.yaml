@@ -57,3 +57,5 @@ products:
   Victini Box:
     identifiers:
       tcgplayerProductId: "98613"
+      mcmId: "287011"
+    proposed: [mcmId]

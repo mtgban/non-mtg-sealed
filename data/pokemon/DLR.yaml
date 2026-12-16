@@ -38,6 +38,8 @@ products:
   Delta Reign Build & Battle Box:
     identifiers:
       tcgplayerProductId: "712101"
+      cardtraderId: "408229"
+    proposed: [cardtraderId]
   Delta Reign Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "712102"

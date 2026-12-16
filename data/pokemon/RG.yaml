@@ -18,3 +18,6 @@ products:
   FireRed & LeafGreen Theme Deck - "LeafGreen" [Ivysaur]:
     identifiers:
       tcgplayerProductId: "488299"
+      mcmId: "286523"
+      cardtraderId: "105273"
+    proposed: [mcmId, cardtraderId]
