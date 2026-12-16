@@ -228,11 +228,11 @@ func Verify(g *idfile.Game) []string {
 			}
 			storeIDs := 0
 			for idName, id := range p.Identifiers {
-				if !slices.Contains(idfile.IDNamesFor(g.Name), idName) {
+				if !slices.Contains(idfile.IDNames, idName) {
 					out = append(out, fmt.Sprintf("%s has unknown identifier %q", label, idName))
 					continue
 				}
-				n, err := idfile.NormIdentifier(g.Name, idName, id)
+				n, err := idfile.NormIdentifier(idName, id)
 				if err != nil || n != id {
 					out = append(out, fmt.Sprintf("%s has %s %q, which is not an id the files hold", label, idName, id))
 					continue
@@ -265,7 +265,7 @@ func Verify(g *idfile.Game) []string {
 			for _, s := range p.Proposed {
 				switch {
 				case magic: // already reported above; no store to check
-				case !slices.Contains(idfile.StoresFor(g.Name), s):
+				case !slices.Contains(idfile.Stores, s):
 					out = append(out, fmt.Sprintf("%s proposes unknown store %q", label, s))
 				case p.Identifiers[s] == "":
 					out = append(out, fmt.Sprintf("%s proposes %s but has no %s id", label, s, s))
@@ -312,8 +312,8 @@ func verifyLists(g *idfile.Game, owners map[string]map[string][]idfile.Ref) []st
 	for i, r := range g.Review {
 		review[i] = listRow{r.Store, r.ID, r.Reason}
 	}
-	out := verifyList(g.Name, "ignore.yaml", "ignored entry", ignore, owners)
-	out = append(out, verifyList(g.Name, "review.yaml", "review entry", review, owners)...)
+	out := verifyList("ignore.yaml", "ignored entry", ignore, owners)
+	out = append(out, verifyList("review.yaml", "review entry", review, owners)...)
 	both := map[[2]string]bool{}
 	for _, r := range review {
 		key := [2]string{r.store, r.id}
@@ -326,7 +326,7 @@ func verifyLists(g *idfile.Game, owners map[string]map[string][]idfile.Ref) []st
 }
 
 // verifyList checks one list file's entries against each other and the sets.
-func verifyList(game, file, what string, rows []listRow, owners map[string]map[string][]idfile.Ref) []string {
+func verifyList(file, what string, rows []listRow, owners map[string]map[string][]idfile.Ref) []string {
 	var out []string
 	seen := map[[2]string]int{} // store and id -> entries listing them
 	for _, r := range rows {
@@ -347,7 +347,7 @@ func verifyList(game, file, what string, rows []listRow, owners map[string]map[s
 		if len(missing) > 0 {
 			out = append(out, fmt.Sprintf("%s (store %q, id %q) lacks its %s", what, r.store, r.id, strings.Join(missing, ", ")))
 		}
-		if r.store != "" && !slices.Contains(idfile.StoresFor(game), r.store) {
+		if r.store != "" && !slices.Contains(idfile.Stores, r.store) {
 			out = append(out, fmt.Sprintf("%s (store %q, id %q) names an unknown store", what, r.store, r.id))
 			continue
 		}

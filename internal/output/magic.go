@@ -54,12 +54,12 @@ func BuildMagic(g *idfile.Game, products []datastore.MagicProduct) ([]byte, Magi
 			}
 			ids := g.Sets[code][name].Identifiers
 			norm := map[string]string{}
-			for _, idName := range idfile.IDNamesFor(g.Name) {
+			for _, idName := range idfile.IDNames {
 				id, ok := ids[idName]
 				if !ok {
 					continue
 				}
-				n, err := idfile.NormIdentifier(g.Name, idName, id)
+				n, err := idfile.NormIdentifier(idName, id)
 				if err != nil {
 					errs = append(errs, fmt.Sprintf("%s: %v", label(code, name), err))
 					continue
@@ -85,7 +85,7 @@ func BuildMagic(g *idfile.Game, products []datastore.MagicProduct) ([]byte, Magi
 				}
 			}
 			if len(norm) > 0 {
-				line, _, err := fields(g.Name, norm)
+				line, _, err := fields(norm)
 				if err != nil {
 					errs = append(errs, fmt.Sprintf("%s: %v", label(code, name), err))
 					continue

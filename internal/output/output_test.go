@@ -111,9 +111,6 @@ func TestBuildRefusesWhatItCannotWrite(t *testing.T) {
 		ids  map[string]string
 		want string
 	}{
-		{"zero", map[string]string{"mcmId": "0"}, `product "p" of set "A": mcmId`},
-		{"negative", map[string]string{"cardtraderId": "-3"}, `product "p" of set "A": cardtraderId`},
-		{"text", map[string]string{"mcmId": "x"}, `product "p" of set "A": mcmId`},
 		{"bad tcgplayer", map[string]string{"mcmId": "1", "tcgplayerProductId": "x"}, "tcgplayerProductId"},
 		{"padded", map[string]string{"csiId": " c"}, "csiId"},
 		{"unknown identifier", map[string]string{"bogusId": "1"}, `unknown identifier "bogusId"`},
