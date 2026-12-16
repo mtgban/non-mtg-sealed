@@ -42,6 +42,7 @@ products:
       mcmId: "830065"
       cardtraderId: "346032"
       scgId: "SLD-LOR-TRV-009-EN"
+      gamenerdzId: "308110"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Fabled Illumineer''s Trove Case':
     identifiers:

@@ -19,6 +19,7 @@ products:
     identifiers:
       tcgplayerProductId: "476452"
       mcmId: "692092"
+      gamenerdzId: "66338"
     proposed: [mcmId]
   Scarlet & Violet Booster Box Case:
     identifiers:

@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "532106"
       mcmId: "750069"
       cardtraderId: "289590"
+      gamenerdzId: "201702"
     proposed: [mcmId, cardtraderId]
   500 Years in the Future - Booster Box Case:
     identifiers:
@@ -17,6 +18,7 @@ products:
       tcgplayerProductId: "532104"
       mcmId: "750070"
       cardtraderId: "289593"
+      gamenerdzId: "354777"
     proposed: [mcmId, cardtraderId]
   500 Years in the Future - Sleeved Booster Pack:
     identifiers:

@@ -6,6 +6,7 @@ products:
       mcmId: "787719"
       cardtraderId: "302010"
       scgId: "SLD-LOR-BBX-006-EN"
+      gamenerdzId: "246363"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Azurite Sea Booster Box Case':
     identifiers:

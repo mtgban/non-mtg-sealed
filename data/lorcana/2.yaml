@@ -40,6 +40,7 @@ products:
       tcgplayerProductId: "529695"
       mcmId: "737313"
       cardtraderId: "272393"
+      gamenerdzId: "274042"
     proposed: [mcmId, cardtraderId]
   'Disney Lorcana: Rise of the Floodborn Sleeved Booster Pack Art Bundle [Set of 3]':
     identifiers:
@@ -72,4 +73,5 @@ products:
       tcgplayerProductId: "518862"
       mcmId: "737370"
       cardtraderId: "262792"
+      gamenerdzId: "175220"
     proposed: [mcmId, cardtraderId]

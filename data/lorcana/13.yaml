@@ -7,6 +7,7 @@ products:
       cardtraderId: "394860"
       scgId: "SLD-LOR-BBX-013-EN"
       miniaturemarketId: "019e0885f592731a94cd05ca4f3ebd18"
+      gamenerdzId: "355872"
     proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
   'Disney Lorcana: Attack of the Vine! Booster Box Case':
     identifiers:
@@ -27,6 +28,7 @@ products:
       mcmId: "898817"
       cardtraderId: "394866"
       scgId: "SLD-LOR-BUN-013-EN"
+      gamenerdzId: "360384"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Attack of the Vine! Illumineer''s Trove':
     identifiers:
@@ -34,6 +36,7 @@ products:
       mcmId: "888293"
       cardtraderId: "394861"
       scgId: "SLD-LOR-TRV-013-EN"
+      gamenerdzId: "355875"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Attack of the Vine! Illumineer''s Trove Case':
     identifiers:

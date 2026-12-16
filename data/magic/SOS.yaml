@@ -1,0 +1,11 @@
+code: SOS
+products:
+  Secrets of Strixhaven Play Booster Box:
+    identifiers:
+      gamenerdzId: "346636"
+  Secrets of Strixhaven Play Booster Pack:
+    identifiers:
+      gamenerdzId: "346645"
+  Secrets of Strixhaven Prerelease Packs Set of 5:
+    identifiers:
+      gamenerdzId: "346643"

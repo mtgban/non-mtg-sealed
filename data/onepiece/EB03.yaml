@@ -6,6 +6,7 @@ products:
       mcmId: "867331"
       cardtraderId: "358325"
       miniaturemarketId: "584f231a322964382b60d5d362e6650d"
+      gamenerdzId: "338289"
     proposed: [mcmId, cardtraderId, miniaturemarketId]
   'Extra Booster: One Piece Heroines Edition Box Case':
     identifiers:

@@ -63,4 +63,5 @@ products:
     identifiers:
       tcgplayerProductId: "655174"
       mcmId: "852855"
+      gamenerdzId: "329083"
     proposed: [mcmId]

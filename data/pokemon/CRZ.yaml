@@ -38,6 +38,7 @@ products:
       tcgplayerProductId: "453470"
       mcmId: "683009"
       cardtraderId: "229208"
+      gamenerdzId: "65312"
     proposed: [mcmId, cardtraderId]
   Crown Zenith Elite Trainer Box Case:
     identifiers:

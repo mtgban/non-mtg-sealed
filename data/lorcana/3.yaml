@@ -6,6 +6,7 @@ products:
       mcmId: "748253"
       cardtraderId: "272384"
       scgId: "SLD-LOR-BBX-003-EN"
+      gamenerdzId: "181087"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Into the Inklands Booster Box Case':
     identifiers:
@@ -29,6 +30,7 @@ products:
       mcmId: "748257"
       cardtraderId: "272388"
       scgId: "SLD-LOR-BXS-003-EN"
+      gamenerdzId: "326100"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Into the Inklands Illumineer''s Trove':
     identifiers:
@@ -77,4 +79,5 @@ products:
       tcgplayerProductId: "531529"
       mcmId: "748260"
       cardtraderId: "272391"
+      gamenerdzId: "181088"
     proposed: [mcmId, cardtraderId]

@@ -70,6 +70,7 @@ products:
       tcgplayerProductId: "623628"
       mcmId: "805580"
       cardtraderId: "316517"
+      gamenerdzId: "261836"
     proposed: [mcmId, cardtraderId]
   Journey Together Enhanced Booster Box Case:
     identifiers:

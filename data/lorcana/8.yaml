@@ -6,6 +6,7 @@ products:
       mcmId: "816985"
       cardtraderId: "326490"
       scgId: "SLD-LOR-BBX-008-EN"
+      gamenerdzId: "272371"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Reign of Jafar Booster Box Case':
     identifiers:
@@ -27,6 +28,7 @@ products:
       cardtraderId: "326491"
       scgId: "SLD-LOR-BXS-008-EN"
       miniaturemarketId: "e5f7d8e6aa01e73f96997a96ddf71796"
+      gamenerdzId: "307523"
     proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
   'Disney Lorcana: Reign of Jafar Illumineer''s Trove Case':
     identifiers:

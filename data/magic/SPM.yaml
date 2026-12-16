@@ -1,0 +1,11 @@
+code: SPM
+products:
+  Marvel's Spider-Man Bundle:
+    identifiers:
+      gamenerdzId: "303780"
+  Marvel's Spider-Man Collector Booster Box:
+    identifiers:
+      gamenerdzId: "303779"
+  Marvel's Spider-Man Scene Box:
+    identifiers:
+      gamenerdzId: "303781"

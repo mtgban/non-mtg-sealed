@@ -24,6 +24,7 @@ products:
     identifiers:
       tcgplayerProductId: "485832"
       mcmId: "733131"
+      gamenerdzId: "354776"
     proposed: [mcmId]
   Kingdoms of Intrigue - Dash Pack:
     identifiers:

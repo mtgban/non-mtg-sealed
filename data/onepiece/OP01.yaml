@@ -31,6 +31,7 @@ products:
     identifiers:
       tcgplayerProductId: "450085"
       mcmId: "691243"
+      gamenerdzId: "361315"
     proposed: [mcmId]
   Romance Dawn - Sleeved Booster Pack:
     identifiers:

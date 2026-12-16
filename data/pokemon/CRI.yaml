@@ -41,6 +41,7 @@ products:
     identifiers:
       tcgplayerProductId: "684454"
       mcmId: "877282"
+      gamenerdzId: "348280"
     proposed: [mcmId]
   Chaos Rising Build & Battle Display:
     identifiers:

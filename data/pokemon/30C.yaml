@@ -184,6 +184,7 @@ products:
       tcgplayerProductId: "704153"
       mcmId: "895553"
       cardtraderId: "399233"
+      gamenerdzId: "362041"
     proposed: [mcmId, cardtraderId]
   30th Celebration Poster Collection Case:
     identifiers:

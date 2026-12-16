@@ -31,6 +31,7 @@ products:
       tcgplayerProductId: "654160"
       mcmId: "846734"
       cardtraderId: "349986"
+      gamenerdzId: "329077"
     proposed: [mcmId, cardtraderId]
   Phantasmal Flames Booster Bundle Case:
     identifiers:
@@ -49,6 +50,7 @@ products:
       tcgplayerProductId: "662725"
       mcmId: "846742"
       cardtraderId: "350027"
+      gamenerdzId: "329107"
     proposed: [mcmId, cardtraderId]
   Phantasmal Flames Build & Battle Box Display:
     identifiers:
@@ -123,6 +125,7 @@ products:
       tcgplayerProductId: "654145"
       mcmId: "846730"
       cardtraderId: "359026"
+      gamenerdzId: "329078"
     proposed: [mcmId, cardtraderId]
   Phantasmal Flames Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:

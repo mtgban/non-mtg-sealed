@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "627674"
       mcmId: "826848"
       cardtraderId: "334711"
+      gamenerdzId: "306270"
     proposed: [mcmId, cardtraderId]
   'Starter Deck 25: BLUE Buggy Display':
     identifiers:

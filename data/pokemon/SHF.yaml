@@ -17,6 +17,7 @@ products:
       tcgplayerProductId: "228825"
       mcmId: "526080"
       cardtraderId: "151489"
+      gamenerdzId: "44360"
     proposed: [mcmId, cardtraderId]
   Shining Fates Collection [Shiny Boltund V]:
     identifiers:

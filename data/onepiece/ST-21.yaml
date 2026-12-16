@@ -4,6 +4,7 @@ products:
     identifiers:
       tcgplayerProductId: "606575"
       mcmId: "804909"
+      gamenerdzId: "267088"
     proposed: [mcmId]
   'Starter Deck EX: Gear 5 Bonus Pack':
     identifiers:

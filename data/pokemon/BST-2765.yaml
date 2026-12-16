@@ -16,6 +16,7 @@ products:
     identifiers:
       tcgplayerProductId: "229277"
       mcmId: "527430"
+      gamenerdzId: "44498"
     proposed: [mcmId]
   Battle Styles Booster Box Case:
     identifiers:

@@ -19,6 +19,7 @@ products:
       tcgplayerProductId: "606881"
       mcmId: "798948"
       cardtraderId: "310236"
+      gamenerdzId: "303661"
     proposed: [mcmId, cardtraderId]
   Prismatic Evolutions Accessory Pouch Special Collection Case:
     identifiers:
@@ -145,6 +146,7 @@ products:
       tcgplayerProductId: "593359"
       mcmId: "798946"
       cardtraderId: "310238"
+      gamenerdzId: "252666"
     proposed: [mcmId, cardtraderId]
   Prismatic Evolutions Poster Collection Case:
     identifiers:

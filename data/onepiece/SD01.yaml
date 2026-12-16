@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "694893"
       mcmId: "909945"
       cardtraderId: "408332"
+      gamenerdzId: "353360"
     proposed: [mcmId, cardtraderId]
   Set Sail Deck Set Display:
     identifiers:

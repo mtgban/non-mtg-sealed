@@ -17,6 +17,7 @@ products:
       cardtraderId: "401052"
       scgId: "SLD-LOR-BBX-014-EN"
       miniaturemarketId: "019fd2f1168873d98207f87362c66881"
+      gamenerdzId: "366158"
     proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
   'Disney Lorcana: Hyperia City Booster Box Case':
     identifiers:
@@ -31,6 +32,7 @@ products:
       mcmId: "902468"
       cardtraderId: "401053"
       miniaturemarketId: "019fd2f125e1707d8be0130107f7910e"
+      gamenerdzId: "366160"
     proposed: [mcmId, cardtraderId, miniaturemarketId]
   'Disney Lorcana: Hyperia City Gift Box - Beast':
     identifiers:
@@ -44,6 +46,7 @@ products:
       cardtraderId: "406653"
       scgId: "SLD-LOR-TRV-014-EN"
       miniaturemarketId: "019fd2f130df728996e5274ee98fa0e9"
+      gamenerdzId: "366161"
     proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
   'Disney Lorcana: Hyperia City Illumineer''s Trove Case':
     identifiers:

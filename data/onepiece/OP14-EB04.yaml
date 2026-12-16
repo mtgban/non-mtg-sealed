@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "666578"
       mcmId: "865598"
       cardtraderId: "364842"
+      gamenerdzId: "335026"
     proposed: [mcmId, cardtraderId]
   Double Pack Set Vol. 9 Display:
     identifiers:
@@ -36,6 +37,7 @@ products:
     identifiers:
       tcgplayerProductId: "666577"
       mcmId: "864451"
+      gamenerdzId: "335025"
     proposed: [mcmId]
   The Azure Sea's Seven Sleeved Booster Pack:
     identifiers:

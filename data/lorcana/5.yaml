@@ -15,6 +15,7 @@ products:
       mcmId: "774471"
       cardtraderId: "291169"
       scgId: "SLD-LOR-BBX-005-EN"
+      gamenerdzId: "243574"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Shimmering Skies Booster Box Case':
     identifiers:
@@ -74,4 +75,5 @@ products:
       tcgplayerProductId: "555147"
       mcmId: "774479"
       cardtraderId: "291174"
+      gamenerdzId: "353498"
     proposed: [mcmId, cardtraderId]

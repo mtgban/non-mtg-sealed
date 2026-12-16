@@ -20,6 +20,7 @@ products:
       tcgplayerProductId: "624679"
       mcmId: "818574"
       cardtraderId: "326985"
+      gamenerdzId: "303481"
     proposed: [mcmId, cardtraderId]
   Destined Rivals Booster Box Case:
     identifiers:
@@ -41,6 +42,7 @@ products:
       tcgplayerProductId: "624683"
       mcmId: "818570"
       cardtraderId: "326988"
+      gamenerdzId: "346015"
     proposed: [mcmId, cardtraderId]
   Destined Rivals Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -49,6 +51,7 @@ products:
     identifiers:
       tcgplayerProductId: "625677"
       mcmId: "818583"
+      gamenerdzId: "307680"
     proposed: [mcmId]
   Destined Rivals Build & Battle Box Display:
     identifiers:
@@ -60,6 +63,7 @@ products:
       tcgplayerProductId: "624676"
       mcmId: "818585"
       cardtraderId: "326997"
+      gamenerdzId: "303482"
     proposed: [mcmId, cardtraderId]
   Destined Rivals Elite Trainer Box Case:
     identifiers:
