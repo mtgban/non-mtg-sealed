@@ -959,10 +959,6 @@
   name: 'BP02: Sealed Play Battle Kit 2'
   reason: unknown card name
 - store: mcmId
-  id: "263283"
-  name: 'BP01: Sealed Play Battle Kit'
-  reason: the store's matching places it on "Sealed Play Battle Kit" (set "BP01"), as it does mcmId "265543"
-- store: mcmId
   id: "263686"
   name: Retro Pack Box
   reason: unknown card name
@@ -1041,15 +1037,15 @@
 - store: mcmId
   id: "265543"
   name: 'Battle Pack 2: War of the Giants Round 2 Sealed Play Battle Kit'
-  reason: the store's matching places it on "Sealed Play Battle Kit" (set "BP01"), as it does mcmId "263283"
+  reason: unknown card name
 - store: mcmId
   id: "266002"
   name: 'Battle Pack 2: War of the Giants - Round 2 Booster'
-  reason: subsumed by another listing
+  reason: unknown card name
 - store: mcmId
   id: "266003"
   name: 'Battle Pack 2: War of the Giants - Round 2 Booster Box'
-  reason: subsumed by another listing
+  reason: unknown card name
 - store: mcmId
   id: "266178"
   name: 'Structure Deck: Cyber Dragon Revolution'
@@ -1273,7 +1269,7 @@
 - store: mcmId
   id: "293030"
   name: 'The Dark Side of Dimensions Movie Pack: Gold Edition'
-  reason: subsumed by another listing
+  reason: unknown card name
 - store: mcmId
   id: "293174"
   name: OTS Tournament Pack 2 Booster
@@ -1541,7 +1537,7 @@
 - store: mcmId
   id: "361414"
   name: 'The Dark Side of Dimensions Movie Pack: Special Edition'
-  reason: subsumed by another listing
+  reason: unknown card name
 - store: mcmId
   id: "362591"
   name: Legendary Hero Decks
@@ -1605,7 +1601,7 @@
 - store: mcmId
   id: "390132"
   name: 2019 Gold Sarcophagus Tin Mega Pack Booster
-  reason: subsumed by another listing
+  reason: unknown card name
 - store: mcmId
   id: "392357"
   name: 2019 Gold Sarcophagus Tin Display
@@ -8119,10 +8115,6 @@
   name: Empty Premium Collection Tin
   reason: unknown card name
 - store: cardtraderId
-  id: "103849"
-  name: 'BP01: Sealed Play Battle Kit'
-  reason: the store's matching places it on "Sealed Play Battle Kit" (set "BP01"), as it does cardtraderId "103955"
-- store: cardtraderId
   id: "103852"
   name: Galactic Overlord Booster
   reason: unknown card name
@@ -8357,15 +8349,15 @@
 - store: cardtraderId
   id: "103953"
   name: 'Battle Pack 2: War of the Giants - Round 2 Booster'
-  reason: subsumed by another listing
+  reason: unknown card name
 - store: cardtraderId
   id: "103954"
   name: 'Battle Pack 2: War of the Giants - Round 2 Booster Box'
-  reason: subsumed by another listing
+  reason: unknown card name
 - store: cardtraderId
   id: "103955"
   name: 'Battle Pack 2: War of the Giants Round 2 Sealed Play Battle Kit'
-  reason: the store's matching places it on "Sealed Play Battle Kit" (set "BP01"), as it does cardtraderId "103849"
+  reason: unknown card name
 - store: cardtraderId
   id: "103956"
   name: Legacy of the Valiant Booster
@@ -8633,11 +8625,11 @@
 - store: cardtraderId
   id: "104103"
   name: 'The Dark Side of Dimensions Movie Pack: Gold Edition'
-  reason: subsumed by another listing
+  reason: unknown card name
 - store: cardtraderId
   id: "104105"
   name: 'The Dark Side of Dimensions Movie Pack: Special Edition'
-  reason: subsumed by another listing
+  reason: unknown card name
 - store: cardtraderId
   id: "104110"
   name: 'The Dark Side of Dimensions Movie Pack: 9-Pocket Binder'
@@ -8937,7 +8929,7 @@
 - store: cardtraderId
   id: "104397"
   name: 2019 Gold Sarcophagus Tin Mega Pack Booster
-  reason: subsumed by another listing
+  reason: unknown card name
 - store: cardtraderId
   id: "104399"
   name: 2019 Gold Sarcophagus Tin Display

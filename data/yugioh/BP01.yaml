@@ -21,3 +21,6 @@ products:
   Sealed Play Battle Kit:
     identifiers:
       tcgplayerProductId: "170302"
+      mcmId: "263283"
+      cardtraderId: "103849"
+    proposed: [mcmId, cardtraderId]

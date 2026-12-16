@@ -3,6 +3,10 @@ products:
   Maze of Machines Booster Box [1st Edition]:
     identifiers:
       tcgplayerProductId: "736727"
+      cardtraderId: "426446"
+    proposed: [cardtraderId]
   Maze of Machines Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "736728"
+      cardtraderId: "426447"
+    proposed: [cardtraderId]

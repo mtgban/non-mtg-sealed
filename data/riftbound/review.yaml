@@ -530,6 +530,10 @@
   id: "425313"
   name: Legacy Pre-Rift Kit
   reason: the store's matching places it on "Legacy - Pre-Rift Kit" (set "LGC"), as it does cardtraderId "425308", "425309", "425310", "425311", "425312"
+- store: cardtraderId
+  id: "426448"
+  name: Gift of the Rift Rune Pack
+  reason: unknown card name
 - store: scgId
   id: "SLD-RIFT-BXS-OGN-EN"
   name: 'Riftbound: League of Legends TCG - Origins Proving Grounds'

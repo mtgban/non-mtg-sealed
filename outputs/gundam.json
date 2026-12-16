@@ -35,17 +35,17 @@
     "Gundam Card Game Edition Beta Pack": {"tcgplayerProductId": "617437", "cardtraderId": "341530"}
   },
   "GD02": {
-    "Dual Impact Booster Box": {"tcgplayerProductId": "650748", "mcmId": "908779", "cardtraderId": "353541"},
+    "Dual Impact Booster Box": {"tcgplayerProductId": "650748", "mcmId": "908779", "cardtraderId": "353541", "miniaturemarketId": "735681c52dbe2b9e14893e3faed8a309"},
     "Dual Impact Booster Box Case": {"tcgplayerProductId": "650749", "mcmId": "909660", "cardtraderId": "366665"},
     "Dual Impact Booster Pack": {"tcgplayerProductId": "650747", "mcmId": "908772", "cardtraderId": "353542"}
   },
   "GD03": {
-    "Steel Requiem Booster Box": {"tcgplayerProductId": "662114", "mcmId": "908780", "cardtraderId": "359467"},
+    "Steel Requiem Booster Box": {"tcgplayerProductId": "662114", "mcmId": "908780", "cardtraderId": "359467", "miniaturemarketId": "77d33ac915b68bf8e8357f4ff58b75b2"},
     "Steel Requiem Booster Box Case": {"tcgplayerProductId": "662115", "mcmId": "909661", "cardtraderId": "366666"},
     "Steel Requiem Booster Pack": {"tcgplayerProductId": "662113", "mcmId": "908773", "cardtraderId": "359468"}
   },
   "GD04": {
-    "Phantom Aria Booster Box": {"tcgplayerProductId": "682302", "mcmId": "908781", "cardtraderId": "372286"},
+    "Phantom Aria Booster Box": {"tcgplayerProductId": "682302", "mcmId": "908781", "cardtraderId": "372286", "miniaturemarketId": "019a024381327125bdf87bce8545b8e2"},
     "Phantom Aria Booster Box Case": {"tcgplayerProductId": "682303", "mcmId": "909662", "cardtraderId": "372287"},
     "Phantom Aria Booster Pack": {"tcgplayerProductId": "682301", "mcmId": "908774", "cardtraderId": "372285"}
   },

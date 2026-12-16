@@ -608,6 +608,9 @@ products:
       mcmId: "888268"
       cardtraderId: "391167"
     proposed: [mcmId, cardtraderId]
+  Regional Participation Pack 2026 Vol. 2:
+    identifiers:
+      tcgplayerProductId: "738956"
   Round 1 Promotion Pack:
     identifiers:
       tcgplayerProductId: "708202"

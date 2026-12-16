@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "650748"
       mcmId: "908779"
       cardtraderId: "353541"
-    proposed: [mcmId, cardtraderId]
+      miniaturemarketId: "735681c52dbe2b9e14893e3faed8a309"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
   Dual Impact Booster Box Case:
     identifiers:
       tcgplayerProductId: "650749"

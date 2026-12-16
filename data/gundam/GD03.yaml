@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "662114"
       mcmId: "908780"
       cardtraderId: "359467"
-    proposed: [mcmId, cardtraderId]
+      miniaturemarketId: "77d33ac915b68bf8e8357f4ff58b75b2"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
   Steel Requiem Booster Box Case:
     identifiers:
       tcgplayerProductId: "662115"

@@ -111,7 +111,8 @@
   },
   "BP01": {
     "Battle Pack: Epic Dawn - Booster Box [1st Edition]": {"tcgplayerProductId": "215271", "mcmId": "254951", "cardtraderId": "103848"},
-    "Battle Pack: Epic Dawn - Booster Pack [1st Edition]": {"tcgplayerProductId": "215270", "mcmId": "254950", "cardtraderId": "103847"}
+    "Battle Pack: Epic Dawn - Booster Pack [1st Edition]": {"tcgplayerProductId": "215270", "mcmId": "254950", "cardtraderId": "103847"},
+    "Sealed Play Battle Kit": {"tcgplayerProductId": "170302", "mcmId": "263283", "cardtraderId": "103849"}
   },
   "BP02": {
     "Battle Pack 2: War of the Giants Booster Box": {"tcgplayerProductId": "91360", "mcmId": "262217", "cardtraderId": "103910"},
@@ -628,6 +629,10 @@
   "MYFI": {
     "Mystic Fighters Booster Box": {"tcgplayerProductId": "198516", "mcmId": "406949", "cardtraderId": "104428"},
     "Mystic Fighters Booster Pack": {"tcgplayerProductId": "198517", "mcmId": "406954", "cardtraderId": "104427"}
+  },
+  "MZMC": {
+    "Maze of Machines Booster Box [1st Edition]": {"tcgplayerProductId": "736727", "cardtraderId": "426446"},
+    "Maze of Machines Booster Pack [1st Edition]": {"tcgplayerProductId": "736728", "cardtraderId": "426447"}
   },
   "MZMI": {
     "Maze of Millennia Booster Box [1st Edition]": {"tcgplayerProductId": "517371", "mcmId": "737448", "cardtraderId": "272040"},

@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "682302"
       mcmId: "908781"
       cardtraderId: "372286"
-    proposed: [mcmId, cardtraderId]
+      miniaturemarketId: "019a024381327125bdf87bce8545b8e2"
+    proposed: [mcmId, cardtraderId, miniaturemarketId]
   Phantom Aria Booster Box Case:
     identifiers:
       tcgplayerProductId: "682303"
