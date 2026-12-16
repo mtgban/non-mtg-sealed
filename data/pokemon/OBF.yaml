@@ -19,6 +19,7 @@ products:
     identifiers:
       tcgplayerProductId: "501257"
       mcmId: "715465"
+      gamenerdzId: "88821"
     proposed: [mcmId]
   Obsidian Flames Booster Box Case:
     identifiers:

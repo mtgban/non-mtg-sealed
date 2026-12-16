@@ -22,6 +22,7 @@ products:
     identifiers:
       tcgplayerProductId: "515080"
       mcmId: "741105"
+      gamenerdzId: "179980"
     proposed: [mcmId]
   Wings of the Captain - Booster Box Case:
     identifiers:
@@ -33,6 +34,7 @@ products:
     identifiers:
       tcgplayerProductId: "515077"
       mcmId: "741104"
+      gamenerdzId: "179981"
     proposed: [mcmId]
   Wings of the Captain - Sleeved Booster Pack:
     identifiers:

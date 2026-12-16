@@ -1,0 +1,17 @@
+code: MSH
+products:
+  Marvel Super Heroes Beginner Box:
+    identifiers:
+      gamenerdzId: "346611"
+  Marvel Super Heroes Draft Night:
+    identifiers:
+      gamenerdzId: "346610"
+  Marvel Super Heroes Jumpstart Booster Box:
+    identifiers:
+      gamenerdzId: "346625"
+  Marvel Super Heroes Play Booster Pack:
+    identifiers:
+      gamenerdzId: "346707"
+  Marvel Super Heroes Prerelease Pack:
+    identifiers:
+      gamenerdzId: "346629"

@@ -21,6 +21,7 @@ products:
     identifiers:
       tcgplayerProductId: "620179"
       mcmId: "812459"
+      gamenerdzId: "354780"
     proposed: [mcmId]
   Double Pack Set Volume 7:
     identifiers:

@@ -38,6 +38,7 @@ products:
       tcgplayerProductId: "672391"
       mcmId: "864106"
       cardtraderId: "363644"
+      gamenerdzId: "345727"
     proposed: [mcmId, cardtraderId]
   Ascended Heroes First Partners Deluxe Pin Collection Case:
     identifiers:

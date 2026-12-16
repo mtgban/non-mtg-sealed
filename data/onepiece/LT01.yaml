@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "628478"
       mcmId: "852789"
       cardtraderId: "350031"
+      gamenerdzId: "329277"
     proposed: [mcmId, cardtraderId]
   Learn Together Deck Set Display:
     identifiers:

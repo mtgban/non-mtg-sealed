@@ -19,6 +19,7 @@ products:
     identifiers:
       tcgplayerProductId: "512821"
       mcmId: "728718"
+      gamenerdzId: "161676"
     proposed: [mcmId]
   Paradox Rift Booster Box Case:
     identifiers:
@@ -74,6 +75,7 @@ products:
   Paradox Rift Elite Trainer Boxes [Set of 2]:
     identifiers:
       tcgplayerProductId: "512834"
+      gamenerdzId: "262565"
   Paradox Rift Fun Pack:
     identifiers:
       tcgplayerProductId: "607504"

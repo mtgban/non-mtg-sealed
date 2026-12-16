@@ -19,6 +19,7 @@ products:
     identifiers:
       tcgplayerProductId: "543846"
       mcmId: "761219"
+      gamenerdzId: "197550"
     proposed: [mcmId]
   Twilight Masquerade Booster Box Case:
     identifiers:
@@ -54,6 +55,7 @@ products:
       tcgplayerProductId: "543845"
       mcmId: "761229"
       cardtraderId: "282006"
+      gamenerdzId: "197551"
     proposed: [mcmId, cardtraderId]
   Twilight Masquerade Elite Trainer Box Case:
     identifiers:

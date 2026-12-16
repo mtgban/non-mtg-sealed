@@ -10,6 +10,7 @@ products:
     identifiers:
       tcgplayerProductId: "586671"
       mcmId: "802153"
+      gamenerdzId: "262619"
     proposed: [mcmId]
   Royal Blood Booster Box Case:
     identifiers:

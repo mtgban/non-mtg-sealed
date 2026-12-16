@@ -158,6 +158,7 @@ products:
       tcgplayerProductId: "609597"
       mcmId: "807118"
       cardtraderId: "315107"
+      gamenerdzId: "256284"
     proposed: [mcmId, cardtraderId]
   Blooming Waters Premium Collection Case:
     identifiers:

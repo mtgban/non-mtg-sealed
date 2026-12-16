@@ -19,6 +19,7 @@ products:
       mcmId: "861850"
       cardtraderId: "360546"
       scgId: "SLD-LOR-PCK-011-EN"
+      gamenerdzId: "338304"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Winterspell Collection Starter Set - Stitch Edition':
     identifiers:

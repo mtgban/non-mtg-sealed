@@ -1,0 +1,11 @@
+code: FIN
+products:
+  Final Fantasy Collector Booster Pack:
+    identifiers:
+      gamenerdzId: "307893"
+  Final Fantasy Play Booster Box:
+    identifiers:
+      gamenerdzId: "266407"
+  Final Fantasy Prerelease Pack:
+    identifiers:
+      gamenerdzId: "266414"

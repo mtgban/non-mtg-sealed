@@ -222,6 +222,7 @@ products:
     identifiers:
       tcgplayerProductId: "516576"
       mcmId: "725585"
+      gamenerdzId: "161042"
     proposed: [mcmId]
   Charizard ex Premium Collection Case:
     identifiers:
@@ -240,6 +241,7 @@ products:
       tcgplayerProductId: "560625"
       mcmId: "779168"
       cardtraderId: "296435"
+      gamenerdzId: "244806"
     proposed: [mcmId, cardtraderId]
   Charizard ex Super-Premium Collection Case:
     identifiers:
@@ -433,6 +435,7 @@ products:
       tcgplayerProductId: "625952"
       mcmId: "819412"
       cardtraderId: "327133"
+      gamenerdzId: "307802"
     proposed: [mcmId, cardtraderId]
   Cyrus Premium Tournament Collection Box:
     identifiers:
@@ -714,6 +717,7 @@ products:
       tcgplayerProductId: "654593"
       mcmId: "845850"
       cardtraderId: "349039"
+      gamenerdzId: "335179"
     proposed: [mcmId, cardtraderId]
   Flareon VMAX Premium Collection:
     identifiers:
@@ -1795,6 +1799,7 @@ products:
   Paradox Destinies Tin [Set of 4]:
     identifiers:
       tcgplayerProductId: "562360"
+      gamenerdzId: "348321"
   Paradox Fury Premium Collection:
     identifiers:
       tcgplayerProductId: "575185"
@@ -2184,6 +2189,7 @@ products:
       tcgplayerProductId: "497380"
       mcmId: "703209"
       cardtraderId: "300063"
+      gamenerdzId: "68310"
     proposed: [mcmId, cardtraderId]
   'Pokemon TCG: Trainer''s Toolkit (2024)':
     identifiers:

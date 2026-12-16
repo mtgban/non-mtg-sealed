@@ -19,6 +19,7 @@ products:
     identifiers:
       tcgplayerProductId: "565606"
       mcmId: "784949"
+      gamenerdzId: "245954"
     proposed: [mcmId]
   Surging Sparks Booster Box Case:
     identifiers:
@@ -64,6 +65,7 @@ products:
       tcgplayerProductId: "565630"
       mcmId: "784963"
       cardtraderId: "299925"
+      gamenerdzId: "245956"
     proposed: [mcmId, cardtraderId]
   Surging Sparks Elite Trainer Box Case:
     identifiers:

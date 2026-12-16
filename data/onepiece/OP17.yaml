@@ -20,6 +20,7 @@ products:
       mcmId: "873067"
       cardtraderId: "399833"
       miniaturemarketId: "019cd43fbfde736bbaff8ff98f15648a"
+      gamenerdzId: "346674"
     proposed: [mcmId, cardtraderId, miniaturemarketId]
   The World's Strongest Warriors Booster Box Case:
     identifiers:

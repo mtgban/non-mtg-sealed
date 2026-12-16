@@ -24,6 +24,7 @@ products:
     identifiers:
       tcgplayerProductId: "607765"
       cardtraderId: "317171"
+      gamenerdzId: "261618"
     proposed: [cardtraderId]
   'Disney Lorcana: Archazia''s Island Gift Box Case':
     identifiers:
@@ -35,6 +36,7 @@ products:
       cardtraderId: "319818"
       scgId: "SLD-LOR-TRV-007-EN"
       miniaturemarketId: "109bba8f9608bf40529a4e30e3cbb68f"
+      gamenerdzId: "261617"
     proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
   'Disney Lorcana: Archazia''s Island Illumineer''s Trove Case':
     identifiers:

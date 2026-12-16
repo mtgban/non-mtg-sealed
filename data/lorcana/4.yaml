@@ -29,6 +29,7 @@ products:
       mcmId: "761836"
       cardtraderId: "282803"
       scgId: "SLD-LOR-TRV-004-EN"
+      gamenerdzId: "241662"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Ursula''s Return Illumineer''s Trove Case':
     identifiers:
@@ -68,4 +69,5 @@ products:
       mcmId: "761834"
       cardtraderId: "282801"
       scgId: "SLD-LOR-INT-004-SETOF2"
+      gamenerdzId: "197773"
     proposed: [mcmId, cardtraderId, scgId]

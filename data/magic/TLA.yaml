@@ -1,0 +1,11 @@
+code: TLA
+products:
+  'Avatar: The Last Airbender Collector Booster Box':
+    identifiers:
+      gamenerdzId: "308693"
+  'Avatar: The Last Airbender Collector Booster Pack':
+    identifiers:
+      gamenerdzId: "346602"
+  'Avatar: The Last Airbender Prerelease Packs Set of 5':
+    identifiers:
+      gamenerdzId: "308696"

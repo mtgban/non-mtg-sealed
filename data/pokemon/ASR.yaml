@@ -24,6 +24,7 @@ products:
       tcgplayerProductId: "265519"
       mcmId: "611352"
       cardtraderId: "208131"
+      gamenerdzId: "52713"
     proposed: [mcmId, cardtraderId]
   Astral Radiance Booster Box Case:
     identifiers:

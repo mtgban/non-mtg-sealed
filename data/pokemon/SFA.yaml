@@ -10,6 +10,7 @@ products:
       tcgplayerProductId: "553000"
       mcmId: "770967"
       cardtraderId: "287987"
+      gamenerdzId: "201784"
     proposed: [mcmId, cardtraderId]
   Kingambit Illustration Collection Case:
     identifiers:
@@ -55,6 +56,7 @@ products:
       tcgplayerProductId: "552999"
       mcmId: "770958"
       cardtraderId: "288001"
+      gamenerdzId: "183323"
     proposed: [mcmId, cardtraderId]
   Shrouded Fable Elite Trainer Box Case:
     identifiers:

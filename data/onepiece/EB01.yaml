@@ -15,4 +15,5 @@ products:
     identifiers:
       tcgplayerProductId: "521160"
       mcmId: "750064"
+      gamenerdzId: "364611"
     proposed: [mcmId]

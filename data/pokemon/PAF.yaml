@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "528771"
       mcmId: "745565"
       cardtraderId: "270253"
+      gamenerdzId: "175246"
     proposed: [mcmId, cardtraderId]
   Paldean Fates Booster Bundle Display:
     identifiers:
@@ -29,6 +30,7 @@ products:
       tcgplayerProductId: "528040"
       mcmId: "745548"
       cardtraderId: "270264"
+      gamenerdzId: "175241"
     proposed: [mcmId, cardtraderId]
   Paldean Fates Elite Trainer Box Case:
     identifiers:

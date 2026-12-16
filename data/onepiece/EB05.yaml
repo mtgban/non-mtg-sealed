@@ -19,6 +19,7 @@ products:
       mcmId: "884760"
       cardtraderId: "399839"
       miniaturemarketId: "019ffbf366d370729a48d37f39dacb87"
+      gamenerdzId: "353369"
     proposed: [mcmId, cardtraderId, miniaturemarketId]
   'Extra Booster: One Piece Heroines Edition Vol.2 - Sleeved Booster Pack':
     identifiers:

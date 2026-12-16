@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "627672"
       mcmId: "826847"
       cardtraderId: "334719"
+      gamenerdzId: "306269"
     proposed: [mcmId, cardtraderId]
   'Starter Deck 24: GREEN Jewelry Bonney Display':
     identifiers:
