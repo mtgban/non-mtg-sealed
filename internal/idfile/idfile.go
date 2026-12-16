@@ -23,7 +23,7 @@ import (
 )
 
 // Stores are the store id names a product may carry, in file order.
-var Stores = []string{"mcmId", "cardtraderId", "csiId", "scgId", "miniaturemarketId"}
+var Stores = []string{"mcmId", "cardtraderId", "csiId", "scgId", "miniaturemarketId", "gamenerdzId"}
 
 // TCGplayerID is the identifier name of a product's TCGplayer product id.
 const TCGplayerID = "tcgplayerProductId"
@@ -37,7 +37,7 @@ var IDNames = append([]string{TCGplayerID}, Stores...)
 const Magic = "magic"
 
 var (
-	magicStores  = []string{"cardKingdomId", "abuId", "hareruyaId", "mcmId", "cardtraderId", "csiId", "scgId", "miniaturemarketId"}
+	magicStores  = []string{"cardKingdomId", "abuId", "hareruyaId", "mcmId", "cardtraderId", "csiId", "scgId", "miniaturemarketId", "gamenerdzId"}
 	magicIDNames = append([]string{TCGplayerID}, magicStores...)
 )
 
@@ -163,7 +163,7 @@ const (
 // numericStore reports whether a store's ids are positive whole numbers.
 func numericStore(store string) bool {
 	switch store {
-	case "mcmId", "cardtraderId", "cardKingdomId", "abuId", "hareruyaId":
+	case "mcmId", "cardtraderId", "cardKingdomId", "abuId", "hareruyaId", "gamenerdzId":
 		return true
 	}
 	return false

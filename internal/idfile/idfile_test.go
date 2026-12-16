@@ -684,7 +684,7 @@ func TestSlug(t *testing.T) {
 }
 
 func TestIDNames(t *testing.T) {
-	want := []string{"tcgplayerProductId", "mcmId", "cardtraderId", "csiId", "scgId", "miniaturemarketId"}
+	want := []string{"tcgplayerProductId", "mcmId", "cardtraderId", "csiId", "scgId", "miniaturemarketId", "gamenerdzId"}
 	if !slices.Equal(IDNames, want) {
 		t.Fatalf("IDNames = %v", IDNames)
 	}
@@ -1010,7 +1010,7 @@ func TestStoresFor(t *testing.T) {
 	if !slices.Equal(StoresFor("lorcana"), Stores) || !slices.Equal(IDNamesFor("lorcana"), IDNames) {
 		t.Error("another game's names changed")
 	}
-	want := []string{"tcgplayerProductId", "cardKingdomId", "abuId", "hareruyaId", "mcmId", "cardtraderId", "csiId", "scgId", "miniaturemarketId"}
+	want := []string{"tcgplayerProductId", "cardKingdomId", "abuId", "hareruyaId", "mcmId", "cardtraderId", "csiId", "scgId", "miniaturemarketId", "gamenerdzId"}
 	if !slices.Equal(IDNamesFor(Magic), want) || !slices.Equal(StoresFor(Magic), want[1:]) {
 		t.Errorf("magic names = %v", IDNamesFor(Magic))
 	}

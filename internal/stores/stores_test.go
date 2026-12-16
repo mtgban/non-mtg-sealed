@@ -39,8 +39,10 @@ func TestAllMatchesContract(t *testing.T) {
 			t.Errorf("%s has no Match", s.IDName)
 		}
 	}
-	if !slices.Equal(names, idfile.Stores) {
-		t.Errorf("stores = %v, want %v", names, idfile.Stores)
+	byHand := []string{"gamenerdzId"}
+	daily := slices.DeleteFunc(slices.Clone(idfile.Stores), func(name string) bool { return slices.Contains(byHand, name) })
+	if !slices.Equal(names, daily) {
+		t.Errorf("stores = %v, want %v", names, daily)
 	}
 }
 
@@ -265,7 +267,7 @@ func TestWithoutStoreIDsStopsOnWriteError(t *testing.T) {
 }
 
 // allIDs carries every store's id beside the TCGplayer id.
-const allIDs = `"externalLinks":{"tcgPlayerId":600001},"identifiers":{"tcgplayerProductId":"600001","mcmId":"7","cardtraderId":"501","csiId":"C1","scgId":"S1","miniaturemarketId":"M1"}`
+const allIDs = `"externalLinks":{"tcgPlayerId":600001},"identifiers":{"tcgplayerProductId":"600001","mcmId":"7","cardtraderId":"501","csiId":"C1","scgId":"S1","miniaturemarketId":"M1","gamenerdzId":"901"}`
 
 // riftboundLoadable and lorcanaLoadable are the least each game's loader
 // accepts: a set, a card and a sealed product.

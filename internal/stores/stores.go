@@ -44,7 +44,8 @@ const (
 	scgAPIKeyVar       = "SCG_API_KEY"
 )
 
-// All lists every store, in idfile.Stores order.
+// All lists every store asked daily, in idfile.Stores order. A name of
+// idfile.Stores missing here has its ids kept by hand.
 var All = []Store{
 	{
 		IDName:   "mcmId",
