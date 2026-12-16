@@ -121,6 +121,19 @@ type Game struct {
 	Review []Review
 }
 
+// Clone copies g deep enough that replacing a product, an entry or a list in
+// the copy leaves g as it is.
+func (g *Game) Clone() *Game {
+	out := *g
+	out.Sets = make(map[string]map[string]Product, len(g.Sets))
+	for code, products := range g.Sets {
+		out.Sets[code] = maps.Clone(products)
+	}
+	out.Ignore = slices.Clone(g.Ignore)
+	out.Review = slices.Clone(g.Review)
+	return &out
+}
+
 // Find answers the product holding id under idName, anywhere in the game.
 // Should several hold it, the first by set code then name answers.
 func (g *Game) Find(idName, id string) (setCode, name string, ok bool) {

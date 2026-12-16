@@ -856,3 +856,26 @@ func TestShortPullCountsOnlyProducts(t *testing.T) {
 		t.Errorf("the review and ignore rows were counted: %v", err)
 	}
 }
+
+func TestTooMany(t *testing.T) {
+	for _, c := range []struct {
+		known, proposed, withdrawn int
+		many                       bool
+	}{
+		{0, 500, 0, false}, // a new store's first run
+		{19, 51, 0, false},
+		{20, 50, 0, false},
+		{20, 51, 0, true},
+		{10, 0, 5, false}, // half the ids, but few
+		{10, 0, 6, true},
+		{60, 0, 6, false},
+		{59, 0, 6, true},
+		{400, 0, 25, false},
+		{400, 0, 26, true},
+	} {
+		err := TooMany(known(c.known), "mcmId", Stats{Proposed: c.proposed, Withdrawn: c.withdrawn})
+		if (err != nil) != c.many {
+			t.Errorf("%d known, %d proposed, %d withdrawn: err = %v, want too many %v", c.known, c.proposed, c.withdrawn, err, c.many)
+		}
+	}
+}

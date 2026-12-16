@@ -17,6 +17,10 @@ on:
         description: Percent of a store's known ids a pull must show (0 to 100), or empty for the default
         type: string
         default: ""
+      allow:
+        description: A store (mcmId, cardtraderId, ...) to let past the limits on one run's changes; needs a game
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -51,7 +55,12 @@ jobs:
       - id: select
         env:
           SELECTED: ${{ inputs.game }}
+          ALLOW: ${{ inputs.allow }}
         run: |
+          if [ -n "$ALLOW" ] && [ -z "$SELECTED" ]; then
+            echo "::error::allow needs a game: it lets one store past the limits in that game alone"
+            exit 1
+          fi
           games='["riftbound","lorcana","onepiece","yugioh","fleshandblood","pokemon","gundam","palworld"]'
           if [ -z "$SELECTED" ]; then
             selection=$games
@@ -118,6 +127,7 @@ jobs:
         env:
           GAME: ${{ matrix.game }}
           FLOOR: ${{ inputs.floor }}
+          ALLOW: ${{ inputs.allow }}
           CARDTRADER_TOKEN_BEARER: ${{ secrets.CARDTRADER_TOKEN_BEARER }}
           SCG_API_KEY: ${{ secrets.SCG_API_KEY }}
         run: |
@@ -125,6 +135,9 @@ jobs:
           args=(-game "$GAME" -datastore "$GAME.json")
           if [ -n "${FLOOR:-}" ]; then
             args+=(-floor "$FLOOR")
+          fi
+          if [ -n "${ALLOW:-}" ]; then
+            args+=(-allow "$ALLOW")
           fi
           code=0
           ./sealedids propose "${args[@]}" || code=$?

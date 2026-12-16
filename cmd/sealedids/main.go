@@ -283,11 +283,16 @@ func proposeIDs(args []string, stdout, stderr io.Writer) int {
 	data := set.String("data", "data", "the directory holding each game's set files")
 	only := set.String("stores", "", "a comma list of the stores to ask, by id name (default: every store with the game)")
 	floor := set.Int("floor", propose.DefaultFloor, "the percent of a complete store's ids on products its catalog must mention, 0 for no check")
+	allow := set.String("allow", "", "a store, by id name, to let past the limits on one run's changes")
 	if code := parseFlags(set, args, stderr, game, datastore.Games); code >= 0 {
 		return code
 	}
 	if *store == "" {
 		fmt.Fprintln(stderr, "sealedids: propose needs -datastore")
+		return 2
+	}
+	if *allow != "" && !slices.Contains(idfile.Stores, *allow) {
+		fmt.Fprintf(stderr, "sealedids: -allow: unknown store %q, want one of %v\n", *allow, idfile.Stores)
 		return 2
 	}
 	if *floor < 0 || *floor > 100 {
@@ -339,7 +344,14 @@ func proposeIDs(args []string, stdout, stderr io.Writer) int {
 					continue
 				}
 			}
-			st := propose.Apply(g, s.IDName, answers, absent)
+			next := g.Clone()
+			st := propose.Apply(next, s.IDName, answers, absent)
+			if err := propose.TooMany(g, s.IDName, st); err != nil && s.IDName != *allow {
+				fmt.Fprintf(stderr, "sealedids: %s failed: %v\n", s.IDName, err)
+				failed = true
+				continue
+			}
+			g = next
 			fmt.Fprintf(stdout, "%s: %d answers, %d proposed, %d known, %d in review, %d withdrawn, %d unwritable\n",
 				s.IDName, len(matches), st.Proposed, st.Known, st.Reviewed, st.Withdrawn, st.Unwritable)
 		}

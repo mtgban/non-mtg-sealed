@@ -166,13 +166,15 @@ written. A
   }
   ```
 
-- `sealedids propose -datastore file.json [-stores mcmId,csiId] [-floor 75]`
+- `sealedids propose -datastore file.json [-stores mcmId,csiId] [-floor 75]
+  [-allow mcmId]`
   syncs the files to the datastore as `validate -datastore` does, then asks
   each store for its whole sealed catalog and writes what it can place.
   `-stores` names the stores to ask (a list that names none is a usage
   error); by default every store that sells the game is asked. `-floor` is
   the short-pull line, a percent from 0 to 100, 0 turning the check off;
-  anything else is a usage error. See "Proposing" below.
+  anything else is a usage error. `-allow` lets one store past the limits on
+  what a run may change. See "Proposing" below.
 - `sealedids associate [-store mcmId] [-datastore file.json]` walks
   `review.yaml` and lets a person settle each entry at the keyboard.
   `-store` names the one store to walk (by default every store). See
@@ -221,6 +223,14 @@ what the run takes back. The same can be done on a machine that has the
 game's datastore and the store's credential:
 `propose -datastore <game's datastore> -stores <store> -floor <lower>`,
 then `build` and commit.
+
+A store also counts as failed when one run would change too much of what it
+holds in a game, which is likelier a fault in the matching than a busy day:
+taking back more than 25 ids, or more than 10% of its ids and more than 5;
+or adding more than 50 once it holds 20 or more, so a new store's first run
+is not held to it. The run fails every day until someone looks. If the
+changes are right, run `sync` by hand for that game with its `allow` input
+set to the store's id name (`propose -allow <store>` on a machine).
 
 A product holds one id per store, so an id is written only where it is the
 store's one answer for a product that has no id of that store. What it does

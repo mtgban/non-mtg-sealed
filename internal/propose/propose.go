@@ -279,14 +279,7 @@ const (
 // ShortPull reports answers that mention under floor percent of store's
 // ids on products, a sign the catalog came back short; floor 0 checks nothing.
 func ShortPull(g *idfile.Game, store string, answers []Answer, floor int) error {
-	held := map[string]bool{}
-	for _, products := range g.Sets {
-		for _, p := range products {
-			if id := p.Identifiers[store]; id != "" {
-				held[id] = true
-			}
-		}
-	}
+	held := heldIDs(g, store)
 	seen := map[string]bool{}
 	for _, a := range answers {
 		id, err := idfile.NormID(g.Name, store, a.StoreID)
@@ -299,6 +292,42 @@ func ShortPull(g *idfile.Game, store string, answers []Answer, floor int) error 
 	}
 	return fmt.Errorf("the catalog mentions %d of the %d %s ids on products, under %d%%, so it looks short",
 		len(seen), len(held), store, floor)
+}
+
+// The most one run may change of a store's ids in a game. A day's catalog
+// moves a few; more at once is likelier a fault in the matching.
+const (
+	maxAdded     = 50
+	maxTaken     = 25
+	maxTakenPart = 10 // percent of the ids held, past minTaken
+	minTaken     = 5
+)
+
+// TooMany reports a run whose st changes more of store's ids than a day's
+// catalog does; g is the game before it. A store holding fewer than minKnown
+// ids may add any number, as a new store's first run does.
+func TooMany(g *idfile.Game, store string, st Stats) error {
+	held := len(heldIDs(g, store))
+	if st.Withdrawn > maxTaken || (st.Withdrawn > minTaken && st.Withdrawn*100 > held*maxTakenPart) {
+		return fmt.Errorf("it would take back %d of its %d ids, too many for one run", st.Withdrawn, held)
+	}
+	if held >= minKnown && st.Proposed > maxAdded {
+		return fmt.Errorf("it would add %d ids to its %d, too many for one run", st.Proposed, held)
+	}
+	return nil
+}
+
+// heldIDs are store's ids on the products of g.
+func heldIDs(g *idfile.Game, store string) map[string]bool {
+	held := map[string]bool{}
+	for _, products := range g.Sets {
+		for _, p := range products {
+			if id := p.Identifiers[store]; id != "" {
+				held[id] = true
+			}
+		}
+	}
+	return held
 }
 
 // distinct sorts one id's outcomes and keeps one per decision, so the

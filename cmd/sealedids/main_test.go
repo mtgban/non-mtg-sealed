@@ -598,6 +598,7 @@ func TestProposeUsage(t *testing.T) {
 		{"propose", "-game", "pokemon", "-datastore", ds, "-floor", "101"},
 		{"propose", "-game", "pokemon", "-datastore", ds, "-floor", "75%"},
 		{"propose", "-game", "pokemon", "-datastore", ds, "-floor", ""},
+		{"propose", "-game", "pokemon", "-datastore", ds, "-allow", "scgsId"},
 	} {
 		var stdout, stderr bytes.Buffer
 		got := run(append(args, "-data", filepath.Join(root, "data")), &stdout, &stderr)
@@ -682,6 +683,79 @@ func TestProposeShortPull(t *testing.T) {
 			}
 			if !maps.Equal(before, snapshot(t, dir)) {
 				t.Error("a short pull changed the files")
+			}
+		})
+	}
+}
+
+// A store that would take back too much changes nothing and fails the run,
+// the other stores are saved, and -allow lets the named one through.
+func TestProposeTooMany(t *testing.T) {
+	const products = 12
+	var sealed []string
+	for id := 1; id <= products; id++ {
+		sealed = append(sealed, fmt.Sprintf(`{"id":"sv1-%d","name":"Box %d","setCode":"SV1","image":"x","externalLinks":{"tcgPlayerId":%d}}`, id, id, id))
+	}
+	full := strings.Replace(pokemonFull, `"sealed":[`, `"sealed":[`+strings.Join(sealed, ",")+",", 1)
+	for _, c := range []struct {
+		allow []string
+		code  int
+		kept  int
+	}{
+		{nil, 1, products},
+		{[]string{"-allow", "csiId"}, 1, products},
+		{[]string{"-allow", "mcmId"}, 0, products - 6},
+	} {
+		t.Run(fmt.Sprint(c.allow), func(t *testing.T) {
+			root := t.TempDir()
+			data := filepath.Join(root, "data")
+			dir := filepath.Join(data, "pokemon")
+			ds := filepath.Join(root, "ds.json")
+			writeFile(t, ds, full)
+			g := &idfile.Game{Sets: sets{"SV1": {}}}
+			for id := 1; id <= products; id++ {
+				g.Sets["SV1"][fmt.Sprintf("Box %d", id)] = idfile.Product{
+					Identifiers: ids("tcgplayerProductId", strconv.Itoa(id), "mcmId", strconv.Itoa(id)),
+					Proposed:    []string{"mcmId"},
+				}
+			}
+			if err := g.Save(dir); err != nil {
+				t.Fatal(err)
+			}
+			withStores(t, []stores.Store{
+				fakeStore("mcmId", false, func() []mtgban.SealedMatch {
+					var out []mtgban.SealedMatch
+					for id := 1; id <= 6; id++ {
+						out = append(out, mtgban.SealedMatch{StoreID: strconv.Itoa(id), Name: "Box", Via: mtgban.SealedRefused, Reason: "no match"})
+					}
+					return out
+				}),
+				fakeStore("csiId", false, func() []mtgban.SealedMatch {
+					return []mtgban.SealedMatch{{StoreID: "c1", Name: "ETB", UUID: "sv1-500", Via: mtgban.SealedByName}}
+				}),
+			})
+			var stdout, stderr bytes.Buffer
+			if got := run(proposeArgs(ds, data, c.allow...), &stdout, &stderr); got != c.code {
+				t.Errorf("exit %d, want %d; stderr %q", got, c.code, stderr.String())
+			}
+			if tripped := strings.Contains(stderr.String(), "take back 6 of its 12"); tripped != (c.code == 1) {
+				t.Errorf("stderr %q", stderr.String())
+			}
+			g, err := idfile.Load(dir)
+			if err != nil {
+				t.Fatal(err)
+			}
+			kept := 0
+			for _, p := range g.Sets["SV1"] {
+				if p.Identifiers["mcmId"] != "" {
+					kept++
+				}
+			}
+			if kept != c.kept || len(g.Review) != products-c.kept {
+				t.Errorf("%d mcmIds kept, %d in review, want %d and %d", kept, len(g.Review), c.kept, products-c.kept)
+			}
+			if g.Sets["SV1"]["Elite Trainer Box"].Identifiers["csiId"] != "c1" {
+				t.Error("the other store's id was not saved")
 			}
 		})
 	}
