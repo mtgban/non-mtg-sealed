@@ -230,7 +230,8 @@ products:
       tcgplayerProductId: "704191"
       mcmId: "895578"
       cardtraderId: "399238"
-    proposed: [mcmId, cardtraderId]
+      gamenerdzId: "362033"
+    proposed: [mcmId, cardtraderId, gamenerdzId]
   30th Celebration ex Box Case:
     identifiers:
       tcgplayerProductId: "709037"

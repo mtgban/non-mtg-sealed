@@ -29,7 +29,8 @@ products:
       tcgplayerProductId: "229276"
       mcmId: "527435"
       cardtraderId: "151640"
-    proposed: [mcmId, cardtraderId]
+      gamenerdzId: "44502"
+    proposed: [mcmId, cardtraderId, gamenerdzId]
   Battle Styles Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "265321"

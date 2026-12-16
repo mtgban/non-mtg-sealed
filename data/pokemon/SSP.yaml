@@ -44,7 +44,8 @@ products:
       tcgplayerProductId: "565604"
       mcmId: "784945"
       cardtraderId: "299915"
-    proposed: [mcmId, cardtraderId]
+      gamenerdzId: "269287"
+    proposed: [mcmId, cardtraderId, gamenerdzId]
   Surging Sparks Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "565605"

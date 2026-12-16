@@ -14,7 +14,8 @@ products:
       tcgplayerProductId: "453466"
       mcmId: "683006"
       cardtraderId: "230065"
-    proposed: [mcmId, cardtraderId]
+      gamenerdzId: "88890"
+    proposed: [mcmId, cardtraderId, gamenerdzId]
   Crown Zenith Collection Case:
     identifiers:
       tcgplayerProductId: "490542"

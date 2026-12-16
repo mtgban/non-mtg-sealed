@@ -48,7 +48,8 @@ products:
     identifiers:
       tcgplayerProductId: "610954"
       mcmId: "805591"
-    proposed: [mcmId]
+      gamenerdzId: "272318"
+    proposed: [mcmId, gamenerdzId]
   Journey Together Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "629568"

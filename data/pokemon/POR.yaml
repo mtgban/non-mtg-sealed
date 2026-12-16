@@ -34,7 +34,8 @@ products:
       tcgplayerProductId: "672398"
       mcmId: "865410"
       cardtraderId: "367211"
-    proposed: [mcmId, cardtraderId]
+      gamenerdzId: "349163"
+    proposed: [mcmId, cardtraderId, gamenerdzId]
   Perfect Order Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "672399"

@@ -238,7 +238,8 @@ products:
       mcmId: "807398"
       cardtraderId: "320533"
       csiId: "412480"
-    proposed: [mcmId, cardtraderId, csiId]
+      gamenerdzId: "308126"
+    proposed: [mcmId, cardtraderId, csiId, gamenerdzId]
   Charizard ex Special Collection Case:
     identifiers:
       tcgplayerProductId: "639446"
@@ -1224,7 +1225,8 @@ products:
       tcgplayerProductId: "684106"
       mcmId: "877299"
       cardtraderId: "399229"
-    proposed: [mcmId, cardtraderId]
+      gamenerdzId: "348275"
+    proposed: [mcmId, cardtraderId, gamenerdzId]
   League Battle Deck [Miraidon ex]:
     identifiers:
       tcgplayerProductId: "516580"
@@ -1484,7 +1486,8 @@ products:
       mcmId: "846718"
       cardtraderId: "352969"
       csiId: "425001"
-    proposed: [mcmId, cardtraderId, csiId]
+      gamenerdzId: "329081"
+    proposed: [mcmId, cardtraderId, csiId, gamenerdzId]
   Mega Charizard X ex Ultra Premium Collection Case:
     identifiers:
       tcgplayerProductId: "664895"
@@ -1560,6 +1563,8 @@ products:
   Mega Rayquaza ex Premium Tournament Collection:
     identifiers:
       tcgplayerProductId: "739092"
+      mcmId: "920176"
+    proposed: [mcmId]
   Mega Venusaur ex Premium Collection:
     identifiers:
       tcgplayerProductId: "654212"

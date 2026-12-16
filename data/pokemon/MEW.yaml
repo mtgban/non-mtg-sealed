@@ -31,7 +31,8 @@ products:
       tcgplayerProductId: "504467"
       mcmId: "719694"
       cardtraderId: "258625"
-    proposed: [mcmId, cardtraderId]
+      gamenerdzId: "361358"
+    proposed: [mcmId, cardtraderId, gamenerdzId]
   151 Collection Alakazam ex Case:
     identifiers:
       tcgplayerProductId: "518781"

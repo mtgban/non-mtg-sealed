@@ -37,7 +37,8 @@ products:
       tcgplayerProductId: "644352"
       mcmId: "834829"
       cardtraderId: "341937"
-    proposed: [mcmId, cardtraderId]
+      gamenerdzId: "330968"
+    proposed: [mcmId, cardtraderId, gamenerdzId]
   Mega Evolution Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "657875"
