@@ -57,12 +57,13 @@ products:
 - `identifiers` holds one id per name, always a quoted string, in this
   order: `tcgplayerProductId`, then the stores `mcmId` (Cardmarket),
   `cardtraderId` (CardTrader), `csiId` (CoolStuffInc), `scgId`
-  (StarCityGames) and `miniaturemarketId` (Miniature Market).
-  `tcgplayerProductId` is the product's one TCGplayer identifier, not a
-  store. It, `mcmId` and `cardtraderId` are positive whole numbers; the
-  other three are free text, never empty and with no space around them. A
-  store has at most one id on a product. A different print run or another
-  language is a different product.
+  (StarCityGames), `miniaturemarketId` (Miniature Market) and `gamenerdzId`
+  (Game Nerdz). `tcgplayerProductId` is the product's one TCGplayer
+  identifier, not a store. It, `mcmId`, `cardtraderId` and `gamenerdzId` are
+  positive whole numbers; the other three are free text, never empty and
+  with no space around them. A store has at most one id on a product. A
+  different print run or another language is a different product. Game
+  Nerdz's ids are kept by hand: `propose` does not ask that store.
 - One store id sits on at most one product of a game, and so does one
   `tcgplayerProductId`.
 - A product with a `tcgplayerProductId` came from the datastore:
