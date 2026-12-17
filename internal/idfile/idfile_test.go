@@ -693,6 +693,7 @@ func TestParseStoresRefuses(t *testing.T) {
 	for name, more := range map[string]string{
 		"no scraper":         "- id: bId\n",
 		"no id":              "- scraper: b_sealed\n",
+		"not a sealed store": "- id: bId\n  scraper: b\n",
 		"an id twice":        "- id: aId\n  scraper: b_sealed\n",
 		"a scraper twice":    "- id: bId\n  scraper: a_sealed\n",
 		"the TCGplayer id":   "- id: tcgplayerProductId\n  scraper: b_sealed\n",
