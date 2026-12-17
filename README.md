@@ -49,8 +49,10 @@ Add two lines to `stores.yaml`:
 ```
 
 `id` is the name the store's ids go under, the one its scraper reads from a
-product's identifiers. `scraper` is the scraper's name in bantool, which must
-publish the store's own product id as each entry's `original_id`. The same
+product's identifiers. `scraper` is the scraper's name in bantool. It ends in
+`_sealed`, as `sync` downloads the prices of those scrapers only, and it must
+publish the store's own product id as each entry's `original_id`; go-mtgban's
+`AGENTS.md`, "Adding a sealed scraper", says what else it has to do. The same
 list serves every game: a game the scraper does not run for has no prices
 from it, and nothing happens there. The files write ids in the order of the
 list, so add a store at its end.

@@ -56,7 +56,7 @@ func mustParseStores(data []byte) []Store {
 }
 
 // parseStores reads a stores.yaml, refusing an entry that lacks either name
-// or repeats one.
+// or repeats one, and a scraper whose prices sync does not download.
 func parseStores(data []byte) ([]Store, error) {
 	var list []Store
 	if err := decodeStrict(data, &list); err != nil {
@@ -66,6 +66,9 @@ func parseStores(data []byte) ([]Store, error) {
 	for _, s := range list {
 		if s.ID == "" || s.Scraper == "" {
 			return nil, fmt.Errorf("entry %q needs both an id and a scraper", s.ID+s.Scraper)
+		}
+		if !strings.HasSuffix(s.Scraper, "_sealed") {
+			return nil, fmt.Errorf("scraper %q does not end in _sealed", s.Scraper)
 		}
 		for _, name := range []string{s.ID, s.Scraper} {
 			if seen[name] {
