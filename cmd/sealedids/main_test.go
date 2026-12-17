@@ -846,15 +846,65 @@ func TestValidateMagicRefusesADatastore(t *testing.T) {
 	}
 }
 
-func TestProposeRefusesMagic(t *testing.T) {
+func TestMagicNeedsADatastore(t *testing.T) {
 	for _, args := range [][]string{
-		{"propose", "-game", "magic", "-datastore", "x"},
+		{"propose", "-game", "magic", "-prices", "x"},
 		{"associate", "-game", "magic"},
 	} {
 		var stdout, stderr bytes.Buffer
-		if got := run(args, &stdout, &stderr); got != 2 {
-			t.Errorf("%v: exit %d, want 2", args, got)
+		if got := run(args, &stdout, &stderr); got != 2 || !strings.Contains(stderr.String(), "-datastore") {
+			t.Errorf("%v: exit %d, stderr %q", args, got, stderr.String())
 		}
+	}
+}
+
+// TestMagicProposeBuildAssociate takes Magic's ids from prices to output: one
+// is proposed, one MTGJSON has is left out, and two on one product are settled
+// by hand.
+func TestMagicProposeBuildAssociate(t *testing.T) {
+	root := t.TempDir()
+	data, store := filepath.Join(root, "data"), filepath.Join(root, "AllPrintings.json")
+	writeFile(t, store, `{"data":{"DSK":{"sealedProduct":[`+
+		`{"name":"Duskmourn Booster Box","uuid":"u1","identifiers":{"csiId":"5"}},`+
+		`{"name":"Duskmourn Bundle","uuid":"u2"},{"name":"Duskmourn Gift Bundle","uuid":"u3"}]}}}`)
+	for scraper, body := range map[string]string{
+		"coolstuffinc_sealed": `{"inventory":{"u1":[{"original_id":"5"}]}}`,
+		"gamenerdz_sealed":    `{"inventory":{"u1":[{"original_id":"70"}],"u2":[{"original_id":"71"},{"original_id":"72"}]}}`,
+	} {
+		dir := filepath.Join(root, "prices", scraper, "retail")
+		if err := os.MkdirAll(dir, 0o755); err != nil {
+			t.Fatal(err)
+		}
+		writeFile(t, filepath.Join(dir, "X.json"), body)
+	}
+	step := func(stdin string, args ...string) string {
+		t.Helper()
+		var stdout, stderr bytes.Buffer
+		args = append(args, "-game", "magic", "-data", data, "-datastore", store)
+		if code := runIn(args, strings.NewReader(stdin), &stdout, &stderr); code != 0 {
+			t.Fatalf("%v: exit %d, stderr %q", args, code, stderr.String())
+		}
+		return stdout.String()
+	}
+	out := step("", "propose", "-prices", filepath.Join(root, "prices"))
+	for _, want := range []string{"csiId: 0 proposed, 0 known, 0 new", "gamenerdzId: 1 proposed, 0 known, 2 new"} {
+		if !strings.Contains(out, want) {
+			t.Errorf("stdout %q lacks %q", out, want)
+		}
+	}
+	// Both entries are settled: a product made here is refused, then one id
+	// goes on a product no file listed, and the other is ignored.
+	out = step("c\nDuskmourn Gift Bundle\ni\n\n", "associate")
+	if !strings.Contains(out, "refused: every magic product is MTGJSON's") || !strings.Contains(out, "2 settled, 0 left") {
+		t.Errorf("stdout %q", out)
+	}
+	step("", "build", "-out", filepath.Join(root, "outputs"))
+	b, err := os.ReadFile(filepath.Join(root, "outputs", "magic.json"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if want := "{\n  \"u1\": {\"gamenerdzId\": \"70\"},\n  \"u3\": {\"gamenerdzId\": \"71\"}\n}\n"; string(b) != want {
+		t.Errorf("output %q, want %q", b, want)
 	}
 }
 

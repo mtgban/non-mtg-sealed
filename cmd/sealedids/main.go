@@ -1,5 +1,5 @@
-// Command sealedids checks, builds and proposes the store ids of non-Magic
-// sealed products.
+// Command sealedids checks, builds and proposes the store ids of sealed
+// products.
 package main
 
 import (
@@ -17,6 +17,7 @@ import (
 	"github.com/mtgban/non-mtg-sealed/internal/check"
 	"github.com/mtgban/non-mtg-sealed/internal/datastore"
 	"github.com/mtgban/non-mtg-sealed/internal/idfile"
+	"github.com/mtgban/non-mtg-sealed/internal/magic"
 	"github.com/mtgban/non-mtg-sealed/internal/output"
 	"github.com/mtgban/non-mtg-sealed/internal/prices"
 	"github.com/mtgban/non-mtg-sealed/internal/propose"
@@ -25,7 +26,7 @@ import (
 const usage = `usage: sealedids <command> [flags]
 
 commands:
-  validate   check the set files of a game (magic too)
+  validate   check the set files of a game
   build      write a game's output file from its set files
   propose    propose the store ids found in the published prices
   associate  settle review.yaml's entries by hand
@@ -62,9 +63,8 @@ func runIn(args []string, stdin io.Reader, stdout, stderr io.Writer) int {
 	return 2
 }
 
-// idGames are the games validate and build accept: the datastore's games and
-// Magic, whose files are kept by hand. propose and associate keep to
-// datastore.Games.
+// idGames are the games every command accepts: the datastore's games and
+// Magic, whose products come from MTGJSON.
 var idGames = append(slices.Clone(datastore.Games), idfile.Magic)
 
 // parseFlags parses args into set, which reports to stderr. It returns the
@@ -231,6 +231,26 @@ func build(args []string, stdout, stderr io.Writer) int {
 // buildMagic keys Magic's files by the uuids of the AllPrintings file at
 // path, printing what the files repeat of it or contradict to stdout.
 func buildMagic(g *idfile.Game, path string, stdout io.Writer) ([]byte, error) {
+	products, err := readMagic(path)
+	if err != nil {
+		return nil, err
+	}
+	body, rep, err := output.BuildMagic(g, products)
+	for _, line := range rep.Redundant {
+		fmt.Fprintf(stdout, "redundant: %s\n", line)
+	}
+	for _, line := range rep.Conflicts {
+		fmt.Fprintf(stdout, "conflict: %s\n", line)
+	}
+	for _, line := range rep.Gone {
+		fmt.Fprintf(stdout, "gone: %s\n", line)
+	}
+	return body, err
+}
+
+// readMagic reads the sealed products of an AllPrintings file, refusing one
+// that lists none.
+func readMagic(path string) ([]datastore.MagicProduct, error) {
 	f, err := os.Open(path)
 	if err != nil {
 		return nil, err
@@ -243,14 +263,21 @@ func buildMagic(g *idfile.Game, path string, stdout io.Writer) ([]byte, error) {
 	if len(products) == 0 {
 		return nil, fmt.Errorf("%s: the datastore lists no sealed products", path)
 	}
-	body, rep, err := output.BuildMagic(g, products)
-	for _, line := range rep.Redundant {
-		fmt.Fprintf(stdout, "redundant: %s\n", line)
+	return products, nil
+}
+
+// fillMagic readies Magic's files against the AllPrintings file at path,
+// printing the ids it drops.
+func fillMagic(g *idfile.Game, path string, stdout io.Writer) (*magic.Catalog, error) {
+	products, err := readMagic(path)
+	if err != nil {
+		return nil, err
 	}
-	for _, line := range rep.Conflicts {
-		fmt.Fprintf(stdout, "conflict: %s\n", line)
+	catalog := magic.New(products)
+	for _, line := range catalog.Fill(g) {
+		fmt.Fprintf(stdout, "dropped, as MTGJSON settles it: %s\n", line)
 	}
-	return body, err
+	return catalog, nil
 }
 
 // checkDir reports a game directory that is missing or not a directory.
@@ -268,6 +295,41 @@ func checkDir(dir string) error {
 	return nil
 }
 
+// answerer turns one store's listings into the products they are priced as.
+type answerer func(store string, listings []prices.Listing) []propose.Answer
+
+// answersFor brings g in line with the datastore at path and answers from it.
+func answersFor(g *idfile.Game, path, game string, stdout io.Writer) (answerer, error) {
+	if game == idfile.Magic {
+		catalog, err := fillMagic(g, path, stdout)
+		if err != nil {
+			return nil, err
+		}
+		return func(store string, listings []prices.Listing) []propose.Answer {
+			return catalog.Answers(g, store, listings)
+		}, nil
+	}
+	products, err := readDatastore(path, game)
+	if err != nil {
+		return nil, err
+	}
+	printSync(stdout, game, check.Sync(g, products))
+	byID := make(map[string]datastore.Product, len(products))
+	for _, p := range products {
+		byID[p.ID] = p
+	}
+	return func(_ string, listings []prices.Listing) []propose.Answer {
+		var answers []propose.Answer
+		for _, l := range listings {
+			// Prices older than the datastore may name a product it dropped.
+			if p, ok := byID[l.ProductID]; ok {
+				answers = append(answers, propose.Answer{StoreID: l.StoreID, Product: p})
+			}
+		}
+		return answers
+	}, nil
+}
+
 // proposeIDs syncs a game's files to its datastore, then adds the store ids
 // found in the price files under -prices.
 func proposeIDs(args []string, stdout, stderr io.Writer) int {
@@ -276,7 +338,7 @@ func proposeIDs(args []string, stdout, stderr io.Writer) int {
 	store := set.String("datastore", "", "the datastore file to sync from and find the priced products in")
 	data := set.String("data", "data", "the directory holding each game's set files")
 	from := set.String("prices", "", "the directory holding the game's price files, one directory per scraper")
-	if code := parseFlags(set, args, stderr, game, datastore.Games); code >= 0 {
+	if code := parseFlags(set, args, stderr, game, idGames); code >= 0 {
 		return code
 	}
 	if *store == "" || *from == "" {
@@ -289,21 +351,15 @@ func proposeIDs(args []string, stdout, stderr io.Writer) int {
 		fmt.Fprintf(stderr, "sealedids: %v\n", err)
 		return 1
 	}
-	products, err := readDatastore(*store, *game)
-	if err != nil {
-		fmt.Fprintf(stderr, "sealedids: %v\n", err)
-		return 1
-	}
 	// A directory that is not there would read as a day with no prices.
 	if err := checkDir(*from); err != nil {
 		fmt.Fprintf(stderr, "sealedids: %v\n", err)
 		return 1
 	}
-	printSync(stdout, *game, check.Sync(g, products))
-
-	byID := make(map[string]datastore.Product, len(products))
-	for _, p := range products {
-		byID[p.ID] = p
+	answers, err := answersFor(g, *store, *game, stdout)
+	if err != nil {
+		fmt.Fprintf(stderr, "sealedids: %v\n", err)
+		return 1
 	}
 	failed := false
 	for _, s := range idfile.StoreList {
@@ -316,14 +372,7 @@ func proposeIDs(args []string, stdout, stderr io.Writer) int {
 		if len(listings) == 0 {
 			continue
 		}
-		var answers []propose.Answer
-		for _, l := range listings {
-			// Prices older than the datastore may name a product it dropped.
-			if p, ok := byID[l.ProductID]; ok {
-				answers = append(answers, propose.Answer{StoreID: l.StoreID, Product: p})
-			}
-		}
-		st := propose.Apply(g, s.ID, answers)
+		st := propose.Apply(g, s.ID, answers(s.ID, listings))
 		fmt.Fprintf(stdout, "%s: %d proposed, %d known, %d new in review\n", s.ID, st.Proposed, st.Known, st.Reviewed)
 	}
 
@@ -358,12 +407,16 @@ func associateIDs(args []string, stdin io.Reader, stdout, stderr io.Writer) int 
 	game := set.String("game", "", "the game to settle review entries of")
 	data := set.String("data", "data", "the directory holding each game's set files")
 	only := set.String("store", "", "the one store to settle, by id name (default: every store)")
-	store := set.String("datastore", "", "a datastore file; a created product then takes only a set code it has")
-	if code := parseFlags(set, args, stderr, game, datastore.Games); code >= 0 {
+	store := set.String("datastore", "", "a datastore file, required for magic; a created product then takes only a set code it has")
+	if code := parseFlags(set, args, stderr, game, idGames); code >= 0 {
 		return code
 	}
 	if *only != "" && !slices.Contains(idfile.Stores, *only) {
 		fmt.Fprintf(stderr, "sealedids: -store: unknown store %q, want one of %v\n", *only, idfile.Stores)
+		return 2
+	}
+	if *game == idfile.Magic && *store == "" {
+		fmt.Fprintf(stderr, "sealedids: associate -game %s needs -datastore\n", idfile.Magic)
 		return 2
 	}
 	dir := filepath.Join(*data, *game)
@@ -381,7 +434,12 @@ func associateIDs(args []string, stdin io.Reader, stdout, stderr io.Writer) int 
 		return 1
 	}
 	var sets func(string) bool
-	if *store != "" {
+	if *game == idfile.Magic {
+		if _, err := fillMagic(g, *store, stdout); err != nil {
+			fmt.Fprintf(stderr, "sealedids: %v\n", err)
+			return 1
+		}
+	} else if *store != "" {
 		products, err := readDatastore(*store, *game)
 		if err != nil {
 			fmt.Fprintf(stderr, "sealedids: %v\n", err)

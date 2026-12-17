@@ -12,17 +12,19 @@ import (
 )
 
 // MagicReport lists what the files say that MTGJSON already says, or says
-// differently; both are still written, go-mtgban decides at load.
+// differently; both are still written, go-mtgban decides at load. Gone are the
+// products left out, as MTGJSON has them no more and all their ids are
+// proposed.
 type MagicReport struct {
-	Redundant, Conflicts []string
+	Redundant, Conflicts, Gone []string
 }
 
 type idKey struct{ idName, id string }
 
 // BuildMagic is outputs/magic.json: each product of g's files found in
 // products by set and name, keyed by uuid, with its identifiers in file
-// order. It fails on a product MTGJSON does not have and on an id the files
-// give to one product while MTGJSON or another file product gives it to
+// order. It fails on a product MTGJSON does not have, unless all its ids are
+// proposed, and on an id the files give to one product while MTGJSON or another file product gives it to
 // another; every such line is listed.
 func BuildMagic(g *idfile.Game, products []datastore.MagicProduct) ([]byte, MagicReport, error) {
 	type ref struct{ set, name string }
@@ -48,6 +50,10 @@ func BuildMagic(g *idfile.Game, products []datastore.MagicProduct) ([]byte, Magi
 	for _, code := range slices.Sorted(maps.Keys(g.Sets)) {
 		for _, name := range slices.Sorted(maps.Keys(g.Sets[code])) {
 			p, ok := byRef[ref{code, check.PlainQuotes(name)}]
+			if !ok && len(g.Sets[code][name].Proposed) == len(g.Sets[code][name].Identifiers) {
+				rep.Gone = append(rep.Gone, label(code, name)+" is no longer in the datastore")
+				continue
+			}
 			if !ok {
 				errs = append(errs, fmt.Sprintf("%s is not a sealed product of the datastore%s", label(code, name), closest(names[code], check.PlainQuotes(name))))
 				continue

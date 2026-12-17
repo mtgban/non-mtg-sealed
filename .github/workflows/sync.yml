@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       game:
-        description: Which game to sync (magic included), or empty for all nine
+        description: Which game to sync, or empty for all
         type: string
         default: ""
 
@@ -48,15 +48,13 @@ jobs:
         env:
           SELECTED: ${{ inputs.game }}
         run: |
-          games='["riftbound","lorcana","onepiece","yugioh","fleshandblood","pokemon","gundam","palworld"]'
+          games='["riftbound","lorcana","onepiece","yugioh","fleshandblood","pokemon","gundam","palworld","magic"]'
           if [ -z "$SELECTED" ]; then
             selection=$games
           else
             selection=$(jq -c --arg name "$SELECTED" '[.[] | select(. == $name)]' <<< "$games")
           fi
-          # Magic is its own job, not a matrix entry, so choosing it leaves
-          # the matrix empty and the sync job below is skipped.
-          if [ "$selection" = "[]" ] && [ "$SELECTED" != "magic" ]; then
+          if [ "$selection" = "[]" ]; then
             echo "::error::unknown game: $SELECTED"
             exit 1
           fi
@@ -65,8 +63,6 @@ jobs:
 
   sync:
     needs: select
-    # An empty matrix is an error, so a run for magic alone skips the job.
-    if: ${{ needs.select.outputs.matrix != '[]' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
@@ -90,6 +86,7 @@ jobs:
 
       # The same key uploads the outputs in the commit job.
       - name: Download the datastore
+        if: ${{ matrix.game != 'magic' }}
         env:
           B2_APPLICATION_KEY_ID: ${{ secrets.B2_APPLICATION_KEY_ID_DATASTORE }}
           B2_APPLICATION_KEY: ${{ secrets.B2_APPLICATION_KEY_DATASTORE }}
@@ -98,6 +95,26 @@ jobs:
           b2 file download --no-progress \
             "b2://mtgban-datastore/$GAME/$GAME.json.xz" "$GAME.json.xz"
           xz -d "$GAME.json.xz"
+
+      # Magic's is not in the bucket: go-mtgban fetches it over HTTP from the
+      # DATASTORE_MAGIC variable, and so does this, falling back to mtgjson
+      # when it is not set. Only a compressed file is decompressed.
+      - name: Download Magic's datastore
+        if: ${{ matrix.game == 'magic' }}
+        env:
+          DATASTORE_URL: ${{ vars.DATASTORE_MAGIC }}
+        run: |
+          set -euo pipefail
+          url=${DATASTORE_URL:-https://mtgjson.com/api/v5/AllPrintings.json.xz}
+          case "${url%%\?*}" in
+            *.xz)
+              curl -fsSL --retry 3 -o magic.json.xz "$url"
+              xz -d magic.json.xz
+              ;;
+            *)
+              curl -fsSL --retry 3 -o magic.json "$url"
+              ;;
+          esac
 
       # The sealed scrapers' files only, as bantool published them.
       - name: Download the prices
@@ -132,15 +149,22 @@ jobs:
           echo "code=$code" >> "$GITHUB_OUTPUT"
           exit "$code"
 
+      # Magic's output is keyed by the uuids of its datastore.
       - name: Build the output
         id: build
         if: ${{ steps.propose.outputs.code == '0' || steps.propose.outputs.code == '1' }}
         env:
           GAME: ${{ matrix.game }}
-        run: ./sealedids build -game "$GAME"
+        run: |
+          set -euo pipefail
+          args=(-game "$GAME")
+          if [ "$GAME" = "magic" ]; then
+            args+=(-datastore "$GAME.json")
+          fi
+          ./sealedids build "${args[@]}"
 
       # Staged under the game's own directory, so the commit job finds it
-      # there however the download nests one artifact or eight. The status
+      # there however the download nests the artifacts. The status
       # file carries propose's exit code to the commit job.
       - name: Stage the files
         if: ${{ steps.build.outcome == 'success' }}
@@ -176,82 +200,10 @@ jobs:
           echo "::error::propose exited ${CODE:-without a code}"
           exit 1
 
-  # Magic has no store ids to propose: its set files are curated by hand, so
-  # this job needs no secrets and no b2, and builds from the public
-  # datastore. It hands its files to the commit job as sync-magic, the same
-  # artifact the matrix games use, so the commit and the upload need no
-  # special case. Its failure is its own: nothing is staged, so the commit job
-  # leaves magic's files and its uploaded object as they were.
-  magic:
-    needs: select
-    if: ${{ needs.select.result == 'success' && (inputs.game == '' || inputs.game == 'magic') }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          ref: ${{ github.sha }}
-
-      - name: Set up Go
-        uses: actions/setup-go@v7
-        with:
-          go-version-file: go.mod
-
-      # The datastore is not in the bucket: go-mtgban fetches it over HTTP
-      # from the DATASTORE_MAGIC variable, and so does this, falling back to
-      # mtgjson when it is not set. Only a compressed file is decompressed.
-      - name: Download the datastore
-        env:
-          DATASTORE_URL: ${{ vars.DATASTORE_MAGIC }}
-        run: |
-          set -euo pipefail
-          url=${DATASTORE_URL:-https://mtgjson.com/api/v5/AllPrintings.json.xz}
-          case "${url%%\?*}" in
-            *.xz)
-              curl -fsSL --retry 3 -o magic.json.xz "$url"
-              xz -d magic.json.xz
-              ;;
-            *)
-              curl -fsSL --retry 3 -o magic.json "$url"
-              ;;
-          esac
-
-      - name: Validate the set files
-        run: go run ./cmd/sealedids validate -game magic
-
-      # Refuses an unknown set or name and a new duplicate id, writing
-      # nothing, so a bad seed fails the job here.
-      - name: Build the output
-        id: build
-        run: go run ./cmd/sealedids build -game magic -datastore magic.json
-
-      # Laid out as the matrix games do. There is no propose-status file, as
-      # nothing was proposed; the commit job's check reads this job's result.
-      - name: Stage the files
-        if: ${{ steps.build.outcome == 'success' }}
-        run: |
-          set -euo pipefail
-          shopt -s nullglob
-          dir="stage/sync-magic"
-          mkdir -p "$dir/data/magic" "$dir/outputs"
-          files=(data/magic/*.yaml)
-          if [ "${#files[@]}" -gt 0 ]; then
-            cp "${files[@]}" "$dir/data/magic/"
-          fi
-          cp outputs/magic.json "$dir/outputs/"
-
-      - name: Keep the files for the commit job
-        if: ${{ steps.build.outcome == 'success' }}
-        uses: actions/upload-artifact@v7
-        with:
-          name: sync-magic
-          path: stage
-          retention-days: 1
-
   # The only job that writes to the branch, so the games cannot race on it.
   # It runs after a game failed, but not after a cancel or a refused ref.
   commit:
-    needs: [select, sync, magic]
+    needs: [select, sync]
     if: ${{ !cancelled() && needs.select.result == 'success' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -347,7 +299,6 @@ jobs:
         if: ${{ !cancelled() }}
         env:
           RESULT: ${{ needs.sync.result }}
-          MAGIC_RESULT: ${{ needs.magic.result }}
         run: |
           set -euo pipefail
           shopt -s nullglob
@@ -361,13 +312,8 @@ jobs:
               failed=1
             fi
           done
-          # Skipped is a game left out of the run, not a failure.
-          if [ "$RESULT" != "success" ] && [ "$RESULT" != "skipped" ]; then
+          if [ "$RESULT" != "success" ]; then
             echo "::error::the sync job ended as $RESULT"
-            failed=1
-          fi
-          if [ "$MAGIC_RESULT" != "success" ] && [ "$MAGIC_RESULT" != "skipped" ]; then
-            echo "::error::the magic job ended as $MAGIC_RESULT"
             failed=1
           fi
           exit "$failed"

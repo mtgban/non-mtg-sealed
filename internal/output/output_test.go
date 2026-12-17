@@ -126,7 +126,7 @@ func TestBuildRefusesWhatItCannotWrite(t *testing.T) {
 	}
 }
 
-// TestOtherGamesUnchanged holds the eight non-Magic games to what they
+// TestOtherGamesUnchanged holds the non-Magic games to what they
 // were: Load then Save rewrites every file as it is, and Build gives the
 // published output.
 func TestOtherGamesUnchanged(t *testing.T) {

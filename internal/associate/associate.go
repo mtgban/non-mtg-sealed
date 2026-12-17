@@ -240,6 +240,9 @@ func (s *session) ignore(r idfile.Review) (result, error) {
 // create makes a product holding the entry's id, confirmed, in the set
 // and under the name given.
 func (s *session) create(r idfile.Review) (result, error) {
+	if s.g.Name == idfile.Magic {
+		return s.refuse("every magic product is MTGJSON's; pick one by its name")
+	}
 	code, ok := s.ask("set code: ")
 	if !ok {
 		return stopped, nil

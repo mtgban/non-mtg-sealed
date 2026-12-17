@@ -26,7 +26,8 @@ import (
 // TCGplayerID is the identifier name of a product's TCGplayer product id.
 const TCGplayerID = "tcgplayerProductId"
 
-// Magic is the name of the Magic game, whose ids are only kept by hand.
+// Magic is the name of the Magic game, whose files list only the products
+// holding an id MTGJSON lacks.
 const Magic = "magic"
 
 // Store is one entry of stores.yaml.
@@ -528,7 +529,8 @@ func parseReview(data []byte) ([]Review, error) {
 }
 
 // Save writes every set file, ignore.yaml and review.yaml, and deletes a
-// file whose list holds no entry any more.
+// file whose list holds no entry any more. A Magic product with no id is
+// left out.
 func (g *Game) Save(dir string) error {
 	type file struct {
 		name string
@@ -537,7 +539,12 @@ func (g *Game) Save(dir string) error {
 	var files []file
 	taken := map[string]string{} // lowercased file name -> set code
 	for _, code := range slices.Sorted(maps.Keys(g.Sets)) {
-		if len(g.Sets[code]) == 0 {
+		products := g.Sets[code]
+		if g.Name == Magic {
+			products = maps.Clone(products)
+			maps.DeleteFunc(products, func(_ string, p Product) bool { return len(p.Identifiers) == 0 })
+		}
+		if len(products) == 0 {
 			continue
 		}
 		name := FileName(code)
@@ -546,7 +553,7 @@ func (g *Game) Save(dir string) error {
 			return fmt.Errorf("sets %q and %q both map to %s", prev, code, name)
 		}
 		taken[key] = code
-		data, err := encodeSet(code, g.Sets[code])
+		data, err := encodeSet(code, products)
 		if err != nil {
 			return fmt.Errorf("%s: %w", filepath.Join(dir, name), err)
 		}
