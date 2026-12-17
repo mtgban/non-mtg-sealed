@@ -1,21 +1,26 @@
 # non-mtg-sealed
 
-The store ids of sealed products: for the eight non-Magic games, collected
+The store ids of sealed products, for Magic and the other games: collected
 every day from the prices bantool publishes, published the same day, and
-corrected by people in the files here; for Magic, the few ids MTGJSON lacks,
-kept by hand in the same kind of files.
+corrected by people in the files here.
 
-Magic sealed products reach the scrapers through MTGJSON, which carries most
-stores' ids; the files under `data/magic/` fill its gaps, one set file per
-set, with the ids MTGJSON lacks. They differ from the other games' files:
-nothing is created here (every product is MTGJSON's, by name), nothing is
-proposed (no `proposed` list, no `propose`, no `review.yaml`), and each
-product needs at least one id. `sealedids validate -game magic` checks and
-sorts them; it takes no `-datastore`, as Magic is not synced from one. The
-output, keyed by MTGJSON's uuids, is built by `sealedids build -game magic
--datastore <AllPrintings.json>`, which sync runs every day.
+Magic's products come from MTGJSON, which carries most stores' ids already, so
+the files under `data/magic/` hold only what it lacks. They work like the
+other games' files, with these differences:
 
-The other eight games (riftbound, lorcana, onepiece, yugioh, fleshandblood,
+- They list only the products holding an id of ours. A product is MTGJSON's,
+  by set and name; none is created here.
+- An id MTGJSON gives to any product, or a store MTGJSON already has an id of
+  on the product, is MTGJSON's to answer: `propose` leaves it out, and drops
+  an id it proposed earlier once MTGJSON settles it.
+- When MTGJSON renames or drops a product, the ids proposed on it stay in the
+  file but leave the output, and move once a store prices them as a product
+  MTGJSON has. An id confirmed by hand on such a product fails `build` until
+  a person moves it.
+- The output is keyed by MTGJSON's uuids, so `build` and `associate` need
+  `-datastore <AllPrintings.json>`, MTGJSON's file. `validate` takes none.
+
+The other games (riftbound, lorcana, onepiece, yugioh, fleshandblood,
 pokemon, gundam, palworld) carry one outside id only, the TCGplayer product
 id, so every other store's sealed product used to be matched by its name
 while the scrape ran: unreviewed, redone on every scrape, and a wrong answer
@@ -133,8 +138,8 @@ Run them from the repository root, for example
 `go run ./cmd/sealedids validate -game lorcana`.
 
 All take `-game` (required) and `-data` (default `data`); `build` also takes
-`-out` (default `outputs`), and for `-game magic` a required `-datastore
-<AllPrintings.json>`, MTGJSON's file. Exit codes: 0 success; 1 a problem
+`-out` (default `outputs`). For `-game magic`, `build`, `propose` and
+`associate` require `-datastore <AllPrintings.json>`, MTGJSON's file. Exit codes: 0 success; 1 a problem
 with the files or the datastore, a store that failed, or for `associate`
 input that could not be read; 2 a usage error; and for `propose` and
 `associate` only 3, the files could not all be saved and may be partly
@@ -168,7 +173,8 @@ written. A
   MTGJSON or another file product has it on another one. On stdout it
   prints a `redundant:` line for each id MTGJSON already has and a
   `conflict:` line for each one it has differently; both are still written,
-  and go-mtgban decides at load.
+  and go-mtgban decides at load. A product MTGJSON does not list whose ids are
+  all proposed is left out, with a `gone:` line, rather than a failure.
 
   ```json
   {
@@ -201,8 +207,8 @@ store's own id on each price. `propose` reads those files for each store of
 needs no store credential.
 
 A priced product reaches a product of the files by its TCGplayer id, or, for
-a product created here that the datastore publishes, by its set and name. A
-price on a product the datastore or the files do not have is left out.
+a Magic product and one created here that the datastore publishes, by its set
+and name. A price on a product the datastore or the files do not have is left out.
 
 What it does with each id:
 
@@ -259,7 +265,7 @@ Then it reads one line:
 - `m`, `b`: the next or previous five products.
 - `i`: ignore it. It asks for a reason (`not ours` if left empty) and adds
   the entry to `ignore.yaml`.
-- `c`: create a product for it. It asks for the set code, then the name,
+- `c`: create a product for it (not for Magic). It asks for the set code, then the name,
   offering the entry's name. A set with no file yet is made only after
   `no <code>.yaml yet, create a new set? [y/N]`; with `-datastore` a set
   code the datastore has no sealed product in is refused (the datastore is
@@ -304,14 +310,14 @@ created product's own id is no longer published.
 ## Automation
 
 On every pull request CI runs the Go gates, then `validate` and `build` for
-all eight games and fails if that changes any file or writes a new one under
+every other game and fails if that changes any file or writes a new one under
 `data/` or `outputs/`: an unsorted set file or a stale output does not merge.
 Magic gets only its `validate` line: its `build` needs MTGJSON's
-`AllPrintings.json`, which CI does not download, so a Magic output is checked
-by the `sync` workflow instead. It reads no datastore and no secret.
+`AllPrintings.json`, which CI does not download, so its output is built by the
+`sync` workflow instead. It reads no datastore and no secret.
 
 The `sync` workflow runs every day at 16:17 UTC, a few hours after the
-datastores are published, for the eight non-Magic games, in this repository
+datastores are published, for every game, in this repository
 only (a fork's schedule does nothing). It can also be run by hand from `master`
 (Actions, `sync`, optionally one game); run from any other branch it fails at
 once. For each game it downloads the published datastore and the sealed price
@@ -326,15 +332,11 @@ Nothing uploads on a push: a change pushed by hand (after `associate`, for
 example) reaches the bucket on the next daily run, or at once by running
 `sync` by hand.
 
-Magic is a separate job of the same run, and `sync` with the game `magic`
-runs only it. It proposes nothing and needs no secret. It downloads
-`AllPrintings.json` from the repository variable `DATASTORE_MAGIC`, if one is
-set, or else from `https://mtgjson.com/api/v5/AllPrintings.json.xz`, runs
-`validate -game magic` and `build -game magic -datastore`, and hands the
-result to the same final job, which commits and uploads `outputs/magic.json`
-like the others'.
+Magic's datastore is not in the bucket: it is `AllPrintings.json`, from the
+repository variable `DATASTORE_MAGIC` if one is set, or else from
+`https://mtgjson.com/api/v5/AllPrintings.json.xz`.
 
-The eight games need four repository secrets:
+It needs four repository secrets:
 
 - `B2_APPLICATION_KEY_ID_DATASTORE` and `B2_APPLICATION_KEY_DATASTORE`, a B2
   key that reads the datastores in `mtgban-datastore` and writes each
@@ -351,11 +353,7 @@ given a bad flag or could not save its files, or the game's job ran past its
 30 minutes, that game kept its files and its
 uploaded file from before, and the other games went ahead. If the push was
 refused, nothing was uploaded. If one game's upload failed, the others were
-still uploaded. If the Magic job failed, because the datastore could not be
-downloaded, or a product's set and name are not in it, or a file gave an id
-that another product already holds, the run is red, the previous
-`outputs/magic.json` and its B2 object stayed as they were, and the other
-games went ahead.
+still uploaded.
 
 The commit is pushed with the workflow's own token, so CI does not run on it,
 and a protected `master` must let the Actions bot push. A run works on the

@@ -156,3 +156,26 @@ func TestBuildMagicRedundantOnProductMTGJSONDuplicates(t *testing.T) {
 		t.Errorf("report %+v", rep)
 	}
 }
+
+func TestBuildMagicGoneProduct(t *testing.T) {
+	gone := pr("csiId", "1", "scgId", "2")
+	gone.Proposed = []string{"csiId", "scgId"}
+	g := mg(sets{"DSK": {"Old Name": gone, "Duskmourn Bundle": pr("csiId", "3")}})
+	products := []datastore.MagicProduct{mp("DSK", "Duskmourn Bundle", "aaaa")}
+	got, rep, err := BuildMagic(g, products)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if want := "{\n  \"aaaa\": {\"csiId\": \"3\"}\n}\n"; string(got) != want {
+		t.Errorf("got %q, want %q", got, want)
+	}
+	if len(rep.Gone) != 1 || !strings.Contains(rep.Gone[0], `"Old Name"`) {
+		t.Errorf("gone %q", rep.Gone)
+	}
+	// One id confirmed by hand makes it a person's to move.
+	gone.Proposed = []string{"csiId"}
+	g.Sets["DSK"]["Old Name"] = gone
+	if _, _, err := BuildMagic(g, products); err == nil {
+		t.Error("a product with a confirmed id was left out")
+	}
+}

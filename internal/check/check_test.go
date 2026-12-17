@@ -403,23 +403,11 @@ func TestVerifyMagicHasNoCreatedProducts(t *testing.T) {
 	if got := Verify(g); len(got) != 0 {
 		t.Errorf("all-digit name: %v", got)
 	}
-	if got := Verify(magicGame(idfile.Product{})); len(got) != 1 || !strings.Contains(got[0], "has no id") {
-		t.Errorf("no ids: %v", got)
-	}
-	got := Verify(magicGame(withProposed(made("csiId", "390123"), "csiId")))
-	if len(got) != 1 || !strings.Contains(got[0], "proposed") {
+	if got := Verify(magicGame(withProposed(made("csiId", "390123"), "csiId"))); len(got) != 0 {
 		t.Errorf("proposed: %v", got)
 	}
-}
-
-func TestVerifyMagicRefusesIgnoreAndReview(t *testing.T) {
-	g := magicGame(made("csiId", "1"))
-	g.Ignore = []idfile.Ignored{{Store: "csiId", ID: "9", Name: "x", Reason: "r"}}
-	g.Review = []idfile.Review{{Store: "csiId", ID: "8", Name: "y", Reason: "r"}}
-	got := strings.Join(Verify(g), "\n")
-	for _, f := range []string{"ignore.yaml", "review.yaml"} {
-		if !strings.Contains(got, f+" is not used for magic") {
-			t.Errorf("%s not reported: %q", f, got)
-		}
+	got := Verify(magicGame(withProposed(made("csiId", "390123"), "scgId")))
+	if len(got) != 1 || !strings.Contains(got[0], "proposes scgId but has no scgId id") {
+		t.Errorf("proposed with no id: %v", got)
 	}
 }

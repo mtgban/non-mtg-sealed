@@ -951,8 +951,14 @@ products:
 	if g.Name != Magic {
 		t.Fatalf("Name = %q", g.Name)
 	}
+	// Products with no id are left out, and so is a set of nothing else.
+	g.Sets["DSK"]["Duskmourn Bundle"] = Product{}
+	g.Sets["FDN"] = map[string]Product{"Foundations Bundle": {}}
 	if err := g.Save(dir); err != nil {
 		t.Fatal(err)
+	}
+	if _, err := os.Stat(filepath.Join(dir, "FDN.yaml")); !os.IsNotExist(err) {
+		t.Errorf("a set with no id was written: %v", err)
 	}
 	b, err := os.ReadFile(filepath.Join(dir, "DSK.yaml"))
 	if err != nil {

@@ -203,14 +203,6 @@ func NameError(name string, created bool) error {
 func Verify(g *idfile.Game) []string {
 	var out []string
 	magic := g.Name == idfile.Magic
-	if magic {
-		if len(g.Ignore) > 0 {
-			out = append(out, "ignore.yaml is not used for magic")
-		}
-		if len(g.Review) > 0 {
-			out = append(out, "review.yaml is not used for magic")
-		}
-	}
 	owners := map[string]map[string][]idfile.Ref{} // identifier name -> id -> products
 	for _, code := range slices.Sorted(maps.Keys(g.Sets)) {
 		slugs := map[string][]string{} // slug -> created products of the set
@@ -245,14 +237,7 @@ func Verify(g *idfile.Game) []string {
 				}
 				owners[idName][id] = append(owners[idName][id], idfile.Ref{SetCode: code, Name: name})
 			}
-			if magic {
-				if len(p.Identifiers) == 0 {
-					out = append(out, label+" has no id")
-				}
-				if len(p.Proposed) > 0 {
-					out = append(out, label+" has proposed, which a magic file does not use")
-				}
-			} else if !catalog {
+			if !catalog && !magic {
 				if storeIDs == 0 {
 					out = append(out, label+" has neither a tcgplayerProductId nor a store id")
 				}
@@ -264,7 +249,6 @@ func Verify(g *idfile.Game) []string {
 			}
 			for _, s := range p.Proposed {
 				switch {
-				case magic: // already reported above; no store to check
 				case !slices.Contains(idfile.Stores, s):
 					out = append(out, fmt.Sprintf("%s proposes unknown store %q", label, s))
 				case p.Identifiers[s] == "":
