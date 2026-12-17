@@ -16,3 +16,5 @@
   scraper: miniaturemarket_sealed
 - id: gamenerdzId
   scraper: gamenerdz_sealed
+- id: bazaarofmagicId
+  scraper: bazaarofmagic_sealed
