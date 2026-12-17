@@ -3,6 +3,34 @@ products:
   Star Trek Beam Me Up Bundle:
     identifiers:
       gamenerdzId: "364645"
+      bazaarofmagicId: "9166851"
+    proposed: [bazaarofmagicId]
+  Star Trek Bundle:
+    identifiers:
+      bazaarofmagicId: "9166844"
+    proposed: [bazaarofmagicId]
+  Star Trek Collector Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9166847"
+    proposed: [bazaarofmagicId]
   Star Trek Draft Night:
     identifiers:
       gamenerdzId: "364651"
+      bazaarofmagicId: "9166849"
+    proposed: [bazaarofmagicId]
+  Star Trek Play Booster Box:
+    identifiers:
+      bazaarofmagicId: "9166855"
+    proposed: [bazaarofmagicId]
+  Star Trek Play Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9166854"
+    proposed: [bazaarofmagicId]
+  Star Trek Prerelease Pack:
+    identifiers:
+      bazaarofmagicId: "9166856"
+    proposed: [bazaarofmagicId]
+  Star Trek Scene Box Enterprise-Q:
+    identifiers:
+      bazaarofmagicId: "9166860"
+    proposed: [bazaarofmagicId]

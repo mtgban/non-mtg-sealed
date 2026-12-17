@@ -1,0 +1,10 @@
+code: A25
+products:
+  Masters 25 Booster Box:
+    identifiers:
+      bazaarofmagicId: "9030942"
+    proposed: [bazaarofmagicId]
+  Masters 25 Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9030941"
+    proposed: [bazaarofmagicId]

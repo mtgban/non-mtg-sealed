@@ -1,5 +1,33 @@
 code: LTR
 products:
+  'The Lord of the Rings: Tales of Middle-earth Draft Booster Box':
+    identifiers:
+      bazaarofmagicId: "9088163"
+    proposed: [bazaarofmagicId]
+  'The Lord of the Rings: Tales of Middle-earth Draft Booster Pack':
+    identifiers:
+      bazaarofmagicId: "9088162"
+    proposed: [bazaarofmagicId]
+  'The Lord of the Rings: Tales of Middle-earth Scene Box Aragorn at Helm''s Deep':
+    identifiers:
+      bazaarofmagicId: "9093743"
+    proposed: [bazaarofmagicId]
+  'The Lord of the Rings: Tales of Middle-earth Scene Box Gandalf in the Pelennor Fields':
+    identifiers:
+      bazaarofmagicId: "9093745"
+    proposed: [bazaarofmagicId]
   'The Lord of the Rings: Tales of Middle-earth Scene Box Set of 4':
     identifiers:
       gamenerdzId: "163059"
+  'The Lord of the Rings: Tales of Middle-earth Scene Box The Might of Galadriel':
+    identifiers:
+      bazaarofmagicId: "9093744"
+    proposed: [bazaarofmagicId]
+  'The Lord of the Rings: Tales of Middle-earth Set Booster Box':
+    identifiers:
+      bazaarofmagicId: "9088165"
+    proposed: [bazaarofmagicId]
+  'The Lord of the Rings: Tales of Middle-earth Set Booster Pack':
+    identifiers:
+      bazaarofmagicId: "9088164"
+    proposed: [bazaarofmagicId]

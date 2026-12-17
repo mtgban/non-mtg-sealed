@@ -1,0 +1,38 @@
+code: MDD
+products:
+  'Marvel: Darkhold Destiny Arcanum Bundle':
+    identifiers:
+      bazaarofmagicId: "9172280"
+    proposed: [bazaarofmagicId]
+  'Marvel: Darkhold Destiny Booster Box':
+    identifiers:
+      bazaarofmagicId: "9172273"
+    proposed: [bazaarofmagicId]
+  'Marvel: Darkhold Destiny Booster Pack':
+    identifiers:
+      bazaarofmagicId: "9172272"
+    proposed: [bazaarofmagicId]
+  'Marvel: Darkhold Destiny Bundle':
+    identifiers:
+      bazaarofmagicId: "9172274"
+    proposed: [bazaarofmagicId]
+  'Marvel: Darkhold Destiny Collector Booster Box':
+    identifiers:
+      bazaarofmagicId: "9172276"
+    proposed: [bazaarofmagicId]
+  'Marvel: Darkhold Destiny Collector Booster Pack':
+    identifiers:
+      bazaarofmagicId: "9172275"
+    proposed: [bazaarofmagicId]
+  'Marvel: Darkhold Destiny Draft Night':
+    identifiers:
+      bazaarofmagicId: "9172279"
+    proposed: [bazaarofmagicId]
+  'Marvel: Darkhold Destiny Scene Box Assault on Asgard':
+    identifiers:
+      bazaarofmagicId: "9172282"
+    proposed: [bazaarofmagicId]
+  'Marvel: Darkhold Destiny Scene Box Skirmish at the Sanctum':
+    identifiers:
+      bazaarofmagicId: "9172290"
+    proposed: [bazaarofmagicId]

@@ -1,0 +1,22 @@
+code: KLD
+products:
+  Kaladesh Booster Box:
+    identifiers:
+      bazaarofmagicId: "9023032"
+    proposed: [bazaarofmagicId]
+  Kaladesh Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9023031"
+    proposed: [bazaarofmagicId]
+  Kaladesh Gift Box:
+    identifiers:
+      bazaarofmagicId: "9024198"
+    proposed: [bazaarofmagicId]
+  Kaladesh Planeswalker Deck Nissa:
+    identifiers:
+      bazaarofmagicId: "9023037"
+    proposed: [bazaarofmagicId]
+  Kaladesh Planeswalker Decks Set of 2:
+    identifiers:
+      bazaarofmagicId: "9023038"
+    proposed: [bazaarofmagicId]

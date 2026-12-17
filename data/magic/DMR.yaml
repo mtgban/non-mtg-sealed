@@ -1,0 +1,10 @@
+code: DMR
+products:
+  Dominaria Remastered Draft Booster Box:
+    identifiers:
+      bazaarofmagicId: "9080128"
+    proposed: [bazaarofmagicId]
+  Dominaria Remastered Draft Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9080145"
+    proposed: [bazaarofmagicId]

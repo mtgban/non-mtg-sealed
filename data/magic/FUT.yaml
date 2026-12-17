@@ -1,0 +1,6 @@
+code: FUT
+products:
+  Future Sight Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9000608"
+    proposed: [bazaarofmagicId]

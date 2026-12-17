@@ -1,5 +1,27 @@
 code: OTJ
 products:
+  Outlaws of Thunder Junction Bundle:
+    identifiers:
+      bazaarofmagicId: "9108717"
+    proposed: [bazaarofmagicId]
+  Outlaws of Thunder Junction Collector Booster Box:
+    identifiers:
+      bazaarofmagicId: "9108735"
+    proposed: [bazaarofmagicId]
+  Outlaws of Thunder Junction Collector Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9108718"
+    proposed: [bazaarofmagicId]
   Outlaws of Thunder Junction Play Booster Box:
     identifiers:
       gamenerdzId: "181398"
+      bazaarofmagicId: "9108849"
+    proposed: [bazaarofmagicId]
+  Outlaws of Thunder Junction Play Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9108827"
+    proposed: [bazaarofmagicId]
+  Outlaws of Thunder Junction Prerelease Pack:
+    identifiers:
+      bazaarofmagicId: "9108851"
+    proposed: [bazaarofmagicId]

@@ -1,0 +1,42 @@
+code: WAR
+products:
+  War of the Spark Booster Box:
+    identifiers:
+      bazaarofmagicId: "9037704"
+    proposed: [bazaarofmagicId]
+  War of the Spark Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9037690"
+    proposed: [bazaarofmagicId]
+  War of the Spark Bundle:
+    identifiers:
+      bazaarofmagicId: "9037519"
+    proposed: [bazaarofmagicId]
+  War of the Spark Japanese Booster Box:
+    identifiers:
+      bazaarofmagicId: "9039912"
+    proposed: [bazaarofmagicId]
+  War of the Spark Japanese Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9038490"
+    proposed: [bazaarofmagicId]
+  War of the Spark Planeswalker Deck Gideon:
+    identifiers:
+      bazaarofmagicId: "9037693"
+    proposed: [bazaarofmagicId]
+  War of the Spark Planeswalker Deck Jace:
+    identifiers:
+      bazaarofmagicId: "9037694"
+    proposed: [bazaarofmagicId]
+  War of the Spark Planeswalker Decks Set of 2:
+    identifiers:
+      bazaarofmagicId: "9037692"
+    proposed: [bazaarofmagicId]
+  War of the Spark Theme Booster Pack Blue:
+    identifiers:
+      bazaarofmagicId: "9037742"
+    proposed: [bazaarofmagicId]
+  War of the Spark Theme Booster Pack Red:
+    identifiers:
+      bazaarofmagicId: "9037745"
+    proposed: [bazaarofmagicId]

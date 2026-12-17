@@ -1,11 +1,37 @@
 code: FRA
 products:
+  Reality Fracture Bundle:
+    identifiers:
+      bazaarofmagicId: "9159012"
+    proposed: [bazaarofmagicId]
   Reality Fracture Collector Booster Box:
     identifiers:
       gamenerdzId: "353735"
+      bazaarofmagicId: "9159014"
+    proposed: [bazaarofmagicId]
   Reality Fracture Collector Booster Pack:
     identifiers:
       gamenerdzId: "353736"
+      bazaarofmagicId: "9159013"
+    proposed: [bazaarofmagicId]
+  Reality Fracture Draft Night:
+    identifiers:
+      bazaarofmagicId: "9159016"
+    proposed: [bazaarofmagicId]
+  Reality Fracture Play Booster Box:
+    identifiers:
+      bazaarofmagicId: "9159011"
+    proposed: [bazaarofmagicId]
   Reality Fracture Play Booster Pack:
     identifiers:
       gamenerdzId: "353734"
+      bazaarofmagicId: "9159017"
+    proposed: [bazaarofmagicId]
+  Reality Fracture Prerelease Pack:
+    identifiers:
+      bazaarofmagicId: "9159018"
+    proposed: [bazaarofmagicId]
+  Reality Fracture Secret Lair Bundle:
+    identifiers:
+      bazaarofmagicId: "9159019"
+    proposed: [bazaarofmagicId]

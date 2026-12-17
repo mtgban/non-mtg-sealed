@@ -1,0 +1,6 @@
+code: DDM
+products:
+  'Duel Decks: Jace vs. Vraska':
+    identifiers:
+      bazaarofmagicId: "9012684"
+    proposed: [bazaarofmagicId]

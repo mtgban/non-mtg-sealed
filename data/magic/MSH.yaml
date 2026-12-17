@@ -3,15 +3,53 @@ products:
   Marvel Super Heroes Beginner Box:
     identifiers:
       gamenerdzId: "346611"
+      bazaarofmagicId: "9151784"
+    proposed: [bazaarofmagicId]
+  Marvel Super Heroes Bundle:
+    identifiers:
+      bazaarofmagicId: "9151785"
+    proposed: [bazaarofmagicId]
+  Marvel Super Heroes Collector Booster Box:
+    identifiers:
+      bazaarofmagicId: "9151843"
+    proposed: [bazaarofmagicId]
+  Marvel Super Heroes Collector Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9151786"
+    proposed: [bazaarofmagicId]
   Marvel Super Heroes Draft Night:
     identifiers:
       gamenerdzId: "346610"
+      bazaarofmagicId: "9151795"
+    proposed: [bazaarofmagicId]
+  Marvel Super Heroes Gift Bundle:
+    identifiers:
+      bazaarofmagicId: "9151783"
+    proposed: [bazaarofmagicId]
   Marvel Super Heroes Jumpstart Booster Box:
     identifiers:
       gamenerdzId: "346625"
+      bazaarofmagicId: "9151846"
+    proposed: [bazaarofmagicId]
+  Marvel Super Heroes Jumpstart Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9151796"
+    proposed: [bazaarofmagicId]
+  Marvel Super Heroes Play Booster Box:
+    identifiers:
+      bazaarofmagicId: "9151847"
+    proposed: [bazaarofmagicId]
   Marvel Super Heroes Play Booster Pack:
     identifiers:
       gamenerdzId: "346707"
+      bazaarofmagicId: "9151798"
+    proposed: [bazaarofmagicId]
   Marvel Super Heroes Prerelease Pack:
     identifiers:
       gamenerdzId: "346629"
+      bazaarofmagicId: "9151799"
+    proposed: [bazaarofmagicId]
+  Marvel Super Heroes Scene Box Heroes United:
+    identifiers:
+      bazaarofmagicId: "9151800"
+    proposed: [bazaarofmagicId]

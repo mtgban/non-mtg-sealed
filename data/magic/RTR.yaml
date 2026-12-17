@@ -1,0 +1,18 @@
+code: RTR
+products:
+  Return to Ravnica Booster Box:
+    identifiers:
+      bazaarofmagicId: "9006545"
+    proposed: [bazaarofmagicId]
+  Return to Ravnica Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9006546"
+    proposed: [bazaarofmagicId]
+  Return to Ravnica Fat Pack:
+    identifiers:
+      bazaarofmagicId: "9006547"
+    proposed: [bazaarofmagicId]
+  Return to Ravnica Prerelease Pack Azorius:
+    identifiers:
+      bazaarofmagicId: "9008249"
+    proposed: [bazaarofmagicId]

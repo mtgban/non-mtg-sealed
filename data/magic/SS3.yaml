@@ -1,0 +1,6 @@
+code: SS3
+products:
+  'Signature Spellbook: Chandra':
+    identifiers:
+      bazaarofmagicId: "9047111"
+    proposed: [bazaarofmagicId]

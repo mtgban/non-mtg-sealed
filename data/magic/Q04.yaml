@@ -1,5 +1,13 @@
 code: Q04
 products:
+  Challenger Deck 2020 Cavalcade Charge:
+    identifiers:
+      bazaarofmagicId: "9043690"
+    proposed: [bazaarofmagicId]
+  Challenger Deck 2020 Flash of Ferocity:
+    identifiers:
+      bazaarofmagicId: "9043692"
+    proposed: [bazaarofmagicId]
   Challenger Decks 2020 Set of 4:
     identifiers:
       gamenerdzId: "48732"

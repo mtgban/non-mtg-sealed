@@ -1,0 +1,6 @@
+code: DIS
+products:
+  Dissension Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9000611"
+    proposed: [bazaarofmagicId]

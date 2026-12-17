@@ -1,0 +1,14 @@
+code: AKH
+products:
+  Amonkhet Booster Box:
+    identifiers:
+      bazaarofmagicId: "9025766"
+    proposed: [bazaarofmagicId]
+  Amonkhet Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9025765"
+    proposed: [bazaarofmagicId]
+  Amonkhet Bundle:
+    identifiers:
+      bazaarofmagicId: "9025767"
+    proposed: [bazaarofmagicId]

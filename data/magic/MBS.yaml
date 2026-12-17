@@ -1,0 +1,6 @@
+code: MBS
+products:
+  Mirrodin Besieged Fat Pack:
+    identifiers:
+      bazaarofmagicId: "9003044"
+    proposed: [bazaarofmagicId]

@@ -1,0 +1,6 @@
+code: SOI
+products:
+  Shadows over Innistrad Fat Pack:
+    identifiers:
+      bazaarofmagicId: "9020704"
+    proposed: [bazaarofmagicId]

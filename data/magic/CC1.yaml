@@ -1,0 +1,10 @@
+code: CC1
+products:
+  'Commander Collection: Green':
+    identifiers:
+      bazaarofmagicId: "9051916"
+    proposed: [bazaarofmagicId]
+  'Commander Collection: Green Premium':
+    identifiers:
+      bazaarofmagicId: "9051917"
+    proposed: [bazaarofmagicId]

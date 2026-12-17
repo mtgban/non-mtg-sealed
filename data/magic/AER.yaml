@@ -1,0 +1,14 @@
+code: AER
+products:
+  Aether Revolt Booster Box:
+    identifiers:
+      bazaarofmagicId: "9024984"
+    proposed: [bazaarofmagicId]
+  Aether Revolt Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9024983"
+    proposed: [bazaarofmagicId]
+  Aether Revolt Bundle:
+    identifiers:
+      bazaarofmagicId: "9024986"
+    proposed: [bazaarofmagicId]

@@ -3,9 +3,33 @@ products:
   Marvel's Spider-Man Bundle:
     identifiers:
       gamenerdzId: "303780"
+      bazaarofmagicId: "9132589"
+    proposed: [bazaarofmagicId]
   Marvel's Spider-Man Collector Booster Box:
     identifiers:
       gamenerdzId: "303779"
+      bazaarofmagicId: "9132592"
+    proposed: [bazaarofmagicId]
+  Marvel's Spider-Man Collector Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9132590"
+    proposed: [bazaarofmagicId]
+  Marvel's Spider-Man Gift Bundle:
+    identifiers:
+      bazaarofmagicId: "9143181"
+    proposed: [bazaarofmagicId]
+  Marvel's Spider-Man Play Booster Box:
+    identifiers:
+      bazaarofmagicId: "9132593"
+    proposed: [bazaarofmagicId]
+  Marvel's Spider-Man Play Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9132591"
+    proposed: [bazaarofmagicId]
+  Marvel's Spider-Man Prerelease Pack:
+    identifiers:
+      bazaarofmagicId: "9132594"
+    proposed: [bazaarofmagicId]
   Marvel's Spider-Man Scene Box:
     identifiers:
       gamenerdzId: "303781"

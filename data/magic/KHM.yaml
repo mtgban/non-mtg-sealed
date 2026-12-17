@@ -1,0 +1,6 @@
+code: KHM
+products:
+  Kaldheim Bundle:
+    identifiers:
+      bazaarofmagicId: "9053596"
+    proposed: [bazaarofmagicId]

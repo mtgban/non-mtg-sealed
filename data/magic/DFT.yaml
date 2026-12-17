@@ -1,5 +1,31 @@
 code: DFT
 products:
+  Aetherdrift Bundle:
+    identifiers:
+      bazaarofmagicId: "9128131"
+    proposed: [bazaarofmagicId]
+  Aetherdrift Collector Booster Box:
+    identifiers:
+      bazaarofmagicId: "9128144"
+    proposed: [bazaarofmagicId]
+  Aetherdrift Collector Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9128133"
+    proposed: [bazaarofmagicId]
+  Aetherdrift Finish Line Bundle:
+    identifiers:
+      bazaarofmagicId: "9128132"
+    proposed: [bazaarofmagicId]
   Aetherdrift Play Booster Box:
     identifiers:
       gamenerdzId: "261232"
+      bazaarofmagicId: "9128143"
+    proposed: [bazaarofmagicId]
+  Aetherdrift Play Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9128142"
+    proposed: [bazaarofmagicId]
+  Aetherdrift Prerelease Pack:
+    identifiers:
+      bazaarofmagicId: "9128145"
+    proposed: [bazaarofmagicId]

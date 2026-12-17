@@ -1,0 +1,6 @@
+code: CNS
+products:
+  Conspiracy Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9013397"
+    proposed: [bazaarofmagicId]

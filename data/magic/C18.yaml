@@ -1,0 +1,18 @@
+code: C18
+products:
+  Commander 2018 Commander Deck Adaptive Enchantment:
+    identifiers:
+      bazaarofmagicId: "9034265"
+    proposed: [bazaarofmagicId]
+  Commander 2018 Commander Deck Exquisite Invention:
+    identifiers:
+      bazaarofmagicId: "9034263"
+    proposed: [bazaarofmagicId]
+  Commander 2018 Commander Deck Nature's Vengeance:
+    identifiers:
+      bazaarofmagicId: "9034264"
+    proposed: [bazaarofmagicId]
+  Commander 2018 Commander Deck Subjective Reality:
+    identifiers:
+      bazaarofmagicId: "9034266"
+    proposed: [bazaarofmagicId]

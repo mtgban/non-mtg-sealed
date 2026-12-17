@@ -1,8 +1,580 @@
 code: SLD
 products:
+  Secret Lair Commander Deck Everyone's Invited!:
+    identifiers:
+      bazaarofmagicId: "9140062"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop A Box of Rocks:
+    identifiers:
+      bazaarofmagicId: "9057043"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop A Box of Rocks Foil:
+    identifiers:
+      bazaarofmagicId: "9057042"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Artist Series Chris Rahn:
+    identifiers:
+      bazaarofmagicId: "9080136"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Artist Series Chris Rahn Foil:
+    identifiers:
+      bazaarofmagicId: "9080135"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Artist Series Johannes Voss Foil:
+    identifiers:
+      bazaarofmagicId: "9068332"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Artist Series Livia Prima Foil:
+    identifiers:
+      bazaarofmagicId: "9080134"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Artist Series Magali Villeneuve:
+    identifiers:
+      bazaarofmagicId: "9078901"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Artist Series Ryan Alexander Lee:
+    identifiers:
+      bazaarofmagicId: "9100471"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Artist Series Ryan Alexander Lee Foil:
+    identifiers:
+      bazaarofmagicId: "9100472"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Artist Series Seb McKinnon:
+    identifiers:
+      bazaarofmagicId: "9057048"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Artist Series Seb McKinnon Foil:
+    identifiers:
+      bazaarofmagicId: "9057073"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Artist Series Sidharth Chaturvedi:
+    identifiers:
+      bazaarofmagicId: "9078903"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Artist Series Thomas Baxa:
+    identifiers:
+      bazaarofmagicId: "9068330"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Artist Series Thomas Baxa Foil:
+    identifiers:
+      bazaarofmagicId: "9068331"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Artist Series Victor Adame Minguez:
+    identifiers:
+      bazaarofmagicId: "9083278"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Artist Series Volkan Baga:
+    identifiers:
+      bazaarofmagicId: "9080131"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Artist Series Volkan Baga Foil:
+    identifiers:
+      bazaarofmagicId: "9080132"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Artist Series Wayne Reynolds:
+    identifiers:
+      bazaarofmagicId: "9078905"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Aquarius:
+    identifiers:
+      bazaarofmagicId: "9088684"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Aquarius Foil:
+    identifiers:
+      bazaarofmagicId: "9073495"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Aries:
+    identifiers:
+      bazaarofmagicId: "9088686"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Aries Foil:
+    identifiers:
+      bazaarofmagicId: "9088685"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Cancer:
+    identifiers:
+      bazaarofmagicId: "9088687"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Cancer Foil:
+    identifiers:
+      bazaarofmagicId: "9088589"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Capricorn:
+    identifiers:
+      bazaarofmagicId: "9088683"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Capricorn Foil:
+    identifiers:
+      bazaarofmagicId: "9073494"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Gemini:
+    identifiers:
+      bazaarofmagicId: "9088689"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Gemini Foil:
+    identifiers:
+      bazaarofmagicId: "9088688"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Leo:
+    identifiers:
+      bazaarofmagicId: "9088682"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Leo Foil:
+    identifiers:
+      bazaarofmagicId: "9088681"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Libra:
+    identifiers:
+      bazaarofmagicId: "9088691"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Libra Foil:
+    identifiers:
+      bazaarofmagicId: "9088690"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Pisces:
+    identifiers:
+      bazaarofmagicId: "9088680"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Pisces Foil:
+    identifiers:
+      bazaarofmagicId: "9085760"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Scorpio:
+    identifiers:
+      bazaarofmagicId: "9088679"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Scorpio Foil:
+    identifiers:
+      bazaarofmagicId: "9088678"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Taurus:
+    identifiers:
+      bazaarofmagicId: "9088675"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Taurus Foil:
+    identifiers:
+      bazaarofmagicId: "9088588"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Virgo:
+    identifiers:
+      bazaarofmagicId: "9088674"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Astrology Lands Virgo Foil:
+    identifiers:
+      bazaarofmagicId: "9088673"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Avatar The Last Airbender A Lot to Learn:
+    identifiers:
+      bazaarofmagicId: "9151765"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Avatar The Last Airbender A Lot to Learn Foil:
+    identifiers:
+      bazaarofmagicId: "9151766"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Avatar The Last Airbender Everything Changed:
+    identifiers:
+      bazaarofmagicId: "9151772"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Avatar The Last Airbender Everything Changed Foil:
+    identifiers:
+      bazaarofmagicId: "9151773"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Avatar The Last Airbender My Cabbages!:
+    identifiers:
+      bazaarofmagicId: "9151767"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Avatar The Last Airbender My Cabbages! Foil:
+    identifiers:
+      bazaarofmagicId: "9151768"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Avatar The Last Airbender One with the Elements:
+    identifiers:
+      bazaarofmagicId: "9151763"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Avatar The Last Airbender One with the Elements Foil:
+    identifiers:
+      bazaarofmagicId: "9151764"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Avatar The Last Airbender The Ember Island Players:
+    identifiers:
+      bazaarofmagicId: "9151756"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Avatar The Last Airbender The Ember Island Players Foil:
+    identifiers:
+      bazaarofmagicId: "9151762"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Black is Magic Foil:
+    identifiers:
+      bazaarofmagicId: "9060962"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Crocodile Jackson's Monstrous Menagerie:
+    identifiers:
+      bazaarofmagicId: "9073483"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Culture Shocks Bant:
+    identifiers:
+      bazaarofmagicId: "9065969"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Culture Shocks Esper:
+    identifiers:
+      bazaarofmagicId: "9065967"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Culture Shocks Jund:
+    identifiers:
+      bazaarofmagicId: "9065971"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Culture Shocks Naya:
+    identifiers:
+      bazaarofmagicId: "9065970"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Dune Balance of Power:
+    identifiers:
+      cardtraderId: "425351"
+      bazaarofmagicId: "9176536"
+    proposed: [cardtraderId, bazaarofmagicId]
+  Secret Lair Drop Dune Deserts of Arrakis:
+    identifiers:
+      cardtraderId: "425352"
+      bazaarofmagicId: "9176535"
+    proposed: [cardtraderId, bazaarofmagicId]
+  Secret Lair Drop Dungeons & Dragons Gale's Ambition:
+    identifiers:
+      bazaarofmagicId: "9152068"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Dungeons & Dragons Lands of the Forgotten Realms:
+    identifiers:
+      bazaarofmagicId: "9152077"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Dungeons & Dragons Strahd's Descent:
+    identifiers:
+      bazaarofmagicId: "9152076"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Dwarf Fortress Create New World:
+    identifiers:
+      bazaarofmagicId: "9170081"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Dwarf Fortress Create New World Foil:
+    identifiers:
+      bazaarofmagicId: "9170082"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Eldraine Wonderland:
+    identifiers:
+      bazaarofmagicId: "9043643"
+    proposed: [bazaarofmagicId]
   Secret Lair Drop Fallout Beyond Vault 33:
     identifiers:
       gamenerdzId: "351878"
+      bazaarofmagicId: "9151752"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Fallout Beyond Vault 33 Foil:
+    identifiers:
+      bazaarofmagicId: "9156263"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Fallout Greet the Dog:
+    identifiers:
+      bazaarofmagicId: "9151753"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Far Out Man Foil:
+    identifiers:
+      bazaarofmagicId: "9073481"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Fblthp Completely Utterly Totally Lost Foil:
+    identifiers:
+      bazaarofmagicId: "9073485"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Featuring Andrew Maclean:
+    identifiers:
+      bazaarofmagicId: "9118775"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Featuring Andrew Maclean Rainbow Foil:
+    identifiers:
+      bazaarofmagicId: "9118776"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Featuring Gene Luen Yang:
+    identifiers:
+      bazaarofmagicId: "9173239"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Featuring Kevin Eastman (Colors):
+    identifiers:
+      cardtraderId: "374795"
+    proposed: [cardtraderId]
+  Secret Lair Drop Featuring Kevin Eastman (Inks):
+    identifiers:
+      cardtraderId: "374796"
+    proposed: [cardtraderId]
+  Secret Lair Drop Finally Left Handed Magic Cards:
+    identifiers:
+      bazaarofmagicId: "9078907"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Finally Left Handed Magic Cards Foil:
+    identifiers:
+      bazaarofmagicId: "9078908"
+    proposed: [bazaarofmagicId]
   Secret Lair Drop God of War Norse:
     identifiers:
       gamenerdzId: "337173"
+  Secret Lair Drop Happy Yargle Day:
+    identifiers:
+      bazaarofmagicId: "9053711"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Happy Yargle Day Foil:
+    identifiers:
+      bazaarofmagicId: "9053712"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Introducing Kaito Shizuki Foil:
+    identifiers:
+      bazaarofmagicId: "9077109"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Just Some Totally Normal Guys:
+    identifiers:
+      bazaarofmagicId: "9078910"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Just Some Totally Normal Guys Foil:
+    identifiers:
+      bazaarofmagicId: "9078909"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Lilest Walkers Rainbow Foil:
+    identifiers:
+      bazaarofmagicId: "9113213"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Lofi Girl Beats to Cast To:
+    identifiers:
+      bazaarofmagicId: "9173240"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Marvel Dan Hipp:
+    identifiers:
+      bazaarofmagicId: "9173241"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Marvel True Believers in Love:
+    identifiers:
+      bazaarofmagicId: "9173242"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Math Is For Blockers:
+    identifiers:
+      bazaarofmagicId: "9068334"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Math Is For Blockers Foil:
+    identifiers:
+      bazaarofmagicId: "9068335"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Mother's Day 2021 Foil:
+    identifiers:
+      bazaarofmagicId: "9068083"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Mountain Go:
+    identifiers:
+      bazaarofmagicId: "9051654"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop My Little Pony The Lands of Equestria:
+    identifiers:
+      bazaarofmagicId: "9168323"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop My Little Pony The Lands of Equestria Foil:
+    identifiers:
+      bazaarofmagicId: "9168322"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Party Hard Shred Harder:
+    identifiers:
+      bazaarofmagicId: "9057047"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Phyrexian Faves Foil:
+    identifiers:
+      bazaarofmagicId: "9091434"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Pictures of the Floating World Foil:
+    identifiers:
+      bazaarofmagicId: "9077105"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Prime Slime:
+    identifiers:
+      bazaarofmagicId: "9051658"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Restless in Peace:
+    identifiers:
+      bazaarofmagicId: "9043646"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Rule the Room:
+    identifiers:
+      bazaarofmagicId: "9080139"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Rule the Room Foil:
+    identifiers:
+      bazaarofmagicId: "9080140"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x Arcane Lands:
+    identifiers:
+      bazaarofmagicId: "9073493"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x Arcane Lands Foil:
+    identifiers:
+      bazaarofmagicId: "9073492"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x Brain Dead Creatures:
+    identifiers:
+      bazaarofmagicId: "9118771"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x Brain Dead Creatures Rainbow Foil:
+    identifiers:
+      bazaarofmagicId: "9118772"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x Brain Dead Staples Rainbow Foil:
+    identifiers:
+      bazaarofmagicId: "9118770"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x FINAL FANTASY Game Over Japanese:
+    identifiers:
+      bazaarofmagicId: "9141771"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x FINAL FANTASY Weapons Japanese Rainbow Foil:
+    identifiers:
+      bazaarofmagicId: "9141764"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x Fortnite Landmarks and Locations:
+    identifiers:
+      bazaarofmagicId: "9078923"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x Marvel's Spider-Man Daily Bugle Breaking News:
+    identifiers:
+      bazaarofmagicId: "9149774"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x Marvel's Spider-Man Daily Bugle Breaking News Foil:
+    identifiers:
+      bazaarofmagicId: "9149775"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x Marvel's Spider-Man Heroic Deeds:
+    identifiers:
+      bazaarofmagicId: "9149781"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x Marvel's Spider-Man Heroic Deeds Foil:
+    identifiers:
+      bazaarofmagicId: "9149782"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x Marvel's Spider-Man Venom Unleashed Colors Foil:
+    identifiers:
+      bazaarofmagicId: "9149778"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x Marvel's Spider-Man Venom Unleashed Inks:
+    identifiers:
+      bazaarofmagicId: "9149779"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x Marvel's Spider-Man Venom Unleashed Inks Foil:
+    identifiers:
+      bazaarofmagicId: "9149780"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x Marvel's Spider-Man Villainous Plots:
+    identifiers:
+      bazaarofmagicId: "9149783"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x Marvel's Spider-Man Villainous Plots Foil:
+    identifiers:
+      bazaarofmagicId: "9149784"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Secret Lair x Monty Python Monty Python and the Holy Grail Vol 2 Foil:
+    identifiers:
+      bazaarofmagicId: "9118780"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Seeing Visions:
+    identifiers:
+      bazaarofmagicId: "9043641"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Shades Not Included:
+    identifiers:
+      bazaarofmagicId: "9077107"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Shades Not Included Foil:
+    identifiers:
+      bazaarofmagicId: "9077106"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Showcase Kaldheim Part 1:
+    identifiers:
+      bazaarofmagicId: "9058710"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Showcase Kaldheim Part 1 Foil:
+    identifiers:
+      bazaarofmagicId: "9058711"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Showcase Kaldheim Part 2:
+    identifiers:
+      bazaarofmagicId: "9058712"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Showcase Kaldheim Part 2 Foil:
+    identifiers:
+      bazaarofmagicId: "9058713"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Showcase Neon Dynasty Neon Ink Foil:
+    identifiers:
+      bazaarofmagicId: "9077114"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Showcase Outlaws of Thunder Junction Foil:
+    identifiers:
+      bazaarofmagicId: "9117102"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Showcase Streets of New Capenna Gilded Foil:
+    identifiers:
+      bazaarofmagicId: "9078890"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Showcase Strixhaven Foil:
+    identifiers:
+      bazaarofmagicId: "9065965"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Special Guest Matt Jukes:
+    identifiers:
+      bazaarofmagicId: "9078891"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Special Guest Yuko Shimizu:
+    identifiers:
+      bazaarofmagicId: "9077142"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Special Guest Yuko Shimizu Foil:
+    identifiers:
+      bazaarofmagicId: "9077141"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Spongebob Squarepants Lands Under the Sea:
+    identifiers:
+      bazaarofmagicId: "9136447"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Teferi's Time Trouble:
+    identifiers:
+      bazaarofmagicId: "9068338"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Thalia Beyond the Helvault:
+    identifiers:
+      bazaarofmagicId: "9046685"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop The Hobbit Over the Edge of the Wild:
+    identifiers:
+      bazaarofmagicId: "9173250"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop The Path Not Traveled:
+    identifiers:
+      bazaarofmagicId: "9051657"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop The Space Beyond the Stars Foil:
+    identifiers:
+      bazaarofmagicId: "9088570"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop The Strange Sands Plains:
+    identifiers:
+      bazaarofmagicId: "9131881"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop The Unfathomable Crushing Brutality of Basic Lands:
+    identifiers:
+      bazaarofmagicId: "9058703"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Time Trouble Two:
+    identifiers:
+      bazaarofmagicId: "9088556"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Time Trouble Two Foil:
+    identifiers:
+      bazaarofmagicId: "9088555"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Transformers One Shall Stand One Shall Fall:
+    identifiers:
+      bazaarofmagicId: "9088562"
+    proposed: [bazaarofmagicId]
+  Secret Lair Drop Wizards of the Street Foil:
+    identifiers:
+      bazaarofmagicId: "9088545"
+    proposed: [bazaarofmagicId]

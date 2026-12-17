@@ -1,0 +1,6 @@
+code: UGL
+products:
+  Unglued Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9000654"
+    proposed: [bazaarofmagicId]

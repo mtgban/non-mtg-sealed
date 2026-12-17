@@ -1,0 +1,26 @@
+code: FDN
+products:
+  Foundations Beginner Box:
+    identifiers:
+      bazaarofmagicId: "9119801"
+    proposed: [bazaarofmagicId]
+  Foundations Bundle:
+    identifiers:
+      bazaarofmagicId: "9119787"
+    proposed: [bazaarofmagicId]
+  Foundations Play Booster Box:
+    identifiers:
+      bazaarofmagicId: "9119797"
+    proposed: [bazaarofmagicId]
+  Foundations Play Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9119796"
+    proposed: [bazaarofmagicId]
+  Foundations Prerelease Pack:
+    identifiers:
+      bazaarofmagicId: "9119798"
+    proposed: [bazaarofmagicId]
+  Foundations Starter Collection:
+    identifiers:
+      bazaarofmagicId: "9119802"
+    proposed: [bazaarofmagicId]

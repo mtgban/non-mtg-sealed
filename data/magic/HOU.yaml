@@ -1,0 +1,10 @@
+code: HOU
+products:
+  Hour of Devastation Booster Box:
+    identifiers:
+      bazaarofmagicId: "9026978"
+    proposed: [bazaarofmagicId]
+  Hour of Devastation Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9026977"
+    proposed: [bazaarofmagicId]

@@ -1,0 +1,6 @@
+code: DDI
+products:
+  'Duel Decks: Venser vs. Koth':
+    identifiers:
+      bazaarofmagicId: "9005078"
+    proposed: [bazaarofmagicId]

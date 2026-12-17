@@ -1,0 +1,14 @@
+code: C15
+products:
+  Commander 2015 Commander Deck Call the Spirits:
+    identifiers:
+      bazaarofmagicId: "9019754"
+    proposed: [bazaarofmagicId]
+  Commander 2015 Commander Deck Seize Control:
+    identifiers:
+      bazaarofmagicId: "9019756"
+    proposed: [bazaarofmagicId]
+  Commander 2015 Commander Deck Swell the Host:
+    identifiers:
+      bazaarofmagicId: "9019757"
+    proposed: [bazaarofmagicId]

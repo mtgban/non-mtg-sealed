@@ -1,0 +1,6 @@
+code: V14
+products:
+  'From the Vault: Annihilation':
+    identifiers:
+      bazaarofmagicId: "9014661"
+    proposed: [bazaarofmagicId]

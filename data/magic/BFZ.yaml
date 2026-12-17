@@ -1,0 +1,14 @@
+code: BFZ
+products:
+  Battle for Zendikar Booster Box:
+    identifiers:
+      bazaarofmagicId: "9018962"
+    proposed: [bazaarofmagicId]
+  Battle for Zendikar Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9018961"
+    proposed: [bazaarofmagicId]
+  Battle for Zendikar Fat Pack:
+    identifiers:
+      bazaarofmagicId: "9018963"
+    proposed: [bazaarofmagicId]

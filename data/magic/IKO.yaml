@@ -1,0 +1,14 @@
+code: IKO
+products:
+  'Ikoria: Lair of Behemoths Bundle':
+    identifiers:
+      bazaarofmagicId: "9043817"
+    proposed: [bazaarofmagicId]
+  'Ikoria: Lair of Behemoths Japanese Draft Booster Box':
+    identifiers:
+      bazaarofmagicId: "9046654"
+    proposed: [bazaarofmagicId]
+  'Ikoria: Lair of Behemoths Japanese Draft Booster Pack':
+    identifiers:
+      bazaarofmagicId: "9046655"
+    proposed: [bazaarofmagicId]

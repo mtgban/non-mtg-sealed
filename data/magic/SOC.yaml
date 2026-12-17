@@ -1,5 +1,27 @@
 code: SOC
 products:
+  Secrets of Strixhaven Commander Deck Lorehold Spirit:
+    identifiers:
+      bazaarofmagicId: "9151804"
+    proposed: [bazaarofmagicId]
+  Secrets of Strixhaven Commander Deck Prismari Artistry:
+    identifiers:
+      bazaarofmagicId: "9151805"
+    proposed: [bazaarofmagicId]
+  Secrets of Strixhaven Commander Deck Quandrix Unlimited:
+    identifiers:
+      bazaarofmagicId: "9151806"
+    proposed: [bazaarofmagicId]
+  Secrets of Strixhaven Commander Deck Silverquill Influence:
+    identifiers:
+      bazaarofmagicId: "9151807"
+    proposed: [bazaarofmagicId]
+  Secrets of Strixhaven Commander Deck Witherbloom Pestilence:
+    identifiers:
+      bazaarofmagicId: "9151808"
+    proposed: [bazaarofmagicId]
   Secrets of Strixhaven Commander Decks Set of 5:
     identifiers:
       gamenerdzId: "346640"
+      bazaarofmagicId: "9151854"
+    proposed: [bazaarofmagicId]

@@ -1,0 +1,6 @@
+code: DDS
+products:
+  'Duel Decks: Mind vs. Might':
+    identifiers:
+      bazaarofmagicId: "9025804"
+    proposed: [bazaarofmagicId]

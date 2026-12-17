@@ -1,0 +1,34 @@
+code: HOB
+products:
+  The Hobbit Bundle:
+    identifiers:
+      bazaarofmagicId: "9159020"
+    proposed: [bazaarofmagicId]
+  The Hobbit Collector Booster Box:
+    identifiers:
+      bazaarofmagicId: "9159022"
+    proposed: [bazaarofmagicId]
+  The Hobbit Collector Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9159021"
+    proposed: [bazaarofmagicId]
+  The Hobbit Draft Night:
+    identifiers:
+      bazaarofmagicId: "9159023"
+    proposed: [bazaarofmagicId]
+  The Hobbit Gift Bundle:
+    identifiers:
+      bazaarofmagicId: "9159024"
+    proposed: [bazaarofmagicId]
+  The Hobbit Play Booster Box:
+    identifiers:
+      bazaarofmagicId: "9159026"
+    proposed: [bazaarofmagicId]
+  The Hobbit Scene Box Crack the Plates:
+    identifiers:
+      bazaarofmagicId: "9159029"
+    proposed: [bazaarofmagicId]
+  The Hobbit Scene Box Treasures of Smaug:
+    identifiers:
+      bazaarofmagicId: "9159030"
+    proposed: [bazaarofmagicId]

@@ -1,0 +1,10 @@
+code: EVE
+products:
+  Eventide Booster Box:
+    identifiers:
+      bazaarofmagicId: "9000534"
+    proposed: [bazaarofmagicId]
+  Eventide Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9000604"
+    proposed: [bazaarofmagicId]

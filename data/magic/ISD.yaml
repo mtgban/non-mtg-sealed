@@ -1,0 +1,10 @@
+code: ISD
+products:
+  Innistrad Booster Box:
+    identifiers:
+      bazaarofmagicId: "9003296"
+    proposed: [bazaarofmagicId]
+  Innistrad Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9003295"
+    proposed: [bazaarofmagicId]

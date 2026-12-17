@@ -1,0 +1,10 @@
+code: ONC
+products:
+  'Phyrexia: All Will Be One Commander Deck Rebellion Rising':
+    identifiers:
+      bazaarofmagicId: "9084863"
+    proposed: [bazaarofmagicId]
+  'Phyrexia: All Will Be One Commander Decks Set of 2':
+    identifiers:
+      bazaarofmagicId: "9084861"
+    proposed: [bazaarofmagicId]

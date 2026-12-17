@@ -1,0 +1,6 @@
+code: V16
+products:
+  'From the Vault: Lore':
+    identifiers:
+      bazaarofmagicId: "9022993"
+    proposed: [bazaarofmagicId]

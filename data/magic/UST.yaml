@@ -1,0 +1,10 @@
+code: UST
+products:
+  Unstable Booster Box:
+    identifiers:
+      bazaarofmagicId: "9028711"
+    proposed: [bazaarofmagicId]
+  Unstable Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9028680"
+    proposed: [bazaarofmagicId]

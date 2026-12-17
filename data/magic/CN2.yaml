@@ -1,0 +1,10 @@
+code: CN2
+products:
+  'Conspiracy: Take the Crown Booster Box':
+    identifiers:
+      bazaarofmagicId: "9022217"
+    proposed: [bazaarofmagicId]
+  'Conspiracy: Take the Crown Booster Pack':
+    identifiers:
+      bazaarofmagicId: "9022218"
+    proposed: [bazaarofmagicId]

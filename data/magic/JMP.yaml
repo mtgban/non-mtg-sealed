@@ -1,0 +1,10 @@
+code: JMP
+products:
+  Jumpstart Booster Box:
+    identifiers:
+      bazaarofmagicId: "9047112"
+    proposed: [bazaarofmagicId]
+  Jumpstart Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9047113"
+    proposed: [bazaarofmagicId]

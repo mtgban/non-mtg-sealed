@@ -1,0 +1,22 @@
+code: Q01
+products:
+  Challenger Deck 2018 Counter Surge:
+    identifiers:
+      bazaarofmagicId: "9031056"
+    proposed: [bazaarofmagicId]
+  Challenger Deck 2018 Hazoret Aggro:
+    identifiers:
+      bazaarofmagicId: "9031053"
+    proposed: [bazaarofmagicId]
+  Challenger Deck 2018 Second Sun Control:
+    identifiers:
+      bazaarofmagicId: "9031055"
+    proposed: [bazaarofmagicId]
+  Challenger Deck 2018 Vehicle Rush:
+    identifiers:
+      bazaarofmagicId: "9031054"
+    proposed: [bazaarofmagicId]
+  Challenger Decks 2018 Set of 4:
+    identifiers:
+      bazaarofmagicId: "9031057"
+    proposed: [bazaarofmagicId]

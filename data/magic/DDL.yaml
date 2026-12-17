@@ -1,0 +1,6 @@
+code: DDL
+products:
+  'Duel Decks: Heroes vs. Monsters':
+    identifiers:
+      bazaarofmagicId: "9010723"
+    proposed: [bazaarofmagicId]

@@ -1,5 +1,25 @@
 code: MH3
 products:
+  Modern Horizons 3 Bundle:
+    identifiers:
+      bazaarofmagicId: "9109002"
+    proposed: [bazaarofmagicId]
+  Modern Horizons 3 Collector Booster Box:
+    identifiers:
+      bazaarofmagicId: "9109546"
+    proposed: [bazaarofmagicId]
+  Modern Horizons 3 Collector Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9109003"
+    proposed: [bazaarofmagicId]
+  Modern Horizons 3 Gift Bundle:
+    identifiers:
+      bazaarofmagicId: "9110097"
+    proposed: [bazaarofmagicId]
   Modern Horizons 3 Play Booster Box:
     identifiers:
       gamenerdzId: "197730"
+  Modern Horizons 3 Prerelease Pack:
+    identifiers:
+      bazaarofmagicId: "9110088"
+    proposed: [bazaarofmagicId]

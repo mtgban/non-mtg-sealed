@@ -3,15 +3,39 @@ products:
   'Nauctis: The Sunken Realm Commander Deck Blood in the Water':
     identifiers:
       gamenerdzId: "376312"
+      bazaarofmagicId: "9167211"
+    proposed: [bazaarofmagicId]
+  'Nauctis: The Sunken Realm Commander Deck Blood in the Water Premium Edition':
+    identifiers:
+      bazaarofmagicId: "9175682"
+    proposed: [bazaarofmagicId]
   'Nauctis: The Sunken Realm Commander Deck Merfolk Regiment':
     identifiers:
       gamenerdzId: "376313"
+      bazaarofmagicId: "9167212"
+    proposed: [bazaarofmagicId]
+  'Nauctis: The Sunken Realm Commander Deck Merfolk Regiment Premium Edition':
+    identifiers:
+      bazaarofmagicId: "9175685"
+    proposed: [bazaarofmagicId]
   'Nauctis: The Sunken Realm Commander Deck Seal the Deal':
     identifiers:
       gamenerdzId: "376314"
+      bazaarofmagicId: "9167213"
+    proposed: [bazaarofmagicId]
+  'Nauctis: The Sunken Realm Commander Deck Seal the Deal Premium Edition':
+    identifiers:
+      bazaarofmagicId: "9175683"
+    proposed: [bazaarofmagicId]
   'Nauctis: The Sunken Realm Commander Deck Terrors of the Abyss':
     identifiers:
       gamenerdzId: "376315"
+      bazaarofmagicId: "9167210"
+    proposed: [bazaarofmagicId]
+  'Nauctis: The Sunken Realm Commander Deck Terrors of the Abyss Premium Edition':
+    identifiers:
+      bazaarofmagicId: "9175684"
+    proposed: [bazaarofmagicId]
   'Nauctis: The Sunken Realm Commander Decks Set of 4':
     identifiers:
       gamenerdzId: "376303"

@@ -3,3 +3,31 @@ products:
   Land Station 2022:
     identifiers:
       gamenerdzId: "65604"
+  The Brothers' War Bundle:
+    identifiers:
+      bazaarofmagicId: "9078835"
+    proposed: [bazaarofmagicId]
+  The Brothers' War Draft Booster Box:
+    identifiers:
+      bazaarofmagicId: "9078875"
+    proposed: [bazaarofmagicId]
+  The Brothers' War Draft Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9078847"
+    proposed: [bazaarofmagicId]
+  The Brothers' War Jumpstart Booster Box:
+    identifiers:
+      bazaarofmagicId: "9078878"
+    proposed: [bazaarofmagicId]
+  The Brothers' War Jumpstart Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9078877"
+    proposed: [bazaarofmagicId]
+  The Brothers' War Prerelease Pack Mishra's Burnished Banner:
+    identifiers:
+      bazaarofmagicId: "9078882"
+    proposed: [bazaarofmagicId]
+  The Brothers' War Prerelease Pack Urza's Iron Alliance:
+    identifiers:
+      bazaarofmagicId: "9078881"
+    proposed: [bazaarofmagicId]

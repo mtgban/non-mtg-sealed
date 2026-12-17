@@ -1,5 +1,27 @@
 code: NAU
 products:
+  'Nauctis: The Sunken Realm Booster Box':
+    identifiers:
+      bazaarofmagicId: "9167223"
+    proposed: [bazaarofmagicId]
+  'Nauctis: The Sunken Realm Booster Pack':
+    identifiers:
+      bazaarofmagicId: "9167222"
+    proposed: [bazaarofmagicId]
+  'Nauctis: The Sunken Realm Bundle':
+    identifiers:
+      bazaarofmagicId: "9167206"
+    proposed: [bazaarofmagicId]
   'Nauctis: The Sunken Realm Collector Booster Box':
     identifiers:
       gamenerdzId: "376301"
+      bazaarofmagicId: "9167208"
+    proposed: [bazaarofmagicId]
+  'Nauctis: The Sunken Realm Collector Booster Pack':
+    identifiers:
+      bazaarofmagicId: "9167207"
+    proposed: [bazaarofmagicId]
+  'Nauctis: The Sunken Realm Draft Night':
+    identifiers:
+      bazaarofmagicId: "9167219"
+    proposed: [bazaarofmagicId]

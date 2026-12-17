@@ -1,0 +1,10 @@
+code: DBL
+products:
+  'Innistrad: Double Feature Draft Booster Box':
+    identifiers:
+      bazaarofmagicId: "9067937"
+    proposed: [bazaarofmagicId]
+  'Innistrad: Double Feature Draft Booster Pack':
+    identifiers:
+      bazaarofmagicId: "9067938"
+    proposed: [bazaarofmagicId]

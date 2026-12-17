@@ -1,0 +1,18 @@
+code: MH2
+products:
+  Modern Horizons 2 Bundle:
+    identifiers:
+      bazaarofmagicId: "9058263"
+    proposed: [bazaarofmagicId]
+  Modern Horizons 2 Draft Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9058266"
+    proposed: [bazaarofmagicId]
+  Modern Horizons 2 Set Booster Box:
+    identifiers:
+      bazaarofmagicId: "9058271"
+    proposed: [bazaarofmagicId]
+  Modern Horizons 2 Set Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9058270"
+    proposed: [bazaarofmagicId]

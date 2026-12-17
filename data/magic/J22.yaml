@@ -1,0 +1,6 @@
+code: J22
+products:
+  Jumpstart 2022 Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9080127"
+    proposed: [bazaarofmagicId]

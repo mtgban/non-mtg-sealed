@@ -1,5 +1,43 @@
 code: ELD
 products:
+  Throne of Eldraine Brawl Deck Faerie Schemes:
+    identifiers:
+      bazaarofmagicId: "9039939"
+    proposed: [bazaarofmagicId]
+  Throne of Eldraine Brawl Deck Knights' Charge:
+    identifiers:
+      bazaarofmagicId: "9039940"
+    proposed: [bazaarofmagicId]
+  Throne of Eldraine Brawl Deck Savage Hunger:
+    identifiers:
+      bazaarofmagicId: "9039938"
+    proposed: [bazaarofmagicId]
+  Throne of Eldraine Brawl Deck Wild Bounty:
+    identifiers:
+      bazaarofmagicId: "9039937"
+    proposed: [bazaarofmagicId]
+  Throne of Eldraine Bundle:
+    identifiers:
+      bazaarofmagicId: "9039914"
+    proposed: [bazaarofmagicId]
+  Throne of Eldraine Collector Booster Box:
+    identifiers:
+      bazaarofmagicId: "9039936"
+    proposed: [bazaarofmagicId]
+  Throne of Eldraine Collector Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9039935"
+    proposed: [bazaarofmagicId]
   Throne of Eldraine Draft Booster Box:
     identifiers:
       gamenerdzId: "38039"
+      bazaarofmagicId: "9039913"
+    proposed: [bazaarofmagicId]
+  Throne of Eldraine Draft Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9039916"
+    proposed: [bazaarofmagicId]
+  Throne of Eldraine Gift Bundle:
+    identifiers:
+      bazaarofmagicId: "9041680"
+    proposed: [bazaarofmagicId]

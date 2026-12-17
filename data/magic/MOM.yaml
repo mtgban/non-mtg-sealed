@@ -1,0 +1,26 @@
+code: MOM
+products:
+  March of the Machine Bundle:
+    identifiers:
+      bazaarofmagicId: "9088006"
+    proposed: [bazaarofmagicId]
+  March of the Machine Draft Booster Box:
+    identifiers:
+      bazaarofmagicId: "9088014"
+    proposed: [bazaarofmagicId]
+  March of the Machine Draft Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9088013"
+    proposed: [bazaarofmagicId]
+  March of the Machine Prerelease Pack:
+    identifiers:
+      bazaarofmagicId: "9088020"
+    proposed: [bazaarofmagicId]
+  March of the Machine Set Booster Box:
+    identifiers:
+      bazaarofmagicId: "9088024"
+    proposed: [bazaarofmagicId]
+  March of the Machine Set Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9088023"
+    proposed: [bazaarofmagicId]

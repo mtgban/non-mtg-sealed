@@ -1,5 +1,11 @@
 code: DRC
 products:
+  Aetherdrift Commander Deck Living Energy:
+    identifiers:
+      bazaarofmagicId: "9128136"
+    proposed: [bazaarofmagicId]
   Aetherdrift Commander Decks Set of 2:
     identifiers:
       gamenerdzId: "348399"
+      bazaarofmagicId: "9128134"
+    proposed: [bazaarofmagicId]

@@ -1,0 +1,30 @@
+code: MID
+products:
+  'Innistrad: Midnight Hunt Bundle':
+    identifiers:
+      bazaarofmagicId: "9063067"
+    proposed: [bazaarofmagicId]
+  'Innistrad: Midnight Hunt Collector Booster Box':
+    identifiers:
+      bazaarofmagicId: "9063078"
+    proposed: [bazaarofmagicId]
+  'Innistrad: Midnight Hunt Collector Booster Pack':
+    identifiers:
+      bazaarofmagicId: "9063068"
+    proposed: [bazaarofmagicId]
+  'Innistrad: Midnight Hunt Draft Booster Pack':
+    identifiers:
+      bazaarofmagicId: "9063069"
+    proposed: [bazaarofmagicId]
+  'Innistrad: Midnight Hunt Set Booster Box':
+    identifiers:
+      bazaarofmagicId: "9063079"
+    proposed: [bazaarofmagicId]
+  'Innistrad: Midnight Hunt Set Booster Pack':
+    identifiers:
+      bazaarofmagicId: "9063070"
+    proposed: [bazaarofmagicId]
+  'Innistrad: Midnight Hunt Theme Booster Pack Blue':
+    identifiers:
+      bazaarofmagicId: "9063084"
+    proposed: [bazaarofmagicId]

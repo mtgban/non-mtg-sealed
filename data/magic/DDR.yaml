@@ -1,0 +1,6 @@
+code: DDR
+products:
+  'Duel Decks: Nissa vs. Ob Nixilis':
+    identifiers:
+      bazaarofmagicId: "9022973"
+    proposed: [bazaarofmagicId]

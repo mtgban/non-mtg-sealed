@@ -3,6 +3,62 @@ products:
   Streets of New Capenna Bundle:
     identifiers:
       gamenerdzId: "52790"
+      bazaarofmagicId: "9071227"
+    proposed: [bazaarofmagicId]
+  Streets of New Capenna Collector Booster Box:
+    identifiers:
+      bazaarofmagicId: "9071229"
+    proposed: [bazaarofmagicId]
+  Streets of New Capenna Collector Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9071233"
+    proposed: [bazaarofmagicId]
+  Streets of New Capenna Draft Booster Box:
+    identifiers:
+      bazaarofmagicId: "9071228"
+    proposed: [bazaarofmagicId]
+  Streets of New Capenna Draft Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9071232"
+    proposed: [bazaarofmagicId]
+  Streets of New Capenna Prerelease Pack Cabaretti:
+    identifiers:
+      bazaarofmagicId: "9071238"
+    proposed: [bazaarofmagicId]
+  Streets of New Capenna Prerelease Pack Maestros:
+    identifiers:
+      bazaarofmagicId: "9071236"
+    proposed: [bazaarofmagicId]
+  Streets of New Capenna Prerelease Pack Riveteers:
+    identifiers:
+      bazaarofmagicId: "9071237"
+    proposed: [bazaarofmagicId]
   Streets of New Capenna Set Booster Box:
     identifiers:
       gamenerdzId: "52788"
+      bazaarofmagicId: "9071230"
+    proposed: [bazaarofmagicId]
+  Streets of New Capenna Set Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9071231"
+    proposed: [bazaarofmagicId]
+  Streets of New Capenna Theme Booster Pack Brokers:
+    identifiers:
+      bazaarofmagicId: "9071243"
+    proposed: [bazaarofmagicId]
+  Streets of New Capenna Theme Booster Pack Maestros:
+    identifiers:
+      bazaarofmagicId: "9071242"
+    proposed: [bazaarofmagicId]
+  Streets of New Capenna Theme Booster Pack Obscura:
+    identifiers:
+      bazaarofmagicId: "9071241"
+    proposed: [bazaarofmagicId]
+  Streets of New Capenna Theme Booster Pack Riveteers:
+    identifiers:
+      bazaarofmagicId: "9071245"
+    proposed: [bazaarofmagicId]
+  Streets of New Capenna Theme Booster Pack Set of 5:
+    identifiers:
+      bazaarofmagicId: "9071240"
+    proposed: [bazaarofmagicId]

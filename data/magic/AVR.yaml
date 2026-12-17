@@ -1,0 +1,10 @@
+code: AVR
+products:
+  Avacyn Restored Booster Box:
+    identifiers:
+      bazaarofmagicId: "9005110"
+    proposed: [bazaarofmagicId]
+  Avacyn Restored Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9005109"
+    proposed: [bazaarofmagicId]

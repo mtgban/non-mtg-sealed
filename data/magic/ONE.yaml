@@ -1,0 +1,10 @@
+code: ONE
+products:
+  'Phyrexia: All Will Be One Set Booster Box':
+    identifiers:
+      bazaarofmagicId: "9085631"
+    proposed: [bazaarofmagicId]
+  'Phyrexia: All Will Be One Set Booster Pack':
+    identifiers:
+      bazaarofmagicId: "9085630"
+    proposed: [bazaarofmagicId]

@@ -1,0 +1,18 @@
+code: KTK
+products:
+  Khans of Tarkir Booster Box:
+    identifiers:
+      bazaarofmagicId: "9014674"
+    proposed: [bazaarofmagicId]
+  Khans of Tarkir Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9014673"
+    proposed: [bazaarofmagicId]
+  Khans of Tarkir Event Deck Conquering Hordes:
+    identifiers:
+      bazaarofmagicId: "9015164"
+    proposed: [bazaarofmagicId]
+  Khans of Tarkir Fat Pack:
+    identifiers:
+      bazaarofmagicId: "9014675"
+    proposed: [bazaarofmagicId]

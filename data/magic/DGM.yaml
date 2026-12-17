@@ -1,0 +1,6 @@
+code: DGM
+products:
+  Dragon's Maze Fat Pack:
+    identifiers:
+      bazaarofmagicId: "9008235"
+    proposed: [bazaarofmagicId]

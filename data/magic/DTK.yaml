@@ -1,0 +1,10 @@
+code: DTK
+products:
+  Dragons of Tarkir Booster Box:
+    identifiers:
+      bazaarofmagicId: "9016483"
+    proposed: [bazaarofmagicId]
+  Dragons of Tarkir Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9016482"
+    proposed: [bazaarofmagicId]

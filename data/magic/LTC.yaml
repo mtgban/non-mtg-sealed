@@ -1,5 +1,15 @@
 code: LTC
 products:
+  The Lord of the Rings Tales of Middle earth Commander Deck Elven Council:
+    identifiers:
+      bazaarofmagicId: "9088171"
+    proposed: [bazaarofmagicId]
+  The Lord of the Rings Tales of Middle earth Commander Deck The Hosts of Mordor:
+    identifiers:
+      bazaarofmagicId: "9088170"
+    proposed: [bazaarofmagicId]
   The Lord of the Rings Tales of Middle earth Commander Decks Set of 4:
     identifiers:
       gamenerdzId: "68321"
+      bazaarofmagicId: "9088172"
+    proposed: [bazaarofmagicId]

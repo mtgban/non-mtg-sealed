@@ -1,0 +1,10 @@
+code: DMC
+products:
+  Dominaria United Commander Deck Painbow:
+    identifiers:
+      bazaarofmagicId: "9076786"
+    proposed: [bazaarofmagicId]
+  Dominaria United Commander Decks Set of 2:
+    identifiers:
+      bazaarofmagicId: "9076789"
+    proposed: [bazaarofmagicId]

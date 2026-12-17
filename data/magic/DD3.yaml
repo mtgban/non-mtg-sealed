@@ -1,0 +1,6 @@
+code: DD3
+products:
+  'Duel Decks: Anthology':
+    identifiers:
+      bazaarofmagicId: "9015955"
+    proposed: [bazaarofmagicId]
