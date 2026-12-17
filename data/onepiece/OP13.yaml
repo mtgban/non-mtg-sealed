@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "628352"
       mcmId: "830651"
       cardtraderId: "339322"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9147824"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Carrying On His Will Booster Box Case:
     identifiers:
       tcgplayerProductId: "628353"
@@ -17,7 +18,8 @@ products:
       tcgplayerProductId: "628351"
       mcmId: "830650"
       cardtraderId: "339328"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9147837"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Carrying On His Will Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "652643"

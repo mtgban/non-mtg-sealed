@@ -6,4 +6,5 @@ products:
       mcmId: "822760"
       cardtraderId: "329516"
       miniaturemarketId: "0af111aee960eb5f43255c6e02c63640"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9134324"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]

@@ -12,7 +12,8 @@ products:
       mcmId: "776305"
       cardtraderId: "291977"
       scgId: "SLD-FAB-BBX-ROS-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9121376"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   Rosetta Booster Box Case:
     identifiers:
       tcgplayerProductId: "555707"
@@ -25,4 +26,5 @@ products:
       mcmId: "776304"
       cardtraderId: "291979"
       scgId: "SLD-FAB-PCK-ROS-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9121375"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]

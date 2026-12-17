@@ -110,13 +110,16 @@ products:
     identifiers:
       tcgplayerProductId: "616291"
       cardtraderId: "315094"
-    proposed: [cardtraderId]
+      bazaarofmagicId: "9132869"
+    proposed: [cardtraderId, bazaarofmagicId]
   Azure Legends Tin [Dialga ex] (International Version):
     identifiers:
       tcgplayerProductId: "628094"
   Azure Legends Tin [Kyogre ex]:
     identifiers:
       tcgplayerProductId: "616292"
+      bazaarofmagicId: "9132867"
+    proposed: [bazaarofmagicId]
   Azure Legends Tin [Kyogre ex] (International Version):
     identifiers:
       tcgplayerProductId: "633082"
@@ -124,7 +127,8 @@ products:
     identifiers:
       tcgplayerProductId: "616293"
       cardtraderId: "315095"
-    proposed: [cardtraderId]
+      bazaarofmagicId: "9132868"
+    proposed: [cardtraderId, bazaarofmagicId]
   Azure Legends Tin [Xerneas ex] (International Version):
     identifiers:
       tcgplayerProductId: "633083"
@@ -239,7 +243,8 @@ products:
       cardtraderId: "320533"
       csiId: "412480"
       gamenerdzId: "308126"
-    proposed: [mcmId, cardtraderId, csiId, gamenerdzId]
+      bazaarofmagicId: "9140973"
+    proposed: [mcmId, cardtraderId, csiId, gamenerdzId, bazaarofmagicId]
   Charizard ex Special Collection Case:
     identifiers:
       tcgplayerProductId: "639446"
@@ -249,7 +254,8 @@ products:
       mcmId: "779168"
       cardtraderId: "296435"
       gamenerdzId: "244806"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9124184"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Charizard ex Super-Premium Collection Case:
     identifiers:
       tcgplayerProductId: "649295"
@@ -436,14 +442,16 @@ products:
       tcgplayerProductId: "484372"
       mcmId: "698558"
       cardtraderId: "321023"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9091403"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Cynthia's Garchomp ex Premium Collection:
     identifiers:
       tcgplayerProductId: "625952"
       mcmId: "819412"
       cardtraderId: "327133"
       gamenerdzId: "307802"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9140236"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Cyrus Premium Tournament Collection Box:
     identifiers:
       tcgplayerProductId: "477286"
@@ -940,7 +948,8 @@ products:
       tcgplayerProductId: "616303"
       mcmId: "806218"
       cardtraderId: "320535"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9134334"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Houndstone ex Box:
     identifiers:
       tcgplayerProductId: "561521"
@@ -986,7 +995,8 @@ products:
       tcgplayerProductId: "616304"
       mcmId: "807399"
       cardtraderId: "319158"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9136249"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Iron Valiant ex Box:
     identifiers:
       tcgplayerProductId: "516578"
@@ -1226,7 +1236,8 @@ products:
       mcmId: "877299"
       cardtraderId: "399229"
       gamenerdzId: "348275"
-    proposed: [mcmId, cardtraderId, gamenerdzId]
+      bazaarofmagicId: "9161728"
+    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
   League Battle Deck [Miraidon ex]:
     identifiers:
       tcgplayerProductId: "516580"
@@ -1238,12 +1249,14 @@ products:
       tcgplayerProductId: "484213"
       mcmId: "698561"
       cardtraderId: "321022"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9091402"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   League Battle Deck [Rapid Strike Urshifu VMAX]:
     identifiers:
       tcgplayerProductId: "248072"
       mcmId: "574441"
-    proposed: [mcmId]
+      bazaarofmagicId: "9067940"
+    proposed: [mcmId, bazaarofmagicId]
   League Battle Deck [Rapid/Single Strike Urshifu VMAX] [Set of 2]:
     identifiers:
       tcgplayerProductId: "248073"
@@ -1262,7 +1275,8 @@ products:
     identifiers:
       tcgplayerProductId: "248071"
       mcmId: "574442"
-    proposed: [mcmId]
+      bazaarofmagicId: "9067939"
+    proposed: [mcmId, bazaarofmagicId]
   League Battle Deck [Team Rocket's Mewtwo ex]:
     identifiers:
       tcgplayerProductId: "654567"
@@ -1377,7 +1391,8 @@ products:
       tcgplayerProductId: "685577"
       mcmId: "878508"
       cardtraderId: "380328"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9161746"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Lumiose City Mini Tin [Feraligatr & Budew]:
     identifiers:
       tcgplayerProductId: "685578"
@@ -1389,7 +1404,8 @@ products:
       tcgplayerProductId: "685579"
       mcmId: "878510"
       cardtraderId: "380330"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9161748"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Lumiose City Mini Tin [Meganium & Meowstic]:
     identifiers:
       tcgplayerProductId: "685576"
@@ -1401,10 +1417,13 @@ products:
       tcgplayerProductId: "685575"
       mcmId: "878506"
       cardtraderId: "380326"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9161749"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Lumiose City Mini Tin [Set of 5]:
     identifiers:
       tcgplayerProductId: "685580"
+      bazaarofmagicId: "9161750"
+    proposed: [bazaarofmagicId]
   Lycanroc V / Corviknight V Battle Decks [Set of 2]:
     identifiers:
       tcgplayerProductId: "264764"
@@ -1520,7 +1539,8 @@ products:
       tcgplayerProductId: "690660"
       mcmId: "884751"
       cardtraderId: "388485"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9161799"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Mega Greninja ex Premium Collection Case:
     identifiers:
       tcgplayerProductId: "690661"
@@ -1529,7 +1549,8 @@ products:
       tcgplayerProductId: "654211"
       mcmId: "848361"
       cardtraderId: "352978"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9149340"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Mega Latias ex Box:
     identifiers:
       tcgplayerProductId: "654188"
@@ -1553,7 +1574,8 @@ products:
       tcgplayerProductId: "686438"
       mcmId: "878505"
       cardtraderId: "380381"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9161732"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Mega Moonlit Tin [Mega Gengar ex]:
     identifiers:
       tcgplayerProductId: "686437"
@@ -1627,7 +1649,8 @@ products:
       tcgplayerProductId: "475802"
       mcmId: "690300"
       cardtraderId: "311086"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9085777"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Mimikyu ex Showcase:
     identifiers:
       tcgplayerProductId: "498043"
@@ -2007,7 +2030,8 @@ products:
       tcgplayerProductId: "668590"
       mcmId: "859327"
       cardtraderId: "358700"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9149922"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Pokemon Day 2026 Collection Case:
     identifiers:
       tcgplayerProductId: "668591"
@@ -2044,13 +2068,15 @@ products:
       tcgplayerProductId: "616296"
       mcmId: "804349"
       cardtraderId: "314943"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9132865"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Pokemon Stacking Tin: Paradox Pokemon':
     identifiers:
       tcgplayerProductId: "616295"
       mcmId: "804348"
       cardtraderId: "314942"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9132863"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Pokemon Stacking Tin: Psychic':
     identifiers:
       tcgplayerProductId: "541168"
@@ -2062,7 +2088,8 @@ products:
       tcgplayerProductId: "616294"
       mcmId: "804347"
       cardtraderId: "314941"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9132864"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Pokemon Stacking Tin: Water':
     identifiers:
       tcgplayerProductId: "260865"
@@ -2455,13 +2482,15 @@ products:
       tcgplayerProductId: "594539"
       mcmId: "789985"
       cardtraderId: "304640"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9130668"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Terapagos ex Ultra-Premium Collection:
     identifiers:
       tcgplayerProductId: "575198"
       mcmId: "782517"
       cardtraderId: "296437"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9124180"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Terapagos ex Ultra-Premium Collection Case:
     identifiers:
       tcgplayerProductId: "696827"
@@ -2544,7 +2573,8 @@ products:
       tcgplayerProductId: "264758"
       mcmId: "584310"
       cardtraderId: "311230"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9071159"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   V Battle Deck [Deoxys V]:
     identifiers:
       tcgplayerProductId: "280857"

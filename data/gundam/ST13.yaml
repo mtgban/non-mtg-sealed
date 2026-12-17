@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "710638"
       mcmId: "908761"
       cardtraderId: "376100"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9172525"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Starter Deck 13: Silent Barrage Display':
     identifiers:
       tcgplayerProductId: "710640"

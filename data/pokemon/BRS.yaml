@@ -80,7 +80,8 @@ products:
       tcgplayerProductId: "256143"
       mcmId: "606764"
       cardtraderId: "350655"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9067853"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Brilliant Stars Premium Checklane Blister [Raichu]:
     identifiers:
       tcgplayerProductId: "722192"
@@ -89,7 +90,8 @@ products:
       tcgplayerProductId: "256142"
       mcmId: "606763"
       cardtraderId: "350652"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9067852"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Brilliant Stars Premium Checklane Blister [Zoroark]:
     identifiers:
       tcgplayerProductId: "684658"

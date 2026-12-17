@@ -6,4 +6,5 @@ products:
       mcmId: "816998"
       cardtraderId: "326498"
       scgId: "SLD-LOR-BXS-008QUEST-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9132978"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]

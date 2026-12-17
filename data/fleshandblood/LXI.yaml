@@ -5,4 +5,5 @@ products:
       tcgplayerProductId: "245209"
       mcmId: "605098"
       scgId: "SLD-FAB-INT-TOABLITZ-EN-LEXI"
-    proposed: [mcmId, scgId]
+      bazaarofmagicId: "9065960"
+    proposed: [mcmId, scgId, bazaarofmagicId]

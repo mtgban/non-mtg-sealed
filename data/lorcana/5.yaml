@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "555143"
       mcmId: "767755"
       cardtraderId: "291178"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9115387"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Disney Lorcana: Gateway Case':
     identifiers:
       tcgplayerProductId: "564487"
@@ -16,7 +17,8 @@ products:
       cardtraderId: "291169"
       scgId: "SLD-LOR-BBX-005-EN"
       gamenerdzId: "243574"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9115367"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Shimmering Skies Booster Box Case':
     identifiers:
       tcgplayerProductId: "555131"
@@ -29,14 +31,16 @@ products:
       mcmId: "774469"
       cardtraderId: "291171"
       scgId: "SLD-LOR-PCK-005-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9115368"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Shimmering Skies Illumineer''s Trove':
     identifiers:
       tcgplayerProductId: "555148"
       mcmId: "774473"
       cardtraderId: "291177"
       scgId: "SLD-LOR-TRV-005-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9115373"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Shimmering Skies Illumineer''s Trove Case':
     identifiers:
       tcgplayerProductId: "690740"
@@ -46,7 +50,8 @@ products:
       mcmId: "774470"
       cardtraderId: "291172"
       miniaturemarketId: "01a001b937727337884665caa7993adb"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9115369"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   'Disney Lorcana: Shimmering Skies Sleeved Booster Pack Art Bundle [Set of 3]':
     identifiers:
       tcgplayerProductId: "565134"

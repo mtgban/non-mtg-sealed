@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "704757"
       mcmId: "875688"
       cardtraderId: "399837"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9170380"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Double Pack Set Vol. 12 Display:
     identifiers:
       tcgplayerProductId: "704878"
@@ -21,7 +22,8 @@ products:
       cardtraderId: "399833"
       miniaturemarketId: "019cd43fbfde736bbaff8ff98f15648a"
       gamenerdzId: "346674"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9170165"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   The World's Strongest Warriors Booster Box Case:
     identifiers:
       tcgplayerProductId: "704754"
@@ -34,7 +36,8 @@ products:
       mcmId: "873068"
       cardtraderId: "399835"
       miniaturemarketId: "019cd43fc8757205a031da5d7e5c4b69"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9170164"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   The World's Strongest Warriors Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "704755"

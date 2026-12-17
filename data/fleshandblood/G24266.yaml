@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "624348"
       mcmId: "818977"
       cardtraderId: "329508"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9134323"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   High Seas Booster Box Case:
     identifiers:
       tcgplayerProductId: "626559"
@@ -17,4 +18,5 @@ products:
       tcgplayerProductId: "624349"
       mcmId: "820337"
       cardtraderId: "329511"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9134321"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]

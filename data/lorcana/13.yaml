@@ -8,7 +8,8 @@ products:
       scgId: "SLD-LOR-BBX-013-EN"
       miniaturemarketId: "019e0885f592731a94cd05ca4f3ebd18"
       gamenerdzId: "355872"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+      bazaarofmagicId: "9161569"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
   'Disney Lorcana: Attack of the Vine! Booster Box Case':
     identifiers:
       tcgplayerProductId: "690385"
@@ -21,7 +22,8 @@ products:
       mcmId: "888294"
       cardtraderId: "394863"
       miniaturemarketId: "019e0886055b70cc99c9ee5b8d4a2273"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9161568"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   'Disney Lorcana: Attack of the Vine! Collection Starter Set - Rapunzel Edition':
     identifiers:
       tcgplayerProductId: "696136"
@@ -38,7 +40,8 @@ products:
       cardtraderId: "394861"
       scgId: "SLD-LOR-TRV-013-EN"
       gamenerdzId: "355875"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9161576"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Attack of the Vine! Illumineer''s Trove Case':
     identifiers:
       tcgplayerProductId: "693924"

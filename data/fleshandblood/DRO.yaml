@@ -6,4 +6,5 @@ products:
       mcmId: "662678"
       cardtraderId: "210030"
       scgId: "SLD-FAB-INT-UPRBLITZ-EN-DROMAI"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9073175"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]

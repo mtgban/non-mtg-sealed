@@ -8,13 +8,15 @@ products:
       tcgplayerProductId: "672393"
       mcmId: "865398"
       cardtraderId: "367216"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9154764"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Perfect Order Booster Box:
     identifiers:
       tcgplayerProductId: "672394"
       mcmId: "865408"
       cardtraderId: "367209"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9154766"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Perfect Order Booster Box Case:
     identifiers:
       tcgplayerProductId: "672395"
@@ -25,7 +27,8 @@ products:
       tcgplayerProductId: "672396"
       mcmId: "865404"
       cardtraderId: "367215"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9155206"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Perfect Order Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "672397"
@@ -35,7 +38,8 @@ products:
       mcmId: "865410"
       cardtraderId: "367211"
       gamenerdzId: "349163"
-    proposed: [mcmId, cardtraderId, gamenerdzId]
+      bazaarofmagicId: "9154765"
+    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
   Perfect Order Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "672399"
@@ -53,7 +57,8 @@ products:
       tcgplayerProductId: "672401"
       mcmId: "865406"
       cardtraderId: "367212"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9154767"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Perfect Order Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "672402"

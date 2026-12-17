@@ -5,13 +5,15 @@ products:
       tcgplayerProductId: "712093"
       mcmId: "903948"
       cardtraderId: "408231"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9168875"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Delta Reign Booster Box:
     identifiers:
       tcgplayerProductId: "712094"
       mcmId: "903956"
       cardtraderId: "408224"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9168878"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Delta Reign Booster Box Case:
     identifiers:
       tcgplayerProductId: "712096"
@@ -32,7 +34,8 @@ products:
       mcmId: "903958"
       cardtraderId: "408225"
       gamenerdzId: "368501"
-    proposed: [mcmId, cardtraderId, gamenerdzId]
+      bazaarofmagicId: "9168876"
+    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
   Delta Reign Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "712100"
@@ -47,7 +50,8 @@ products:
       mcmId: "903955"
       cardtraderId: "403158"
       gamenerdzId: "368496"
-    proposed: [mcmId, cardtraderId, gamenerdzId]
+      bazaarofmagicId: "9168883"
+    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
   Delta Reign Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "712103"

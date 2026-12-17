@@ -5,4 +5,5 @@ products:
       tcgplayerProductId: "248244"
       mcmId: "605099"
       scgId: "SLD-FAB-INT-TOABLITZ-EN-OLDHIM"
-    proposed: [mcmId, scgId]
+      bazaarofmagicId: "9065959"
+    proposed: [mcmId, scgId, bazaarofmagicId]

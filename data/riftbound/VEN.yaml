@@ -21,7 +21,8 @@ products:
       mcmId: "888357"
       cardtraderId: "379017"
       miniaturemarketId: "019d683d4fc270a1b6c8abd3238ecc2a"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9165977"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   Vendetta - Nexus Night Promo Pack:
     identifiers:
       tcgplayerProductId: "711001"
@@ -43,7 +44,8 @@ products:
       mcmId: "888360"
       cardtraderId: "379019"
       csiId: "442172"
-    proposed: [mcmId, cardtraderId, csiId]
+      bazaarofmagicId: "9165978"
+    proposed: [mcmId, cardtraderId, csiId, bazaarofmagicId]
   'Vendetta - Showdown Decks: Zed vs Shen Display':
     identifiers:
       tcgplayerProductId: "706237"

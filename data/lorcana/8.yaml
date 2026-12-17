@@ -7,7 +7,8 @@ products:
       cardtraderId: "326490"
       scgId: "SLD-LOR-BBX-008-EN"
       gamenerdzId: "272371"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9132962"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Reign of Jafar Booster Box Case':
     identifiers:
       tcgplayerProductId: "623067"
@@ -20,7 +21,8 @@ products:
       mcmId: "816982"
       cardtraderId: "326496"
       scgId: "SLD-LOR-PCK-008-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9132961"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Reign of Jafar Illumineer''s Trove':
     identifiers:
       tcgplayerProductId: "623061"
@@ -29,7 +31,8 @@ products:
       scgId: "SLD-LOR-BXS-008-EN"
       miniaturemarketId: "e5f7d8e6aa01e73f96997a96ddf71796"
       gamenerdzId: "307523"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+      bazaarofmagicId: "9132963"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
   'Disney Lorcana: Reign of Jafar Illumineer''s Trove Case':
     identifiers:
       tcgplayerProductId: "690743"
@@ -38,7 +41,8 @@ products:
       tcgplayerProductId: "623062"
       mcmId: "816983"
       cardtraderId: "326497"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9132967"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Disney Lorcana: Reign of Jafar Starter Deck (Amber & Amethyst)':
     identifiers:
       tcgplayerProductId: "623058"

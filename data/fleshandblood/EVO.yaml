@@ -6,7 +6,8 @@ products:
       mcmId: "725434"
       cardtraderId: "257672"
       scgId: "SLD-FAB-BBX-EVOBOX-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9096075"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   Bright Lights Booster Box Case:
     identifiers:
       tcgplayerProductId: "510031"
@@ -20,4 +21,5 @@ products:
       cardtraderId: "257674"
       scgId: "SLD-FAB-PCK-EVO-EN"
       miniaturemarketId: "0190f59821aa735285acfdfc98d64f96"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+      bazaarofmagicId: "9096076"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]

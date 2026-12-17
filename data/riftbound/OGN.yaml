@@ -7,7 +7,8 @@ products:
       cardtraderId: "330791"
       scgId: "SLD-RIFT-BBX-OGN-EN"
       miniaturemarketId: "5989105374e36f3a63ad1129befe23a5"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+      bazaarofmagicId: "9136590"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
   Origins - Booster Display Case:
     identifiers:
       tcgplayerProductId: "635369"
@@ -20,7 +21,8 @@ products:
       mcmId: "845728"
       cardtraderId: "330949"
       miniaturemarketId: "b51a203b63b4bae3fa0b8b8e05a6600c"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9136587"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   Origins - Champion Deck (Jinx):
     identifiers:
       tcgplayerProductId: "635371"

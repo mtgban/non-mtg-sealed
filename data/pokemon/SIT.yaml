@@ -68,7 +68,8 @@ products:
       tcgplayerProductId: "283401"
       mcmId: "672338"
       cardtraderId: "224156"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9079699"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Silver Tempest Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "285777"

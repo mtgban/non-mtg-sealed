@@ -21,7 +21,8 @@ products:
       mcmId: "818574"
       cardtraderId: "326985"
       gamenerdzId: "303481"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9136061"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Destined Rivals Booster Box Case:
     identifiers:
       tcgplayerProductId: "624678"
@@ -43,7 +44,8 @@ products:
       mcmId: "818570"
       cardtraderId: "326988"
       gamenerdzId: "346015"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9134338"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Destined Rivals Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "649711"
@@ -64,7 +66,8 @@ products:
       mcmId: "818585"
       cardtraderId: "326997"
       gamenerdzId: "303482"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9134342"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Destined Rivals Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "628398"

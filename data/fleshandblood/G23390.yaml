@@ -6,4 +6,5 @@ products:
       mcmId: "760073"
       cardtraderId: "272592"
       scgId: "SLD-FAB-INT-HVYBLITZ-EN-BETSY"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9103679"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]

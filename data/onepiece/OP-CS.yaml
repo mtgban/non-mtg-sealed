@@ -16,7 +16,8 @@ products:
       mcmId: "795444"
       cardtraderId: "297927"
       csiId: "386527"
-    proposed: [mcmId, cardtraderId, csiId]
+      bazaarofmagicId: "9127725"
+    proposed: [mcmId, cardtraderId, csiId, bazaarofmagicId]
   Devil Fruits Collection Vol. 2 Case:
     identifiers:
       tcgplayerProductId: "593447"
@@ -26,7 +27,8 @@ products:
       mcmId: "837879"
       cardtraderId: "357949"
       csiId: "428544"
-    proposed: [mcmId, cardtraderId, csiId]
+      bazaarofmagicId: "9149446"
+    proposed: [mcmId, cardtraderId, csiId, bazaarofmagicId]
   Devil Fruits Collection Vol. 3 (Retail Box Version):
     identifiers:
       tcgplayerProductId: "714385"

@@ -6,7 +6,8 @@ products:
       mcmId: "861848"
       cardtraderId: "360545"
       scgId: "SLD-LOR-BBX-011-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9149726"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Winterspell Booster Box Case':
     identifiers:
       tcgplayerProductId: "664820"
@@ -20,7 +21,8 @@ products:
       cardtraderId: "360546"
       scgId: "SLD-LOR-PCK-011-EN"
       gamenerdzId: "338304"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9149732"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Winterspell Collection Starter Set - Stitch Edition':
     identifiers:
       tcgplayerProductId: "668330"
@@ -40,7 +42,8 @@ products:
       mcmId: "861861"
       cardtraderId: "360578"
       scgId: "SLD-LOR-TRV-011-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9149728"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Winterspell Illumineer''s Trove Case':
     identifiers:
       tcgplayerProductId: "690745"

@@ -5,4 +5,5 @@ products:
       tcgplayerProductId: "237758"
       mcmId: "605096"
       scgId: "SLD-FAB-INT-MONBLITZ-EN-PRISM"
-    proposed: [mcmId, scgId]
+      bazaarofmagicId: "9065998"
+    proposed: [mcmId, scgId, bazaarofmagicId]

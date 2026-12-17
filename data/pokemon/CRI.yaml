@@ -8,12 +8,14 @@ products:
       tcgplayerProductId: "684458"
       mcmId: "877290"
       cardtraderId: "377885"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9157098"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Chaos Rising Booster Box:
     identifiers:
       tcgplayerProductId: "684444"
       mcmId: "877295"
-    proposed: [mcmId]
+      bazaarofmagicId: "9157097"
+    proposed: [mcmId, bazaarofmagicId]
   Chaos Rising Booster Box Case:
     identifiers:
       tcgplayerProductId: "684445"
@@ -24,7 +26,8 @@ products:
       tcgplayerProductId: "684456"
       mcmId: "877284"
       cardtraderId: "377884"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9157096"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Chaos Rising Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "688949"
@@ -33,7 +36,8 @@ products:
       tcgplayerProductId: "684446"
       mcmId: "877296"
       cardtraderId: "377878"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9157094"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Chaos Rising Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "684447"
@@ -53,7 +57,8 @@ products:
       tcgplayerProductId: "684450"
       mcmId: "877294"
       cardtraderId: "377891"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9157099"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Chaos Rising Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "684451"

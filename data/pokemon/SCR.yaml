@@ -39,7 +39,8 @@ products:
       tcgplayerProductId: "557331"
       mcmId: "776321"
       cardtraderId: "292092"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9116733"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Stellar Crown Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "557357"

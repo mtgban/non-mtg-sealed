@@ -13,7 +13,8 @@ products:
       mcmId: "750589"
       cardtraderId: "270688"
       scgId: "SLD-FAB-BBX-HVY-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9103676"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   Heavy Hitters Booster Box Case:
     identifiers:
       tcgplayerProductId: "528087"
@@ -26,4 +27,5 @@ products:
       mcmId: "750593"
       cardtraderId: "270689"
       scgId: "SLD-FAB-PCK-HVY-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9103675"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]

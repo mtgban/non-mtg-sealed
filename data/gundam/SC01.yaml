@@ -9,7 +9,8 @@ products:
       mcmId: "909258"
       cardtraderId: "376110"
       miniaturemarketId: "019cd43f1ff871848034f90220d90e5b"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9167247"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   Freedom Ascension Deck Build Box Case:
     identifiers:
       tcgplayerProductId: "693626"

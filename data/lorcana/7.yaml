@@ -6,7 +6,8 @@ products:
       mcmId: "807385"
       cardtraderId: "319810"
       scgId: "SLD-LOR-BBX-007-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9128149"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Archazia''s Island Booster Box Case':
     identifiers:
       tcgplayerProductId: "607759"
@@ -19,7 +20,8 @@ products:
       mcmId: "814266"
       cardtraderId: "319821"
       scgId: "SLD-LOR-PCK-007-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9128150"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Archazia''s Island Gift Box':
     identifiers:
       tcgplayerProductId: "607765"
@@ -37,7 +39,8 @@ products:
       scgId: "SLD-LOR-TRV-007-EN"
       miniaturemarketId: "109bba8f9608bf40529a4e30e3cbb68f"
       gamenerdzId: "261617"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+      bazaarofmagicId: "9128157"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
   'Disney Lorcana: Archazia''s Island Illumineer''s Trove Case':
     identifiers:
       tcgplayerProductId: "690742"
@@ -46,7 +49,8 @@ products:
       tcgplayerProductId: "607762"
       mcmId: "814267"
       cardtraderId: "325524"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9128164"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Disney Lorcana: Archazia''s Island Sleeved Booster Pack Art Bundle':
     identifiers:
       tcgplayerProductId: "607763"

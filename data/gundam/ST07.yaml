@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "662121"
       mcmId: "908755"
       cardtraderId: "364768"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9150520"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Starter Deck 07: Celestial Drive Display':
     identifiers:
       tcgplayerProductId: "662122"

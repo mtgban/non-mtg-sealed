@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "545026"
       mcmId: "753287"
       cardtraderId: "295249"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9121381"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Starter Deck 14: 3D2Y Display':
     identifiers:
       tcgplayerProductId: "545028"

@@ -35,29 +35,29 @@
     "Gundam Card Game Edition Beta Pack": {"tcgplayerProductId": "617437", "cardtraderId": "341530"}
   },
   "GD02": {
-    "Dual Impact Booster Box": {"tcgplayerProductId": "650748", "mcmId": "908779", "cardtraderId": "353541", "miniaturemarketId": "735681c52dbe2b9e14893e3faed8a309"},
+    "Dual Impact Booster Box": {"tcgplayerProductId": "650748", "mcmId": "908779", "cardtraderId": "353541", "miniaturemarketId": "735681c52dbe2b9e14893e3faed8a309", "bazaarofmagicId": "9142025"},
     "Dual Impact Booster Box Case": {"tcgplayerProductId": "650749", "mcmId": "909660", "cardtraderId": "366665"},
-    "Dual Impact Booster Pack": {"tcgplayerProductId": "650747", "mcmId": "908772", "cardtraderId": "353542"}
+    "Dual Impact Booster Pack": {"tcgplayerProductId": "650747", "mcmId": "908772", "cardtraderId": "353542", "bazaarofmagicId": "9142026"}
   },
   "GD03": {
-    "Steel Requiem Booster Box": {"tcgplayerProductId": "662114", "mcmId": "908780", "cardtraderId": "359467", "miniaturemarketId": "77d33ac915b68bf8e8357f4ff58b75b2"},
+    "Steel Requiem Booster Box": {"tcgplayerProductId": "662114", "mcmId": "908780", "cardtraderId": "359467", "miniaturemarketId": "77d33ac915b68bf8e8357f4ff58b75b2", "bazaarofmagicId": "9151844"},
     "Steel Requiem Booster Box Case": {"tcgplayerProductId": "662115", "mcmId": "909661", "cardtraderId": "366666"},
-    "Steel Requiem Booster Pack": {"tcgplayerProductId": "662113", "mcmId": "908773", "cardtraderId": "359468"}
+    "Steel Requiem Booster Pack": {"tcgplayerProductId": "662113", "mcmId": "908773", "cardtraderId": "359468", "bazaarofmagicId": "9150523"}
   },
   "GD04": {
-    "Phantom Aria Booster Box": {"tcgplayerProductId": "682302", "mcmId": "908781", "cardtraderId": "372286", "miniaturemarketId": "019a024381327125bdf87bce8545b8e2"},
+    "Phantom Aria Booster Box": {"tcgplayerProductId": "682302", "mcmId": "908781", "cardtraderId": "372286", "miniaturemarketId": "019a024381327125bdf87bce8545b8e2", "bazaarofmagicId": "9150554"},
     "Phantom Aria Booster Box Case": {"tcgplayerProductId": "682303", "mcmId": "909662", "cardtraderId": "372287"},
-    "Phantom Aria Booster Pack": {"tcgplayerProductId": "682301", "mcmId": "908774", "cardtraderId": "372285"}
+    "Phantom Aria Booster Pack": {"tcgplayerProductId": "682301", "mcmId": "908774", "cardtraderId": "372285", "bazaarofmagicId": "9150519"}
   },
   "GD05": {
-    "Freedom Ascension Booster Box": {"tcgplayerProductId": "693621", "mcmId": "908783", "cardtraderId": "376108", "miniaturemarketId": "019cd43f18d5728a92183ab1b037ff11"},
+    "Freedom Ascension Booster Box": {"tcgplayerProductId": "693621", "mcmId": "908783", "cardtraderId": "376108", "miniaturemarketId": "019cd43f18d5728a92183ab1b037ff11", "bazaarofmagicId": "9167245"},
     "Freedom Ascension Booster Box Case": {"tcgplayerProductId": "693622", "mcmId": "909663", "cardtraderId": "397722"},
-    "Freedom Ascension Booster Pack": {"tcgplayerProductId": "693620", "mcmId": "908775", "cardtraderId": "376102", "miniaturemarketId": "019cd43f1c6671f09cef14a9bb04c5c8"}
+    "Freedom Ascension Booster Pack": {"tcgplayerProductId": "693620", "mcmId": "908775", "cardtraderId": "376102", "miniaturemarketId": "019cd43f1c6671f09cef14a9bb04c5c8", "bazaarofmagicId": "9167246"}
   },
   "GD06": {
-    "Stardust Trails Booster Box": {"tcgplayerProductId": "710652", "mcmId": "908784", "cardtraderId": "376109", "miniaturemarketId": "019fd36d60c170f4831c1ea6480c94a4"},
+    "Stardust Trails Booster Box": {"tcgplayerProductId": "710652", "mcmId": "908784", "cardtraderId": "376109", "miniaturemarketId": "019fd36d60c170f4831c1ea6480c94a4", "bazaarofmagicId": "9175643"},
     "Stardust Trails Booster Box Case": {"tcgplayerProductId": "710653", "mcmId": "909664", "cardtraderId": "406518"},
-    "Stardust Trails Booster Pack": {"tcgplayerProductId": "710651", "mcmId": "908776", "cardtraderId": "376103", "miniaturemarketId": "019fd36d6bb673d8969ff4365f67ff5c"}
+    "Stardust Trails Booster Pack": {"tcgplayerProductId": "710651", "mcmId": "908776", "cardtraderId": "376103", "miniaturemarketId": "019fd36d6bb673d8969ff4365f67ff5c", "bazaarofmagicId": "9175679"}
   },
   "GD07": {
     "Blazing Fist Booster Box": {"tcgplayerProductId": "735345", "cardtraderId": "402866"},
@@ -65,7 +65,7 @@
     "Blazing Fist Booster Pack": {"tcgplayerProductId": "735340", "cardtraderId": "402867"}
   },
   "SC01": {
-    "Freedom Ascension Deck Build Box": {"tcgplayerProductId": "693625", "mcmId": "909258", "cardtraderId": "376110", "miniaturemarketId": "019cd43f1ff871848034f90220d90e5b"}
+    "Freedom Ascension Deck Build Box": {"tcgplayerProductId": "693625", "mcmId": "909258", "cardtraderId": "376110", "miniaturemarketId": "019cd43f1ff871848034f90220d90e5b", "bazaarofmagicId": "9167247"}
   },
   "ST01": {
     "Starter Deck 01: Heroic Beginnings": {"tcgplayerProductId": "619080", "mcmId": "908749", "cardtraderId": "341513"},
@@ -92,33 +92,33 @@
     "Starter Deck: SEED Strike Bonus Pack": {"tcgplayerProductId": "643144", "cardtraderId": "341529"}
   },
   "ST05": {
-    "Starter Deck 05: Iron Bloom": {"tcgplayerProductId": "650741", "mcmId": "908753", "cardtraderId": "351197", "miniaturemarketId": "26e394a2a4263fa1331c50237ab0d030"}
+    "Starter Deck 05: Iron Bloom": {"tcgplayerProductId": "650741", "mcmId": "908753", "cardtraderId": "351197", "miniaturemarketId": "26e394a2a4263fa1331c50237ab0d030", "bazaarofmagicId": "9145853"}
   },
   "ST06": {
-    "Starter Deck 06: Clan Unity": {"tcgplayerProductId": "650744", "mcmId": "908754", "cardtraderId": "353545", "miniaturemarketId": "00fc8e087bf514db3bb3159c76f3f03e"}
+    "Starter Deck 06: Clan Unity": {"tcgplayerProductId": "650744", "mcmId": "908754", "cardtraderId": "353545", "miniaturemarketId": "00fc8e087bf514db3bb3159c76f3f03e", "bazaarofmagicId": "9142028"}
   },
   "ST07": {
-    "Starter Deck 07: Celestial Drive": {"tcgplayerProductId": "662121", "mcmId": "908755", "cardtraderId": "364768"}
+    "Starter Deck 07: Celestial Drive": {"tcgplayerProductId": "662121", "mcmId": "908755", "cardtraderId": "364768", "bazaarofmagicId": "9150520"}
   },
   "ST08": {
-    "Starter Deck 08: Flash of Radiance": {"tcgplayerProductId": "662118", "mcmId": "908756", "cardtraderId": "364767"}
+    "Starter Deck 08: Flash of Radiance": {"tcgplayerProductId": "662118", "mcmId": "908756", "cardtraderId": "364767", "bazaarofmagicId": "9150521"}
   },
   "ST09": {
-    "Starter Deck 09: Destiny Ignition": {"tcgplayerProductId": "680468", "mcmId": "908757", "cardtraderId": "374970"}
+    "Starter Deck 09: Destiny Ignition": {"tcgplayerProductId": "680468", "mcmId": "908757", "cardtraderId": "374970", "bazaarofmagicId": "9150522"}
   },
   "ST10": {
     "Starter Deck 10: Generation Pulse": {"tcgplayerProductId": "693099", "mcmId": "908758", "cardtraderId": "376097"}
   },
   "ST11": {
-    "Starter Deck 11: Aquatic Assault": {"tcgplayerProductId": "710628", "mcmId": "908759", "cardtraderId": "376098"}
+    "Starter Deck 11: Aquatic Assault": {"tcgplayerProductId": "710628", "mcmId": "908759", "cardtraderId": "376098", "bazaarofmagicId": "9172523"}
   },
   "ST12": {
-    "Starter Deck 12: Raging Onslaught": {"tcgplayerProductId": "710634", "mcmId": "908760", "cardtraderId": "376099"}
+    "Starter Deck 12: Raging Onslaught": {"tcgplayerProductId": "710634", "mcmId": "908760", "cardtraderId": "376099", "bazaarofmagicId": "9172526"}
   },
   "ST13": {
-    "Starter Deck 13: Silent Barrage": {"tcgplayerProductId": "710638", "mcmId": "908761", "cardtraderId": "376100"}
+    "Starter Deck 13: Silent Barrage": {"tcgplayerProductId": "710638", "mcmId": "908761", "cardtraderId": "376100", "bazaarofmagicId": "9172525"}
   },
   "ST14": {
-    "Starter Deck 14: Heavy Dominion": {"tcgplayerProductId": "710643", "mcmId": "908762", "cardtraderId": "376101"}
+    "Starter Deck 14: Heavy Dominion": {"tcgplayerProductId": "710643", "mcmId": "908762", "cardtraderId": "376101", "bazaarofmagicId": "9172524"}
   }
 }

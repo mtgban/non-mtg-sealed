@@ -6,4 +6,5 @@ products:
       mcmId: "760078"
       cardtraderId: "272599"
       scgId: "SLD-FAB-INT-HVYBLITZ-EN-RHINAR"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9103683"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]

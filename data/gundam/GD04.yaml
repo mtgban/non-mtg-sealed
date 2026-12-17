@@ -6,7 +6,8 @@ products:
       mcmId: "908781"
       cardtraderId: "372286"
       miniaturemarketId: "019a024381327125bdf87bce8545b8e2"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9150554"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   Phantom Aria Booster Box Case:
     identifiers:
       tcgplayerProductId: "682303"
@@ -18,7 +19,8 @@ products:
       tcgplayerProductId: "682301"
       mcmId: "908774"
       cardtraderId: "372285"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9150519"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Phantom Aria Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "691191"

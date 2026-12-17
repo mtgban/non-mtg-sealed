@@ -6,4 +6,5 @@ products:
       mcmId: "662677"
       cardtraderId: "210029"
       scgId: "SLD-FAB-INT-UPRBLITZ-EN-FAI"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9073176"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]

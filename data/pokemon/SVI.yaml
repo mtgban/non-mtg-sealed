@@ -139,7 +139,8 @@ products:
       tcgplayerProductId: "478273"
       mcmId: "692091"
       cardtraderId: "237246"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9085765"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Scarlet & Violet Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "478274"

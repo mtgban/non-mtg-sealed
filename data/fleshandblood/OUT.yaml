@@ -10,6 +10,8 @@ products:
   Outsiders Blitz Deck [Set of 6]:
     identifiers:
       tcgplayerProductId: "477995"
+      bazaarofmagicId: "9085887"
+    proposed: [bazaarofmagicId]
   Outsiders Booster Box:
     identifiers:
       tcgplayerProductId: "477233"

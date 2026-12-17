@@ -7,7 +7,8 @@ products:
       cardtraderId: "272384"
       scgId: "SLD-LOR-BBX-003-EN"
       gamenerdzId: "181087"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9103759"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Into the Inklands Booster Box Case':
     identifiers:
       tcgplayerProductId: "531522"
@@ -21,7 +22,8 @@ products:
       cardtraderId: "272392"
       csiId: "378096"
       scgId: "SLD-LOR-PCK-003-EN"
-    proposed: [mcmId, cardtraderId, csiId, scgId]
+      bazaarofmagicId: "9103758"
+    proposed: [mcmId, cardtraderId, csiId, scgId, bazaarofmagicId]
   'Disney Lorcana: Into the Inklands Bundle':
     identifiers:
       tcgplayerProductId: "614148"
@@ -32,14 +34,16 @@ products:
       cardtraderId: "272388"
       scgId: "SLD-LOR-BXS-003-EN"
       gamenerdzId: "326100"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9103764"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Into the Inklands Illumineer''s Trove':
     identifiers:
       tcgplayerProductId: "531524"
       mcmId: "748258"
       cardtraderId: "272387"
       scgId: "SLD-LOR-TRV-003-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9103767"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Into the Inklands Illumineer''s Trove Case':
     identifiers:
       tcgplayerProductId: "690738"
@@ -48,7 +52,8 @@ products:
       tcgplayerProductId: "543932"
       mcmId: "748256"
       cardtraderId: "272394"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9103771"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Disney Lorcana: Into the Inklands Sleeved Booster Pack Art Bundle [Set of 3]':
     identifiers:
       tcgplayerProductId: "543931"

@@ -88,37 +88,43 @@ products:
       tcgplayerProductId: "522706"
       mcmId: "719708"
       cardtraderId: "258640"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9093712"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   151 Mini Tin [Hitmonlee & Kadabra]:
     identifiers:
       tcgplayerProductId: "522703"
       mcmId: "719705"
       cardtraderId: "258635"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9093711"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   151 Mini Tin [Machamp & Cubone]:
     identifiers:
       tcgplayerProductId: "522704"
       mcmId: "719706"
       cardtraderId: "258637"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9093710"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   151 Mini Tin [Magneton & Ekans]:
     identifiers:
       tcgplayerProductId: "522705"
       mcmId: "719707"
       cardtraderId: "258638"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9093707"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   151 Mini Tin [Slowpoke & Sandshrew]:
     identifiers:
       tcgplayerProductId: "522708"
       mcmId: "719710"
       cardtraderId: "258643"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9093713"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   151 Mini Tin [Weezing & Scyther]:
     identifiers:
       tcgplayerProductId: "522707"
       mcmId: "719709"
       cardtraderId: "258641"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9093706"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   151 Pokemon Center Elite Trainer Box (Exclusive):
     identifiers:
       tcgplayerProductId: "501999"

@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "629763"
       mcmId: "823418"
       cardtraderId: "331612"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9143079"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Armory Deck: Ira Case':
     identifiers:
       tcgplayerProductId: "629764"

@@ -6,7 +6,8 @@ products:
       mcmId: "852850"
       cardtraderId: "332060"
       scgId: "SLD-LOR-BBX-010-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9145548"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Whispers in the Well Booster Box Case':
     identifiers:
       tcgplayerProductId: "652704"
@@ -19,14 +20,16 @@ products:
       mcmId: "852848"
       cardtraderId: "352663"
       scgId: "SLD-LOR-PCK-010-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9145546"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Whispers in the Well Illumineer''s Trove':
     identifiers:
       tcgplayerProductId: "652709"
       mcmId: "852857"
       cardtraderId: "352721"
       scgId: "SLD-LOR-TRV-010-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9145554"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Whispers in the Well Illumineer''s Trove Case':
     identifiers:
       tcgplayerProductId: "690744"
@@ -35,7 +38,8 @@ products:
       tcgplayerProductId: "652705"
       mcmId: "852849"
       cardtraderId: "352664"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9145558"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Disney Lorcana: Whispers in the Well Sleeved Booster Pack Art Bundle [Set of 3]':
     identifiers:
       tcgplayerProductId: "653425"

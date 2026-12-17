@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "680468"
       mcmId: "908757"
       cardtraderId: "374970"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9150522"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Starter Deck 09: Destiny Ignition Display':
     identifiers:
       tcgplayerProductId: "680469"

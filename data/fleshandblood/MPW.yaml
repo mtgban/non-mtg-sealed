@@ -7,7 +7,8 @@ products:
       cardtraderId: "385262"
       scgId: "SLD-FAB-BBX-MPW-EN"
       miniaturemarketId: "019f37fd3b0770dda7af85a7d311b6c0"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+      bazaarofmagicId: "9169858"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
   Mastery Pack Warrior Booster Box Case:
     identifiers:
       tcgplayerProductId: "690473"
@@ -21,4 +22,5 @@ products:
       mcmId: "883572"
       cardtraderId: "385261"
       miniaturemarketId: "019f37fd447970498b8ab67bc939adca"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9170158"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]

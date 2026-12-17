@@ -19,7 +19,8 @@ products:
       tcgplayerProductId: "628346"
       mcmId: "830647"
       cardtraderId: "339305"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9143689"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Legacy of the Master Booster Box Case:
     identifiers:
       tcgplayerProductId: "628347"
@@ -32,7 +33,8 @@ products:
       mcmId: "830649"
       cardtraderId: "339310"
       gamenerdzId: "354781"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9143688"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Special DON!! Card Pack DP-08:
     identifiers:
       tcgplayerProductId: "651980"

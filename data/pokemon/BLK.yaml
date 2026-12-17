@@ -17,7 +17,8 @@ products:
       tcgplayerProductId: "630431"
       mcmId: "824107"
       cardtraderId: "331812"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9136646"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Black Bolt Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "630432"
@@ -38,7 +39,8 @@ products:
       tcgplayerProductId: "630686"
       mcmId: "824088"
       cardtraderId: "331810"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9136642"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Black Bolt Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "630690"

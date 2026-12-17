@@ -12,7 +12,8 @@ products:
       mcmId: "737343"
       cardtraderId: "262794"
       scgId: "SLD-LOR-BBX-002-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9096077"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Rise of the Floodborn Booster Box Case':
     identifiers:
       tcgplayerProductId: "518639"
@@ -25,13 +26,15 @@ products:
       mcmId: "737316"
       cardtraderId: "262798"
       scgId: "SLD-LOR-PCK-002-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9096078"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Rise of the Floodborn Illumineer''s Trove':
     identifiers:
       tcgplayerProductId: "516277"
       mcmId: "737388"
       cardtraderId: "262788"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9096084"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Disney Lorcana: Rise of the Floodborn Illumineer''s Trove Case':
     identifiers:
       tcgplayerProductId: "690737"
@@ -41,7 +44,8 @@ products:
       mcmId: "737313"
       cardtraderId: "272393"
       gamenerdzId: "274042"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9096087"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Disney Lorcana: Rise of the Floodborn Sleeved Booster Pack Art Bundle [Set of 3]':
     identifiers:
       tcgplayerProductId: "531988"

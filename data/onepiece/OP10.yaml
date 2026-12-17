@@ -5,14 +5,16 @@ products:
       tcgplayerProductId: "624523"
       mcmId: "826291"
       cardtraderId: "408547"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9134027"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Royal Blood Booster Box:
     identifiers:
       tcgplayerProductId: "586671"
       mcmId: "802153"
       cardtraderId: "315221"
       gamenerdzId: "262619"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9132862"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Royal Blood Booster Box Case:
     identifiers:
       tcgplayerProductId: "586673"
@@ -24,4 +26,5 @@ products:
       tcgplayerProductId: "586670"
       mcmId: "802152"
       cardtraderId: "315223"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9132861"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]

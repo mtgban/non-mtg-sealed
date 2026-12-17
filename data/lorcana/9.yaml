@@ -53,7 +53,8 @@ products:
       tcgplayerProductId: "652306"
       mcmId: "830056"
       cardtraderId: "346026"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9140618"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Disney Lorcana: Fabled Sleeved Booster Pack Art Bundle [Set of 3]':
     identifiers:
       tcgplayerProductId: "652308"

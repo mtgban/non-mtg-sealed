@@ -7,7 +7,8 @@ products:
       cardtraderId: "302010"
       scgId: "SLD-LOR-BBX-006-EN"
       gamenerdzId: "246363"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9122494"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Azurite Sea Booster Box Case':
     identifiers:
       tcgplayerProductId: "578094"
@@ -20,14 +21,16 @@ products:
       mcmId: "787717"
       cardtraderId: "302011"
       scgId: "SLD-LOR-PCK-006-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9122493"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Azurite Sea Illumineer''s Trove':
     identifiers:
       tcgplayerProductId: "578121"
       mcmId: "787733"
       cardtraderId: "302017"
       scgId: "SLD-LOR-TRV-006-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9122495"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Azurite Sea Illumineer''s Trove Case':
     identifiers:
       tcgplayerProductId: "690741"
@@ -36,7 +39,8 @@ products:
       tcgplayerProductId: "593831"
       mcmId: "787718"
       cardtraderId: "302012"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9122500"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Disney Lorcana: Azurite Sea Sleeved Booster Pack Art Bundle [Set of 3]':
     identifiers:
       tcgplayerProductId: "593832"
@@ -72,4 +76,5 @@ products:
       mcmId: "787736"
       cardtraderId: "302018"
       scgId: "SLD-LOR-BXS-006COLLECTORS-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9122511"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]

@@ -6,7 +6,8 @@ products:
       mcmId: "908754"
       cardtraderId: "353545"
       miniaturemarketId: "00fc8e087bf514db3bb3159c76f3f03e"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9142028"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   'Starter Deck 06: Clan Unity Display':
     identifiers:
       tcgplayerProductId: "650745"

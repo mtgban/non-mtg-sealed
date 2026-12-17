@@ -17,7 +17,8 @@ products:
       cardtraderId: "346724"
       scgId: "SLD-RIFT-BBX-SFD-EN"
       miniaturemarketId: "019a79b894fc730385b8cab0ccd7d8ef"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+      bazaarofmagicId: "9143888"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
   Spiritforged - Booster Display Case:
     identifiers:
       tcgplayerProductId: "661937"
@@ -30,7 +31,8 @@ products:
       mcmId: "860999"
       cardtraderId: "346723"
       miniaturemarketId: "019a79b8a10873f8841950de1379ee60"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9143887"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   Spiritforged - Champion Deck (Fiora):
     identifiers:
       tcgplayerProductId: "661942"

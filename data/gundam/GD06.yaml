@@ -6,7 +6,8 @@ products:
       mcmId: "908784"
       cardtraderId: "376109"
       miniaturemarketId: "019fd36d60c170f4831c1ea6480c94a4"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9175643"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   Stardust Trails Booster Box Case:
     identifiers:
       tcgplayerProductId: "710653"
@@ -19,7 +20,8 @@ products:
       mcmId: "908776"
       cardtraderId: "376103"
       miniaturemarketId: "019fd36d6bb673d8969ff4365f67ff5c"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9175679"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   Stardust Trails Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "710654"

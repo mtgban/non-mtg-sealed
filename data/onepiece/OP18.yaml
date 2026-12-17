@@ -15,7 +15,8 @@ products:
       mcmId: "910146"
       cardtraderId: "406520"
       miniaturemarketId: "019ffbf3fb14706c9db6add1c97416ab"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9175849"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   The Dominance of God Booster Box Case:
     identifiers:
       tcgplayerProductId: "712902"

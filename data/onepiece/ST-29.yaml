@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "671479"
       mcmId: "865560"
       cardtraderId: "366331"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9150323"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Starter Deck 29: Egghead Bonus Pack':
     identifiers:
       tcgplayerProductId: "672894"

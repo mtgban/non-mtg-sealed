@@ -5,4 +5,5 @@ products:
       tcgplayerProductId: "248242"
       mcmId: "605097"
       scgId: "SLD-FAB-INT-TOABLITZ-EN-BRIAR"
-    proposed: [mcmId, scgId]
+      bazaarofmagicId: "9065961"
+    proposed: [mcmId, scgId, bazaarofmagicId]

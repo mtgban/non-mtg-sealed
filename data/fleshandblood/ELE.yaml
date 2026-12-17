@@ -11,6 +11,8 @@ products:
   Tales of Aria Blitz Deck [Set of 3]:
     identifiers:
       tcgplayerProductId: "245214"
+      bazaarofmagicId: "9110716"
+    proposed: [bazaarofmagicId]
   Tales of Aria Booster Box Case [1st Edition]:
     identifiers:
       tcgplayerProductId: "245202"

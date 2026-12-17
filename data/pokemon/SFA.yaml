@@ -60,7 +60,8 @@ products:
       mcmId: "770958"
       cardtraderId: "288001"
       gamenerdzId: "183323"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9116167"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Shrouded Fable Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "553099"
@@ -72,31 +73,36 @@ products:
       tcgplayerProductId: "553023"
       mcmId: "770961"
       cardtraderId: "287992"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9116401"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Shrouded Fable Mini Tin (Fezandipiti):
     identifiers:
       tcgplayerProductId: "553018"
       mcmId: "770965"
       cardtraderId: "287996"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9116400"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Shrouded Fable Mini Tin (Munkidori):
     identifiers:
       tcgplayerProductId: "553011"
       mcmId: "770964"
       cardtraderId: "287995"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9116399"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Shrouded Fable Mini Tin (Okidogi):
     identifiers:
       tcgplayerProductId: "553012"
       mcmId: "770963"
       cardtraderId: "287994"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9116398"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Shrouded Fable Mini Tin (Zoroark):
     identifiers:
       tcgplayerProductId: "553010"
       mcmId: "770962"
       cardtraderId: "287993"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9116397"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Shrouded Fable Mini Tin Display:
     identifiers:
       tcgplayerProductId: "553008"
@@ -109,6 +115,8 @@ products:
   Shrouded Fable Mini Tin [Set of 5]:
     identifiers:
       tcgplayerProductId: "553009"
+      bazaarofmagicId: "9116402"
+    proposed: [bazaarofmagicId]
   Shrouded Fable Pokemon Center Elite Trainer Box (Exclusive):
     identifiers:
       tcgplayerProductId: "552998"

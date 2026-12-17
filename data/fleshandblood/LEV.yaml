@@ -5,4 +5,5 @@ products:
       tcgplayerProductId: "237755"
       mcmId: "605095"
       scgId: "SLD-FAB-INT-MONBLITZ-EN-LEVIA"
-    proposed: [mcmId, scgId]
+      bazaarofmagicId: "9066000"
+    proposed: [mcmId, scgId, bazaarofmagicId]

@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "555205"
       mcmId: "776947"
       cardtraderId: "295124"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9121373"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Armory Deck: Boltyn Case':
     identifiers:
       tcgplayerProductId: "555206"

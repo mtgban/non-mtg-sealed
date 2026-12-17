@@ -6,7 +6,8 @@ products:
       mcmId: "908783"
       cardtraderId: "376108"
       miniaturemarketId: "019cd43f18d5728a92183ab1b037ff11"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9167245"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   Freedom Ascension Booster Box Case:
     identifiers:
       tcgplayerProductId: "693622"
@@ -19,7 +20,8 @@ products:
       mcmId: "908775"
       cardtraderId: "376102"
       miniaturemarketId: "019cd43f1c6671f09cef14a9bb04c5c8"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9167246"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   Freedom Ascension Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "693623"

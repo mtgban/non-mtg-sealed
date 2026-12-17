@@ -40,7 +40,8 @@ products:
       tcgplayerProductId: "610935"
       mcmId: "805575"
       cardtraderId: "316519"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9128727"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Journey Together Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "626660"
@@ -60,7 +61,8 @@ products:
       tcgplayerProductId: "610930"
       mcmId: "805593"
       cardtraderId: "316521"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9128734"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Journey Together Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "614450"
@@ -72,7 +74,8 @@ products:
       mcmId: "805580"
       cardtraderId: "316517"
       gamenerdzId: "261836"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9128726"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Journey Together Enhanced Booster Box Case:
     identifiers:
       tcgplayerProductId: "625583"
@@ -98,7 +101,8 @@ products:
       tcgplayerProductId: "610952"
       mcmId: "805590"
       cardtraderId: "316530"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9128736"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Journey Together Premium Checklane Blister [Rhyperior]:
     identifiers:
       tcgplayerProductId: "610951"
@@ -127,7 +131,8 @@ products:
       tcgplayerProductId: "610934"
       mcmId: "805576"
       cardtraderId: "316520"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9134326"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Journey Together Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "626659"

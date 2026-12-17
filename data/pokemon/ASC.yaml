@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "668541"
       mcmId: "860578"
       cardtraderId: "359473"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9149923"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Ascended Heroes Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "681339"
@@ -26,7 +27,8 @@ products:
       tcgplayerProductId: "668496"
       mcmId: "860574"
       cardtraderId: "359471"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9149924"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Ascended Heroes Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "679558"
@@ -39,7 +41,8 @@ products:
       mcmId: "864106"
       cardtraderId: "363644"
       gamenerdzId: "345727"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9149943"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Ascended Heroes First Partners Deluxe Pin Collection Case:
     identifiers:
       tcgplayerProductId: "672392"
@@ -51,19 +54,22 @@ products:
       tcgplayerProductId: "672734"
       mcmId: "864108"
       cardtraderId: "363647"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9149944"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Ascended Heroes Mega Feraligatr ex Box:
     identifiers:
       tcgplayerProductId: "672735"
       mcmId: "864109"
       cardtraderId: "363648"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9149945"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Ascended Heroes Mega Meganium ex Box:
     identifiers:
       tcgplayerProductId: "672733"
       mcmId: "864107"
       cardtraderId: "363646"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9149946"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Ascended Heroes Mega ex Boxes Case:
     identifiers:
       tcgplayerProductId: "672737"
@@ -153,7 +159,8 @@ products:
       tcgplayerProductId: "668537"
       mcmId: "860577"
       cardtraderId: "359484"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9149935"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Premium Poster Collection: Mega Lucario':
     identifiers:
       tcgplayerProductId: "668536"

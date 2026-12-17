@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "622768"
       mcmId: "821855"
       cardtraderId: "339071"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9153933"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Armory Deck: Maxx Nitro Case':
     identifiers:
       tcgplayerProductId: "622769"

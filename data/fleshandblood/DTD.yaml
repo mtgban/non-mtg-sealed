@@ -6,7 +6,8 @@ products:
       mcmId: "719665"
       cardtraderId: "247360"
       scgId: "SLD-FAB-BBX-DTD-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9091446"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   Dusk Till Dawn Booster Box Case:
     identifiers:
       tcgplayerProductId: "496436"
@@ -19,4 +20,5 @@ products:
       mcmId: "719664"
       cardtraderId: "247362"
       scgId: "SLD-FAB-PCK-DTD-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9091445"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]

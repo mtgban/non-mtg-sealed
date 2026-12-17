@@ -14,13 +14,15 @@ products:
       tcgplayerProductId: "704187"
       mcmId: "895562"
       cardtraderId: "399246"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9166179"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Battle Deck [Umbreon ex]:
     identifiers:
       tcgplayerProductId: "704188"
       mcmId: "895563"
       cardtraderId: "399245"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9166180"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   '30th Celebration Battle Deck: Umbreon ex/Espeon ex [Set of two]':
     identifiers:
       tcgplayerProductId: "726826"
@@ -29,7 +31,8 @@ products:
       tcgplayerProductId: "704169"
       mcmId: "895560"
       cardtraderId: "399232"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9166181"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Binder Collection Case:
     identifiers:
       tcgplayerProductId: "709032"
@@ -38,7 +41,8 @@ products:
       tcgplayerProductId: "704171"
       mcmId: "895561"
       cardtraderId: "399248"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9166182"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "709017"
@@ -47,7 +51,8 @@ products:
       tcgplayerProductId: "696613"
       mcmId: "890360"
       cardtraderId: "395476"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9172457"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Classic Collection Pack:
     identifiers:
       tcgplayerProductId: "704192"
@@ -59,7 +64,8 @@ products:
       tcgplayerProductId: "704189"
       mcmId: "895574"
       cardtraderId: "399234"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9166200"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Ditto Premium Collection Case:
     identifiers:
       tcgplayerProductId: "709018"
@@ -68,7 +74,8 @@ products:
       tcgplayerProductId: "704143"
       mcmId: "895551"
       cardtraderId: "399230"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9166183"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "709036"
@@ -94,7 +101,8 @@ products:
       tcgplayerProductId: "704168"
       mcmId: "895558"
       cardtraderId: "399237"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9166185"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Knock Out Collection:
     identifiers:
       tcgplayerProductId: "704152"
@@ -194,7 +202,8 @@ products:
       tcgplayerProductId: "704155"
       mcmId: "895557"
       cardtraderId: "399236"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9166186"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Tech Sticker Collection Case:
     identifiers:
       tcgplayerProductId: "709034"
@@ -224,20 +233,24 @@ products:
       tcgplayerProductId: "704190"
       mcmId: "895577"
       cardtraderId: "399239"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9166205"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Ultra-Premium Collection [Night]:
     identifiers:
       tcgplayerProductId: "704191"
       mcmId: "895578"
       cardtraderId: "399238"
       gamenerdzId: "362033"
-    proposed: [mcmId, cardtraderId, gamenerdzId]
+      bazaarofmagicId: "9166206"
+    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
   30th Celebration ex Box Case:
     identifiers:
       tcgplayerProductId: "709037"
   30th Celebration ex Box [Set of 2]:
     identifiers:
       tcgplayerProductId: "722832"
+      bazaarofmagicId: "9166184"
+    proposed: [bazaarofmagicId]
   30th Celebration ex Tin Case (International Version):
     identifiers:
       tcgplayerProductId: "709031"

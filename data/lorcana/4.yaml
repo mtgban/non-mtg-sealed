@@ -6,7 +6,8 @@ products:
       mcmId: "761832"
       cardtraderId: "282796"
       scgId: "SLD-LOR-BBX-004-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9110355"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Ursula''s Return Booster Box Case':
     identifiers:
       tcgplayerProductId: "543885"
@@ -19,7 +20,8 @@ products:
       mcmId: "761830"
       cardtraderId: "282797"
       scgId: "SLD-LOR-PCK-004-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9110356"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Ursula''s Return Booster Pack Art Bundle [Set of 3]':
     identifiers:
       tcgplayerProductId: "554328"
@@ -30,7 +32,8 @@ products:
       cardtraderId: "282803"
       scgId: "SLD-LOR-TRV-004-EN"
       gamenerdzId: "241662"
-    proposed: [mcmId, cardtraderId, scgId]
+      bazaarofmagicId: "9110357"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   'Disney Lorcana: Ursula''s Return Illumineer''s Trove Case':
     identifiers:
       tcgplayerProductId: "690739"
@@ -39,7 +42,8 @@ products:
       tcgplayerProductId: "553902"
       mcmId: "761831"
       cardtraderId: "282798"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9111586"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Disney Lorcana: Ursula''s Return Sleeved Booster Pack Art Bundle [Set of 3]':
     identifiers:
       tcgplayerProductId: "553903"

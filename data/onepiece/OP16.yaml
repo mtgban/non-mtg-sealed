@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "693364"
       mcmId: "891014"
       cardtraderId: "394848"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9165918"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Double Pack Set Vol. 11 Display:
     identifiers:
       tcgplayerProductId: "693365"
@@ -20,7 +21,8 @@ products:
       mcmId: "867938"
       cardtraderId: "379023"
       miniaturemarketId: "019cbf3aade9710597b030aad89f9e37"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9150550"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   The Time of Battle Booster Box Case:
     identifiers:
       tcgplayerProductId: "689338"

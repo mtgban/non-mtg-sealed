@@ -16,7 +16,8 @@ products:
     identifiers:
       tcgplayerProductId: "644298"
       mcmId: "834832"
-    proposed: [mcmId]
+      bazaarofmagicId: "9142023"
+    proposed: [mcmId, bazaarofmagicId]
   Mega Evolution Booster Box Case:
     identifiers:
       tcgplayerProductId: "644731"
@@ -38,7 +39,8 @@ products:
       mcmId: "834829"
       cardtraderId: "341937"
       gamenerdzId: "330968"
-    proposed: [mcmId, cardtraderId, gamenerdzId]
+      bazaarofmagicId: "9142006"
+    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
   Mega Evolution Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "657875"
@@ -63,7 +65,8 @@ products:
       tcgplayerProductId: "644279"
       mcmId: "834831"
       cardtraderId: "341898"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9142015"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Mega Evolution Elite Trainer Box [Mega Lucario]:
     identifiers:
       tcgplayerProductId: "648394"
@@ -149,28 +152,33 @@ products:
       tcgplayerProductId: "649394"
       mcmId: "834806"
       cardtraderId: "344938"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9142017"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Mega Heroes Mini Tin [Mega Kangaskhan]:
     identifiers:
       tcgplayerProductId: "649395"
       mcmId: "834805"
       cardtraderId: "344942"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9142018"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Mega Heroes Mini Tin [Mega Latias]:
     identifiers:
       tcgplayerProductId: "649397"
       mcmId: "834807"
       cardtraderId: "344943"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9142019"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Mega Heroes Mini Tin [Mega Lucario]:
     identifiers:
       tcgplayerProductId: "649400"
       mcmId: "834808"
       cardtraderId: "344941"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9142020"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Mega Heroes Mini Tin [Mega Venusaur]:
     identifiers:
       tcgplayerProductId: "649401"
       mcmId: "834804"
       cardtraderId: "344934"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9142021"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]

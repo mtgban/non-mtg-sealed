@@ -17,7 +17,8 @@ products:
       tcgplayerProductId: "630696"
       mcmId: "824108"
       cardtraderId: "331813"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9136645"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   White Flare Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "630697"
@@ -38,7 +39,8 @@ products:
       tcgplayerProductId: "630689"
       mcmId: "824089"
       cardtraderId: "331811"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9136644"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   White Flare Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "630693"

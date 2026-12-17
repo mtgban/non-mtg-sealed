@@ -57,7 +57,8 @@ products:
       tcgplayerProductId: "678898"
       mcmId: "872934"
       cardtraderId: "363133"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9150708"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Unleashed - Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "696523"

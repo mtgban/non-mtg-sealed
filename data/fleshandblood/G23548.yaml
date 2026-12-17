@@ -3,6 +3,8 @@ products:
   1st Strike Blitz Deck - Aurora:
     identifiers:
       tcgplayerProductId: "557180"
+      bazaarofmagicId: "9121378"
+    proposed: [bazaarofmagicId]
   1st Strike Blitz Deck - Terra:
     identifiers:
       tcgplayerProductId: "557181"

@@ -6,7 +6,8 @@ products:
       mcmId: "897430"
       cardtraderId: "400455"
       miniaturemarketId: "019cbf3b8983707cbfdc806d580f92a2"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      bazaarofmagicId: "9150541"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   'Starter Deck 33: BLUE Kuzan Display':
     identifiers:
       tcgplayerProductId: "704891"

@@ -5,4 +5,5 @@ products:
       tcgplayerProductId: "237756"
       mcmId: "605093"
       scgId: "SLD-FAB-INT-MONBLITZ-EN-BOLTYN"
-    proposed: [mcmId, scgId]
+      bazaarofmagicId: "9065999"
+    proposed: [mcmId, scgId, bazaarofmagicId]
