@@ -14,7 +14,8 @@ products:
       tcgplayerProductId: "735045"
       mcmId: "924659"
       cardtraderId: "424115"
-    proposed: [mcmId, cardtraderId]
+      gamenerdzId: "378119"
+    proposed: [mcmId, cardtraderId, gamenerdzId]
   Flowing Fists Booster Box Case:
     identifiers:
       tcgplayerProductId: "735044"
@@ -26,7 +27,8 @@ products:
       tcgplayerProductId: "735066"
       mcmId: "924646"
       cardtraderId: "424117"
-    proposed: [mcmId, cardtraderId]
+      gamenerdzId: "378123"
+    proposed: [mcmId, cardtraderId, gamenerdzId]
   Flowing Fists Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "735067"
@@ -56,7 +58,8 @@ products:
       tcgplayerProductId: "735050"
       mcmId: "924662"
       cardtraderId: "424106"
-    proposed: [mcmId, cardtraderId]
+      gamenerdzId: "378122"
+    proposed: [mcmId, cardtraderId, gamenerdzId]
   Flowing Fists Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "735052"
@@ -115,7 +118,8 @@ products:
       tcgplayerProductId: "735047"
       mcmId: "924657"
       cardtraderId: "424055"
-    proposed: [mcmId, cardtraderId]
+      gamenerdzId: "378124"
+    proposed: [mcmId, cardtraderId, gamenerdzId]
   Flowing Fists Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "735056"

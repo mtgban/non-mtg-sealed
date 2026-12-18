@@ -8,6 +8,10 @@ products:
     identifiers:
       bazaarofmagicId: "9023031"
     proposed: [bazaarofmagicId]
+  Kaladesh Bundle:
+    identifiers:
+      bazaarofmagicId: "9023033"
+    proposed: [bazaarofmagicId]
   Kaladesh Gift Box:
     identifiers:
       bazaarofmagicId: "9024198"

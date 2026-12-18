@@ -38,7 +38,8 @@ products:
       mcmId: "885547"
       cardtraderId: "389433"
       gamenerdzId: "364175"
-    proposed: [mcmId, cardtraderId, gamenerdzId]
+      bazaarofmagicId: "9161608"
+    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
   Pitch Black Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "692945"

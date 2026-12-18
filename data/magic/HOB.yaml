@@ -24,6 +24,10 @@ products:
     identifiers:
       bazaarofmagicId: "9159026"
     proposed: [bazaarofmagicId]
+  The Hobbit Play Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9159025"
+    proposed: [bazaarofmagicId]
   The Hobbit Scene Box Crack the Plates:
     identifiers:
       bazaarofmagicId: "9159029"

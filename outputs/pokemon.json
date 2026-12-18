@@ -601,13 +601,13 @@
   },
   "FLO": {
     "Flowing Fists 3-Pack Blister [Wimpod]": {"tcgplayerProductId": "735058", "mcmId": "924650", "cardtraderId": "424109"},
-    "Flowing Fists Booster Box": {"tcgplayerProductId": "735045", "mcmId": "924659", "cardtraderId": "424115"},
+    "Flowing Fists Booster Box": {"tcgplayerProductId": "735045", "mcmId": "924659", "cardtraderId": "424115", "gamenerdzId": "378119"},
     "Flowing Fists Booster Box Case": {"tcgplayerProductId": "735044", "mcmId": "924654", "cardtraderId": "424118"},
-    "Flowing Fists Booster Bundle": {"tcgplayerProductId": "735066", "mcmId": "924646", "cardtraderId": "424117"},
+    "Flowing Fists Booster Bundle": {"tcgplayerProductId": "735066", "mcmId": "924646", "cardtraderId": "424117", "gamenerdzId": "378123"},
     "Flowing Fists Booster Pack": {"tcgplayerProductId": "735046", "mcmId": "924658", "cardtraderId": "424122"},
     "Flowing Fists Build & Battle Box": {"tcgplayerProductId": "735069", "mcmId": "924644", "cardtraderId": "424119"},
     "Flowing Fists Build & Battle Box Display": {"tcgplayerProductId": "735070", "mcmId": "924645", "cardtraderId": "424120"},
-    "Flowing Fists Elite Trainer Box": {"tcgplayerProductId": "735050", "mcmId": "924662", "cardtraderId": "424106"},
+    "Flowing Fists Elite Trainer Box": {"tcgplayerProductId": "735050", "mcmId": "924662", "cardtraderId": "424106", "gamenerdzId": "378122"},
     "Flowing Fists Elite Trainer Box Case": {"tcgplayerProductId": "735052", "mcmId": "924655", "cardtraderId": "424108"},
     "Flowing Fists Half Booster Box": {"tcgplayerProductId": "735053", "mcmId": "924660", "cardtraderId": "424116"},
     "Flowing Fists Pokemon Center Elite Trainer Box (Exclusive)": {"tcgplayerProductId": "735049", "mcmId": "924661", "cardtraderId": "424107"},
@@ -617,7 +617,7 @@
     "Flowing Fists Premium Checklane Blister [Silvally Line] (Target Exclusive)": {"tcgplayerProductId": "735065", "mcmId": "924651", "cardtraderId": "424113"},
     "Flowing Fists Single Pack Blister [Tynamo]": {"tcgplayerProductId": "735060", "mcmId": "924649", "cardtraderId": "424112"},
     "Flowing Fists Sleeved Booster Case": {"tcgplayerProductId": "735057", "mcmId": "924656"},
-    "Flowing Fists Sleeved Booster Pack": {"tcgplayerProductId": "735047", "mcmId": "924657", "cardtraderId": "424055"}
+    "Flowing Fists Sleeved Booster Pack": {"tcgplayerProductId": "735047", "mcmId": "924657", "cardtraderId": "424055", "gamenerdzId": "378124"}
   },
   "FO": {
     "Fossil Booster Pack [1st Edition]": {"tcgplayerProductId": "138133", "mcmId": "271849", "cardtraderId": "105173"},
@@ -1321,7 +1321,7 @@
     "Pitch Black Booster Box": {"tcgplayerProductId": "692939", "mcmId": "885545", "cardtraderId": "389419", "bazaarofmagicId": "9161610"},
     "Pitch Black Booster Box Case": {"tcgplayerProductId": "692941", "mcmId": "885528"},
     "Pitch Black Booster Bundle": {"tcgplayerProductId": "692942", "mcmId": "885539", "cardtraderId": "389421", "bazaarofmagicId": "9161609"},
-    "Pitch Black Booster Pack": {"tcgplayerProductId": "692944", "mcmId": "885547", "cardtraderId": "389433", "gamenerdzId": "364175"},
+    "Pitch Black Booster Pack": {"tcgplayerProductId": "692944", "mcmId": "885547", "cardtraderId": "389433", "gamenerdzId": "364175", "bazaarofmagicId": "9161608"},
     "Pitch Black Build & Battle Box": {"tcgplayerProductId": "692946", "mcmId": "885540", "cardtraderId": "389422"},
     "Pitch Black Elite Trainer Box": {"tcgplayerProductId": "692947", "mcmId": "885542", "cardtraderId": "389424", "bazaarofmagicId": "9161612"},
     "Pitch Black Elite Trainer Box Case": {"tcgplayerProductId": "692948", "mcmId": "885529", "cardtraderId": "389436"},

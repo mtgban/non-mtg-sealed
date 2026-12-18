@@ -1,0 +1,10 @@
+code: SDHF
+products:
+  'Structure Deck: HERO Force (All Foil Edition) Deck':
+    identifiers:
+      tcgplayerProductId: "739111"
+      mcmId: "927183"
+    proposed: [mcmId]
+  'Structure Deck: HERO Force (All Foil Edition) Deck Display':
+    identifiers:
+      tcgplayerProductId: "739112"

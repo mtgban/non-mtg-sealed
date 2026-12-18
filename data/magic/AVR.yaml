@@ -8,3 +8,7 @@ products:
     identifiers:
       bazaarofmagicId: "9005109"
     proposed: [bazaarofmagicId]
+  Avacyn Restored Fat Pack:
+    identifiers:
+      bazaarofmagicId: "9005111"
+    proposed: [bazaarofmagicId]
