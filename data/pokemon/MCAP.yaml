@@ -2780,6 +2780,30 @@ products:
       mcmId: "287012"
       cardtraderId: "104791"
     proposed: [mcmId, cardtraderId]
+  Wonderful Waters Mini Tin Display:
+    identifiers:
+      tcgplayerProductId: "739413"
+  Wonderful Waters Mini Tin Display Case:
+    identifiers:
+      tcgplayerProductId: "739412"
+  Wonderful Waters Mini Tin [Amaura]:
+    identifiers:
+      tcgplayerProductId: "739417"
+  Wonderful Waters Mini Tin [Dragonair]:
+    identifiers:
+      tcgplayerProductId: "739415"
+  Wonderful Waters Mini Tin [Froakie]:
+    identifiers:
+      tcgplayerProductId: "739419"
+  Wonderful Waters Mini Tin [Set of 5]:
+    identifiers:
+      tcgplayerProductId: "739414"
+  Wonderful Waters Mini Tin [Slowbro]:
+    identifiers:
+      tcgplayerProductId: "739416"
+  Wonderful Waters Mini Tin [Staryu]:
+    identifiers:
+      tcgplayerProductId: "739420"
   World of Illusions Box:
     identifiers:
       tcgplayerProductId: "206311"

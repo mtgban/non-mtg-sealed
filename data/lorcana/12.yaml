@@ -23,8 +23,9 @@ products:
       mcmId: "882157"
       cardtraderId: "379251"
       scgId: "SLD-LOR-BBX-012-EN"
+      miniaturemarketId: "019ca0758e1d7238a4688590edc3f8e3"
       bazaarofmagicId: "9154992"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
   'Disney Lorcana: Wilds Unknown Booster Box Case':
     identifiers:
       tcgplayerProductId: "678166"

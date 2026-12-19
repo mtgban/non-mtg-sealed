@@ -65,6 +65,9 @@ products:
       mcmId: "885529"
       cardtraderId: "389436"
     proposed: [mcmId, cardtraderId]
+  Pitch Black Fun Pack:
+    identifiers:
+      tcgplayerProductId: "739399"
   Pitch Black Half Booster Box:
     identifiers:
       tcgplayerProductId: "692940"

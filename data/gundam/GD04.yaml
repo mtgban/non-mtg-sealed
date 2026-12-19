@@ -19,8 +19,9 @@ products:
       tcgplayerProductId: "682301"
       mcmId: "908774"
       cardtraderId: "372285"
+      miniaturemarketId: "019a02438ca17075afc098b23ce24e9d"
       bazaarofmagicId: "9150519"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   Phantom Aria Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "691191"

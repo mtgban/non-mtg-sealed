@@ -72,7 +72,8 @@ products:
       tcgplayerProductId: "648394"
       mcmId: "834830"
       cardtraderId: "341896"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9142016"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Mega Evolution Enhanced Booster Box:
     identifiers:
       tcgplayerProductId: "644300"
