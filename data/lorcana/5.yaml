@@ -61,6 +61,7 @@ products:
       mcmId: "774474"
       cardtraderId: "291176"
       scgId: "SLD-LOR-INT-005-AMETHYSTRUBY"
+      bazaarofmagicId: "9115386"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Shimmering Skies Starter Deck (Emerald & Steel)':
     identifiers:
@@ -68,6 +69,7 @@ products:
       mcmId: "774475"
       cardtraderId: "291175"
       scgId: "SLD-LOR-INT-005-EMERALDSTEEL"
+      bazaarofmagicId: "9115380"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Shimmering Skies Starter Deck Display':
     identifiers:
@@ -81,4 +83,5 @@ products:
       mcmId: "774479"
       cardtraderId: "291174"
       gamenerdzId: "353498"
+      bazaarofmagicId: "9115376"
     proposed: [mcmId, cardtraderId]

@@ -66,6 +66,7 @@ products:
       mcmId: "748261"
       cardtraderId: "272390"
       scgId: "SLD-LOR-INT-003-AMBEREMERALD"
+      bazaarofmagicId: "9103769"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Into the Inklands Starter Deck (Ruby & Sapphire)':
     identifiers:
@@ -73,6 +74,7 @@ products:
       mcmId: "748262"
       cardtraderId: "272389"
       scgId: "SLD-LOR-INT-003-RUBYSAPPHIRE"
+      bazaarofmagicId: "9103770"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Into the Inklands Starter Deck Display':
     identifiers:
@@ -86,4 +88,5 @@ products:
       mcmId: "748260"
       cardtraderId: "272391"
       gamenerdzId: "181088"
+      bazaarofmagicId: "9103768"
     proposed: [mcmId, cardtraderId]

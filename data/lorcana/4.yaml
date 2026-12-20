@@ -53,6 +53,7 @@ products:
       mcmId: "761837"
       cardtraderId: "282800"
       scgId: "SLD-LOR-INT-004-AMBERAMETHYST"
+      bazaarofmagicId: "9110359"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Ursula''s Return Starter Deck (Sapphire & Steel)':
     identifiers:
@@ -60,6 +61,7 @@ products:
       mcmId: "761838"
       cardtraderId: "282799"
       scgId: "SLD-LOR-INT-004-SAPPHIRESTEEL"
+      bazaarofmagicId: "9110360"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Ursula''s Return Starter Deck Display':
     identifiers:
@@ -74,4 +76,5 @@ products:
       cardtraderId: "282801"
       scgId: "SLD-LOR-INT-004-SETOF2"
       gamenerdzId: "197773"
+      bazaarofmagicId: "9110361"
     proposed: [mcmId, cardtraderId, scgId]

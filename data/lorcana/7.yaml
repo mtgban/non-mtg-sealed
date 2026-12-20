@@ -25,8 +25,11 @@ products:
   'Disney Lorcana: Archazia''s Island Gift Box':
     identifiers:
       tcgplayerProductId: "607765"
+      mcmId: "807396"
       cardtraderId: "317171"
+      scgId: "SLD-LOR-BXS-007COLLECTORS-EN"
       gamenerdzId: "261618"
+      bazaarofmagicId: "9128523"
     proposed: [cardtraderId]
   'Disney Lorcana: Archazia''s Island Gift Box Case':
     identifiers:
@@ -60,6 +63,7 @@ products:
       mcmId: "807388"
       cardtraderId: "319816"
       scgId: "SLD-LOR-INT-007-EN-AMETHYSTSTEEL"
+      bazaarofmagicId: "9128159"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Archazia''s Island Starter Deck (Ruby & Sapphire)':
     identifiers:
@@ -67,6 +71,7 @@ products:
       mcmId: "807387"
       cardtraderId: "319813"
       scgId: "SLD-LOR-INT-007-EN-RUBYSAPPHIRE"
+      bazaarofmagicId: "9128160"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Archazia''s Island Starter Deck Display':
     identifiers:
@@ -79,4 +84,5 @@ products:
       tcgplayerProductId: "614851"
       mcmId: "807389"
       cardtraderId: "319812"
+      bazaarofmagicId: "9128158"
     proposed: [mcmId, cardtraderId]
