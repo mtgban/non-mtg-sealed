@@ -3,12 +3,9 @@ products:
   Fate Reforged Booster Box:
     identifiers:
       bazaarofmagicId: "9015963"
-    proposed: [bazaarofmagicId]
   Fate Reforged Booster Pack:
     identifiers:
       bazaarofmagicId: "9015962"
-    proposed: [bazaarofmagicId]
   Fate Reforged Fat Pack:
     identifiers:
       bazaarofmagicId: "9015964"
-    proposed: [bazaarofmagicId]

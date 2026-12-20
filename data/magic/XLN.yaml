@@ -3,12 +3,9 @@ products:
   Ixalan Booster Box:
     identifiers:
       bazaarofmagicId: "9028361"
-    proposed: [bazaarofmagicId]
   Ixalan Booster Pack:
     identifiers:
       bazaarofmagicId: "9028360"
-    proposed: [bazaarofmagicId]
   Ixalan Bundle:
     identifiers:
       bazaarofmagicId: "9028362"
-    proposed: [bazaarofmagicId]

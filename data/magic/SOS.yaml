@@ -3,41 +3,32 @@ products:
   Secrets of Strixhaven Bundle:
     identifiers:
       bazaarofmagicId: "9151802"
-    proposed: [bazaarofmagicId]
   Secrets of Strixhaven Collector Booster Pack:
     identifiers:
       bazaarofmagicId: "9151803"
-    proposed: [bazaarofmagicId]
   Secrets of Strixhaven Draft Night:
     identifiers:
       bazaarofmagicId: "9151809"
-    proposed: [bazaarofmagicId]
   Secrets of Strixhaven Play Booster Box:
     identifiers:
       gamenerdzId: "346636"
       bazaarofmagicId: "9151855"
-    proposed: [bazaarofmagicId]
   Secrets of Strixhaven Play Booster Pack:
     identifiers:
       gamenerdzId: "346645"
       bazaarofmagicId: "9151810"
-    proposed: [bazaarofmagicId]
   Secrets of Strixhaven Prerelease Pack Lorehold:
     identifiers:
       bazaarofmagicId: "9151811"
-    proposed: [bazaarofmagicId]
   Secrets of Strixhaven Prerelease Pack Prismari:
     identifiers:
       bazaarofmagicId: "9151812"
-    proposed: [bazaarofmagicId]
   Secrets of Strixhaven Prerelease Pack Silverquill:
     identifiers:
       bazaarofmagicId: "9151814"
-    proposed: [bazaarofmagicId]
   Secrets of Strixhaven Prerelease Packs Set of 5:
     identifiers:
       gamenerdzId: "346643"
   Secrets of Strixhaven Theme Decks Set of 2:
     identifiers:
       bazaarofmagicId: "9151856"
-    proposed: [bazaarofmagicId]

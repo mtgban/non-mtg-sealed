@@ -3,11 +3,9 @@ products:
   Foundations Commander Deck Keen Engineering:
     identifiers:
       bazaarofmagicId: "9159007"
-    proposed: [bazaarofmagicId]
   Foundations Commander Deck Reign of Dragons:
     identifiers:
       bazaarofmagicId: "9159008"
-    proposed: [bazaarofmagicId]
   Foundations Commander Decks Set of 5:
     identifiers:
       gamenerdzId: "353745"

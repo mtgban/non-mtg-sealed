@@ -3,16 +3,12 @@ products:
   Core Set 2020 Booster Box:
     identifiers:
       bazaarofmagicId: "9038519"
-    proposed: [bazaarofmagicId]
   Core Set 2020 Booster Pack:
     identifiers:
       bazaarofmagicId: "9038517"
-    proposed: [bazaarofmagicId]
   Core Set 2020 Bundle:
     identifiers:
       bazaarofmagicId: "9038520"
-    proposed: [bazaarofmagicId]
   Core Set 2020 Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9038533"
-    proposed: [bazaarofmagicId]

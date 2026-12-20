@@ -3,16 +3,12 @@ products:
   The Lost Caverns of Ixalan Bundle:
     identifiers:
       bazaarofmagicId: "9098306"
-    proposed: [bazaarofmagicId]
   The Lost Caverns of Ixalan Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9098323"
-    proposed: [bazaarofmagicId]
   The Lost Caverns of Ixalan Set Booster Box:
     identifiers:
       bazaarofmagicId: "9098325"
-    proposed: [bazaarofmagicId]
   The Lost Caverns of Ixalan Set Booster Pack:
     identifiers:
       bazaarofmagicId: "9098324"
-    proposed: [bazaarofmagicId]

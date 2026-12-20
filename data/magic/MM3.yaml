@@ -3,8 +3,6 @@ products:
   Modern Masters 2017 Booster Box:
     identifiers:
       bazaarofmagicId: "9025501"
-    proposed: [bazaarofmagicId]
   Modern Masters 2017 Booster Pack:
     identifiers:
       bazaarofmagicId: "9025471"
-    proposed: [bazaarofmagicId]

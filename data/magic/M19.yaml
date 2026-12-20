@@ -3,12 +3,9 @@ products:
   Core Set 2019 Booster Box:
     identifiers:
       bazaarofmagicId: "9032654"
-    proposed: [bazaarofmagicId]
   Core Set 2019 Booster Pack:
     identifiers:
       bazaarofmagicId: "9032653"
-    proposed: [bazaarofmagicId]
   Core Set 2019 Bundle:
     identifiers:
       bazaarofmagicId: "9032655"
-    proposed: [bazaarofmagicId]

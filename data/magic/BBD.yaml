@@ -3,8 +3,6 @@ products:
   Battlebond Booster Box:
     identifiers:
       bazaarofmagicId: "9032650"
-    proposed: [bazaarofmagicId]
   Battlebond Booster Pack:
     identifiers:
       bazaarofmagicId: "9032649"
-    proposed: [bazaarofmagicId]

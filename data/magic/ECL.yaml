@@ -3,26 +3,20 @@ products:
   Lorwyn Eclipsed Bundle:
     identifiers:
       bazaarofmagicId: "9145791"
-    proposed: [bazaarofmagicId]
   Lorwyn Eclipsed Collector Booster Box:
     identifiers:
       gamenerdzId: "330807"
       bazaarofmagicId: "9145793"
-    proposed: [bazaarofmagicId]
   Lorwyn Eclipsed Collector Booster Pack:
     identifiers:
       bazaarofmagicId: "9145792"
-    proposed: [bazaarofmagicId]
   Lorwyn Eclipsed Play Booster Box:
     identifiers:
       bazaarofmagicId: "9145799"
-    proposed: [bazaarofmagicId]
   Lorwyn Eclipsed Play Booster Pack:
     identifiers:
       gamenerdzId: "346590"
       bazaarofmagicId: "9145798"
-    proposed: [bazaarofmagicId]
   Lorwyn Eclipsed Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9145800"
-    proposed: [bazaarofmagicId]

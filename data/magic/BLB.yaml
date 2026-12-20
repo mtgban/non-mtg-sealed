@@ -3,12 +3,9 @@ products:
   Bloomburrow Play Booster Box:
     identifiers:
       bazaarofmagicId: "9110782"
-    proposed: [bazaarofmagicId]
   Bloomburrow Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9110781"
-    proposed: [bazaarofmagicId]
   Bloomburrow Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9110784"
-    proposed: [bazaarofmagicId]

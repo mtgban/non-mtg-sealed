@@ -3,7 +3,6 @@ products:
   Edge of Eternities Bundle:
     identifiers:
       bazaarofmagicId: "9133589"
-    proposed: [bazaarofmagicId]
   Edge of Eternities Play Booster Box:
     identifiers:
       gamenerdzId: "277814"
@@ -11,8 +10,6 @@ products:
     identifiers:
       gamenerdzId: "346442"
       bazaarofmagicId: "9133601"
-    proposed: [bazaarofmagicId]
   Edge of Eternities Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9133603"
-    proposed: [bazaarofmagicId]

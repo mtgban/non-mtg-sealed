@@ -3,12 +3,9 @@ products:
   Dominaria United Jumpstart Booster Box:
     identifiers:
       bazaarofmagicId: "9076779"
-    proposed: [bazaarofmagicId]
   Dominaria United Jumpstart Booster Pack:
     identifiers:
       bazaarofmagicId: "9076778"
-    proposed: [bazaarofmagicId]
   Dominaria United Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9076780"
-    proposed: [bazaarofmagicId]

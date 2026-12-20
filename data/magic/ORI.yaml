@@ -3,16 +3,12 @@ products:
   Magic Origins Booster Box:
     identifiers:
       bazaarofmagicId: "9018119"
-    proposed: [bazaarofmagicId]
   Magic Origins Booster Pack:
     identifiers:
       bazaarofmagicId: "9018118"
-    proposed: [bazaarofmagicId]
   Magic Origins Clash Pack:
     identifiers:
       bazaarofmagicId: "9018121"
-    proposed: [bazaarofmagicId]
   Magic Origins Fat Pack:
     identifiers:
       bazaarofmagicId: "9018120"
-    proposed: [bazaarofmagicId]

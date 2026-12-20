@@ -3,4 +3,3 @@ products:
   Guildpact Booster Pack:
     identifiers:
       bazaarofmagicId: "9000612"
-    proposed: [bazaarofmagicId]

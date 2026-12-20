@@ -3,17 +3,13 @@ products:
   'Duskmourn: House of Horror Bundle':
     identifiers:
       bazaarofmagicId: "9116740"
-    proposed: [bazaarofmagicId]
   'Duskmourn: House of Horror Nightmare Bundle':
     identifiers:
       bazaarofmagicId: "9116757"
-    proposed: [bazaarofmagicId]
   'Duskmourn: House of Horror Play Booster Box':
     identifiers:
       gamenerdzId: "244173"
       bazaarofmagicId: "9116754"
-    proposed: [bazaarofmagicId]
   'Duskmourn: House of Horror Prerelease Pack':
     identifiers:
       bazaarofmagicId: "9116755"
-    proposed: [bazaarofmagicId]
