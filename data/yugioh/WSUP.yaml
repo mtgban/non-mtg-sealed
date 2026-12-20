@@ -3,6 +3,10 @@ products:
   Yu-Gi-Oh! World Superstars Booster Box:
     identifiers:
       tcgplayerProductId: "97841"
+      mcmId: "282065"
+      cardtraderId: "104038"
   Yu-Gi-Oh! World Superstars Booster Pack:
     identifiers:
       tcgplayerProductId: "97842"
+      mcmId: "282064"
+      cardtraderId: "104037"

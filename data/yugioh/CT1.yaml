@@ -3,18 +3,30 @@ products:
   '2004 Collectors Tin: Blade Knight':
     identifiers:
       tcgplayerProductId: "206889"
+      mcmId: "254362"
+      cardtraderId: "102470"
   '2004 Collectors Tin: Command Knight':
     identifiers:
       tcgplayerProductId: "206890"
+      mcmId: "254363"
+      cardtraderId: "102471"
   '2004 Collectors Tin: Insect Queen':
     identifiers:
       tcgplayerProductId: "206892"
+      mcmId: "254365"
+      cardtraderId: "102472"
   '2004 Collectors Tin: Obnoxious Celtic Guard':
     identifiers:
       tcgplayerProductId: "206893"
+      mcmId: "254366"
+      cardtraderId: "102473"
   '2004 Collectors Tin: Swift Gaia the Fierce Knight':
     identifiers:
       tcgplayerProductId: "206891"
+      mcmId: "254364"
+      cardtraderId: "102467"
   '2004 Collectors Tin: Total Defense Shogun':
     identifiers:
       tcgplayerProductId: "206888"
+      mcmId: "254361"
+      cardtraderId: "102469"

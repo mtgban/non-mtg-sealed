@@ -3,15 +3,21 @@ products:
   'Duelist Pack Collection Tin: Jaden Yuki':
     identifiers:
       tcgplayerProductId: "268266"
+      mcmId: "254407"
+      cardtraderId: "103674"
   'Duelist Pack: Jaden Yuki 3 Booster Box [1st Edition]':
     identifiers:
       tcgplayerProductId: "213415"
   'Duelist Pack: Jaden Yuki 3 Booster Box [Unlimited Edition]':
     identifiers:
       tcgplayerProductId: "213417"
+      mcmId: "367713"
+      cardtraderId: "103536"
   'Duelist Pack: Jaden Yuki 3 Booster Pack [1st Edition]':
     identifiers:
       tcgplayerProductId: "213414"
   'Duelist Pack: Jaden Yuki 3 Booster Pack [Unlimited Edition]':
     identifiers:
       tcgplayerProductId: "213416"
+      mcmId: "230017"
+      cardtraderId: "103535"

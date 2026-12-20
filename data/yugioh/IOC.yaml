@@ -6,15 +6,21 @@ products:
   Invasion of Chaos Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "173414"
+      mcmId: "254478"
+      cardtraderId: "103448"
   Invasion of Chaos Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "173415"
   Invasion of Chaos Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "173416"
+      mcmId: "230010"
+      cardtraderId: "103446"
   'Invasion of Chaos: Special Edition Box':
     identifiers:
       tcgplayerProductId: "170814"
+      mcmId: "254330"
+      cardtraderId: "103449"
   'Invasion of Chaos: Special Edition Display':
     identifiers:
       tcgplayerProductId: "170815"

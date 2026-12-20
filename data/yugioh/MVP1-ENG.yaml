@@ -3,6 +3,8 @@ products:
   'The Dark Side of Dimensions Movie Pack: Gold Edition Box':
     identifiers:
       tcgplayerProductId: "126610"
+      mcmId: "293030"
+      cardtraderId: "104103"
   'The Dark Side of Dimensions Movie Pack: Gold Edition Display':
     identifiers:
       tcgplayerProductId: "127178"

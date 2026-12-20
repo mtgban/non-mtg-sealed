@@ -21,6 +21,8 @@ products:
   'Secrets of Eternity: Super Edition Box':
     identifiers:
       tcgplayerProductId: "96141"
+      mcmId: "272085"
+      cardtraderId: "104022"
   'Secrets of Eternity: Super Edition Display':
     identifiers:
       tcgplayerProductId: "129386"

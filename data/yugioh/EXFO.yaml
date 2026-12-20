@@ -15,6 +15,8 @@ products:
   'Extreme Force: Special Edition Box':
     identifiers:
       tcgplayerProductId: "162380"
+      mcmId: "312200"
+      cardtraderId: "104304"
   'Extreme Force: Special Edition Display':
     identifiers:
       tcgplayerProductId: "162379"

@@ -3,9 +3,15 @@ products:
   'Premium Gold: Return of the Bling Display':
     identifiers:
       tcgplayerProductId: "98398"
+      mcmId: "272340"
+      cardtraderId: "104036"
+    proposed: [mcmId, cardtraderId]
   'Premium Gold: Return of the Bling Mini-Booster Pack':
     identifiers:
       tcgplayerProductId: "98399"
   'Premium Gold: Return of the Bling Mini-Box Set':
     identifiers:
       tcgplayerProductId: "98397"
+      mcmId: "272442"
+      cardtraderId: "104033"
+    proposed: [mcmId, cardtraderId]

@@ -4,6 +4,7 @@ products:
     identifiers:
       tcgplayerProductId: "241346"
       mcmId: "562135"
+      cardtraderId: "155712"
     proposed: [mcmId]
   2021 Tin of Ancient Battles Case:
     identifiers:

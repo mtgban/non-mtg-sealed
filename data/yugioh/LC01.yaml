@@ -3,6 +3,8 @@ products:
   Legendary Collection 1 Portfolio:
     identifiers:
       tcgplayerProductId: "78068"
+      mcmId: "254252"
+      cardtraderId: "103829"
   'Legendary Collection: Gameboard Edition':
     identifiers:
       tcgplayerProductId: "95050"

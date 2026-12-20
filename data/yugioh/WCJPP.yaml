@@ -3,9 +3,18 @@ products:
   World Championship 2018 Pack:
     identifiers:
       tcgplayerProductId: "178084"
+      mcmId: "393892"
+      cardtraderId: "104176"
+    proposed: [mcmId, cardtraderId]
   World Championship 2019 Pack:
     identifiers:
       tcgplayerProductId: "196864"
+      mcmId: "393897"
+      cardtraderId: "104175"
+    proposed: [mcmId, cardtraderId]
   World Championship 2023 Pack:
     identifiers:
       tcgplayerProductId: "721860"
+      mcmId: "725813"
+      cardtraderId: "299868"
+    proposed: [mcmId, cardtraderId]

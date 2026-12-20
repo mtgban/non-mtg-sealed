@@ -12,3 +12,5 @@ products:
   'Starter Deck: Joey [Unlimited Edition]':
     identifiers:
       tcgplayerProductId: "153333"
+      mcmId: "248161"
+      cardtraderId: "102433"

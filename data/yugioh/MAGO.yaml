@@ -3,11 +3,16 @@ products:
   Maximum Gold Display [1st Edition]:
     identifiers:
       tcgplayerProductId: "220324"
+      mcmId: "475119"
       cardtraderId: "144689"
     proposed: [cardtraderId]
   Maximum Gold Mini-Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "220323"
+      mcmId: "512735"
+      cardtraderId: "199920"
   Maximum Gold Mini-Box Set [1st Edition]:
     identifiers:
       tcgplayerProductId: "220322"
+      mcmId: "475124"
+      cardtraderId: "144688"

@@ -9,12 +9,16 @@ products:
   Gladiator's Assault - Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "216722"
+      mcmId: "254493"
+      cardtraderId: "103532"
   Gladiator's Assault - Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "27408"
   Gladiator's Assault - Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "216721"
+      mcmId: "230008"
+      cardtraderId: "103531"
   Gladiator's Assault - Special Edition:
     identifiers:
       tcgplayerProductId: "57211"

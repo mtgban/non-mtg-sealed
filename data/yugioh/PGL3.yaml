@@ -4,7 +4,11 @@ products:
     identifiers:
       tcgplayerProductId: "115020"
       mcmId: "288429"
+      cardtraderId: "104089"
     proposed: [mcmId]
   'Premium Gold: Infinite Gold Mini-Box Set':
     identifiers:
       tcgplayerProductId: "115019"
+      mcmId: "288427"
+      cardtraderId: "104086"
+    proposed: [mcmId, cardtraderId]

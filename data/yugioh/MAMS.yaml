@@ -8,6 +8,12 @@ products:
   Magnificent Maestros Box:
     identifiers:
       tcgplayerProductId: "715296"
+      mcmId: "900271"
+      cardtraderId: "403216"
+    proposed: [mcmId]
   Magnificent Maestros Display:
     identifiers:
       tcgplayerProductId: "711214"
+      mcmId: "900272"
+      cardtraderId: "403217"
+    proposed: [mcmId, cardtraderId]

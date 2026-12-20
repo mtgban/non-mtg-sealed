@@ -3,12 +3,18 @@ products:
   'Hidden Arsenal 5: Steelswarm Invasion - Booster Box [1st Edition]':
     identifiers:
       tcgplayerProductId: "57387"
+      mcmId: "254516"
+      cardtraderId: "103825"
   'Hidden Arsenal 5: Steelswarm Invasion - Booster Pack [1st Edition]':
     identifiers:
       tcgplayerProductId: "57386"
   'Hidden Arsenal 5: Steelswarm Invasion - Booster Pack [Unlimited Edition]':
     identifiers:
       tcgplayerProductId: "216884"
+      mcmId: "252046"
+      cardtraderId: "103824"
   'Hidden Arsenal 5: Steelswarm Invasion - Special Edition':
     identifiers:
       tcgplayerProductId: "216885"
+      mcmId: "253628"
+      cardtraderId: "103826"

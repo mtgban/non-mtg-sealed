@@ -3,9 +3,13 @@ products:
   Movie Exclusive Booster Box:
     identifiers:
       tcgplayerProductId: "79678"
+      mcmId: "264065"
+      cardtraderId: "102465"
   Movie Exclusive Booster Case:
     identifiers:
       tcgplayerProductId: "79682"
   Movie Exclusive Booster Pack:
     identifiers:
       tcgplayerProductId: "79677"
+      mcmId: "264064"
+      cardtraderId: "102464"

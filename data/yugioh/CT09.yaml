@@ -3,15 +3,25 @@ products:
   '2012 Collectors Tin: Wave 1 - Evolzar Dolkka':
     identifiers:
       tcgplayerProductId: "60262"
+      mcmId: "257495"
+      cardtraderId: "103868"
   '2012 Collectors Tin: Wave 1 - Heroic Champion - Excalibur':
     identifiers:
       tcgplayerProductId: "60261"
+      mcmId: "257494"
+      cardtraderId: "103867"
   '2012 Collectors Tin: Wave 2 - Hieratic Sun Dragon Overlord of Heliopolis':
     identifiers:
       tcgplayerProductId: "67171"
+      mcmId: "259343"
+      cardtraderId: "103870"
   '2012 Collectors Tin: Wave 2 - Ninja Grandmaster Hanzo':
     identifiers:
       tcgplayerProductId: "67170"
+      mcmId: "259342"
+      cardtraderId: "103869"
   '2012 Collectors Tin: Wave 2.5 - Prophecy Destroyer':
     identifiers:
       tcgplayerProductId: "67172"
+      mcmId: "259942"
+      cardtraderId: "103871"

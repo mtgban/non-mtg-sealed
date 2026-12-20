@@ -6,15 +6,21 @@ products:
   Order of Chaos - Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "215267"
+      mcmId: "254510"
+      cardtraderId: "103834"
   Order of Chaos - Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "215268"
   Order of Chaos - Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "215269"
+      mcmId: "252641"
+      cardtraderId: "103833"
   Order of Chaos Special Edition Box:
     identifiers:
       tcgplayerProductId: "670282"
+      mcmId: "253428"
+      cardtraderId: "103835"
   Order of Chaos Special Edition Display:
     identifiers:
       tcgplayerProductId: "670285"

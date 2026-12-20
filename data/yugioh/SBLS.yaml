@@ -4,9 +4,11 @@ products:
     identifiers:
       tcgplayerProductId: "184338"
       mcmId: "369480"
+      cardtraderId: "104366"
     proposed: [mcmId]
   'Speed Duel: Arena of Lost Souls Booster Pack':
     identifiers:
       tcgplayerProductId: "184337"
       mcmId: "369481"
+      cardtraderId: "104365"
     proposed: [mcmId]

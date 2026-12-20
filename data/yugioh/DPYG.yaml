@@ -9,11 +9,13 @@ products:
   'Duelist Pack: Yugi Booster Pack [1st Edition]':
     identifiers:
       tcgplayerProductId: "148265"
-      mcmId: "230061"
-    proposed: [mcmId]
   'Duelist Pack: Yugi Booster Pack [Unlimited]':
     identifiers:
       tcgplayerProductId: "213409"
+      mcmId: "230061"
+      cardtraderId: "103633"
   'Duelist Pack: Yugi and Kaiba Booster Box [Special Edition]':
     identifiers:
       tcgplayerProductId: "213411"
+      mcmId: "264705"
+      cardtraderId: "88081"

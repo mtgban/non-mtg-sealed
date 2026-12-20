@@ -6,9 +6,13 @@ products:
   Toon Chaos Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "220520"
+      mcmId: "453248"
+      cardtraderId: "109201"
   Toon Chaos Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "214404"
   Toon Chaos Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "220521"
+      mcmId: "453253"
+      cardtraderId: "109200"

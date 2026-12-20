@@ -21,6 +21,8 @@ products:
   'The New Challengers: Super Edition Box':
     identifiers:
       tcgplayerProductId: "95040"
+      mcmId: "271177"
+      cardtraderId: "104015"
   'The New Challengers: Super Edition Display':
     identifiers:
       tcgplayerProductId: "129387"

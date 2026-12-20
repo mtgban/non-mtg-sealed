@@ -3,3 +3,6 @@ products:
   'Legendary 5D''s: Box Set':
     identifiers:
       tcgplayerProductId: "657009"
+      mcmId: "855466"
+      cardtraderId: "355002"
+    proposed: [mcmId, cardtraderId]

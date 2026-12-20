@@ -12,9 +12,13 @@ products:
   'Invasion: Vengeance Booster Pack [Unlimited Edition]':
     identifiers:
       tcgplayerProductId: "257172"
+      mcmId: "293025"
+      cardtraderId: "104132"
   'Invasion: Vengeance: Special Edition Box':
     identifiers:
       tcgplayerProductId: "125852"
+      mcmId: "293023"
+      cardtraderId: "104134"
   'Invasion: Vengeance: Special Edition Display':
     identifiers:
       tcgplayerProductId: "127430"

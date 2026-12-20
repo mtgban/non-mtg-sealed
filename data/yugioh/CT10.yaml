@@ -3,15 +3,23 @@ products:
   '2013 Collector Tin: Wave 2 - Redox, Dragon Ruler of Boulders':
     identifiers:
       tcgplayerProductId: "70969"
+      mcmId: "265388"
+      cardtraderId: "103929"
   '2013 Collector Tin: Wave 2 - Tempest, Dragon Ruler of Storms':
     identifiers:
       tcgplayerProductId: "70968"
+      mcmId: "265387"
+      cardtraderId: "103926"
   '2013 Collectors Tin: Wave 1 - Blaster, Dragon Ruler of Infernos':
     identifiers:
       tcgplayerProductId: "70965"
+      mcmId: "263273"
+      cardtraderId: "103927"
   '2013 Collectors Tin: Wave 1 - Tidal, Dragon Ruler of Waterfalls':
     identifiers:
       tcgplayerProductId: "70966"
+      mcmId: "263276"
+      cardtraderId: "103928"
   '2013 Collectors Tins: Wave 1 [Set of 2]':
     identifiers:
       tcgplayerProductId: "70967"

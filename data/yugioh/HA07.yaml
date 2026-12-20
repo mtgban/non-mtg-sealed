@@ -3,9 +3,13 @@ products:
   'Hidden Arsenal 7: Knight of Stars - Booster Box [1st Edition]':
     identifiers:
       tcgplayerProductId: "91362"
+      mcmId: "261133"
+      cardtraderId: "103905"
   'Hidden Arsenal 7: Knight of Stars - Booster Pack [1st Edition]':
     identifiers:
       tcgplayerProductId: "81800"
   'Hidden Arsenal 7: Knight of Stars - Booster Pack [Unlimited Edition]':
     identifiers:
       tcgplayerProductId: "216920"
+      mcmId: "261132"
+      cardtraderId: "103904"

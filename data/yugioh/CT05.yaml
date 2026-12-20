@@ -3,21 +3,38 @@ products:
   '2008 Collectors Tin: Wave 1 - Red Dragon Archfiend':
     identifiers:
       tcgplayerProductId: "206910"
+      mcmId: "254386"
+      cardtraderId: "103555"
   '2008 Collectors Tin: Wave 1 - Stardust Dragon':
     identifiers:
       tcgplayerProductId: "206909"
+      mcmId: "254385"
+      cardtraderId: "103554"
   '2008 Collectors Tin: Wave 2 - Black Rose Dragon':
     identifiers:
       tcgplayerProductId: "206914"
+      mcmId: "254387"
+      cardtraderId: "103556"
   '2008 Collectors Tin: Wave 2 - Turbo Warrior':
     identifiers:
       tcgplayerProductId: "206915"
+      mcmId: "254388"
+      cardtraderId: "103557"
   '2008 Exclusive Collectors Tin: Yusei (Red Version)':
     identifiers:
       tcgplayerProductId: "206912"
+      mcmId: "254390"
+      cardtraderId: "103559"
+    proposed: [mcmId, cardtraderId]
   '2008 Exclusive Collectors Tin: Yusei (White Version)':
     identifiers:
       tcgplayerProductId: "206911"
+      mcmId: "254389"
+      cardtraderId: "103558"
+    proposed: [mcmId, cardtraderId]
   '2008 Exclusive Collectors Tin: Yusei (Yellow Version)':
     identifiers:
       tcgplayerProductId: "206913"
+      mcmId: "254391"
+      cardtraderId: "103560"
+    proposed: [mcmId, cardtraderId]

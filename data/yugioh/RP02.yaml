@@ -13,6 +13,9 @@ products:
   Retro Pack 2 Box (3-Pack):
     identifiers:
       tcgplayerProductId: "166472"
+      mcmId: "263687"
+      cardtraderId: "103631"
+    proposed: [mcmId, cardtraderId]
   Retro Pack 2 Display (8-Pack):
     identifiers:
       tcgplayerProductId: "168361"

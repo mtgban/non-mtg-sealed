@@ -3,18 +3,30 @@ products:
   '2005 Collectors Tin: Dark Magician Girl':
     identifiers:
       tcgplayerProductId: "206894"
+      mcmId: "254370"
+      cardtraderId: "103433"
   '2005 Collectors Tin: Exarion Universe':
     identifiers:
       tcgplayerProductId: "206899"
+      mcmId: "254368"
+      cardtraderId: "103431"
   '2005 Collectors Tin: Gilford the Lightning':
     identifiers:
       tcgplayerProductId: "206897"
+      mcmId: "254367"
+      cardtraderId: "103430"
   '2005 Collectors Tin: Panther Warrior':
     identifiers:
       tcgplayerProductId: "206902"
+      mcmId: "254372"
+      cardtraderId: "103429"
   '2005 Collectors Tin: Rocket Warrior':
     identifiers:
       tcgplayerProductId: "206901"
+      mcmId: "254371"
+      cardtraderId: "103434"
   '2005 Collectors Tin: Vorse Raider':
     identifiers:
       tcgplayerProductId: "206900"
+      mcmId: "254369"
+      cardtraderId: "103432"

@@ -15,6 +15,8 @@ products:
   'Savage Strike: Special Edition Box':
     identifiers:
       tcgplayerProductId: "183537"
+      mcmId: "366878"
+      cardtraderId: "104359"
   'Savage Strike: Special Edition Display':
     identifiers:
       tcgplayerProductId: "183536"
