@@ -50,6 +50,7 @@ products:
       mcmId: "787721"
       cardtraderId: "302014"
       scgId: "SLD-LOR-INT-006-AMBERRUBY"
+      bazaarofmagicId: "9122501"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Azurite Sea Starter Deck (Emerald & Sapphire)':
     identifiers:
@@ -57,6 +58,7 @@ products:
       mcmId: "787722"
       cardtraderId: "302015"
       scgId: "SLD-LOR-INT-006-EMERALDSAPPHIRE"
+      bazaarofmagicId: "9122502"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Azurite Sea Starter Deck Display':
     identifiers:
@@ -69,6 +71,7 @@ products:
       tcgplayerProductId: "578125"
       mcmId: "787723"
       cardtraderId: "302016"
+      bazaarofmagicId: "9122503"
     proposed: [mcmId, cardtraderId]
   'Disney Lorcana: Stitch Collector''s Gift Set':
     identifiers:

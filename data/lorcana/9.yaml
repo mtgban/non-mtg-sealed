@@ -26,6 +26,7 @@ products:
       mcmId: "830063"
       cardtraderId: "332058"
       scgId: "SLD-LOR-BUN-009-EN"
+      bazaarofmagicId: "9140621"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Fabled Collection Starter Set Case':
     identifiers:
@@ -35,6 +36,8 @@ products:
       tcgplayerProductId: "645308"
       mcmId: "830064"
       cardtraderId: "346033"
+      scgId: "SLD-LOR-BXS-009-EN"
+      gamenerdzId: "308111"
     proposed: [mcmId, cardtraderId]
   'Disney Lorcana: Fabled Illumineer''s Trove':
     identifiers:
@@ -86,4 +89,5 @@ products:
       tcgplayerProductId: "645307"
       mcmId: "830061"
       cardtraderId: "346028"
+      bazaarofmagicId: "9140606"
     proposed: [mcmId, cardtraderId]

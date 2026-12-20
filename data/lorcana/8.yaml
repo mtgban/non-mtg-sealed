@@ -50,6 +50,7 @@ products:
       cardtraderId: "326493"
       csiId: "410738"
       scgId: "SLD-LOR-INT-008-AMBERAMETHYST"
+      bazaarofmagicId: "9132965"
     proposed: [mcmId, cardtraderId, csiId, scgId]
   'Disney Lorcana: Reign of Jafar Starter Deck (Ruby & Steel)':
     identifiers:
@@ -70,4 +71,5 @@ products:
       tcgplayerProductId: "630012"
       mcmId: "816989"
       cardtraderId: "326492"
+      bazaarofmagicId: "9132966"
     proposed: [mcmId, cardtraderId]

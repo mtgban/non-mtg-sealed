@@ -32,6 +32,7 @@ products:
       csiId: "442194"
       scgId: "SLD-LOR-BUN-013-EN"
       gamenerdzId: "360384"
+      bazaarofmagicId: "9161606"
     proposed: [mcmId, cardtraderId, csiId, scgId]
   'Disney Lorcana: Attack of the Vine! Illumineer''s Trove':
     identifiers:

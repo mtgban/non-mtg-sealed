@@ -11,6 +11,7 @@ products:
       tcgplayerProductId: "559531"
       mcmId: "778427"
       cardtraderId: "295905"
+      scgId: "SLD-LOR-BXS-D232024-EN"
     proposed: [mcmId, cardtraderId]
   'Disney Lorcana: D23 Collection - 2026':
     identifiers:

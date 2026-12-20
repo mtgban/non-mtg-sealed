@@ -74,6 +74,7 @@ products:
       mcmId: "731690"
       cardtraderId: "258475"
       scgId: "SLD-LOR-INT-TFC-EMERALDRUBY"
+      bazaarofmagicId: "9088536"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: The First Chapter Starter Deck (Sapphire & Steel)':
     identifiers:

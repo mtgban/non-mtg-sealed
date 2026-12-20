@@ -29,12 +29,15 @@ products:
       mcmId: "870101"
       cardtraderId: "363135"
       scgId: "SLD-LOR-BUN-011-EN"
+      bazaarofmagicId: "9149725"
     proposed: [mcmId, cardtraderId, scgId]
   'Disney Lorcana: Winterspell Gift Box - Scrooge McDuck':
     identifiers:
       tcgplayerProductId: "668328"
       mcmId: "870100"
       cardtraderId: "372429"
+      scgId: "SLD-LOR-BXS-011-EN"
+      bazaarofmagicId: "9149727"
     proposed: [mcmId, cardtraderId]
   'Disney Lorcana: Winterspell Illumineer''s Trove':
     identifiers:
