@@ -3,5 +3,6 @@ products:
   Secret Garden Box:
     identifiers:
       tcgplayerProductId: "710238"
+      mcmId: "898213"
       cardtraderId: "402914"
     proposed: [cardtraderId]

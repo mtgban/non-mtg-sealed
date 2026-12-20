@@ -6,6 +6,7 @@ products:
       mcmId: "873123"
       cardtraderId: "372438"
       miniaturemarketId: "019a79b8da107190a3c105389e11d87c"
+      bazaarofmagicId: "9147816"
     proposed: [mcmId, cardtraderId, miniaturemarketId]
   'Riftbound: Bulk Runes Case':
     identifiers:

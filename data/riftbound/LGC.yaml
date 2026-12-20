@@ -20,24 +20,28 @@ products:
   Legacy - Champion Deck (Ashe):
     identifiers:
       tcgplayerProductId: "736054"
+      mcmId: "927130"
       cardtraderId: "408620"
       miniaturemarketId: "01a140ac02e97097b5d7be8605e1015c"
     proposed: [cardtraderId, miniaturemarketId]
   Legacy - Champion Deck (Garen):
     identifiers:
       tcgplayerProductId: "736055"
+      mcmId: "927128"
       cardtraderId: "408623"
       miniaturemarketId: "01a140ac0e9570328bd263ff179e90b8"
     proposed: [cardtraderId, miniaturemarketId]
   Legacy - Champion Deck (Lux):
     identifiers:
       tcgplayerProductId: "736056"
+      mcmId: "927129"
       cardtraderId: "408622"
       miniaturemarketId: "01a140ac1c0c700e940888c37af8645e"
     proposed: [cardtraderId, miniaturemarketId]
   Legacy - Champion Deck (Tryndamere):
     identifiers:
       tcgplayerProductId: "736053"
+      mcmId: "927131"
       cardtraderId: "408621"
       miniaturemarketId: "01a140ac256572d9951809bbddbf68c3"
     proposed: [cardtraderId, miniaturemarketId]
@@ -55,6 +59,8 @@ products:
   Legacy - Vault Bundle:
     identifiers:
       tcgplayerProductId: "712813"
+      mcmId: "917596"
+      cardtraderId: "408699"
       miniaturemarketId: "01a140ac330a70af87adbd78e160040e"
     proposed: [miniaturemarketId]
   Legacy - Vault Bundle Case:

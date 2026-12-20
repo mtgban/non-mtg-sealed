@@ -5,7 +5,9 @@ products:
       tcgplayerProductId: "635460"
       mcmId: "845793"
       cardtraderId: "330887"
+      scgId: "SLD-RIFT-BXS-OGN-EN"
       miniaturemarketId: "fe815b88f14b653d51bd3fd5da50dbfa"
+      bazaarofmagicId: "9136594"
     proposed: [mcmId, cardtraderId, miniaturemarketId]
   Origins - Proving Grounds Box Set Case:
     identifiers:
