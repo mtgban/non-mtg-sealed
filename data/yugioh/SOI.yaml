@@ -6,12 +6,16 @@ products:
   Shadow of Infinity Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "173404"
+      mcmId: "254486"
+      cardtraderId: "103459"
   Shadow of Infinity Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "173406"
   Shadow of Infinity Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "173405"
+      mcmId: "230052"
+      cardtraderId: "103458"
   'Shadow of Infinity: Special Edition Box':
     identifiers:
       tcgplayerProductId: "173402"

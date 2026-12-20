@@ -6,15 +6,21 @@ products:
   The Lost Millennium Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "173422"
+      mcmId: "254483"
+      cardtraderId: "103422"
   The Lost Millennium Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "158801"
   The Lost Millennium Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "173424"
+      mcmId: "230015"
+      cardtraderId: "103421"
   'The Lost Millennium: Special Edition Box':
     identifiers:
       tcgplayerProductId: "57214"
+      mcmId: "254332"
+      cardtraderId: "103423"
   'The Lost Millennium: Special Edition Display':
     identifiers:
       tcgplayerProductId: "173425"

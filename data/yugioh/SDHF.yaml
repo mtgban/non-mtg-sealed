@@ -4,6 +4,7 @@ products:
     identifiers:
       tcgplayerProductId: "739111"
       mcmId: "927183"
+      cardtraderId: "425357"
     proposed: [mcmId]
   'Structure Deck: HERO Force (All Foil Edition) Deck Display':
     identifiers:

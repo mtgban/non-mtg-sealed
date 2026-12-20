@@ -17,6 +17,8 @@ products:
   'Special Card: Dark Magician Girl':
     identifiers:
       tcgplayerProductId: "247494"
+      mcmId: "780935"
+    proposed: [mcmId]
   Stainless Steel Egyptian God Cards:
     identifiers:
       tcgplayerProductId: "554800"

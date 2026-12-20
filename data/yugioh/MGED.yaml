@@ -6,9 +6,15 @@ products:
   'Maximum Gold: El Dorado Display [Unlimited Edition]':
     identifiers:
       tcgplayerProductId: "729921"
+      mcmId: "574186"
+      cardtraderId: "166703"
   'Maximum Gold: El Dorado Mini-Booster Pack [1st Edition]':
     identifiers:
       tcgplayerProductId: "246445"
+      mcmId: "574190"
+      cardtraderId: "166704"
   'Maximum Gold: El Dorado Mini-Box Set [1st Edition]':
     identifiers:
       tcgplayerProductId: "246446"
+      mcmId: "574189"
+      cardtraderId: "166705"

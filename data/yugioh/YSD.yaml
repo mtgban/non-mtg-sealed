@@ -9,6 +9,8 @@ products:
   Starter Deck 2006 - Unlimited Edition:
     identifiers:
       tcgplayerProductId: "164605"
+      mcmId: "254280"
+      cardtraderId: "103461"
   Starter Deck 2006 Display Box - 1st Edition:
     identifiers:
       tcgplayerProductId: "164596"

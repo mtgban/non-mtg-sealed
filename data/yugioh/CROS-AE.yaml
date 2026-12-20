@@ -3,6 +3,8 @@ products:
   'Crossed Souls: Advance Edition Box':
     identifiers:
       tcgplayerProductId: "100336"
+      mcmId: "283434"
+      cardtraderId: "104041"
   'Crossed Souls: Advance Edition Display':
     identifiers:
       tcgplayerProductId: "129388"

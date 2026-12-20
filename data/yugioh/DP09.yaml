@@ -3,9 +3,13 @@ products:
   'Duelist Pack: Yusei 2 Booster Box [1st Edition]':
     identifiers:
       tcgplayerProductId: "213448"
+      mcmId: "519706"
+      cardtraderId: "169152"
   'Duelist Pack: Yusei 2 Booster Pack [1st Edition]':
     identifiers:
       tcgplayerProductId: "213446"
   'Duelist Pack: Yusei 2 Booster Pack [Unlimited Edition]':
     identifiers:
       tcgplayerProductId: "213447"
+      mcmId: "230072"
+      cardtraderId: "103666"

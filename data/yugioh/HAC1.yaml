@@ -3,11 +3,14 @@ products:
   'Hidden Arsenal: Chapter 1 Box Display [1st Edition]':
     identifiers:
       tcgplayerProductId: "265053"
+      mcmId: "577264"
       cardtraderId: "260736"
     proposed: [cardtraderId]
   'Hidden Arsenal: Chapter 1 Box [1st Edition]':
     identifiers:
       tcgplayerProductId: "252698"
+      mcmId: "577257"
+      cardtraderId: "199900"
   'Hidden Arsenal: Chapter 1 Pack [1st Edition]':
     identifiers:
       tcgplayerProductId: "264835"

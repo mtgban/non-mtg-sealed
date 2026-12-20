@@ -6,9 +6,13 @@ products:
   Star Pack 2013 Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "198604"
+      mcmId: "260466"
+      cardtraderId: "103896"
   Star Pack 2013 Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "198602"
   Star Pack 2013 Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "198603"
+      mcmId: "260465"
+      cardtraderId: "103895"

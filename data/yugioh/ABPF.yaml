@@ -6,12 +6,16 @@ products:
   Absolute Powerforce - Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "34604"
+      mcmId: "254502"
+      cardtraderId: "103670"
   Absolute Powerforce - Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "34605"
   Absolute Powerforce - Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "189801"
+      mcmId: "230073"
+      cardtraderId: "103669"
   Absolute Powerforce - Special Edition:
     identifiers:
       tcgplayerProductId: "57203"

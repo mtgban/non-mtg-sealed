@@ -4,4 +4,5 @@ products:
     identifiers:
       tcgplayerProductId: "586058"
       mcmId: "795428"
+      cardtraderId: "315041"
     proposed: [mcmId]

@@ -15,6 +15,8 @@ products:
   'Circuit Break: Special Edition Box':
     identifiers:
       tcgplayerProductId: "149408"
+      mcmId: "300350"
+      cardtraderId: "104199"
   'Circuit Break: Special Edition Display':
     identifiers:
       tcgplayerProductId: "154676"

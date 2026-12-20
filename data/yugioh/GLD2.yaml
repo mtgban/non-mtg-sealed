@@ -3,6 +3,9 @@ products:
   Gold Series 2009 - Booster Pack:
     identifiers:
       tcgplayerProductId: "32125"
+      mcmId: "297432"
+      cardtraderId: "103628"
+    proposed: [mcmId, cardtraderId]
   Gold Series 2009 - Collector Set:
     identifiers:
       tcgplayerProductId: "32124"

@@ -6,6 +6,7 @@ products:
   Premium Gold Display [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "120448"
+      mcmId: "670804"
   Premium Gold Mini-Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "79524"
@@ -15,3 +16,5 @@ products:
   Premium Gold Mini-Box Set [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "120447"
+      mcmId: "266431"
+      cardtraderId: "103969"

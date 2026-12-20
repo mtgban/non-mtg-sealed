@@ -6,9 +6,13 @@ products:
   'Duelist Pack: Chazz Princeton Booster Box [Unlimited Edition]':
     identifiers:
       tcgplayerProductId: "213405"
+      mcmId: "611236"
+      cardtraderId: "208057"
   'Duelist Pack: Chazz Princeton Booster Pack [1st Edition]':
     identifiers:
       tcgplayerProductId: "213402"
   'Duelist Pack: Chazz Princeton Booster Pack [Unlimited Edition]':
     identifiers:
       tcgplayerProductId: "213403"
+      mcmId: "230016"
+      cardtraderId: "103456"

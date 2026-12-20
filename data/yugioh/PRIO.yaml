@@ -6,12 +6,16 @@ products:
   Primal Origin - Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "215259"
+      mcmId: "266606"
+      cardtraderId: "103973"
   Primal Origin - Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "82544"
   Primal Origin - Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "215260"
+      mcmId: "266605"
+      cardtraderId: "103972"
   Primal Origin -Plus-:
     identifiers:
       tcgplayerProductId: "213635"

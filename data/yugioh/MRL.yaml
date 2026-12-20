@@ -6,9 +6,13 @@ products:
   Magic Ruler Booster Box [Unlimited Edition North American English]:
     identifiers:
       tcgplayerProductId: "57173"
+      mcmId: "254471"
+      cardtraderId: "102402"
   Magic Ruler Booster Pack [1st Edition North American English]:
     identifiers:
       tcgplayerProductId: "131075"
   Magic Ruler Booster Pack [Unlimited Edition North American English]:
     identifiers:
       tcgplayerProductId: "131076"
+      mcmId: "230040"
+      cardtraderId: "102400"

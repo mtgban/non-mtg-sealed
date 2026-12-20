@@ -3,3 +3,6 @@ products:
   'King of Games: Yugi''s Legendary Decks Collector''s Set (2020 Date Reprint)':
     identifiers:
       tcgplayerProductId: "616049"
+      mcmId: "547896"
+      cardtraderId: "171245"
+    proposed: [mcmId, cardtraderId]

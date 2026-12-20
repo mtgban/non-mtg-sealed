@@ -6,15 +6,21 @@ products:
   Rising Rampage Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "264255"
+      mcmId: "373188"
+      cardtraderId: "104385"
   Rising Rampage Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "191588"
   Rising Rampage Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "264256"
+      mcmId: "373191"
+      cardtraderId: "104384"
   Rising Rampage Special Edition Box:
     identifiers:
       tcgplayerProductId: "196990"
+      mcmId: "379269"
+      cardtraderId: "104386"
   Rising Rampage Special Edition Display:
     identifiers:
       tcgplayerProductId: "196991"

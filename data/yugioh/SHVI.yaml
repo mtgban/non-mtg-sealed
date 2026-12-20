@@ -6,15 +6,21 @@ products:
   Shining Victories - Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "215257"
+      mcmId: "288439"
+      cardtraderId: "104093"
   Shining Victories - Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "116036"
   Shining Victories - Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "215258"
+      mcmId: "288438"
+      cardtraderId: "104092"
   'Shining Victories: Special Edition Box':
     identifiers:
       tcgplayerProductId: "119254"
+      mcmId: "288442"
+      cardtraderId: "104094"
   'Shining Victories: Special Edition Display Box':
     identifiers:
       tcgplayerProductId: "119255"

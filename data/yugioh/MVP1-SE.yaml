@@ -3,6 +3,8 @@ products:
   'The Dark Side of Dimensions Movie Pack: Special Edition Box':
     identifiers:
       tcgplayerProductId: "175057"
+      mcmId: "361414"
+      cardtraderId: "104105"
   'The Dark Side of Dimensions Movie Pack: Special Edition Display':
     identifiers:
       tcgplayerProductId: "175058"

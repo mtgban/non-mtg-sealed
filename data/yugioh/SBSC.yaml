@@ -4,6 +4,7 @@ products:
     identifiers:
       tcgplayerProductId: "191928"
       mcmId: "379305"
+      cardtraderId: "104390"
     proposed: [mcmId]
   'Speed Duel: Scars of Battle Booster Pack':
     identifiers:

@@ -4,10 +4,12 @@ products:
     identifiers:
       tcgplayerProductId: "217821"
       mcmId: "463239"
+      cardtraderId: "133594"
     proposed: [mcmId]
   2020 Tin of Lost Memories Case:
     identifiers:
       tcgplayerProductId: "221093"
+      mcmId: "463249"
   2020 Tin of Lost Memories Mega Pack:
     identifiers:
       tcgplayerProductId: "217822"

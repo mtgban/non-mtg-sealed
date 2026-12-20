@@ -3,12 +3,13 @@ products:
   'Ghosts From the Past: The 2nd Haunting Display [1st Edition]':
     identifiers:
       tcgplayerProductId: "260911"
-      mcmId: "582939"
-      cardtraderId: "202550"
-    proposed: [mcmId, cardtraderId]
+      mcmId: "584068"
+      cardtraderId: "225307"
   'Ghosts From the Past: The 2nd Haunting Mini Box [1st Edition]':
     identifiers:
       tcgplayerProductId: "260854"
+      mcmId: "582939"
+      cardtraderId: "202550"
   'Ghosts From the Past: The 2nd Haunting Pack [1st Edition]':
     identifiers:
       tcgplayerProductId: "260853"

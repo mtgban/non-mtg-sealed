@@ -3,15 +3,25 @@ products:
   '2010 Collectors Tin: Wave 1 - Black-Winged Dragon':
     identifiers:
       tcgplayerProductId: "206931"
+      mcmId: "254401"
+      cardtraderId: "103701"
   '2010 Collectors Tin: Wave 1 - Dragon Knight Draco-Equiste':
     identifiers:
       tcgplayerProductId: "206932"
+      mcmId: "254402"
+      cardtraderId: "103699"
   '2010 Collectors Tin: Wave 1 - Majestic Red Dragon':
     identifiers:
       tcgplayerProductId: "206930"
+      mcmId: "254400"
+      cardtraderId: "103700"
   '2010 Collectors Tin: Wave 2 - Red Nova Dragon':
     identifiers:
       tcgplayerProductId: "206934"
+      mcmId: "254404"
+      cardtraderId: "103703"
   '2010 Collectors Tin: Wave 2 - Shooting Star Dragon':
     identifiers:
       tcgplayerProductId: "206933"
+      mcmId: "254403"
+      cardtraderId: "103702"

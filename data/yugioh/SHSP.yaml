@@ -6,6 +6,8 @@ products:
   Shadow Specters Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "77974"
+      mcmId: "264706"
+      cardtraderId: "103945"
   Shadow Specters Special Edition:
     identifiers:
       tcgplayerProductId: "72461"

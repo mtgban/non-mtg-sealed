@@ -6,9 +6,13 @@ products:
   'Duelist Pack: Zane Truesdale Booster Box [Unlimited Edition]':
     identifiers:
       tcgplayerProductId: "213424"
+      mcmId: "611234"
+      cardtraderId: "208059"
   'Duelist Pack: Zane Truesdale Booster Pack [1st Edition]':
     identifiers:
       tcgplayerProductId: "213422"
   'Duelist Pack: Zane Truesdale Booster Pack [Unlimited Edition]':
     identifiers:
       tcgplayerProductId: "213423"
+      mcmId: "230054"
+      cardtraderId: "103497"

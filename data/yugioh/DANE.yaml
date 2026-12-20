@@ -6,15 +6,21 @@ products:
   Dark Neostorm - Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "216723"
+      mcmId: "370614"
+      cardtraderId: "104377"
   Dark Neostorm - Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "185723"
   Dark Neostorm - Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "216724"
+      mcmId: "370616"
+      cardtraderId: "104376"
   'Dark Neostorm: Special Edition Box':
     identifiers:
       tcgplayerProductId: "185724"
+      mcmId: "370615"
+      cardtraderId: "104378"
   'Dark Neostorm: Special Edition Display':
     identifiers:
       tcgplayerProductId: "185725"

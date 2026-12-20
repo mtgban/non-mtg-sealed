@@ -6,6 +6,8 @@ products:
   The Duelist Genesis - Unlimited Edition Booster Pack:
     identifiers:
       tcgplayerProductId: "131692"
+      mcmId: "230031"
+      cardtraderId: "103570"
   The Duelist Genesis Booster Box:
     identifiers:
       tcgplayerProductId: "57189"
@@ -15,3 +17,5 @@ products:
   'The Duelist Genesis: Special Edition Box':
     identifiers:
       tcgplayerProductId: "57207"
+      mcmId: "254341"
+      cardtraderId: "103571"

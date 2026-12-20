@@ -3,18 +3,30 @@ products:
   '2006 Collectors Tin: Wave 1 - "Cyber Dragon"':
     identifiers:
       tcgplayerProductId: "206871"
+      mcmId: "254374"
+      cardtraderId: "103471"
   '2006 Collectors Tin: Wave 1 - "Elemental HERO Neos"':
     identifiers:
       tcgplayerProductId: "206870"
+      mcmId: "254373"
+      cardtraderId: "103473"
   '2006 Collectors Tin: Wave 1 - "Raviel, Lord of Phantasms"':
     identifiers:
       tcgplayerProductId: "206872"
+      mcmId: "254375"
+      cardtraderId: "103474"
   '2006 Collectors Tin: Wave 2 - "Elemental HERO Shining Flare Wingman"':
     identifiers:
       tcgplayerProductId: "206873"
+      mcmId: "254376"
+      cardtraderId: "103475"
   '2006 Collectors Tin: Wave 2 - "Hamon, Lord of Striking Thunder"':
     identifiers:
       tcgplayerProductId: "206875"
+      mcmId: "254378"
+      cardtraderId: "103472"
   '2006 Collectors Tin: Wave 2 - "Uria, Lord of Searing Flames"':
     identifiers:
       tcgplayerProductId: "206874"
+      mcmId: "254377"
+      cardtraderId: "103476"

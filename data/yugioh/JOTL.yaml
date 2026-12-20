@@ -15,6 +15,11 @@ products:
   Judgment of the Light - Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "71459"
+      mcmId: "263268"
+      cardtraderId: "103920"
   Judgment of the Light - Deluxe Edition Monster Box:
     identifiers:
       tcgplayerProductId: "70754"
+      mcmId: "264000"
+      cardtraderId: "103922"
+    proposed: [mcmId, cardtraderId]

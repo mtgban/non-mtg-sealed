@@ -6,12 +6,16 @@ products:
   Ancient Prophecy - Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "57179"
+      mcmId: "254500"
+      cardtraderId: "103652"
   Ancient Prophecy - Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "33245"
   Ancient Prophecy - Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "189798"
+      mcmId: "230065"
+      cardtraderId: "103651"
   'Ancient Prophecy: Special Edition':
     identifiers:
       tcgplayerProductId: "57204"

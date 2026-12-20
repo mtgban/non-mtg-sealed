@@ -4,6 +4,7 @@ products:
     identifiers:
       tcgplayerProductId: "186111"
       mcmId: "371539"
+      cardtraderId: "104381"
     proposed: [mcmId]
   'Speed Duel: Attack from the Deep Booster Pack':
     identifiers:

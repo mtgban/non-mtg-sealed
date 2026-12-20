@@ -9,6 +9,9 @@ products:
   'Legendary Duelists: Season 1 Box Display [1st Edition]':
     identifiers:
       tcgplayerProductId: "214981"
+      mcmId: "453243"
   'Legendary Duelists: Season 1 Box [1st Edition]':
     identifiers:
       tcgplayerProductId: "214980"
+      mcmId: "453238"
+      cardtraderId: "109204"

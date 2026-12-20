@@ -12,8 +12,8 @@ products:
   Legendary Collection Kaiba Mega Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "158177"
-      mcmId: "315136"
-    proposed: [mcmId]
   Legendary Collection Kaiba Mega Pack [Unlimited]:
     identifiers:
       tcgplayerProductId: "212640"
+      mcmId: "315136"
+      cardtraderId: "104311"

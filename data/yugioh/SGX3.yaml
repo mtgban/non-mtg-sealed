@@ -3,6 +3,8 @@ products:
   'Speed Duel GX: Duelists of Shadows Mini Box':
     identifiers:
       tcgplayerProductId: "457037"
+      mcmId: "679540"
+      cardtraderId: "229479"
   'Speed Duel GX: Duelists of Shadows Mini Box Display':
     identifiers:
       tcgplayerProductId: "457041"

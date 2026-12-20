@@ -18,6 +18,3 @@ products:
   Quarter Century Bonanza Tuck Box (Retail Exclusive):
     identifiers:
       tcgplayerProductId: "605130"
-      mcmId: "799217"
-      cardtraderId: "314269"
-    proposed: [mcmId, cardtraderId]

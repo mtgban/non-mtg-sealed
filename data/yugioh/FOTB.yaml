@@ -6,12 +6,16 @@ products:
   Force of the Breaker - Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "189795"
+      mcmId: "254491"
+      cardtraderId: "103500"
   Force of the Breaker - Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "189796"
   Force of the Breaker - Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "27410"
+      mcmId: "230006"
+      cardtraderId: "103499"
   'Force of the Breaker: Special Edition':
     identifiers:
       tcgplayerProductId: "528779"

@@ -3,6 +3,8 @@ products:
   'Rise of Destiny: Special Edition Box':
     identifiers:
       tcgplayerProductId: "173400"
+      mcmId: "254331"
+      cardtraderId: "102486"
   'Rise of Destiny: Special Edition Display':
     identifiers:
       tcgplayerProductId: "173401"

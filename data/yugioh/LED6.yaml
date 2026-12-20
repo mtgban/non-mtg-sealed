@@ -6,12 +6,16 @@ products:
   'Legendary Duelists: Magical Hero Booster Box [Unlimited Edition]':
     identifiers:
       tcgplayerProductId: "213399"
+      mcmId: "413584"
+      cardtraderId: "106428"
   'Legendary Duelists: Magical Hero Booster Pack [1st Edition]':
     identifiers:
       tcgplayerProductId: "202296"
   'Legendary Duelists: Magical Hero Booster Pack [Unlimited Edition]':
     identifiers:
       tcgplayerProductId: "213398"
+      mcmId: "413589"
+      cardtraderId: "106427"
   'Legendary duelists: Magical Hero - Blister Pack':
     identifiers:
       tcgplayerProductId: "725292"
