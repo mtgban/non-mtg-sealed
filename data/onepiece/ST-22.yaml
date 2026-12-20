@@ -3,6 +3,7 @@ products:
   'Starter Deck 22: Ace & Newgate':
     identifiers:
       tcgplayerProductId: "628448"
+      mcmId: "845924"
       cardtraderId: "348088"
       bazaarofmagicId: "9144471"
     proposed: [cardtraderId, bazaarofmagicId]

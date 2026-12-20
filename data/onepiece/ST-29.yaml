@@ -10,6 +10,7 @@ products:
   'Starter Deck 29: Egghead Bonus Pack':
     identifiers:
       tcgplayerProductId: "672894"
+      mcmId: "867337"
   'Starter Deck 29: Egghead Display':
     identifiers:
       tcgplayerProductId: "671480"

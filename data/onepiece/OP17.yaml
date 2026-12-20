@@ -10,10 +10,12 @@ products:
   Double Pack Set Vol. 12 Display:
     identifiers:
       tcgplayerProductId: "704878"
+      cardtraderId: "414579"
   Special DON!! Card Pack DP-12:
     identifiers:
       tcgplayerProductId: "737871"
       mcmId: "910986"
+      cardtraderId: "406114"
     proposed: [mcmId]
   The World's Strongest Warriors Booster Box:
     identifiers:

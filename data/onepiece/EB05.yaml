@@ -6,6 +6,7 @@ products:
       mcmId: "884761"
       cardtraderId: "399838"
       miniaturemarketId: "019ffbf3503c73c881507917226d2845"
+      bazaarofmagicId: "9173785"
     proposed: [mcmId, cardtraderId, miniaturemarketId]
   'Extra Booster: One Piece Heroines Edition Vol.2 - Booster Box Case':
     identifiers:
@@ -20,6 +21,7 @@ products:
       cardtraderId: "399839"
       miniaturemarketId: "019ffbf366d370729a48d37f39dacb87"
       gamenerdzId: "353369"
+      bazaarofmagicId: "9173786"
     proposed: [mcmId, cardtraderId, miniaturemarketId]
   'Extra Booster: One Piece Heroines Edition Vol.2 - Sleeved Booster Pack':
     identifiers:

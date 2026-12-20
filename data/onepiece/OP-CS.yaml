@@ -38,6 +38,7 @@ products:
   'One Piece Card Game: English Version 1st Anniversary Set (Sealed Promotional Bundle)':
     identifiers:
       tcgplayerProductId: "536588"
+      mcmId: "753286"
       cardtraderId: "282190"
     proposed: [cardtraderId]
   'One Piece Card Game: Japanese 1st Anniversary Set (Sealed Promotional Bundle)':
@@ -48,15 +49,26 @@ products:
   One Piece English Version 2nd Anniversary Set (Sealed Promotional Bundle):
     identifiers:
       tcgplayerProductId: "635482"
+      mcmId: "830646"
+      cardtraderId: "315239"
   One Piece English Version 3rd Anniversary Set (Sealed Promotional Bundle):
     identifiers:
       tcgplayerProductId: "710691"
+      mcmId: "869915"
+      cardtraderId: "374926"
   One Piece Heroines Special Set (Sealed Promotional Bundle):
     identifiers:
       tcgplayerProductId: "717554"
+      mcmId: "884604"
+      cardtraderId: "388991"
+      bazaarofmagicId: "9172116"
   One Piece Japanese Version 2nd Anniversary Set (Sealed Promotional Bundle):
     identifiers:
       tcgplayerProductId: "617585"
+      mcmId: "814904"
+      cardtraderId: "297924"
   One Piece Japanese Version 3rd Anniversary Set (Sealed Promotional Bundle):
     identifiers:
       tcgplayerProductId: "680488"
+      mcmId: "869916"
+      cardtraderId: "364841"
