@@ -27,6 +27,8 @@ products:
   Premium Card Collection 01 [EVX05]:
     identifiers:
       tcgplayerProductId: "670968"
+      mcmId: "909888"
+      cardtraderId: "363309"
   'Premium Card Collection GUNDAM ASSEMBLE - Mobile Suit Gundam: GQuuuuuuX- [PC02A]':
     identifiers:
       tcgplayerProductId: "679514"
@@ -38,6 +40,7 @@ products:
     identifiers:
       tcgplayerProductId: "679506"
       mcmId: "925948"
+      cardtraderId: "359455"
     proposed: [mcmId]
   'Premium Card Collection GUNDAM ASSEMBLE Case - Mobile Suit Gundam: GQuuuuuuX- [PC02A]':
     identifiers:
@@ -57,6 +60,7 @@ products:
   Storage Box & Resource Card Set [EVX07]:
     identifiers:
       tcgplayerProductId: "708431"
+      cardtraderId: "390279"
   Store Tournament Participation Pack 01:
     identifiers:
       tcgplayerProductId: "656288"
@@ -132,6 +136,7 @@ products:
   '[EVX09] Special Booster Bundle 01':
     identifiers:
       tcgplayerProductId: "717019"
+      cardtraderId: "398976"
   '[PB01] Gundam Card Game Premium Accessory Set - Mobile Suit Gundam Wing':
     identifiers:
       tcgplayerProductId: "685689"

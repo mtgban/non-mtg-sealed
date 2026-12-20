@@ -3,6 +3,8 @@ products:
   Deck Build Box Freedom Ascension Bonus Pack:
     identifiers:
       tcgplayerProductId: "712924"
+      mcmId: "908770"
+      cardtraderId: "397724"
   Freedom Ascension Deck Build Box:
     identifiers:
       tcgplayerProductId: "693625"

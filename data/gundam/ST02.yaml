@@ -21,11 +21,10 @@ products:
   'Starter Deck 02: Wings of Advance Display':
     identifiers:
       tcgplayerProductId: "619112"
+      cardtraderId: "341522"
   'Starter Deck 02: Wings of Advance Display Case':
     identifiers:
       tcgplayerProductId: "619114"
-      cardtraderId: "341522"
-    proposed: [cardtraderId]
   'Starter Deck: Wings of Advance Bonus Pack':
     identifiers:
       tcgplayerProductId: "643142"
