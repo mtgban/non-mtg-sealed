@@ -73,6 +73,7 @@ products:
       tcgplayerProductId: "678162"
       mcmId: "877300"
       cardtraderId: "363134"
+      scgId: "SLD-RIFT-VLT-UNL-EN"
     proposed: [mcmId, cardtraderId]
   Unleashed - Vault Bundle Case:
     identifiers:

@@ -35,11 +35,10 @@ products:
   Radiance - Pre-Rift Event Kit:
     identifiers:
       tcgplayerProductId: "711371"
-      mcmId: "897519"
-    proposed: [mcmId]
   Radiance - Pre-Rift Kit:
     identifiers:
       tcgplayerProductId: "711370"
+      mcmId: "897519"
       cardtraderId: "399491"
     proposed: [cardtraderId]
   'Radiance - Showdown Decks: Evelynn vs Seraphine':
@@ -48,6 +47,7 @@ products:
       mcmId: "897517"
       cardtraderId: "399493"
       csiId: "448305"
+      scgId: "SLD-RIFT-STD-RAD-EN-SETOF2"
       bazaarofmagicId: "9172138"
     proposed: [mcmId, cardtraderId, csiId, bazaarofmagicId]
   'Radiance - Showdown Decks: Evelynn vs Seraphine Display':
@@ -67,7 +67,9 @@ products:
       tcgplayerProductId: "711372"
       mcmId: "897518"
       cardtraderId: "399492"
+      scgId: "SLD-RIFT-VLT-RAD-EN"
       miniaturemarketId: "019fd3c2fa6d73ff8ccabbf7da1f9e39"
+      bazaarofmagicId: "9172139"
     proposed: [mcmId, cardtraderId, miniaturemarketId]
   Radiance - Vault Bundle Case:
     identifiers:

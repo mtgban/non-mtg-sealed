@@ -44,6 +44,7 @@ products:
       mcmId: "888360"
       cardtraderId: "379019"
       csiId: "442172"
+      scgId: "SLD-RIFT-STD-VEN-EN-SETOF2"
       bazaarofmagicId: "9165978"
     proposed: [mcmId, cardtraderId, csiId, bazaarofmagicId]
   'Vendetta - Showdown Decks: Zed vs Shen Display':
@@ -62,7 +63,9 @@ products:
       tcgplayerProductId: "697970"
       mcmId: "888355"
       cardtraderId: "379018"
+      scgId: "SLD-RIFT-VLT-VEN-EN"
       miniaturemarketId: "019d683d598671fc872ec93fe7b79556"
+      bazaarofmagicId: "9165980"
     proposed: [mcmId, cardtraderId, miniaturemarketId]
   Vendetta - Vault Bundle Case:
     identifiers:
