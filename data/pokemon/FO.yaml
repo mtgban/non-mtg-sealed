@@ -6,12 +6,12 @@ products:
   Fossil Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "138133"
-      mcmId: "271849"
-      cardtraderId: "105173"
-    proposed: [mcmId, cardtraderId]
   Fossil Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "138134"
+      mcmId: "271849"
+      cardtraderId: "105173"
+    proposed: [mcmId, cardtraderId]
   Fossil Theme Deck - "BodyGuard":
     identifiers:
       tcgplayerProductId: "107607"
@@ -30,3 +30,6 @@ products:
   Pokemon Fossil [Unlimited Edition] Booster Box:
     identifiers:
       tcgplayerProductId: "107600"
+      mcmId: "271924"
+      cardtraderId: "105174"
+    proposed: [mcmId, cardtraderId]

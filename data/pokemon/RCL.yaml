@@ -44,6 +44,7 @@ products:
     identifiers:
       tcgplayerProductId: "210561"
       mcmId: "453273"
+      cardtraderId: "109188"
     proposed: [mcmId]
   Rebel Clash Booster Box Case:
     identifiers:
@@ -87,9 +88,13 @@ products:
   Rebel Clash Single Pack Blister [Mantine]:
     identifiers:
       tcgplayerProductId: "210564"
+      mcmId: "585884"
+    proposed: [mcmId]
   Rebel Clash Single Pack Blister [Noctowl]:
     identifiers:
       tcgplayerProductId: "210565"
+      mcmId: "585885"
+    proposed: [mcmId]
   Rebel Clash Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "264421"
@@ -126,6 +131,10 @@ products:
   Sword & Shield Single Blister Pack [Galarian Meowth & Galarian Perrserker]:
     identifiers:
       tcgplayerProductId: "668520"
+      mcmId: "585887"
+    proposed: [mcmId]
   Sword & Shield Single Blister Pack [Yamper & Boltund]:
     identifiers:
       tcgplayerProductId: "668516"
+      mcmId: "585886"
+    proposed: [mcmId]

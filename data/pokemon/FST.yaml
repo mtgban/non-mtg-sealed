@@ -28,8 +28,8 @@ products:
     identifiers:
       tcgplayerProductId: "247654"
       mcmId: "574592"
-      cardtraderId: "200490"
-    proposed: [mcmId, cardtraderId]
+      cardtraderId: "167196"
+    proposed: [mcmId]
   Fusion Strike Booster Box Case:
     identifiers:
       tcgplayerProductId: "247655"
@@ -48,6 +48,7 @@ products:
     identifiers:
       tcgplayerProductId: "247659"
       mcmId: "574595"
+      cardtraderId: "167198"
     proposed: [mcmId]
   Fusion Strike Build & Battle Box Display:
     identifiers:
@@ -55,6 +56,9 @@ products:
   Fusion Strike Build & Battle Stadium:
     identifiers:
       tcgplayerProductId: "247666"
+      mcmId: "574596"
+      cardtraderId: "167197"
+    proposed: [mcmId, cardtraderId]
   Fusion Strike Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "247671"
@@ -94,9 +98,15 @@ products:
   Fusion Strike Single Pack Blister [Blitzle]:
     identifiers:
       tcgplayerProductId: "247670"
+      mcmId: "585663"
+      cardtraderId: "167206"
+    proposed: [mcmId, cardtraderId]
   Fusion Strike Single Pack Blister [Tepig]:
     identifiers:
       tcgplayerProductId: "247669"
+      mcmId: "585667"
+      cardtraderId: "167205"
+    proposed: [mcmId, cardtraderId]
   Fusion Strike Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "547703"

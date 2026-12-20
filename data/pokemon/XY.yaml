@@ -3,12 +3,18 @@ products:
   Collector's Pin Three Pack Blisters (Chespin):
     identifiers:
       tcgplayerProductId: "97712"
+      mcmId: "586422"
+    proposed: [mcmId]
   Collector's Pin Three Pack Blisters (Fennekin):
     identifiers:
       tcgplayerProductId: "645312"
+      mcmId: "586423"
+    proposed: [mcmId]
   Collector's Pin Three Pack Blisters (Froakie):
     identifiers:
       tcgplayerProductId: "645311"
+      mcmId: "586424"
+    proposed: [mcmId]
   Garchomp EX Box:
     identifiers:
       tcgplayerProductId: "97729"
@@ -18,18 +24,31 @@ products:
   Kalos Starter Figure Box [Chespin Box]:
     identifiers:
       tcgplayerProductId: "97713"
+      mcmId: "286987"
+      cardtraderId: "104842"
+    proposed: [mcmId, cardtraderId]
   Kalos Starter Figure Box [Fennekin Box]:
     identifiers:
       tcgplayerProductId: "97714"
+      mcmId: "286989"
+      cardtraderId: "104844"
+    proposed: [mcmId, cardtraderId]
   Kalos Starter Figure Box [Froakie Box]:
     identifiers:
       tcgplayerProductId: "97715"
+      mcmId: "286990"
+      cardtraderId: "104845"
+    proposed: [mcmId, cardtraderId]
   Legend of Kalos Tin [Xerneas EX]:
     identifiers:
       tcgplayerProductId: "97726"
+      mcmId: "286831"
+      cardtraderId: "104524"
   Legend of Kalos Tin [Yveltal EX]:
     identifiers:
       tcgplayerProductId: "97727"
+      mcmId: "286832"
+      cardtraderId: "104510"
   Sylveon Collection:
     identifiers:
       tcgplayerProductId: "91598"
@@ -74,9 +93,13 @@ products:
   XY Collector Pin 3 Pack Blisters [Xerneas]:
     identifiers:
       tcgplayerProductId: "97722"
+      mcmId: "586416"
+    proposed: [mcmId]
   XY Collector Pin 3 Pack Blisters [Yveltal]:
     identifiers:
       tcgplayerProductId: "97723"
+      mcmId: "586417"
+    proposed: [mcmId]
   XY Elite Trainer Box [Xerneas]:
     identifiers:
       tcgplayerProductId: "97747"
@@ -92,18 +115,26 @@ products:
   XY Single Pack Blister [Dragonite]:
     identifiers:
       tcgplayerProductId: "97743"
+      mcmId: "586418"
+    proposed: [mcmId]
   XY Single Pack Blister [Salamence]:
     identifiers:
       tcgplayerProductId: "97736"
+      mcmId: "586419"
+    proposed: [mcmId]
   XY Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "276589"
   XY Three Pack Blister [Gyarados]:
     identifiers:
       tcgplayerProductId: "97735"
+      mcmId: "586420"
+    proposed: [mcmId]
   XY Two Pack Blister [Dragon Trio]:
     identifiers:
       tcgplayerProductId: "97733"
+      mcmId: "586415"
+    proposed: [mcmId]
   XY Two Pack Blister [Kanto Trio]:
     identifiers:
       tcgplayerProductId: "97732"

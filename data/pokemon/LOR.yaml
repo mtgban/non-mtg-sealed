@@ -69,6 +69,7 @@ products:
     identifiers:
       tcgplayerProductId: "277345"
       mcmId: "666148"
+      cardtraderId: "219769"
     proposed: [mcmId]
   Lost Origin Build & Battle Box Display:
     identifiers:
@@ -76,6 +77,9 @@ products:
   Lost Origin Build & Battle Stadium:
     identifiers:
       tcgplayerProductId: "277346"
+      mcmId: "666149"
+      cardtraderId: "219768"
+    proposed: [mcmId, cardtraderId]
   Lost Origin Build & Battle Stadium Case:
     identifiers:
       tcgplayerProductId: "648474"
@@ -118,9 +122,15 @@ products:
   Lost Origin Single Pack Blister [Croagunk]:
     identifiers:
       tcgplayerProductId: "277327"
+      mcmId: "666153"
+      cardtraderId: "219763"
+    proposed: [mcmId, cardtraderId]
   Lost Origin Single Pack Blister [Scorbunny]:
     identifiers:
       tcgplayerProductId: "277328"
+      mcmId: "666152"
+      cardtraderId: "219760"
+    proposed: [mcmId, cardtraderId]
   Lost Origin Single Pack Blister [Set of 2]:
     identifiers:
       tcgplayerProductId: "278797"
@@ -174,6 +184,8 @@ products:
   'Pokemon Stacking Tins: Fighting-Fire-Darkness Display':
     identifiers:
       tcgplayerProductId: "282407"
+      mcmId: "670809"
+    proposed: [mcmId]
   'Pokemon Stacking Tins: Fighting-Fire-Darkness [Set of 3]':
     identifiers:
       tcgplayerProductId: "282406"
@@ -181,6 +193,7 @@ products:
     identifiers:
       tcgplayerProductId: "282401"
       mcmId: "670732"
+      cardtraderId: "226093"
     proposed: [mcmId]
   'Sword & Shield Ultra-Premium Collection: Charizard Case':
     identifiers:

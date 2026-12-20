@@ -23,18 +23,21 @@ products:
       tcgplayerProductId: "673436"
       mcmId: "865393"
       cardtraderId: "368299"
+      bazaarofmagicId: "9154763"
     proposed: [mcmId, cardtraderId]
   First Partner Illustration Collection (Series 2):
     identifiers:
       tcgplayerProductId: "688712"
       mcmId: "882852"
       cardtraderId: "389938"
+      bazaarofmagicId: "9165901"
     proposed: [mcmId, cardtraderId]
   First Partner Illustration Collection (Series 3):
     identifiers:
       tcgplayerProductId: "695400"
       mcmId: "888922"
       cardtraderId: "399561"
+      bazaarofmagicId: "9168874"
     proposed: [mcmId, cardtraderId]
   First Partner Illustration Collection Case (Series 1):
     identifiers:

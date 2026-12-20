@@ -3,9 +3,13 @@ products:
   Trick or Trade BOOster Bundle (120 ct):
     identifiers:
       tcgplayerProductId: "659627"
+      mcmId: "725820"
+      cardtraderId: "292089"
   Trick or Trade BOOster Bundle (40 ct):
     identifiers:
       tcgplayerProductId: "280302"
+      mcmId: "669557"
+      cardtraderId: "292086"
   Trick or Trade BOOster Bundle - Mini Booster Pack:
     identifiers:
       tcgplayerProductId: "280301"

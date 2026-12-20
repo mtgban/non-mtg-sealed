@@ -6,15 +6,18 @@ products:
   Gym Challenge Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "285314"
+      mcmId: "271925"
+      cardtraderId: "105201"
+    proposed: [mcmId, cardtraderId]
   Gym Challenge Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "138140"
-      mcmId: "271850"
-      cardtraderId: "105200"
-    proposed: [mcmId, cardtraderId]
   Gym Challenge Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "138139"
+      mcmId: "271850"
+      cardtraderId: "105200"
+    proposed: [mcmId, cardtraderId]
   Gym Challenge Theme Deck - "Blaine":
     identifiers:
       tcgplayerProductId: "277112"

@@ -14,6 +14,7 @@ products:
     identifiers:
       tcgplayerProductId: "684444"
       mcmId: "877295"
+      cardtraderId: "377880"
       bazaarofmagicId: "9157097"
     proposed: [mcmId, bazaarofmagicId]
   Chaos Rising Booster Box Case:
@@ -45,11 +46,13 @@ products:
     identifiers:
       tcgplayerProductId: "684454"
       mcmId: "877282"
+      cardtraderId: "377882"
       gamenerdzId: "348280"
     proposed: [mcmId]
   Chaos Rising Build & Battle Display:
     identifiers:
       tcgplayerProductId: "684455"
+      mcmId: "877283"
       cardtraderId: "377883"
     proposed: [cardtraderId]
   Chaos Rising Elite Trainer Box:
@@ -68,6 +71,8 @@ products:
   Chaos Rising Half Booster Box:
     identifiers:
       tcgplayerProductId: "695395"
+      mcmId: "877291"
+      cardtraderId: "377881"
   Chaos Rising Pokemon Center Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "684452"
@@ -80,15 +85,27 @@ products:
   Chaos Rising Premium Checklane Blister [Flygon Line]:
     identifiers:
       tcgplayerProductId: "684460"
+      mcmId: "877289"
+      cardtraderId: "377890"
+      bazaarofmagicId: "9157101"
+    proposed: [mcmId, cardtraderId]
   Chaos Rising Premium Checklane Blister [Pawmot Line]:
     identifiers:
       tcgplayerProductId: "684459"
+      mcmId: "877288"
+      cardtraderId: "377889"
+      bazaarofmagicId: "9157102"
+    proposed: [mcmId, cardtraderId]
   Chaos Rising Single Pack Blister [Reshiram/Moltres]:
     identifiers:
       tcgplayerProductId: "696150"
   Chaos Rising Single Pack Blister [Toxel]:
     identifiers:
       tcgplayerProductId: "684457"
+      mcmId: "877285"
+      cardtraderId: "377887"
+      bazaarofmagicId: "9157100"
+    proposed: [mcmId, cardtraderId]
   Chaos Rising Single Pack Blister [Zacian/Mimikyu]:
     identifiers:
       tcgplayerProductId: "696144"

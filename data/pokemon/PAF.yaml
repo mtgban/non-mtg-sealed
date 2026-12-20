@@ -41,8 +41,9 @@ products:
   Paldean Fates Great Tusk ex & Iron Treads ex Premium Collection:
     identifiers:
       tcgplayerProductId: "665113"
+      mcmId: "866034"
       cardtraderId: "363307"
-    proposed: [cardtraderId]
+    proposed: [mcmId, cardtraderId]
   Paldean Fates International Tin [Charizard ex]:
     identifiers:
       tcgplayerProductId: "528063"
@@ -177,11 +178,15 @@ products:
   Paldean Fates Tin [Great Tusk ex]:
     identifiers:
       tcgplayerProductId: "528057"
+      mcmId: "750588"
       cardtraderId: "270291"
-    proposed: [cardtraderId]
+    proposed: [mcmId, cardtraderId]
   Paldean Fates Tin [Iron Treads ex]:
     identifiers:
       tcgplayerProductId: "528058"
+      mcmId: "750591"
+      cardtraderId: "270292"
+    proposed: [mcmId, cardtraderId]
   Paldean Fates Tins [Set of 3]:
     identifiers:
       tcgplayerProductId: "528228"

@@ -41,18 +41,29 @@ products:
   Hidden Fates Pin Collection [Mew]:
     identifiers:
       tcgplayerProductId: "193439"
+      mcmId: "381204"
+      cardtraderId: "105909"
+    proposed: [mcmId, cardtraderId]
   Hidden Fates Pin Collection [Mewtwo]:
     identifiers:
       tcgplayerProductId: "193440"
+      mcmId: "381207"
+      cardtraderId: "105910"
   Hidden Fates Poke Ball Collection [Set of 2]:
     identifiers:
       tcgplayerProductId: "198525"
   Hidden Fates Poke Ball Collection [Shiny Metagross]:
     identifiers:
       tcgplayerProductId: "198524"
+      mcmId: "393947"
+      cardtraderId: "105906"
+    proposed: [mcmId, cardtraderId]
   Hidden Fates Poke Ball Collection [Shiny Zoroark]:
     identifiers:
       tcgplayerProductId: "198523"
+      mcmId: "393942"
+      cardtraderId: "105907"
+    proposed: [mcmId, cardtraderId]
   Hidden Fates Premium Powers Collection:
     identifiers:
       tcgplayerProductId: "206302"

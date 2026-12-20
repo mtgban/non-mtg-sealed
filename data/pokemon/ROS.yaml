@@ -31,9 +31,13 @@ products:
   Mega Evolution Collector's Pin Blisters [Latios]:
     identifiers:
       tcgplayerProductId: "99150"
+      mcmId: "586380"
+    proposed: [mcmId]
   Mega Evolution Collector's Pin Blisters [Rayquaza]:
     identifiers:
       tcgplayerProductId: "99149"
+      mcmId: "586379"
+    proposed: [mcmId]
   Mega Latios Collection:
     identifiers:
       tcgplayerProductId: "100502"
@@ -43,6 +47,9 @@ products:
   Mega Rayquaza Collection:
     identifiers:
       tcgplayerProductId: "100500"
+      mcmId: "286964"
+      cardtraderId: "104747"
+    proposed: [mcmId, cardtraderId]
   Rayquaza EX Box:
     identifiers:
       tcgplayerProductId: "100499"

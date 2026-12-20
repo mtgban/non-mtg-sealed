@@ -27,9 +27,13 @@ products:
   Fates Collide Single Pack Blister [Gastly]:
     identifiers:
       tcgplayerProductId: "118338"
+      mcmId: "586347"
+    proposed: [mcmId]
   Fates Collide Single Pack Blister [Pansear]:
     identifiers:
       tcgplayerProductId: "118337"
+      mcmId: "586346"
+    proposed: [mcmId]
   Fates Collide Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "656708"
@@ -51,15 +55,23 @@ products:
   Fates Collide Three Pack Blister [Froakie]:
     identifiers:
       tcgplayerProductId: "118339"
+      mcmId: "586349"
+    proposed: [mcmId]
   Fates Collide Three Pack Blister [Vivillon]:
     identifiers:
       tcgplayerProductId: "118340"
+      mcmId: "586348"
+    proposed: [mcmId]
   Fates Collide Three Pack Pin Blisters [Mega Alakazam]:
     identifiers:
       tcgplayerProductId: "118332"
+      mcmId: "586350"
+    proposed: [mcmId]
   Fates Collide Three Pack Pin Blisters [Zygarde]:
     identifiers:
       tcgplayerProductId: "118333"
+      mcmId: "586351"
+    proposed: [mcmId]
   Mega Mawile EX Premium Collection:
     identifiers:
       tcgplayerProductId: "118335"
@@ -69,12 +81,21 @@ products:
   Shiny Kalos Tin [Xerneas EX]:
     identifiers:
       tcgplayerProductId: "121394"
+      mcmId: "293298"
+      cardtraderId: "104601"
+    proposed: [mcmId, cardtraderId]
   Shiny Kalos Tin [Yveltal EX]:
     identifiers:
       tcgplayerProductId: "121395"
+      mcmId: "293299"
+      cardtraderId: "104602"
+    proposed: [mcmId, cardtraderId]
   Shiny Kalos Tin [Zygarde EX]:
     identifiers:
       tcgplayerProductId: "121396"
+      mcmId: "293300"
+      cardtraderId: "104603"
+    proposed: [mcmId, cardtraderId]
   XY - Fates Collide Sleeved Booster Pack [Delphox BREAK]:
     identifiers:
       tcgplayerProductId: "504698"

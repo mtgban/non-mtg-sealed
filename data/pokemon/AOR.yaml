@@ -13,9 +13,13 @@ products:
   Ancient Origins Collector Pin 3 Pack Blister [Mega Tyranitar Pin]:
     identifiers:
       tcgplayerProductId: "104381"
+      mcmId: "586372"
+    proposed: [mcmId]
   Ancient Origins Collector Pin 3 Pack Blister [Shiny Mega Rayquaza Pin]:
     identifiers:
       tcgplayerProductId: "104380"
+      mcmId: "586371"
+    proposed: [mcmId]
   Ancient Origins Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "100495"
@@ -25,9 +29,13 @@ products:
   Ancient Origins Single Pack Blister [Blissey]:
     identifiers:
       tcgplayerProductId: "106214"
+      mcmId: "586374"
+    proposed: [mcmId]
   Ancient Origins Single Pack Blister [Fearow]:
     identifiers:
       tcgplayerProductId: "106215"
+      mcmId: "586375"
+    proposed: [mcmId]
   Ancient Origins Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "276595"
@@ -46,6 +54,9 @@ products:
   'Battle Arena Decks: Mewtwo EX vs Darkrai EX':
     identifiers:
       tcgplayerProductId: "106995"
+      mcmId: "299106"
+      cardtraderId: "104496"
+    proposed: [mcmId, cardtraderId]
   Powers Beyond Tin [Hoopa EX]:
     identifiers:
       tcgplayerProductId: "106213"
@@ -55,6 +66,9 @@ products:
   Powers Beyond Tin [Latios EX]:
     identifiers:
       tcgplayerProductId: "106211"
+      mcmId: "286844"
+      cardtraderId: "104537"
+    proposed: [mcmId, cardtraderId]
   Powers Beyond Tin [Rayquaza EX]:
     identifiers:
       tcgplayerProductId: "106212"
@@ -82,3 +96,5 @@ products:
   XY Ancient Origins Booster Pack:
     identifiers:
       tcgplayerProductId: "100490"
+      mcmId: "283942"
+      cardtraderId: "105656"

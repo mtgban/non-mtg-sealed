@@ -6,15 +6,18 @@ products:
   Neo Destiny Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "563755"
+      mcmId: "271932"
+      cardtraderId: "105219"
+    proposed: [mcmId, cardtraderId]
   Neo Destiny Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "138148"
-      mcmId: "271854"
-      cardtraderId: "105218"
-    proposed: [mcmId, cardtraderId]
   Neo Destiny Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "138147"
+      mcmId: "271854"
+      cardtraderId: "105218"
+    proposed: [mcmId, cardtraderId]
   Neo Destiny Theme Deck - "Dark":
     identifiers:
       tcgplayerProductId: "232872"

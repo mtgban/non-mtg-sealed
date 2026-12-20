@@ -76,6 +76,7 @@ products:
       tcgplayerProductId: "522701"
       mcmId: "719703"
       cardtraderId: "258634"
+      bazaarofmagicId: "9093705"
     proposed: [mcmId, cardtraderId]
   151 Mini Tin [Gengar & Poliwag]:
     identifiers:

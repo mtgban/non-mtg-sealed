@@ -9,6 +9,9 @@ products:
   Detective Pikachu Cafe Figure Collection:
     identifiers:
       tcgplayerProductId: "264420"
+      mcmId: "393992"
+      cardtraderId: "105879"
+    proposed: [mcmId, cardtraderId]
   Detective Pikachu Case File:
     identifiers:
       tcgplayerProductId: "185245"
@@ -18,21 +21,33 @@ products:
   Detective Pikachu On the Case Figure Collection:
     identifiers:
       tcgplayerProductId: "197563"
+      mcmId: "393967"
+      cardtraderId: "105878"
+    proposed: [mcmId, cardtraderId]
   Detective Pikachu Special Case File - 3 Pack Booster Blister:
     identifiers:
       tcgplayerProductId: "190325"
+      mcmId: "585918"
   Detective Pikachu Special Promo Booster Pack:
     identifiers:
       tcgplayerProductId: "189810"
   Detective Pikachu Tin [Charizard]:
     identifiers:
       tcgplayerProductId: "502477"
+      mcmId: "371930"
+      cardtraderId: "105872"
+    proposed: [mcmId, cardtraderId]
   Detective Pikachu Tin [Mewtwo]:
     identifiers:
       tcgplayerProductId: "502478"
+      mcmId: "371929"
+      cardtraderId: "105871"
+    proposed: [mcmId, cardtraderId]
   Detective Pikachu Two Pack Blister:
     identifiers:
       tcgplayerProductId: "264258"
+      mcmId: "585917"
+    proposed: [mcmId]
   'Detective Pikachu: Charizard GX Case File':
     identifiers:
       tcgplayerProductId: "185242"

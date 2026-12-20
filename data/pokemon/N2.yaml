@@ -9,9 +9,14 @@ products:
   Neo Discovery Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "138143"
+      mcmId: "271876"
+      cardtraderId: "105211"
+    proposed: [mcmId, cardtraderId]
   Neo Discovery Theme Deck - "Brain Wave":
     identifiers:
       tcgplayerProductId: "234510"
+      mcmId: "286566"
+      cardtraderId: "105213"
   Neo Discovery Theme Deck - "Wallop":
     identifiers:
       tcgplayerProductId: "451097"

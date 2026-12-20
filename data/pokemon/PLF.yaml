@@ -4,6 +4,7 @@ products:
     identifiers:
       tcgplayerProductId: "98516"
       mcmId: "271946"
+      cardtraderId: "105540"
     proposed: [mcmId]
   Plasma Freeze Booster Pack:
     identifiers:

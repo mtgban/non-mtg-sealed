@@ -74,6 +74,7 @@ products:
   Astral Radiance Half Booster Box:
     identifiers:
       tcgplayerProductId: "704916"
+      mcmId: "611351"
   Astral Radiance Pokemon Center Elite Trainer Box (Exclusive):
     identifiers:
       tcgplayerProductId: "265528"
@@ -105,12 +106,16 @@ products:
   Astral Radiance Single Pack Blister [Oricorio]:
     identifiers:
       tcgplayerProductId: "265523"
+      mcmId: "611355"
+    proposed: [mcmId]
   Astral Radiance Single Pack Blister [Set of 2]:
     identifiers:
       tcgplayerProductId: "265558"
   Astral Radiance Single Pack Blister [Toxel]:
     identifiers:
       tcgplayerProductId: "265522"
+      mcmId: "611356"
+    proposed: [mcmId]
   Astral Radiance Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "265526"

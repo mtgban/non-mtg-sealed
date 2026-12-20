@@ -3,9 +3,8 @@ products:
   Collector Chest:
     identifiers:
       tcgplayerProductId: "97788"
-      mcmId: "709528"
-      cardtraderId: "255243"
-    proposed: [mcmId, cardtraderId]
+      mcmId: "371777"
+      cardtraderId: "104631"
   Gallade EX Box:
     identifiers:
       tcgplayerProductId: "97794"
@@ -27,9 +26,14 @@ products:
   Mega Diancie EX Premium Collection:
     identifiers:
       tcgplayerProductId: "97793"
+      mcmId: "286962"
+      cardtraderId: "104744"
   Mega Metagross EX Premium Collection:
     identifiers:
       tcgplayerProductId: "97791"
+      mcmId: "286963"
+      cardtraderId: "104745"
+    proposed: [mcmId, cardtraderId]
   Phantom Forces 3 Pack Blister [Darkrai]:
     identifiers:
       tcgplayerProductId: "97785"
@@ -43,9 +47,11 @@ products:
   Phantom Forces Collector's Pin 3 Pack Blister [Mega Gengar]:
     identifiers:
       tcgplayerProductId: "97795"
+      mcmId: "586394"
   Phantom Forces Collector's Pin 3 Pack Blister [Mega Kangaskhan]:
     identifiers:
       tcgplayerProductId: "97796"
+      mcmId: "586395"
   Phantom Forces Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "97786"
@@ -55,9 +61,13 @@ products:
   Phantom Forces Single Pack Blister [Greninja]:
     identifiers:
       tcgplayerProductId: "97787"
+      mcmId: "586397"
+    proposed: [mcmId]
   Phantom Forces Single Pack Blister [Talonflame]:
     identifiers:
       tcgplayerProductId: "177867"
+      mcmId: "586396"
+    proposed: [mcmId]
   Phantom Forces Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "550676"

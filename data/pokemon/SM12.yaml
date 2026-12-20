@@ -14,6 +14,7 @@ products:
     identifiers:
       tcgplayerProductId: "199261"
       mcmId: "398439"
+      cardtraderId: "105914"
     proposed: [mcmId]
   Cosmic Eclipse Booster Pack:
     identifiers:
@@ -42,9 +43,13 @@ products:
   Cosmic Eclipse Single Pack Blister [Mismagius]:
     identifiers:
       tcgplayerProductId: "199768"
+      mcmId: "585899"
+    proposed: [mcmId]
   Cosmic Eclipse Single Pack Blister [Terrakion]:
     identifiers:
       tcgplayerProductId: "199769"
+      mcmId: "585900"
+    proposed: [mcmId]
   Cosmic Eclipse Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "656706"
@@ -72,15 +77,22 @@ products:
   Pikachu GX & Eevee GX Special Collection:
     identifiers:
       tcgplayerProductId: "199772"
+      mcmId: "399604"
+      cardtraderId: "104746"
   SM - Cosmic Eclipse Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "546609"
       mcmId: "926204"
       cardtraderId: "424071"
+      gamenerdzId: "326200"
     proposed: [mcmId, cardtraderId]
   Sun & Moon Single Blister Pack [Growlithe & Arcanine]:
     identifiers:
       tcgplayerProductId: "668512"
+      mcmId: "585901"
+    proposed: [mcmId]
   Sun & Moon Single Blister Pack [Meltan & Melmetal]:
     identifiers:
       tcgplayerProductId: "668510"
+      mcmId: "585902"
+    proposed: [mcmId]

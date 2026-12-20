@@ -46,6 +46,7 @@ products:
     identifiers:
       tcgplayerProductId: "514068"
       mcmId: "728724"
+      cardtraderId: "258582"
     proposed: [mcmId]
   Paradox Rift Build & Battle Box Display:
     identifiers:
@@ -53,6 +54,8 @@ products:
   Paradox Rift Build & Battle Stadium:
     identifiers:
       tcgplayerProductId: "514070"
+      mcmId: "728726"
+      cardtraderId: "258587"
   Paradox Rift Build & Battle Stadium Case:
     identifiers:
       tcgplayerProductId: "514071"
@@ -85,6 +88,8 @@ products:
   Paradox Rift Half Booster Box:
     identifiers:
       tcgplayerProductId: "649417"
+      mcmId: "729187"
+      cardtraderId: "317176"
   Paradox Rift Pokemon Center Elite Trainer Box (Exclusive) Case [Iron Valiant]:
     identifiers:
       tcgplayerProductId: "657210"
@@ -124,9 +129,16 @@ products:
   Paradox Rift Single Pack Blister [Pineco]:
     identifiers:
       tcgplayerProductId: "514224"
+      mcmId: "728734"
+      cardtraderId: "258576"
+      bazaarofmagicId: "9096171"
+    proposed: [mcmId, cardtraderId]
   Paradox Rift Single Pack Blister [Sinistea]:
     identifiers:
       tcgplayerProductId: "514223"
+      mcmId: "728735"
+      cardtraderId: "258578"
+    proposed: [mcmId, cardtraderId]
   Paradox Rift Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "641808"

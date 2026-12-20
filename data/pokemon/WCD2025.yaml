@@ -11,22 +11,26 @@ products:
       tcgplayerProductId: "696639"
       mcmId: "867800"
       cardtraderId: "368297"
+      bazaarofmagicId: "9161794"
     proposed: [mcmId, cardtraderId]
   '2025 World Championship Deck: Liao Fu Guan (Joltdengo)':
     identifiers:
       tcgplayerProductId: "696637"
       mcmId: "867798"
       cardtraderId: "368295"
+      bazaarofmagicId: "9161795"
     proposed: [mcmId, cardtraderId]
   '2025 World Championship Deck: Riley McKay (Flutter Devo Gardevoir)':
     identifiers:
       tcgplayerProductId: "696636"
       mcmId: "867797"
       cardtraderId: "368294"
+      bazaarofmagicId: "9161796"
     proposed: [mcmId, cardtraderId]
   '2025 World Championship Deck: Yuyu Okita (JP Raging Bolt)':
     identifiers:
       tcgplayerProductId: "696638"
       mcmId: "867799"
       cardtraderId: "368296"
+      bazaarofmagicId: "9161797"
     proposed: [mcmId, cardtraderId]

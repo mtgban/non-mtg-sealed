@@ -27,10 +27,13 @@ products:
     identifiers:
       tcgplayerProductId: "557345"
       mcmId: "776329"
+      cardtraderId: "292099"
     proposed: [mcmId]
   Stellar Crown Booster Bundle (Retail):
     identifiers:
       tcgplayerProductId: "732728"
+      mcmId: "776330"
+      cardtraderId: "292100"
   Stellar Crown Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "609235"
@@ -47,11 +50,13 @@ products:
   Stellar Crown Build & Battle Box:
     identifiers:
       tcgplayerProductId: "557330"
+      mcmId: "776335"
       cardtraderId: "292098"
-    proposed: [cardtraderId]
+    proposed: [mcmId, cardtraderId]
   Stellar Crown Build & Battle Box [Set of 10]:
     identifiers:
       tcgplayerProductId: "557366"
+      mcmId: "855677"
   Stellar Crown Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "557350"
@@ -68,6 +73,9 @@ products:
   Stellar Crown Half Booster Box:
     identifiers:
       tcgplayerProductId: "649420"
+      mcmId: "776326"
+      cardtraderId: "292091"
+      bazaarofmagicId: "9130298"
   Stellar Crown Pokemon Center Elite Trainer Box (Exclusive):
     identifiers:
       tcgplayerProductId: "557340"
@@ -80,6 +88,7 @@ products:
   Stellar Crown Premium Checklane Blister [Iron Thorns]:
     identifiers:
       tcgplayerProductId: "599943"
+      mcmId: "784962"
   Stellar Crown Premium Checklane Blister [Koraidon]:
     identifiers:
       tcgplayerProductId: "616948"
@@ -93,12 +102,19 @@ products:
   Stellar Crown Premium Checklane Blister [Roaring Moon]:
     identifiers:
       tcgplayerProductId: "599942"
+      mcmId: "784961"
   Stellar Crown Single Pack Blister [Horsea]:
     identifiers:
       tcgplayerProductId: "557338"
+      mcmId: "776331"
+      cardtraderId: "292095"
+    proposed: [mcmId, cardtraderId]
   Stellar Crown Single Pack Blister [Porygon2]:
     identifiers:
       tcgplayerProductId: "557341"
+      mcmId: "776332"
+      cardtraderId: "292094"
+    proposed: [mcmId, cardtraderId]
   Stellar Crown Sleeved Booster Master Carton:
     identifiers:
       tcgplayerProductId: "559530"

@@ -6,9 +6,13 @@ products:
   Battle Arena Deck [Mega Blastoise]:
     identifiers:
       tcgplayerProductId: "175553"
+      mcmId: "361812"
+      cardtraderId: "104500"
   Battle Arena Deck [Mega Charizard X]:
     identifiers:
       tcgplayerProductId: "175552"
+      mcmId: "361813"
+      cardtraderId: "104501"
   Celestial Storm 3 Pack Booster Blister [Tapu Koko]:
     identifiers:
       tcgplayerProductId: "170275"
@@ -52,9 +56,13 @@ products:
   Celestial Storm Single Pack Blister [Tapu Bulu]:
     identifiers:
       tcgplayerProductId: "177898"
+      mcmId: "585930"
+    proposed: [mcmId]
   Celestial Storm Single Pack Blister [Tapu Fini]:
     identifiers:
       tcgplayerProductId: "177899"
+      mcmId: "585931"
+    proposed: [mcmId]
   Celestial Storm Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "276582"
@@ -73,15 +81,24 @@ products:
   Evolution Celebration Tin [Glaceon GX]:
     identifiers:
       tcgplayerProductId: "175555"
+      mcmId: "361818"
+      cardtraderId: "104517"
+    proposed: [mcmId, cardtraderId]
   Evolution Celebration Tin [Leafeon GX]:
     identifiers:
       tcgplayerProductId: "175556"
+      mcmId: "361817"
+      cardtraderId: "104616"
+    proposed: [mcmId, cardtraderId]
   Evolution Celebration Tin [Set of 3]:
     identifiers:
       tcgplayerProductId: "175562"
   Evolution Celebration Tin [Sylveon GX]:
     identifiers:
       tcgplayerProductId: "175557"
+      mcmId: "361819"
+      cardtraderId: "104617"
+    proposed: [mcmId, cardtraderId]
   Lunala GX Box:
     identifiers:
       tcgplayerProductId: "175559"

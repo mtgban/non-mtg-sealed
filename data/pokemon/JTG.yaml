@@ -19,6 +19,7 @@ products:
     identifiers:
       tcgplayerProductId: "610931"
       mcmId: "805579"
+      cardtraderId: "316516"
     proposed: [mcmId]
   Journey Together Booster Box Case:
     identifiers:
@@ -49,11 +50,13 @@ products:
     identifiers:
       tcgplayerProductId: "610954"
       mcmId: "805591"
+      cardtraderId: "316523"
       gamenerdzId: "272318"
     proposed: [mcmId, gamenerdzId]
   Journey Together Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "629568"
+      mcmId: "805592"
       cardtraderId: "316524"
     proposed: [cardtraderId]
   Journey Together Elite Trainer Box:
@@ -90,6 +93,8 @@ products:
   Journey Together Half Booster Box:
     identifiers:
       tcgplayerProductId: "649492"
+      mcmId: "805581"
+      cardtraderId: "327841"
   Journey Together Pokemon Center Elite Trainer Box (Exclusive):
     identifiers:
       tcgplayerProductId: "610929"
@@ -112,15 +117,25 @@ products:
   Journey Together Single Pack Blister [Archaludon]:
     identifiers:
       tcgplayerProductId: "626562"
+      cardtraderId: "327604"
+    proposed: [cardtraderId]
   Journey Together Single Pack Blister [Melmetal]:
     identifiers:
       tcgplayerProductId: "626630"
+      cardtraderId: "327603"
+    proposed: [cardtraderId]
   Journey Together Single Pack Blister [Scraggy]:
     identifiers:
       tcgplayerProductId: "610949"
+      mcmId: "805588"
+      cardtraderId: "316528"
+    proposed: [mcmId, cardtraderId]
   Journey Together Single Pack Blister [Yanma]:
     identifiers:
       tcgplayerProductId: "610950"
+      mcmId: "805587"
+      cardtraderId: "316527"
+    proposed: [mcmId, cardtraderId]
   Journey Together Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "624925"

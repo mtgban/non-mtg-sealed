@@ -37,10 +37,13 @@ products:
   Forbidden Light 3-Card Booster Pack:
     identifiers:
       tcgplayerProductId: "641117"
+      mcmId: "564622"
+    proposed: [mcmId]
   Forbidden Light Booster Box:
     identifiers:
       tcgplayerProductId: "164296"
       mcmId: "316135"
+      cardtraderId: "105811"
     proposed: [mcmId]
   Forbidden Light Booster Pack:
     identifiers:
@@ -69,9 +72,13 @@ products:
   Forbidden Light Single Pack Blister [Exeggcute]:
     identifiers:
       tcgplayerProductId: "164301"
+      mcmId: "585976"
+    proposed: [mcmId]
   Forbidden Light Single Pack Blister [Rockruff]:
     identifiers:
       tcgplayerProductId: "164302"
+      mcmId: "585977"
+    proposed: [mcmId]
   Forbidden Light Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "164300"

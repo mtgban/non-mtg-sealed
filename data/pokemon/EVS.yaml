@@ -39,6 +39,7 @@ products:
     identifiers:
       tcgplayerProductId: "242449"
       mcmId: "568793"
+      cardtraderId: "161021"
     proposed: [mcmId]
   Evolving Skies Build & Battle Box Display:
     identifiers:
@@ -46,6 +47,9 @@ products:
   Evolving Skies Build & Battle Stadium:
     identifiers:
       tcgplayerProductId: "243425"
+      mcmId: "568808"
+      cardtraderId: "161023"
+    proposed: [mcmId, cardtraderId]
   Evolving Skies Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "243722"
@@ -74,6 +78,8 @@ products:
   Evolving Skies Half Booster Box:
     identifiers:
       tcgplayerProductId: "641794"
+      mcmId: "574435"
+      cardtraderId: "317182"
   Evolving Skies Pokemon Center Elite Trainer Box Case [Glaceon/Vaporeon/Sylveon/Espeon] (Exclusive):
     identifiers:
       tcgplayerProductId: "628319"
@@ -108,9 +114,13 @@ products:
   Evolving Skies Single Pack Blister [Eevee]:
     identifiers:
       tcgplayerProductId: "242447"
+      mcmId: "585712"
+    proposed: [mcmId]
   Evolving Skies Single Pack Blister [Galarian Slowpoke]:
     identifiers:
       tcgplayerProductId: "242448"
+      mcmId: "585711"
+    proposed: [mcmId]
   Evolving Skies Single Pack Blister [Octillery]:
     identifiers:
       tcgplayerProductId: "247604"

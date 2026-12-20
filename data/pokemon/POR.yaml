@@ -52,6 +52,7 @@ products:
   Perfect Order Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "690172"
+      mcmId: "887471"
   Perfect Order Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "672401"
@@ -73,6 +74,8 @@ products:
   Perfect Order Half Booster Boxes:
     identifiers:
       tcgplayerProductId: "672403"
+      mcmId: "865407"
+      cardtraderId: "367210"
   Perfect Order Pokemon Center Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "672404"

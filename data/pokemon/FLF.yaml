@@ -15,6 +15,7 @@ products:
     identifiers:
       tcgplayerProductId: "91594"
       mcmId: "271943"
+      cardtraderId: "105595"
     proposed: [mcmId]
   Flashfire Booster Pack:
     identifiers:
@@ -25,18 +26,28 @@ products:
   Flashfire Collector Pin 3 Pack Blister [Mega Charizard X]:
     identifiers:
       tcgplayerProductId: "97744"
+      mcmId: "586407"
+    proposed: [mcmId]
   Flashfire Collector Pin 3 Pack Blister [Mega Charizard Y]:
     identifiers:
       tcgplayerProductId: "97745"
+      mcmId: "586408"
+    proposed: [mcmId]
   Flashfire Collector Pin 3 Pack Blister [Mega Lucario]:
     identifiers:
       tcgplayerProductId: "97746"
+      mcmId: "586409"
+    proposed: [mcmId]
   Flashfire Single Pack Blister [Honedge]:
     identifiers:
       tcgplayerProductId: "97740"
+      mcmId: "586411"
+    proposed: [mcmId]
   Flashfire Single Pack Blister [Skiddo]:
     identifiers:
       tcgplayerProductId: "97739"
+      mcmId: "586410"
+    proposed: [mcmId]
   Flashfire Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "524332"
@@ -61,6 +72,8 @@ products:
   Flashfire Three Pack Blister [Machamp]:
     identifiers:
       tcgplayerProductId: "97738"
+      mcmId: "586413"
+    proposed: [mcmId]
   Kalos Power Tin [Chesnaught EX]:
     identifiers:
       tcgplayerProductId: "91605"

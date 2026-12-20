@@ -33,9 +33,13 @@ products:
   Primal Clash Single Blister [Rhyperior]:
     identifiers:
       tcgplayerProductId: "97760"
+      mcmId: "586390"
+    proposed: [mcmId]
   Primal Clash Single Blister [Zoroark]:
     identifiers:
       tcgplayerProductId: "97761"
+      mcmId: "586391"
+    proposed: [mcmId]
   Primal Clash Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "656978"
@@ -57,9 +61,13 @@ products:
   Primal Clash Three Pack Blister [Ditto]:
     identifiers:
       tcgplayerProductId: "97758"
+      mcmId: "586393"
+    proposed: [mcmId]
   Primal Clash Three Pack Blister [Furfrou]:
     identifiers:
       tcgplayerProductId: "97759"
+      mcmId: "586392"
+    proposed: [mcmId]
   Primal Groudon Collection:
     identifiers:
       tcgplayerProductId: "97755"

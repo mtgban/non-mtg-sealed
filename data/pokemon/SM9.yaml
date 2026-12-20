@@ -12,12 +12,21 @@ products:
   TAG TEAM Tin [Celebi & Venusaur GX]:
     identifiers:
       tcgplayerProductId: "185256"
+      mcmId: "369470"
+      cardtraderId: "104625"
+    proposed: [mcmId, cardtraderId]
   TAG TEAM Tin [Eevee & Snorlax GX]:
     identifiers:
       tcgplayerProductId: "185257"
+      mcmId: "369472"
+      cardtraderId: "104627"
+    proposed: [mcmId, cardtraderId]
   TAG TEAM Tin [Pikachu & Zekrom GX]:
     identifiers:
       tcgplayerProductId: "185258"
+      mcmId: "369471"
+      cardtraderId: "104626"
+    proposed: [mcmId, cardtraderId]
   TAG TEAM Tin [Set of 3]:
     identifiers:
       tcgplayerProductId: "185259"
@@ -58,9 +67,13 @@ products:
   Team Up Premium Checklane Blister [Gyarados]:
     identifiers:
       tcgplayerProductId: "624521"
+      mcmId: "585921"
+    proposed: [mcmId]
   Team Up Premium Checklane Blister [Raichu]:
     identifiers:
       tcgplayerProductId: "624522"
+      mcmId: "585922"
+    proposed: [mcmId]
   Team Up Prerelease Kit:
     identifiers:
       tcgplayerProductId: "183975"
@@ -73,9 +86,13 @@ products:
   Team Up Single Pack Blister [Mimikyu]:
     identifiers:
       tcgplayerProductId: "181702"
+      mcmId: "585920"
+    proposed: [mcmId]
   Team Up Single Pack Blister [Pikachu]:
     identifiers:
       tcgplayerProductId: "181703"
+      mcmId: "585919"
+    proposed: [mcmId]
   Team Up Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "524330"

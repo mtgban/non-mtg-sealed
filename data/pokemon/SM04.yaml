@@ -20,6 +20,7 @@ products:
     identifiers:
       tcgplayerProductId: "146995"
       mcmId: "301169"
+      cardtraderId: "105787"
     proposed: [mcmId]
   Crimson Invasion Booster Pack:
     identifiers:
@@ -45,9 +46,13 @@ products:
   Crimson Invasion Single Pack Blister [Dhelmise]:
     identifiers:
       tcgplayerProductId: "177875"
+      mcmId: "585985"
+    proposed: [mcmId]
   Crimson Invasion Single Pack Blister [Golisopod]:
     identifiers:
       tcgplayerProductId: "177874"
+      mcmId: "585984"
+    proposed: [mcmId]
   Crimson Invasion Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "276580"
@@ -96,6 +101,12 @@ products:
   Ultra Beasts GX Premium Collection [Buzzwole GX & Xurkitree GX]:
     identifiers:
       tcgplayerProductId: "149376"
+      mcmId: "301677"
+      cardtraderId: "104667"
+    proposed: [mcmId, cardtraderId]
   Ultra Beasts GX Premium Collection [Pheromosa GX & Celesteela GX]:
     identifiers:
       tcgplayerProductId: "149375"
+      mcmId: "301676"
+      cardtraderId: "104665"
+    proposed: [mcmId, cardtraderId]

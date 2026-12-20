@@ -22,24 +22,34 @@ products:
   BREAKthrough Collector Pin 3 Pack Blister [Mega Blaziken]:
     identifiers:
       tcgplayerProductId: "117275"
+      mcmId: "586359"
+    proposed: [mcmId]
   BREAKthrough Collector Pin 3 Pack Blister [Mega Swampert]:
     identifiers:
       tcgplayerProductId: "117276"
+      mcmId: "586358"
+    proposed: [mcmId]
   BREAKthrough Legendary Collection (Set of 2):
     identifiers:
       tcgplayerProductId: "107117"
   BREAKthrough Mega Evolution 3 Pin Blister:
     identifiers:
       tcgplayerProductId: "107111"
+      mcmId: "586362"
+    proposed: [mcmId]
   BREAKthrough Pin Blisters [Mega Mewtwo] (Set of 2):
     identifiers:
       tcgplayerProductId: "107110"
   BREAKthrough Single Pack Blister [Hawlucha]:
     identifiers:
       tcgplayerProductId: "108638"
+      mcmId: "586367"
+    proposed: [mcmId]
   BREAKthrough Single Pack Blister [Jirachi]:
     identifiers:
       tcgplayerProductId: "108637"
+      mcmId: "586368"
+    proposed: [mcmId]
   BREAKthrough Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "550675"
@@ -64,9 +74,13 @@ products:
   BREAKthrough Three Pack Pin Blisters [Mega Mewtwo X]:
     identifiers:
       tcgplayerProductId: "107112"
+      mcmId: "586360"
+    proposed: [mcmId]
   BREAKthrough Three Pack Pin Blisters [Mega Mewtwo Y]:
     identifiers:
       tcgplayerProductId: "107113"
+      mcmId: "586361"
+    proposed: [mcmId]
   Break Evolution Box [Empoleon]:
     identifiers:
       tcgplayerProductId: "117274"
@@ -103,6 +117,8 @@ products:
   Mega Blaziken EX Premium Collection:
     identifiers:
       tcgplayerProductId: "107104"
+      mcmId: "286958"
+      cardtraderId: "104742"
   Mega Mewtwo Collection (Set of 2):
     identifiers:
       tcgplayerProductId: "107116"
@@ -121,6 +137,8 @@ products:
   Mega Swampert EX Premium Collection:
     identifiers:
       tcgplayerProductId: "107105"
+      mcmId: "286959"
+      cardtraderId: "104743"
   Pikachu EX Legendary Collection:
     identifiers:
       tcgplayerProductId: "107114"
@@ -152,6 +170,9 @@ products:
   XY BREAKthrough Collector Chest:
     identifiers:
       tcgplayerProductId: "107109"
+      mcmId: "371778"
+      cardtraderId: "104632"
   XY BREAKthrough Pin Collection [Zoroark]:
     identifiers:
       tcgplayerProductId: "229477"
+      mcmId: "586363"

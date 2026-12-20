@@ -34,6 +34,7 @@ products:
     identifiers:
       tcgplayerProductId: "216861"
       mcmId: "487089"
+      cardtraderId: "145695"
     proposed: [mcmId]
   Darkness Ablaze Build & Battle Box Display:
     identifiers:
@@ -70,9 +71,13 @@ products:
   Darkness Ablaze Single Pack Blister [Hatenna]:
     identifiers:
       tcgplayerProductId: "216859"
+      mcmId: "585873"
+    proposed: [mcmId]
   Darkness Ablaze Single Pack Blister [Pikachu]:
     identifiers:
       tcgplayerProductId: "216860"
+      mcmId: "585872"
+    proposed: [mcmId]
   Darkness Ablaze Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "257320"
@@ -89,6 +94,7 @@ products:
     identifiers:
       tcgplayerProductId: "216865"
       mcmId: "462219"
+      cardtraderId: "144701"
     proposed: [mcmId]
   Darkness Ablaze Theme Deck [Galarian Sirfetch'd]:
     identifiers:
@@ -114,16 +120,22 @@ products:
   Sword & Shield Single Blister Pack [Cufant & Copperajah]:
     identifiers:
       tcgplayerProductId: "668526"
+      mcmId: "585875"
+    proposed: [mcmId]
   Sword & Shield Single Blister Pack [Silicobra & Sandaconda]:
     identifiers:
       tcgplayerProductId: "668524"
+      mcmId: "585874"
+    proposed: [mcmId]
   True Steel Premium Collection [Zacian]:
     identifiers:
       tcgplayerProductId: "218839"
       mcmId: "465999"
+      cardtraderId: "200902"
     proposed: [mcmId]
   True Steel Premium Collection [Zamazenta]:
     identifiers:
       tcgplayerProductId: "218840"
       mcmId: "466004"
+      cardtraderId: "200897"
     proposed: [mcmId]

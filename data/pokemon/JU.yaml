@@ -6,12 +6,17 @@ products:
   Jungle Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "107599"
+      mcmId: "271931"
+      cardtraderId: "105169"
+    proposed: [mcmId, cardtraderId]
   Jungle Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "138128"
   Jungle Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "138129"
+      mcmId: "271873"
+      cardtraderId: "105168"
   Jungle Theme Deck - "Power Reserve":
     identifiers:
       tcgplayerProductId: "234498"

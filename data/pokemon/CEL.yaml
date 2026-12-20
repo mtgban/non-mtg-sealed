@@ -68,30 +68,57 @@ products:
   Celebrations Mini Tin [Alola]:
     identifiers:
       tcgplayerProductId: "242819"
+      mcmId: "570903"
+      cardtraderId: "161189"
+    proposed: [mcmId, cardtraderId]
   Celebrations Mini Tin [Galar]:
     identifiers:
       tcgplayerProductId: "242820"
+      mcmId: "570904"
+      cardtraderId: "161191"
+    proposed: [mcmId, cardtraderId]
   Celebrations Mini Tin [Hoenn]:
     identifiers:
       tcgplayerProductId: "242815"
+      mcmId: "570899"
+      cardtraderId: "161183"
+    proposed: [mcmId, cardtraderId]
   Celebrations Mini Tin [Johto]:
     identifiers:
       tcgplayerProductId: "242814"
+      mcmId: "570898"
+      cardtraderId: "161181"
+    proposed: [mcmId, cardtraderId]
   Celebrations Mini Tin [Kalos]:
     identifiers:
       tcgplayerProductId: "242818"
+      mcmId: "570902"
+      cardtraderId: "161188"
+    proposed: [mcmId, cardtraderId]
   Celebrations Mini Tin [Kanto]:
     identifiers:
       tcgplayerProductId: "242813"
+      mcmId: "570897"
+      cardtraderId: "161180"
+    proposed: [mcmId, cardtraderId]
   Celebrations Mini Tin [Sinnoh]:
     identifiers:
       tcgplayerProductId: "242816"
+      mcmId: "570900"
+      cardtraderId: "161185"
+    proposed: [mcmId, cardtraderId]
   Celebrations Mini Tin [Unova]:
     identifiers:
       tcgplayerProductId: "242817"
+      mcmId: "570901"
+      cardtraderId: "161186"
+    proposed: [mcmId, cardtraderId]
   Celebrations Pikachu V-Union Collection:
     identifiers:
       tcgplayerProductId: "244726"
+      mcmId: "570905"
+      cardtraderId: "161201"
+    proposed: [mcmId, cardtraderId]
   Celebrations Pikachu V-Union Collection Case:
     identifiers:
       tcgplayerProductId: "737917"
@@ -125,6 +152,8 @@ products:
   Celebrations Special Collection - V Memories:
     identifiers:
       tcgplayerProductId: "247470"
+      mcmId: "574437"
+      cardtraderId: "200820"
   Celebrations Ultra-Premium Collection:
     identifiers:
       tcgplayerProductId: "245140"

@@ -6,12 +6,17 @@ products:
   Team Rocket Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "209437"
+      mcmId: "271941"
+      cardtraderId: "105189"
+    proposed: [mcmId, cardtraderId]
   Team Rocket Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "138136"
   Team Rocket Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "138135"
+      mcmId: "271874"
+      cardtraderId: "105188"
   Team Rocket Theme Deck - "Devastation":
     identifiers:
       tcgplayerProductId: "176942"

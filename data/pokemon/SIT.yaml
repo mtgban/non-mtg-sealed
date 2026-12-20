@@ -28,6 +28,7 @@ products:
       tcgplayerProductId: "283389"
       mcmId: "672333"
       cardtraderId: "224160"
+      bazaarofmagicId: "9079701"
     proposed: [mcmId, cardtraderId]
   Silver Tempest Booster Box Case:
     identifiers:
@@ -48,6 +49,7 @@ products:
       tcgplayerProductId: "283388"
       mcmId: "672323"
       cardtraderId: "224199"
+      bazaarofmagicId: "9079700"
     proposed: [mcmId, cardtraderId]
   Silver Tempest Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -56,6 +58,7 @@ products:
     identifiers:
       tcgplayerProductId: "285776"
       mcmId: "672606"
+      cardtraderId: "224191"
     proposed: [mcmId]
   Silver Tempest Build & Battle Box Display:
     identifiers:
@@ -63,6 +66,9 @@ products:
   Silver Tempest Build & Battle Stadium:
     identifiers:
       tcgplayerProductId: "285042"
+      mcmId: "672607"
+      cardtraderId: "224190"
+    proposed: [mcmId, cardtraderId]
   Silver Tempest Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "283401"

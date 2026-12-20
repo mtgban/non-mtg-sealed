@@ -67,15 +67,20 @@ products:
   Lost Thunder Fun Pack:
     identifiers:
       tcgplayerProductId: "684508"
+      mcmId: "563309"
+    proposed: [mcmId]
   Lost Thunder Launch Kit:
     identifiers:
       tcgplayerProductId: "229391"
   Lost Thunder Single Pack Blister [Rowlett]:
     identifiers:
       tcgplayerProductId: "177907"
+      mcmId: "585925"
   Lost Thunder Single Pack Blister [Salandit]:
     identifiers:
       tcgplayerProductId: "177906"
+      mcmId: "585926"
+    proposed: [mcmId]
   Lost Thunder Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "276583"

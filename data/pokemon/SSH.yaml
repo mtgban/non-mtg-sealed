@@ -64,15 +64,20 @@ products:
     identifiers:
       tcgplayerProductId: "210577"
       mcmId: "492799"
+      cardtraderId: "146320"
     proposed: [mcmId]
   Snorlax Pin Collection:
     identifiers:
       tcgplayerProductId: "210576"
       mcmId: "492794"
+      cardtraderId: "146319"
     proposed: [mcmId]
   Spring 2020 Collector's Chest Tin:
     identifiers:
       tcgplayerProductId: "209531"
+      mcmId: "453368"
+      cardtraderId: "132737"
+    proposed: [mcmId, cardtraderId]
   Sword & Shield 3 Pack Blister [Galarian Ponyta]:
     identifiers:
       tcgplayerProductId: "206030"
@@ -127,15 +132,23 @@ products:
   Sword & Shield Single Blister Pack [Gossifleur]:
     identifiers:
       tcgplayerProductId: "206032"
+      mcmId: "585893"
+    proposed: [mcmId]
   Sword & Shield Single Blister Pack [Type:Null & Silvally]:
     identifiers:
       tcgplayerProductId: "665630"
+      mcmId: "585896"
+    proposed: [mcmId]
   Sword & Shield Single Blister Pack [Wimpod & Golisopod]:
     identifiers:
       tcgplayerProductId: "668504"
+      mcmId: "585895"
+    proposed: [mcmId]
   Sword & Shield Single Blister Pack [Wooloo]:
     identifiers:
       tcgplayerProductId: "206031"
+      mcmId: "585894"
+    proposed: [mcmId]
   Sword & Shield Theme Deck Display:
     identifiers:
       tcgplayerProductId: "206034"

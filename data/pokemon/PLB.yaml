@@ -24,9 +24,18 @@ products:
   Team Plasma Tin [Deoxys EX]:
     identifiers:
       tcgplayerProductId: "137096"
+      mcmId: "286866"
+      cardtraderId: "104559"
+    proposed: [mcmId, cardtraderId]
   Team Plasma Tin [Lugia EX]:
     identifiers:
       tcgplayerProductId: "137095"
+      mcmId: "286867"
+      cardtraderId: "104560"
+    proposed: [mcmId, cardtraderId]
   Team Plasma Tin [Thundurus EX]:
     identifiers:
       tcgplayerProductId: "137097"
+      mcmId: "286865"
+      cardtraderId: "104558"
+    proposed: [mcmId, cardtraderId]

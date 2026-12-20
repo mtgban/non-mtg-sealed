@@ -25,9 +25,15 @@ products:
   Legends of Alola Tin [Lunala GX]:
     identifiers:
       tcgplayerProductId: "129310"
+      mcmId: "295543"
+      cardtraderId: "104608"
+    proposed: [mcmId, cardtraderId]
   Legends of Alola Tin [Solgaleo GX]:
     identifiers:
       tcgplayerProductId: "129309"
+      mcmId: "295542"
+      cardtraderId: "104607"
+    proposed: [mcmId, cardtraderId]
   Lycanroc GX Box:
     identifiers:
       tcgplayerProductId: "131865"
@@ -43,10 +49,13 @@ products:
   Mega Sharpedo EX Premium Collection:
     identifiers:
       tcgplayerProductId: "129897"
+      mcmId: "295133"
+      cardtraderId: "104733"
   Mimikyu Pin Collection:
     identifiers:
       tcgplayerProductId: "129895"
       mcmId: "560416"
+      cardtraderId: "200832"
     proposed: [mcmId]
   Primarina GX Challenge Box:
     identifiers:
@@ -62,12 +71,19 @@ products:
   Spring 2017 Collector's Chest Tin:
     identifiers:
       tcgplayerProductId: "267958"
+      mcmId: "371779"
+      cardtraderId: "104633"
+    proposed: [mcmId, cardtraderId]
   Sun & Moon Base Set 3 Pack Blister [Litten]:
     identifiers:
       tcgplayerProductId: "126054"
+      mcmId: "586018"
+    proposed: [mcmId]
   Sun & Moon Base Set 3 Pack Blister [Togedemaru]:
     identifiers:
       tcgplayerProductId: "126052"
+      mcmId: "586017"
+    proposed: [mcmId]
   Sun & Moon Base Set Theme Deck - "Bright Tide" [Primarina]:
     identifiers:
       tcgplayerProductId: "126174"
@@ -134,12 +150,19 @@ products:
   Sun & Moon Single Blister Pack [Pikipek]:
     identifiers:
       tcgplayerProductId: "231690"
+      mcmId: "586015"
+    proposed: [mcmId]
   Sun & Moon Single Blister Pack [Rockruff]:
     identifiers:
       tcgplayerProductId: "231689"
+      mcmId: "586016"
+    proposed: [mcmId]
   Sun & Moon Sleeved Booster Pack Art Bundle [Set of 5]:
     identifiers:
       tcgplayerProductId: "276574"
   Zygarde Complete Forme Pin Collection:
     identifiers:
       tcgplayerProductId: "455776"
+      mcmId: "295677"
+      cardtraderId: "104761"
+    proposed: [mcmId, cardtraderId]
