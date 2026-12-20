@@ -1,0 +1,8 @@
+code: RFTB
+products:
+  'Riftbound: Worlds Bundle 2026':
+    identifiers:
+      tcgplayerProductId: "738952"
+      mcmId: "922931"
+      cardtraderId: "423033"
+    proposed: [mcmId, cardtraderId]

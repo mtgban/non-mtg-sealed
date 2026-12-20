@@ -20,7 +20,8 @@ products:
       tcgplayerProductId: "654137"
       mcmId: "846746"
       cardtraderId: "349984"
-    proposed: [mcmId, cardtraderId]
+      bazaarofmagicId: "9149333"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Phantasmal Flames Booster Box Case:
     identifiers:
       tcgplayerProductId: "655281"

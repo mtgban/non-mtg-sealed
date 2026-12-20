@@ -3,10 +3,6 @@
   name: Legacy Sleeved Booster
   reason: unknown card name
 - store: mcmId
-  id: "922931"
-  name: Worlds Bundle 2026
-  reason: unknown card name
-- store: mcmId
   id: "927122"
   name: 'Legacy Pre-Rift Kit: Noxus'
   reason: unknown card name
@@ -73,10 +69,6 @@
 - store: cardtraderId
   id: "404548"
   name: The Reckoning Booster Box
-  reason: unknown card name
-- store: cardtraderId
-  id: "423033"
-  name: Riftbound Worlds Bundle 2026
   reason: unknown card name
 - store: cardtraderId
   id: "425071"
