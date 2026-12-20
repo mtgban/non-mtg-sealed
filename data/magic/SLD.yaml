@@ -230,14 +230,6 @@ products:
   Secret Lair Drop Featuring Gene Luen Yang:
     identifiers:
       bazaarofmagicId: "9173239"
-  Secret Lair Drop Featuring Kevin Eastman (Colors):
-    identifiers:
-      cardtraderId: "374795"
-    proposed: [cardtraderId]
-  Secret Lair Drop Featuring Kevin Eastman (Inks):
-    identifiers:
-      cardtraderId: "374796"
-    proposed: [cardtraderId]
   Secret Lair Drop Felix the Cat Magic Bag of Tricks:
     identifiers:
       bazaarofmagicId: "9166063"
