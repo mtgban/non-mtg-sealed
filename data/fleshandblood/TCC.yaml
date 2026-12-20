@@ -33,4 +33,6 @@ products:
       tcgplayerProductId: "516503"
       mcmId: "732172"
       cardtraderId: "262297"
+      scgId: "SLD-FAB-BXS-TCCBLITZ-SET4PLAYMATBOX-EN"
+      bazaarofmagicId: "9098185"
     proposed: [mcmId, cardtraderId]

@@ -5,6 +5,8 @@ products:
       tcgplayerProductId: "270492"
       mcmId: "654281"
       cardtraderId: "210033"
+      scgId: "SLD-FAB-BXS-DVR-EN"
+      bazaarofmagicId: "9073422"
     proposed: [mcmId, cardtraderId]
   'Classic Battles: Rhinar vs. Dorinthea Box Set Case':
     identifiers:

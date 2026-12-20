@@ -12,6 +12,7 @@ products:
     identifiers:
       tcgplayerProductId: "496436"
       mcmId: "720953"
+      cardtraderId: "255559"
       scgId: "SLD-FAB-BBX-DTDCASE-EN"
     proposed: [mcmId, scgId]
   Dusk Till Dawn Booster Pack:

@@ -12,6 +12,7 @@ products:
     identifiers:
       tcgplayerProductId: "545006"
       mcmId: "769053"
+      cardtraderId: "283386"
       scgId: "SLD-FAB-BBX-MSTCASE-EN"
     proposed: [mcmId, scgId]
   Part the Mistveil Booster Pack:
@@ -25,5 +26,8 @@ products:
   Part the Mistveil Collection Box:
     identifiers:
       tcgplayerProductId: "543924"
+      mcmId: "769054"
       cardtraderId: "283390"
+      scgId: "SLD-FAB-INT-MSTBLITZ-EN-NOPRMCOLLECTION"
+      bazaarofmagicId: "9111585"
     proposed: [cardtraderId]

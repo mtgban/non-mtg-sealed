@@ -3,6 +3,8 @@ products:
   Smash Palace Box Set:
     identifiers:
       tcgplayerProductId: "648060"
+      mcmId: "841203"
       cardtraderId: "336751"
       miniaturemarketId: "5864aed0a807a1e29050f9221c6cfa67"
+      bazaarofmagicId: "9142000"
     proposed: [cardtraderId, miniaturemarketId]

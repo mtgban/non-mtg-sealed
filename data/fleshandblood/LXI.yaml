@@ -4,6 +4,7 @@ products:
     identifiers:
       tcgplayerProductId: "245209"
       mcmId: "605098"
+      cardtraderId: "162307"
       scgId: "SLD-FAB-INT-TOABLITZ-EN-LEXI"
       bazaarofmagicId: "9065960"
     proposed: [mcmId, scgId, bazaarofmagicId]

@@ -6,6 +6,7 @@ products:
       mcmId: "750594"
       cardtraderId: "272601"
       scgId: "SLD-FAB-INT-HVYBLITZ-EN-SET6"
+      bazaarofmagicId: "9103678"
     proposed: [mcmId, cardtraderId, scgId]
   Heavy Hitters Booster Box:
     identifiers:
@@ -19,6 +20,7 @@ products:
     identifiers:
       tcgplayerProductId: "528087"
       mcmId: "750592"
+      cardtraderId: "273066"
       scgId: "SLD-FAB-BBX-HVYCASE-EN"
     proposed: [mcmId, scgId]
   Heavy Hitters Booster Pack:

@@ -5,6 +5,8 @@ products:
       tcgplayerProductId: "555708"
       mcmId: "776306"
       cardtraderId: "291980"
+      scgId: "SLD-FAB-INT-ROSBLITZ-EN-COLLECTION"
+      bazaarofmagicId: "9121377"
     proposed: [mcmId, cardtraderId]
   Rosetta Booster Box:
     identifiers:

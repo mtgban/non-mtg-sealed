@@ -3,5 +3,8 @@ products:
   Outsider Blitz Deck - Katsu:
     identifiers:
       tcgplayerProductId: "477991"
+      mcmId: "707870"
       cardtraderId: "236496"
+      scgId: "SLD-FAB-INT-OUTBLITZ-EN-KATSU"
+      bazaarofmagicId: "9085881"
     proposed: [cardtraderId]

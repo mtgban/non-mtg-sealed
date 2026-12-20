@@ -12,6 +12,7 @@ products:
     identifiers:
       tcgplayerProductId: "510031"
       mcmId: "725436"
+      cardtraderId: "257673"
       scgId: "SLD-FAB-BBX-EVOCASE-EN"
     proposed: [mcmId, scgId]
   Bright Lights Booster Pack:

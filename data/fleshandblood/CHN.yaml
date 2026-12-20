@@ -4,6 +4,7 @@ products:
     identifiers:
       tcgplayerProductId: "237750"
       mcmId: "605094"
+      cardtraderId: "157318"
       scgId: "SLD-FAB-INT-MONBLITZ-EN-CHANE"
       bazaarofmagicId: "9066001"
     proposed: [mcmId, scgId, bazaarofmagicId]

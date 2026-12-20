@@ -3,5 +3,7 @@ products:
   'Hero Decks: Welcome to Rathe - Dorinthea [1st Edition]':
     identifiers:
       tcgplayerProductId: "224717"
+      mcmId: "605101"
+      cardtraderId: "157309"
       scgId: "SLD-FAB-INT-TEA-EN"
     proposed: [scgId]

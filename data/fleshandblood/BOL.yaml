@@ -4,6 +4,7 @@ products:
     identifiers:
       tcgplayerProductId: "237756"
       mcmId: "605093"
+      cardtraderId: "157316"
       scgId: "SLD-FAB-INT-MONBLITZ-EN-BOLTYN"
       bazaarofmagicId: "9065999"
     proposed: [mcmId, scgId, bazaarofmagicId]

@@ -3,5 +3,6 @@ products:
   'Armory Deck: Legends Prism':
     identifiers:
       tcgplayerProductId: "648124"
+      mcmId: "841951"
       cardtraderId: "329501"
     proposed: [cardtraderId]
