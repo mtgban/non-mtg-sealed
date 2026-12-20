@@ -3,8 +3,6 @@ products:
   'Commander Collection: Black':
     identifiers:
       bazaarofmagicId: "9063129"
-    proposed: [bazaarofmagicId]
   'Commander Collection: Black Premium':
     identifiers:
       bazaarofmagicId: "9063130"
-    proposed: [bazaarofmagicId]

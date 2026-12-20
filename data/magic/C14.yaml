@@ -3,16 +3,12 @@ products:
   Commander 2014 Commander Deck Built from Scratch:
     identifiers:
       bazaarofmagicId: "9015444"
-    proposed: [bazaarofmagicId]
   Commander 2014 Commander Deck Forged in Stone:
     identifiers:
       bazaarofmagicId: "9015441"
-    proposed: [bazaarofmagicId]
   Commander 2014 Commander Deck Guided by Nature:
     identifiers:
       bazaarofmagicId: "9015445"
-    proposed: [bazaarofmagicId]
   Commander 2014 Commander Deck Peer Through Time:
     identifiers:
       bazaarofmagicId: "9015442"
-    proposed: [bazaarofmagicId]

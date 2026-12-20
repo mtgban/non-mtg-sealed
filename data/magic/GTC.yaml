@@ -3,20 +3,15 @@ products:
   Gatecrash Booster Pack:
     identifiers:
       bazaarofmagicId: "9007539"
-    proposed: [bazaarofmagicId]
   Gatecrash Fat Pack:
     identifiers:
       bazaarofmagicId: "9007541"
-    proposed: [bazaarofmagicId]
   Gatecrash Prerelease Kit Boros:
     identifiers:
       bazaarofmagicId: "9008255"
-    proposed: [bazaarofmagicId]
   Gatecrash Prerelease Kit Gruul:
     identifiers:
       bazaarofmagicId: "9008257"
-    proposed: [bazaarofmagicId]
   Gatecrash Prerelease Kit Simic:
     identifiers:
       bazaarofmagicId: "9008259"
-    proposed: [bazaarofmagicId]

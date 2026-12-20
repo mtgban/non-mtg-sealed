@@ -3,12 +3,9 @@ products:
   Avacyn Restored Booster Box:
     identifiers:
       bazaarofmagicId: "9005110"
-    proposed: [bazaarofmagicId]
   Avacyn Restored Booster Pack:
     identifiers:
       bazaarofmagicId: "9005109"
-    proposed: [bazaarofmagicId]
   Avacyn Restored Fat Pack:
     identifiers:
       bazaarofmagicId: "9005111"
-    proposed: [bazaarofmagicId]

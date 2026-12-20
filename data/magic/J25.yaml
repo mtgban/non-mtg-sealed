@@ -3,8 +3,6 @@ products:
   Foundations Jumpstart Booster Box:
     identifiers:
       bazaarofmagicId: "9119800"
-    proposed: [bazaarofmagicId]
   Foundations Jumpstart Booster Pack:
     identifiers:
       bazaarofmagicId: "9119799"
-    proposed: [bazaarofmagicId]

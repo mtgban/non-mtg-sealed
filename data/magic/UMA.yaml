@@ -4,8 +4,6 @@ products:
     identifiers:
       gamenerdzId: "49982"
       bazaarofmagicId: "9035684"
-    proposed: [bazaarofmagicId]
   Ultimate Masters Draft Booster Pack:
     identifiers:
       bazaarofmagicId: "9035683"
-    proposed: [bazaarofmagicId]

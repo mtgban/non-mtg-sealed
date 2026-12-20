@@ -4,12 +4,9 @@ products:
     identifiers:
       gamenerdzId: "201488"
       bazaarofmagicId: "9110789"
-    proposed: [bazaarofmagicId]
   Assassin's Creed Beyond Booster Pack:
     identifiers:
       bazaarofmagicId: "9110788"
-    proposed: [bazaarofmagicId]
   Assassin's Creed Starter Kit:
     identifiers:
       bazaarofmagicId: "9110792"
-    proposed: [bazaarofmagicId]

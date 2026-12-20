@@ -3,25 +3,19 @@ products:
   'Tarkir: Dragonstorm Bundle':
     identifiers:
       bazaarofmagicId: "9132492"
-    proposed: [bazaarofmagicId]
   'Tarkir: Dragonstorm Play Booster Box':
     identifiers:
       gamenerdzId: "266539"
       bazaarofmagicId: "9132499"
-    proposed: [bazaarofmagicId]
   'Tarkir: Dragonstorm Play Booster Pack':
     identifiers:
       bazaarofmagicId: "9132498"
-    proposed: [bazaarofmagicId]
   'Tarkir: Dragonstorm Prerelease Kit Abzan':
     identifiers:
       bazaarofmagicId: "9132556"
-    proposed: [bazaarofmagicId]
   'Tarkir: Dragonstorm Prerelease Kit Set of 5':
     identifiers:
       bazaarofmagicId: "9132557"
-    proposed: [bazaarofmagicId]
   'Tarkir: Dragonstorm Prerelease Kit Temur':
     identifiers:
       bazaarofmagicId: "9132555"
-    proposed: [bazaarofmagicId]

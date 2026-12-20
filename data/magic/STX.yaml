@@ -3,16 +3,12 @@ products:
   'Strixhaven: School of Mages Bundle':
     identifiers:
       bazaarofmagicId: "9055308"
-    proposed: [bazaarofmagicId]
   'Strixhaven: School of Mages Prerelease Packs Set of 5':
     identifiers:
       bazaarofmagicId: "9055317"
-    proposed: [bazaarofmagicId]
   'Strixhaven: School of Mages Set Booster Box':
     identifiers:
       bazaarofmagicId: "9055300"
-    proposed: [bazaarofmagicId]
   'Strixhaven: School of Mages Set Booster Pack':
     identifiers:
       bazaarofmagicId: "9055297"
-    proposed: [bazaarofmagicId]

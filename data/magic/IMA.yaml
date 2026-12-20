@@ -3,8 +3,6 @@ products:
   Iconic Masters Draft Booster Box:
     identifiers:
       bazaarofmagicId: "9028678"
-    proposed: [bazaarofmagicId]
   Iconic Masters Draft Booster Pack:
     identifiers:
       bazaarofmagicId: "9028677"
-    proposed: [bazaarofmagicId]

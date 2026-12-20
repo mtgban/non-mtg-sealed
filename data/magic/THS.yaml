@@ -3,16 +3,12 @@ products:
   Theros Booster Box:
     identifiers:
       bazaarofmagicId: "9010731"
-    proposed: [bazaarofmagicId]
   Theros Booster Pack:
     identifiers:
       bazaarofmagicId: "9010732"
-    proposed: [bazaarofmagicId]
   Theros Event Deck Inspiring Heroics:
     identifiers:
       bazaarofmagicId: "9011444"
-    proposed: [bazaarofmagicId]
   Theros Fat Pack:
     identifiers:
       bazaarofmagicId: "9010733"
-    proposed: [bazaarofmagicId]

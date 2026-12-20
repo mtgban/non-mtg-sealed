@@ -3,4 +3,3 @@ products:
   'Duel Decks: Elves vs. Goblins':
     identifiers:
       bazaarofmagicId: "9000710"
-    proposed: [bazaarofmagicId]

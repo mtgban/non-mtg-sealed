@@ -3,12 +3,9 @@ products:
   Challenger Deck 2021 Azorius Control:
     identifiers:
       bazaarofmagicId: "9055112"
-    proposed: [bazaarofmagicId]
   Challenger Deck 2021 Mono Red Aggro:
     identifiers:
       bazaarofmagicId: "9055117"
-    proposed: [bazaarofmagicId]
   Challenger Decks 2021 Set of 4:
     identifiers:
       bazaarofmagicId: "9055108"
-    proposed: [bazaarofmagicId]

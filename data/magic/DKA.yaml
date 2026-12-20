@@ -3,8 +3,6 @@ products:
   Dark Ascension Booster Box:
     identifiers:
       bazaarofmagicId: "9004709"
-    proposed: [bazaarofmagicId]
   Dark Ascension Booster Pack:
     identifiers:
       bazaarofmagicId: "9004708"
-    proposed: [bazaarofmagicId]

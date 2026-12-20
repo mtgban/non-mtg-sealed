@@ -3,17 +3,13 @@ products:
   Murders at Karlov Manor Bundle:
     identifiers:
       bazaarofmagicId: "9104077"
-    proposed: [bazaarofmagicId]
   Murders at Karlov Manor Play Booster Box:
     identifiers:
       gamenerdzId: "176937"
       bazaarofmagicId: "9104095"
-    proposed: [bazaarofmagicId]
   Murders at Karlov Manor Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9104094"
-    proposed: [bazaarofmagicId]
   Murders at Karlov Manor Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9104092"
-    proposed: [bazaarofmagicId]

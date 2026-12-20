@@ -3,16 +3,12 @@ products:
   Wilds of Eldraine Bundle:
     identifiers:
       bazaarofmagicId: "9091491"
-    proposed: [bazaarofmagicId]
   Wilds of Eldraine Draft Booster Box:
     identifiers:
       bazaarofmagicId: "9091495"
-    proposed: [bazaarofmagicId]
   Wilds of Eldraine Draft Booster Pack:
     identifiers:
       bazaarofmagicId: "9091494"
-    proposed: [bazaarofmagicId]
   Wilds of Eldraine Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9091510"
-    proposed: [bazaarofmagicId]

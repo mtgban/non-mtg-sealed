@@ -3,11 +3,9 @@ products:
   Final Fantasy Bundle:
     identifiers:
       bazaarofmagicId: "9132436"
-    proposed: [bazaarofmagicId]
   Final Fantasy Chocobo Bundle:
     identifiers:
       bazaarofmagicId: "9145763"
-    proposed: [bazaarofmagicId]
   Final Fantasy Collector Booster Pack:
     identifiers:
       gamenerdzId: "307893"
@@ -15,29 +13,22 @@ products:
     identifiers:
       gamenerdzId: "266407"
       bazaarofmagicId: "9132441"
-    proposed: [bazaarofmagicId]
   Final Fantasy Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9132435"
-    proposed: [bazaarofmagicId]
   Final Fantasy Prerelease Pack:
     identifiers:
       gamenerdzId: "266414"
       bazaarofmagicId: "9132439"
-    proposed: [bazaarofmagicId]
   Final Fantasy Scene Box Children of Fate:
     identifiers:
       bazaarofmagicId: "9145766"
-    proposed: [bazaarofmagicId]
   Final Fantasy Scene Box Garland at the Chaos Shrine:
     identifiers:
       bazaarofmagicId: "9145767"
-    proposed: [bazaarofmagicId]
   Final Fantasy Scene Box The Siege of Alexandria:
     identifiers:
       bazaarofmagicId: "9145768"
-    proposed: [bazaarofmagicId]
   Final Fantasy Starter Kit:
     identifiers:
       bazaarofmagicId: "9132445"
-    proposed: [bazaarofmagicId]

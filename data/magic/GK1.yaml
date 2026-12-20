@@ -3,20 +3,15 @@ products:
   Guilds of Ravnica Guild Kit Boros:
     identifiers:
       bazaarofmagicId: "9035497"
-    proposed: [bazaarofmagicId]
   Guilds of Ravnica Guild Kit Dimir:
     identifiers:
       bazaarofmagicId: "9035498"
-    proposed: [bazaarofmagicId]
   Guilds of Ravnica Guild Kit Golgari:
     identifiers:
       bazaarofmagicId: "9035500"
-    proposed: [bazaarofmagicId]
   Guilds of Ravnica Guild Kit Izzet:
     identifiers:
       bazaarofmagicId: "9035499"
-    proposed: [bazaarofmagicId]
   Guilds of Ravnica Guild Kit Selesnya:
     identifiers:
       bazaarofmagicId: "9035496"
-    proposed: [bazaarofmagicId]

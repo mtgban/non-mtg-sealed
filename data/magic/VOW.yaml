@@ -3,12 +3,9 @@ products:
   'Innistrad: Crimson Vow Draft Booster Pack':
     identifiers:
       bazaarofmagicId: "9065799"
-    proposed: [bazaarofmagicId]
   'Innistrad: Crimson Vow Prerelease Pack':
     identifiers:
       bazaarofmagicId: "9065814"
-    proposed: [bazaarofmagicId]
   'Innistrad: Crimson Vow Theme Booster Pack Blue':
     identifiers:
       bazaarofmagicId: "9065855"
-    proposed: [bazaarofmagicId]

@@ -3,8 +3,6 @@ products:
   Scars of Mirrodin Booster Box:
     identifiers:
       bazaarofmagicId: "9002065"
-    proposed: [bazaarofmagicId]
   Scars of Mirrodin Booster Pack:
     identifiers:
       bazaarofmagicId: "9002064"
-    proposed: [bazaarofmagicId]
