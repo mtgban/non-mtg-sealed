@@ -4,6 +4,7 @@ products:
     identifiers:
       tcgplayerProductId: "237755"
       mcmId: "605095"
+      cardtraderId: "157319"
       scgId: "SLD-FAB-INT-MONBLITZ-EN-LEVIA"
       bazaarofmagicId: "9066000"
     proposed: [mcmId, scgId, bazaarofmagicId]

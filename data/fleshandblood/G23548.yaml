@@ -3,11 +3,17 @@ products:
   1st Strike Blitz Deck - Aurora:
     identifiers:
       tcgplayerProductId: "557180"
+      mcmId: "784970"
+      cardtraderId: "297824"
+      scgId: "SLD-FAB-INT-AUR-EN"
       bazaarofmagicId: "9121378"
     proposed: [bazaarofmagicId]
   1st Strike Blitz Deck - Terra:
     identifiers:
       tcgplayerProductId: "557181"
+      mcmId: "784971"
+      cardtraderId: "297825"
+      scgId: "SLD-FAB-INT-TER-EN"
   1st Strike Blitz Deck Display:
     identifiers:
       tcgplayerProductId: "557182"

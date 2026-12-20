@@ -3,5 +3,8 @@ products:
   Outsider Blitz Deck - Riptide:
     identifiers:
       tcgplayerProductId: "477992"
+      mcmId: "707871"
       cardtraderId: "236497"
+      scgId: "SLD-FAB-INT-OUTBLITZ-EN-RIPTIDE"
+      bazaarofmagicId: "9085882"
     proposed: [cardtraderId]

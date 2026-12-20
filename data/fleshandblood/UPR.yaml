@@ -9,6 +9,7 @@ products:
   Uprising Blitz Deck [Set of 2]:
     identifiers:
       tcgplayerProductId: "270511"
+      mcmId: "680866"
       bazaarofmagicId: "9110718"
     proposed: [bazaarofmagicId]
   Uprising Booster Box:
@@ -22,6 +23,7 @@ products:
     identifiers:
       tcgplayerProductId: "270481"
       mcmId: "656164"
+      cardtraderId: "255550"
       scgId: "SLD-FAB-BBX-UPRCASE-EN"
     proposed: [mcmId, scgId]
   Uprising Booster Pack:

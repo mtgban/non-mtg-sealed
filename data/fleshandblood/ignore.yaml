@@ -1,0 +1,404 @@
+- store: mcmId
+  id: "653032"
+  name: History Pack 1 - Black Label Booster Box
+  reason: printing for another language or market
+- store: mcmId
+  id: "653033"
+  name: History Pack 1 - Black Label Booster
+  reason: printing for another language or market
+- store: mcmId
+  id: "662680"
+  name: Uprising - Case of Blitz Decks
+  reason: a bundle of another count, not listed by TCGplayer
+- store: mcmId
+  id: "666164"
+  name: History Pack 1 - Black Label Case (4 Booster Boxes)
+  reason: printing for another language or market
+- store: mcmId
+  id: "678964"
+  name: Crucible of War - First Case (4 Booster Boxes)
+  reason: second listing of the Crucible of War first edition case (656174)
+- store: mcmId
+  id: "678966"
+  name: Crucible of War - Unlimited Case (4 Booster Boxes)
+  reason: second listing of the Crucible of War Unlimited case (656173)
+- store: mcmId
+  id: "693906"
+  name: History Pack 2 - Black Label Booster
+  reason: printing for another language or market
+- store: mcmId
+  id: "693907"
+  name: History Pack 2 - Black Label Booster Box
+  reason: printing for another language or market
+- store: mcmId
+  id: "766895"
+  name: Mini Collection (Up to 100 cards)
+  reason: loose cards, not a sealed product
+- store: mcmId
+  id: "766896"
+  name: Mega Collection (More than 1000 cards)
+  reason: loose cards, not a sealed product
+- store: mcmId
+  id: "766897"
+  name: Maxi Collection (Up to 1000 cards)
+  reason: loose cards, not a sealed product
+- store: mcmId
+  id: "772477"
+  name: Part the Mistveil Golden Booster
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "799938"
+  name: 5th Year Anniversary Booster
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "800379"
+  name: Archive Pack - Part the Mistveil Booster Box
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "800380"
+  name: Archive Pack - Rosetta Booster Box
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "804170"
+  name: Archive Mastery Pack - Guardian Booster
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "804171"
+  name: Archive Mastery Pack - Guardian Booster Box
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "804172"
+  name: Archive Pack - Part the Mistveil Booster
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "804173"
+  name: Archive Pack - Rosetta Booster
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "807446"
+  name: GEM Pack Promos Booster 1
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "812039"
+  name: The Hunted - Arakni Blitz Deck
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "812042"
+  name: The Hunted - Cindra Blitz Deck
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "812537"
+  name: The Hunted - Fang Blitz Deck
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "812538"
+  name: The Hunted - Arakni, Web of Deceit Blitz Deck
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "827153"
+  name: 'High Seas: Treasure Pack'
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "827190"
+  name: GEM Pack Promos Booster 2
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "841148"
+  name: Bravo Demo Deck
+  reason: demo or giveaway deck, not listed by TCGplayer
+- store: mcmId
+  id: "860718"
+  name: 'Silver Age: Chapter 1 Deck Set'
+  reason: a bundle of another count, not listed by TCGplayer
+- store: mcmId
+  id: "860719"
+  name: 'Silver Age: Chapter 2 Deck Set'
+  reason: a bundle of another count, not listed by TCGplayer
+- store: mcmId
+  id: "872952"
+  name: Black Friday 2025 Booster
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "872993"
+  name: GEM Pack Promos Booster 4
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "877660"
+  name: 'Omens of the Third Age: ""World Premiere"" Booster'
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "889718"
+  name: 'Omens of the Third Age: World Premiere Pack'
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "889720"
+  name: GEM Pack Promos Booster 5
+  reason: not listed by TCGplayer, so not in the datastore
+- store: mcmId
+  id: "891003"
+  name: 'Silver Age: Chapter 3 Deck Set'
+  reason: a bundle of another count, not listed by TCGplayer
+- store: cardtraderId
+  id: "158086"
+  name: Ira Welcome Deck {Reprint | © 2020}
+  reason: demo or giveaway deck, not listed by TCGplayer
+- store: cardtraderId
+  id: "203996"
+  name: 'World Guide Vol. 1: Welcome to Rathe'
+  reason: a book, a magazine or its promo
+- store: cardtraderId
+  id: "217156"
+  name: History Pack 1 Booster Box {Black Label Edition}
+  reason: printing for another language or market
+- store: cardtraderId
+  id: "217157"
+  name: History Pack Booster Pack {Black Label Edition}
+  reason: printing for another language or market
+- store: cardtraderId
+  id: "236488"
+  name: History Pack 2 Booster Box {Black Label Edition}
+  reason: printing for another language or market
+- store: cardtraderId
+  id: "236489"
+  name: History Pack 2 Booster Pack {Black Label Edition}
+  reason: printing for another language or market
+- store: cardtraderId
+  id: "255140"
+  name: Flesh and Blood Die - Red
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: cardtraderId
+  id: "255141"
+  name: Flesh and Blood Die - Black
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: cardtraderId
+  id: "255142"
+  name: Flesh and Blood Die - Orange
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: cardtraderId
+  id: "255143"
+  name: TCGTed Die - Red
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: cardtraderId
+  id: "255144"
+  name: TCGTed Die - Blue
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: cardtraderId
+  id: "255145"
+  name: TCGTed Die - Green
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: cardtraderId
+  id: "255552"
+  name: History Pack 1 - Black Label Case {Black Lable | x4 Booster Boxes}
+  reason: printing for another language or market
+- store: cardtraderId
+  id: "291981"
+  name: Rosetta Blitz Deck Display {8 Decks | Japanese}
+  reason: not listed by TCGplayer, which lists only the four Rosetta decks and the Collection Box
+- store: cardtraderId
+  id: "293429"
+  name: Enigma, New Moon
+  reason: hero card, not a sealed product
+- store: cardtraderId
+  id: "311058"
+  name: Cindra Blitz Deck
+  reason: not listed by TCGplayer, so not in the datastore
+- store: cardtraderId
+  id: "311059"
+  name: Fang Blitz Deck
+  reason: not listed by TCGplayer, so not in the datastore
+- store: cardtraderId
+  id: "320341"
+  name: Arakni Hunted Blitz Deck
+  reason: not listed by TCGplayer, so not in the datastore
+- store: cardtraderId
+  id: "320342"
+  name: Arakni, Web of Deceit Blitz Deck
+  reason: not listed by TCGplayer, so not in the datastore
+- store: cardtraderId
+  id: "323954"
+  name: Archive Pack - Rosetta Booster Box
+  reason: not listed by TCGplayer, so not in the datastore
+- store: cardtraderId
+  id: "323957"
+  name: Archive Pack - Rosetta Booster
+  reason: not listed by TCGplayer, so not in the datastore
+- store: cardtraderId
+  id: "323972"
+  name: Archive Mastery Pack - Guardian Booster Box
+  reason: not listed by TCGplayer, so not in the datastore
+- store: cardtraderId
+  id: "323973"
+  name: Archive Mastery Pack - Guardian Booster
+  reason: not listed by TCGplayer, so not in the datastore
+- store: cardtraderId
+  id: "329499"
+  name: Treasure Packs
+  reason: not listed by TCGplayer, so not in the datastore
+- store: cardtraderId
+  id: "329504"
+  name: Part the Mistveil Gold Booster Pack
+  reason: not listed by TCGplayer, so not in the datastore
+- store: cardtraderId
+  id: "347870"
+  name: Ira Welcome Deck {First Print | © 2018 Legend Story Studios}
+  reason: demo or giveaway deck, not listed by TCGplayer
+- store: cardtraderId
+  id: "353338"
+  name: GEM Pack Promos Booster 1
+  reason: not listed by TCGplayer, so not in the datastore
+- store: cardtraderId
+  id: "353339"
+  name: GEM Pack Promos Booster 2
+  reason: not listed by TCGplayer, so not in the datastore
+- store: cardtraderId
+  id: "356692"
+  name: Archive Pack - Part the Mistveil Booster Box
+  reason: not listed by TCGplayer, so not in the datastore
+- store: cardtraderId
+  id: "359423"
+  name: 'Silver Age: Chapter 1 Deck Set'
+  reason: a bundle of another count, not listed by TCGplayer
+- store: cardtraderId
+  id: "359424"
+  name: 'Silver Age: Chapter 2 Deck Set'
+  reason: a bundle of another count, not listed by TCGplayer
+- store: cardtraderId
+  id: "359529"
+  name: Super Slam Premiere Deck Box
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: cardtraderId
+  id: "364516"
+  name: '"Treasure Island" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "364517"
+  name: '"Chart the High Seas" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "364518"
+  name: '"Valda, Seismic Impact" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "364519"
+  name: '"Riptide, Lurker of the Deep" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "364520"
+  name: '"Marlynn, Treasure Hunter" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "364521"
+  name: '"Gravy Bones, Shipwrecked Looter" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "364522"
+  name: '"Lyath Goldmane, Vile Savant" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "364523"
+  name: '"Pleiades, Superstar" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "364524"
+  name: '"Tuffnut, Bumbling Hulkster" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "364525"
+  name: '"Uzuri, Switchblade" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "364526"
+  name: '"Taipanis, Dracai of Judgement" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "364527"
+  name: '"Kano, Dracai of Aether" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "364528"
+  name: '"Emperor, Dracai of Aesir" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "364529"
+  name: '"Puffin, Hightail" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "364530"
+  name: '"Kayo, Underhanded Cheat" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "374692"
+  name: Black Friday 2025 Booster
+  reason: not listed by TCGplayer, so not in the datastore
+- store: cardtraderId
+  id: "374693"
+  name: GEM Pack Promos Booster 4
+  reason: not listed by TCGplayer, so not in the datastore
+- store: cardtraderId
+  id: "377951"
+  name: 'Silver Age: Chapter 3 Deck Set'
+  reason: a bundle of another count, not listed by TCGplayer
+- store: cardtraderId
+  id: "379258"
+  name: 'Omens of the Third Age: "World Premiere" Booster'
+  reason: not listed by TCGplayer, so not in the datastore
+- store: cardtraderId
+  id: "390063"
+  name: '"Eye of Ophidia" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "390073"
+  name: '"Riches of Tropal-Dhani" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "390083"
+  name: '"Heart of Fyendal" Macro Puzzle Card Set {Set of 9 Art Cards}'
+  reason: loose cards, not a sealed product
+- store: cardtraderId
+  id: "394707"
+  name: GEM Pack Promos Booster 5
+  reason: not listed by TCGplayer, so not in the datastore
+- store: scgId
+  id: "SLD-FAB-INT-AURTER-EN"
+  name: 'Flesh and Blood - 1st Strike Deck Set of 2: Aurora & Terra'
+  reason: a bundle of another count, not listed by TCGplayer
+- store: scgId
+  id: "SLD-FAB-INT-SAGE1-EN-SET5"
+  name: Flesh and Blood - Silver Age Chapter 1 Decks
+  reason: a bundle of another count, not listed by TCGplayer
+- store: scgId
+  id: "SLD-FAB-INT-SAGE12-EN-DISPLAYBUNDLE"
+  name: Flesh and Blood - Silver Age Chapter 1 & 2 Deck Display Bundle
+  reason: a bundle of another count, not listed by TCGplayer
+- store: scgId
+  id: "SLD-FAB-INT-SAGE12-EN-SETOF10"
+  name: Flesh and Blood - Silver Age Chapter 1 & 2 Decks
+  reason: a bundle of another count, not listed by TCGplayer
+- store: scgId
+  id: "SLD-FAB-INT-SAGE2-EN-SET5"
+  name: Flesh and Blood - Silver Age Chapter 2 Decks
+  reason: a bundle of another count, not listed by TCGplayer
+- store: scgId
+  id: "SLD-FAB-INT-SAGE3-EN-SET5"
+  name: Flesh and Blood - Silver Age Chapter 3 Decks
+  reason: a bundle of another count, not listed by TCGplayer
+- store: miniaturemarketId
+  id: "019ac22425c6732dbb776e8dbb58ac25"
+  name: 'Flesh & Blood TCG: Silver Age Chapter 1 Deck - Set of 5'
+  reason: five decks on the ten-deck display
+- store: miniaturemarketId
+  id: "019ac224774472618bae94278de3db61"
+  name: 'Flesh & Blood TCG: Silver Age Chapter 2 Deck - Set of 5'
+  reason: five decks on the ten-deck display
+- store: miniaturemarketId
+  id: "019d01e167bf7380a8594837d5e3d176"
+  name: 'Flesh & Blood TCG: Silver Age Chapter 3 Deck - Set of 5'
+  reason: five decks on the ten-deck display
+- store: bazaarofmagicId
+  id: "9152470"
+  name: 'Flesh and Blood - Silver Age: Chapter 1 Decks (set of 5)'
+  reason: a bundle of another count, not listed by TCGplayer
+- store: bazaarofmagicId
+  id: "9152476"
+  name: 'Flesh and Blood - Silver Age: Chapter 2 Decks (set of 5)'
+  reason: a bundle of another count, not listed by TCGplayer

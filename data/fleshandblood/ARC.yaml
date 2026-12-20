@@ -3,12 +3,15 @@ products:
   Arcane Rising Booster Box Case [1st Edition]:
     identifiers:
       tcgplayerProductId: "224720"
+      mcmId: "656176"
+      cardtraderId: "255546"
       scgId: "SLD-FAB-BBX-ARCCASE-EN-1ST"
     proposed: [scgId]
   Arcane Rising Booster Box Case [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "224729"
       mcmId: "656175"
+      cardtraderId: "255547"
     proposed: [mcmId]
   Arcane Rising Booster Box [1st Edition]:
     identifiers:

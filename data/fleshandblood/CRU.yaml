@@ -3,11 +3,13 @@ products:
   Crucible of War Booster Box Case [1st Edition]:
     identifiers:
       tcgplayerProductId: "224723"
+      mcmId: "656174"
+      cardtraderId: "255548"
   Crucible of War Booster Box Case [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "245616"
-      mcmId: "678966"
-    proposed: [mcmId]
+      mcmId: "656173"
+      cardtraderId: "255549"
   Crucible of War Booster Box [1st Edition]:
     identifiers:
       tcgplayerProductId: "224724"
@@ -33,4 +35,5 @@ products:
       tcgplayerProductId: "245617"
       mcmId: "605076"
       cardtraderId: "157313"
+      bazaarofmagicId: "9065958"
     proposed: [mcmId, cardtraderId]

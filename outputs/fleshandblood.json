@@ -1,7 +1,15 @@
 {
   "1HP": {
-    "History Pack 1 Blitz Deck - Dash": {"tcgplayerProductId": "495226", "mcmId": "699663", "cardtraderId": "286039", "scgId": "SLD-FAB-INT-1HPBLITZ-EN-DASH"},
-    "History Pack 1 Blitz Deck Display": {"tcgplayerProductId": "495228", "mcmId": "699668", "scgId": "SLD-FAB-INT-1HPBLITZ-EN-SET6"}
+    "Historic Pack 1 Blitz Deck - Bravo": {"tcgplayerProductId": "495223", "mcmId": "699662", "cardtraderId": "286040", "scgId": "SLD-FAB-INT-1HPBLITZ-EN-BRAVO", "bazaarofmagicId": "9100465"},
+    "Historic Pack 1 Blitz Deck - Dorinthea": {"tcgplayerProductId": "495222", "mcmId": "699664", "cardtraderId": "286038", "scgId": "SLD-FAB-INT-1HPBLITZ-EN-DORINTHEA", "bazaarofmagicId": "9100461"},
+    "Historic Pack 1 Blitz Deck - Kano": {"tcgplayerProductId": "495227", "mcmId": "699665", "cardtraderId": "286037", "scgId": "SLD-FAB-INT-1HPBLITZ-EN-KANO", "bazaarofmagicId": "9100466"},
+    "Historic Pack 1 Blitz Deck - Rhinar": {"tcgplayerProductId": "495225", "mcmId": "699666", "cardtraderId": "286036", "scgId": "SLD-FAB-INT-1HPBLITZ-EN-RHINAR", "bazaarofmagicId": "9100464"},
+    "Historic Pack 1 Blitz Deck - Viserai": {"tcgplayerProductId": "495224", "mcmId": "699667", "cardtraderId": "286035", "scgId": "SLD-FAB-INT-1HPBLITZ-EN-VISERAI", "bazaarofmagicId": "9100463"},
+    "History Pack 1 Blitz Deck - Dash": {"tcgplayerProductId": "495226", "mcmId": "699663", "cardtraderId": "286039", "scgId": "SLD-FAB-INT-1HPBLITZ-EN-DASH", "bazaarofmagicId": "9100462"},
+    "History Pack 1 Blitz Deck Display": {"tcgplayerProductId": "495228", "mcmId": "699668", "scgId": "SLD-FAB-INT-1HPBLITZ-EN-SET6", "bazaarofmagicId": "9100460"},
+    "History Pack Vol.1 Booster Box": {"tcgplayerProductId": "268764", "mcmId": "652492", "cardtraderId": "209173", "scgId": "SLD-FAB-BBX-1HP-EN", "bazaarofmagicId": "9073084"},
+    "History Pack Vol.1 Booster Box Case": {"tcgplayerProductId": "268763", "mcmId": "712822", "cardtraderId": "255551", "scgId": "SLD-FAB-BBX-1HPCASE-EN"},
+    "History Pack Vol.1 Booster Pack": {"tcgplayerProductId": "268765", "mcmId": "652493", "cardtraderId": "209184", "scgId": "SLD-FAB-PCK-1HP-EN", "bazaarofmagicId": "9073085"}
   },
   "ADA": {
     "Armory Deck: Azalea": {"tcgplayerProductId": "558192", "mcmId": "783468", "cardtraderId": "296180", "scgId": "SLD-FAB-INT-AAZ-EN", "bazaarofmagicId": "9121193"}
@@ -10,7 +18,7 @@
     "Armory Deck: Dash": {"tcgplayerProductId": "576967", "mcmId": "792875", "cardtraderId": "305358"}
   },
   "AHA": {
-    "Armory Deck Origins: Hala": {"tcgplayerProductId": "677329", "mcmId": "878700", "cardtraderId": "385307", "scgId": "SLD-FAB-ARM-AHA-EN"}
+    "Armory Deck Origins: Hala": {"tcgplayerProductId": "677329", "mcmId": "878700", "cardtraderId": "385307", "scgId": "SLD-FAB-ARM-AHA-EN", "miniaturemarketId": "019c76fc2c91735e97c7c340fd679955"}
   },
   "AMA": {
     "Armory Deck: Malice": {"tcgplayerProductId": "705075", "mcmId": "902275", "cardtraderId": "401934", "scgId": "SLD-FAB-ARM-AMA-EN", "miniaturemarketId": "019f6be0461d7101866e3fd76dc96fe6"}
@@ -31,8 +39,8 @@
     "Rosetta Blitz Deck - Aurora": {"tcgplayerProductId": "586040", "mcmId": "811992", "cardtraderId": "291984"}
   },
   "ARC": {
-    "Arcane Rising Booster Box Case [1st Edition]": {"tcgplayerProductId": "224720", "scgId": "SLD-FAB-BBX-ARCCASE-EN-1ST"},
-    "Arcane Rising Booster Box Case [Unlimited Edition]": {"tcgplayerProductId": "224729", "mcmId": "656175"},
+    "Arcane Rising Booster Box Case [1st Edition]": {"tcgplayerProductId": "224720", "mcmId": "656176", "cardtraderId": "255546", "scgId": "SLD-FAB-BBX-ARCCASE-EN-1ST"},
+    "Arcane Rising Booster Box Case [Unlimited Edition]": {"tcgplayerProductId": "224729", "mcmId": "656175", "cardtraderId": "255547"},
     "Arcane Rising Booster Box [1st Edition]": {"tcgplayerProductId": "224721", "mcmId": "605083", "cardtraderId": "215626", "scgId": "SLD-FAB-BBX-ARC-EN-1ST"},
     "Arcane Rising Booster Box [Unlimited Edition]": {"tcgplayerProductId": "224730", "mcmId": "605084", "cardtraderId": "157310"},
     "Arcane Rising Booster Pack [1st Edition]": {"tcgplayerProductId": "224722", "mcmId": "605073", "cardtraderId": "215627", "scgId": "SLD-FAB-PCK-ARC-EN-1ST"},
@@ -42,30 +50,31 @@
     "Armory Deck: Zyggy": {"tcgplayerProductId": "682782", "mcmId": "884692", "cardtraderId": "377944", "scgId": "SLD-FAB-ARM-AZS-EN", "miniaturemarketId": "019d01e162d970d1a7ccc30b83be75f8"}
   },
   "BOL": {
-    "Monarch Blitz Deck - Boltyn": {"tcgplayerProductId": "237756", "mcmId": "605093", "scgId": "SLD-FAB-INT-MONBLITZ-EN-BOLTYN", "bazaarofmagicId": "9065999"}
+    "Monarch Blitz Deck - Boltyn": {"tcgplayerProductId": "237756", "mcmId": "605093", "cardtraderId": "157316", "scgId": "SLD-FAB-INT-MONBLITZ-EN-BOLTYN", "bazaarofmagicId": "9065999"}
   },
   "BRI": {
-    "Tales of Aria Blitz Deck - Briar": {"tcgplayerProductId": "248242", "mcmId": "605097", "scgId": "SLD-FAB-INT-TOABLITZ-EN-BRIAR", "bazaarofmagicId": "9065961"}
+    "Tales of Aria Blitz Deck - Briar": {"tcgplayerProductId": "248242", "mcmId": "605097", "cardtraderId": "169098", "scgId": "SLD-FAB-INT-TOABLITZ-EN-BRIAR", "bazaarofmagicId": "9065961"}
   },
   "BVO": {
-    "Hero Decks: Welcome to Rathe - Bravo [1st Edition]": {"tcgplayerProductId": "224716", "scgId": "SLD-FAB-INT-BVO-EN"}
+    "Hero Decks: Welcome to Rathe - Bravo [1st Edition]": {"tcgplayerProductId": "224716", "mcmId": "605100", "cardtraderId": "157307", "scgId": "SLD-FAB-INT-BVO-EN"}
   },
   "CHN": {
-    "Monarch Blitz Deck - Chane": {"tcgplayerProductId": "237750", "mcmId": "605094", "scgId": "SLD-FAB-INT-MONBLITZ-EN-CHANE", "bazaarofmagicId": "9066001"}
+    "Monarch Blitz Deck - Chane": {"tcgplayerProductId": "237750", "mcmId": "605094", "cardtraderId": "157318", "scgId": "SLD-FAB-INT-MONBLITZ-EN-CHANE", "bazaarofmagicId": "9066001"}
   },
   "CRU": {
-    "Crucible of War Booster Box Case [Unlimited Edition]": {"tcgplayerProductId": "245616", "mcmId": "678966"},
+    "Crucible of War Booster Box Case [1st Edition]": {"tcgplayerProductId": "224723", "mcmId": "656174", "cardtraderId": "255548"},
+    "Crucible of War Booster Box Case [Unlimited Edition]": {"tcgplayerProductId": "245616", "mcmId": "656173", "cardtraderId": "255549"},
     "Crucible of War Booster Box [1st Edition]": {"tcgplayerProductId": "224724", "mcmId": "605085", "cardtraderId": "215880", "scgId": "SLD-FAB-BBX-CRU-EN-1ST"},
     "Crucible of War Booster Box [Unlimited Edition]": {"tcgplayerProductId": "245615", "mcmId": "605086", "cardtraderId": "157312"},
     "Crucible of War Booster Pack [1st Edition]": {"tcgplayerProductId": "224725", "mcmId": "605075", "cardtraderId": "215881", "scgId": "SLD-FAB-PCK-CRU-EN-1ST"},
-    "Crucible of War Booster Pack [Unlimited Edition]": {"tcgplayerProductId": "245617", "mcmId": "605076", "cardtraderId": "157313"}
+    "Crucible of War Booster Pack [Unlimited Edition]": {"tcgplayerProductId": "245617", "mcmId": "605076", "cardtraderId": "157313", "bazaarofmagicId": "9065958"}
   },
   "DRO": {
     "Uprising Blitz Deck - Dromai": {"tcgplayerProductId": "270509", "mcmId": "662678", "cardtraderId": "210030", "scgId": "SLD-FAB-INT-UPRBLITZ-EN-DROMAI", "bazaarofmagicId": "9073175"}
   },
   "DTD": {
     "Dusk Till Dawn Booster Box": {"tcgplayerProductId": "496434", "mcmId": "719665", "cardtraderId": "247360", "scgId": "SLD-FAB-BBX-DTD-EN", "bazaarofmagicId": "9091446"},
-    "Dusk Till Dawn Booster Box Case": {"tcgplayerProductId": "496436", "mcmId": "720953", "scgId": "SLD-FAB-BBX-DTDCASE-EN"},
+    "Dusk Till Dawn Booster Box Case": {"tcgplayerProductId": "496436", "mcmId": "720953", "cardtraderId": "255559", "scgId": "SLD-FAB-BBX-DTDCASE-EN"},
     "Dusk Till Dawn Booster Pack": {"tcgplayerProductId": "496438", "mcmId": "719664", "cardtraderId": "247362", "scgId": "SLD-FAB-PCK-DTD-EN", "bazaarofmagicId": "9091445"}
   },
   "DYN": {
@@ -74,24 +83,24 @@
     "Dynasty Booster Pack": {"tcgplayerProductId": "450343", "mcmId": "674257", "cardtraderId": "221814", "scgId": "SLD-FAB-PCK-DYN-EN"}
   },
   "ELE": {
-    "Tales of Aria Blitz Deck Display": {"tcgplayerProductId": "245207", "scgId": "SLD-FAB-INT-TOABLITZ-EN-DISPLAY"},
-    "Tales of Aria Blitz Deck [Set of 3]": {"tcgplayerProductId": "245214", "bazaarofmagicId": "9110716"},
-    "Tales of Aria Booster Box Case [1st Edition]": {"tcgplayerProductId": "245202", "scgId": "SLD-FAB-BBX-TOACASE-EN-1ST"},
-    "Tales of Aria Booster Box Case [Unlimited Edition]": {"tcgplayerProductId": "253573", "mcmId": "656169", "scgId": "SLD-FAB-BBX-TOACASE-EN-UNL"},
+    "Tales of Aria Blitz Deck Display": {"tcgplayerProductId": "245207", "mcmId": "806211", "cardtraderId": "162306", "scgId": "SLD-FAB-INT-TOABLITZ-EN-DISPLAY"},
+    "Tales of Aria Blitz Deck [Set of 3]": {"tcgplayerProductId": "245214", "mcmId": "680865", "bazaarofmagicId": "9110716"},
+    "Tales of Aria Booster Box Case [1st Edition]": {"tcgplayerProductId": "245202", "mcmId": "656170", "cardtraderId": "255555", "scgId": "SLD-FAB-BBX-TOACASE-EN-1ST"},
+    "Tales of Aria Booster Box Case [Unlimited Edition]": {"tcgplayerProductId": "253573", "mcmId": "656169", "cardtraderId": "255556", "scgId": "SLD-FAB-BBX-TOACASE-EN-UNL"},
     "Tales of Aria Booster Box [1st Edition]": {"tcgplayerProductId": "245203", "mcmId": "605089", "cardtraderId": "216224", "scgId": "SLD-FAB-BBX-TOA-EN-1ST"},
-    "Tales of Aria Booster Box [Unlimited Edition]": {"tcgplayerProductId": "253572", "mcmId": "605090", "cardtraderId": "162269", "scgId": "SLD-FAB-BBX-TOA-EN-UNL"},
+    "Tales of Aria Booster Box [Unlimited Edition]": {"tcgplayerProductId": "253572", "mcmId": "605090", "cardtraderId": "162269", "scgId": "SLD-FAB-BBX-TOA-EN-UNL", "bazaarofmagicId": "9066337"},
     "Tales of Aria Booster Pack [1st Edition]": {"tcgplayerProductId": "245204", "mcmId": "605079", "cardtraderId": "216225", "scgId": "SLD-FAB-PCK-TOA-EN-1ST"},
-    "Tales of Aria Booster Pack [Unlimited Edition]": {"tcgplayerProductId": "253571", "mcmId": "605080", "cardtraderId": "162287", "scgId": "SLD-FAB-PCK-TOA-EN-UNL"}
+    "Tales of Aria Booster Pack [Unlimited Edition]": {"tcgplayerProductId": "253571", "mcmId": "605080", "cardtraderId": "162287", "scgId": "SLD-FAB-PCK-TOA-EN-UNL", "bazaarofmagicId": "9066336"}
   },
   "EVO": {
     "Bright Lights Booster Box": {"tcgplayerProductId": "510030", "mcmId": "725434", "cardtraderId": "257672", "scgId": "SLD-FAB-BBX-EVOBOX-EN", "bazaarofmagicId": "9096075"},
-    "Bright Lights Booster Box Case": {"tcgplayerProductId": "510031", "mcmId": "725436", "scgId": "SLD-FAB-BBX-EVOCASE-EN"},
+    "Bright Lights Booster Box Case": {"tcgplayerProductId": "510031", "mcmId": "725436", "cardtraderId": "257673", "scgId": "SLD-FAB-BBX-EVOCASE-EN"},
     "Bright Lights Booster Pack": {"tcgplayerProductId": "510029", "mcmId": "725435", "cardtraderId": "257674", "scgId": "SLD-FAB-PCK-EVO-EN", "miniaturemarketId": "0190f59821aa735285acfdfc98d64f96", "bazaarofmagicId": "9096076"}
   },
   "EVR": {
-    "Everfest Booster Box Case [1st Edition]": {"tcgplayerProductId": "255918", "scgId": "SLD-FAB-BBX-EVRCASE-EN-1ST"},
+    "Everfest Booster Box Case [1st Edition]": {"tcgplayerProductId": "255918", "mcmId": "656165", "cardtraderId": "255557", "scgId": "SLD-FAB-BBX-EVRCASE-EN-1ST"},
     "Everfest Booster Box [1st Edition]": {"tcgplayerProductId": "255919", "mcmId": "605104", "cardtraderId": "200368", "scgId": "SLD-FAB-BBX-EVR-EN-1ST", "bazaarofmagicId": "9068042"},
-    "Everfest Booster Pack [1st Edition]": {"tcgplayerProductId": "255920", "mcmId": "605105", "cardtraderId": "200369", "scgId": "SLD-FAB-PCK-EVR-EN-1ST"}
+    "Everfest Booster Pack [1st Edition]": {"tcgplayerProductId": "255920", "mcmId": "605105", "cardtraderId": "200369", "scgId": "SLD-FAB-PCK-EVR-EN-1ST", "bazaarofmagicId": "9068041"}
   },
   "FAI": {
     "Uprising Blitz Deck - Fai": {"tcgplayerProductId": "270510", "mcmId": "662677", "cardtraderId": "210029", "scgId": "SLD-FAB-INT-UPRBLITZ-EN-FAI", "bazaarofmagicId": "9073176"}
@@ -100,22 +109,22 @@
     "Rosetta Blitz Deck - Florian": {"tcgplayerProductId": "586041", "mcmId": "811993", "cardtraderId": "291982"}
   },
   "G22898": {
-    "Outsider Blitz Deck - Arakni": {"tcgplayerProductId": "477988", "cardtraderId": "236493"}
+    "Outsider Blitz Deck - Arakni": {"tcgplayerProductId": "477988", "mcmId": "707867", "cardtraderId": "236493", "scgId": "SLD-FAB-INT-OUTBLITZ-EN-ARAKNI"}
   },
   "G22899": {
-    "Outsider Blitz Deck - Azalea": {"tcgplayerProductId": "477989", "cardtraderId": "236494"}
+    "Outsider Blitz Deck - Azalea": {"tcgplayerProductId": "477989", "mcmId": "707868", "cardtraderId": "236494", "scgId": "SLD-FAB-INT-OUTBLITZ-EN-AZALEA", "bazaarofmagicId": "9085885"}
   },
   "G22900": {
-    "Outsider Blitz Deck - Benji": {"tcgplayerProductId": "477990", "cardtraderId": "236495"}
+    "Outsider Blitz Deck - Benji": {"tcgplayerProductId": "477990", "mcmId": "707869", "cardtraderId": "236495", "scgId": "SLD-FAB-INT-OUTBLITZ-EN-BENJI", "bazaarofmagicId": "9085884"}
   },
   "G22901": {
-    "Outsider Blitz Deck - Katsu": {"tcgplayerProductId": "477991", "cardtraderId": "236496"}
+    "Outsider Blitz Deck - Katsu": {"tcgplayerProductId": "477991", "mcmId": "707870", "cardtraderId": "236496", "scgId": "SLD-FAB-INT-OUTBLITZ-EN-KATSU", "bazaarofmagicId": "9085881"}
   },
   "G22902": {
-    "Outsider Blitz Deck - Riptide": {"tcgplayerProductId": "477992", "cardtraderId": "236497"}
+    "Outsider Blitz Deck - Riptide": {"tcgplayerProductId": "477992", "mcmId": "707871", "cardtraderId": "236497", "scgId": "SLD-FAB-INT-OUTBLITZ-EN-RIPTIDE", "bazaarofmagicId": "9085882"}
   },
   "G22903": {
-    "Outsider Blitz Deck - Uzuri": {"tcgplayerProductId": "477993", "cardtraderId": "236498"}
+    "Outsider Blitz Deck - Uzuri": {"tcgplayerProductId": "477993", "mcmId": "707872", "cardtraderId": "236498", "scgId": "SLD-FAB-INT-OUTBLITZ-EN-UZURI", "bazaarofmagicId": "9085883"}
   },
   "G23384": {
     "Heavy Hitters Blitz Deck - Kassai": {"tcgplayerProductId": "531963", "mcmId": "760074", "cardtraderId": "270690", "scgId": "SLD-FAB-INT-HVYBLITZ-EN-KASSAI", "bazaarofmagicId": "9103677"}
@@ -151,13 +160,15 @@
     "Armory Deck: Boltyn": {"tcgplayerProductId": "555205", "mcmId": "776947", "cardtraderId": "295124", "bazaarofmagicId": "9121373"}
   },
   "G23548": {
-    "1st Strike Blitz Deck - Aurora": {"tcgplayerProductId": "557180", "bazaarofmagicId": "9121378"},
+    "1st Strike Blitz Deck - Aurora": {"tcgplayerProductId": "557180", "mcmId": "784970", "cardtraderId": "297824", "scgId": "SLD-FAB-INT-AUR-EN", "bazaarofmagicId": "9121378"},
+    "1st Strike Blitz Deck - Terra": {"tcgplayerProductId": "557181", "mcmId": "784971", "cardtraderId": "297825", "scgId": "SLD-FAB-INT-TER-EN"},
     "1st Strike Blitz Deck Display": {"tcgplayerProductId": "557182", "cardtraderId": "297823"}
   },
   "G23771": {
     "Armory Deck: Jarl Vetreidi": {"tcgplayerProductId": "587210", "mcmId": "794819", "cardtraderId": "312654"}
   },
   "G23815": {
+    "The Hunted Blitz Deck Collection Box": {"tcgplayerProductId": "591299", "mcmId": "811634", "cardtraderId": "319533", "scgId": "SLD-FAB-INT-HNTBLITZ-EN-COLLECTION", "bazaarofmagicId": "9127513"},
     "The Hunted Booster Box": {"tcgplayerProductId": "591274", "mcmId": "800081", "cardtraderId": "311056", "scgId": "SLD-FAB-BBX-HNT-EN", "bazaarofmagicId": "9127512"},
     "The Hunted Booster Box Case": {"tcgplayerProductId": "591273", "mcmId": "800082", "cardtraderId": "341890", "scgId": "SLD-FAB-BBX-HNTCASE-EN"},
     "The Hunted Booster Pack": {"tcgplayerProductId": "591297", "mcmId": "800083", "cardtraderId": "311057", "scgId": "SLD-FAB-PCK-HNT-EN", "bazaarofmagicId": "9126786"}
@@ -188,43 +199,43 @@
     "Armory Deck: Pleiades": {"tcgplayerProductId": "641715", "mcmId": "848229", "cardtraderId": "352626", "bazaarofmagicId": "9141010"}
   },
   "G24415": {
-    "Smash Palace Box Set": {"tcgplayerProductId": "648060", "cardtraderId": "336751", "miniaturemarketId": "5864aed0a807a1e29050f9221c6cfa67"}
+    "Smash Palace Box Set": {"tcgplayerProductId": "648060", "mcmId": "841203", "cardtraderId": "336751", "miniaturemarketId": "5864aed0a807a1e29050f9221c6cfa67", "bazaarofmagicId": "9142000"}
   },
   "G24416": {
     "Armory Deck: Legends Viserai": {"tcgplayerProductId": "648133", "mcmId": "841950", "cardtraderId": "329500"}
   },
   "G24417": {
-    "Armory Deck: Legends Prism": {"tcgplayerProductId": "648124", "cardtraderId": "329501"}
+    "Armory Deck: Legends Prism": {"tcgplayerProductId": "648124", "mcmId": "841951", "cardtraderId": "329501"}
   },
   "G24474": {
     "Armory Deck: Rhinar": {"tcgplayerProductId": "656946", "mcmId": "853992", "cardtraderId": "356843", "miniaturemarketId": "b56cc465b748f46d0a8b587f76ee8f84", "bazaarofmagicId": "9152329"}
   },
   "G24524": {
-    "Silver Age Chapter 1 Deck - Bravo, Flattering Showman (Guardian)": {"tcgplayerProductId": "662583", "mcmId": "868311", "cardtraderId": "359427"},
-    "Silver Age Chapter 1 Deck - Dash (Mechanologist)": {"tcgplayerProductId": "662582", "mcmId": "868550", "cardtraderId": "359428"},
-    "Silver Age Chapter 1 Deck - Iyslander (Elemental Wizard)": {"tcgplayerProductId": "662579", "cardtraderId": "359432"},
-    "Silver Age Chapter 1 Deck - Kayo (Brute)": {"tcgplayerProductId": "662578", "mcmId": "868421", "cardtraderId": "359433"},
-    "Silver Age Chapter 1 Deck - Viserai (Runeblade)": {"tcgplayerProductId": "662580", "cardtraderId": "359434", "miniaturemarketId": "019ac224608971268fa75bd35be427e5"},
-    "Silver Age Chapter 1 Deck Display": {"tcgplayerProductId": "662575", "cardtraderId": "359435", "scgId": "SLD-FAB-INT-SAGE1-EN-DISPLAY", "miniaturemarketId": "019ac22425c6732dbb776e8dbb58ac25"}
+    "Silver Age Chapter 1 Deck - Bravo, Flattering Showman (Guardian)": {"tcgplayerProductId": "662583", "mcmId": "868311", "cardtraderId": "359427", "scgId": "SLD-FAB-INT-SAGE1-EN-BRAVO"},
+    "Silver Age Chapter 1 Deck - Dash (Mechanologist)": {"tcgplayerProductId": "662582", "mcmId": "868550", "cardtraderId": "359428", "scgId": "SLD-FAB-INT-SAGE1-EN-DASH", "bazaarofmagicId": "9152472"},
+    "Silver Age Chapter 1 Deck - Iyslander (Elemental Wizard)": {"tcgplayerProductId": "662579", "mcmId": "868414", "cardtraderId": "359432", "scgId": "SLD-FAB-INT-SAGE1-EN-IYSLANDER", "bazaarofmagicId": "9152473"},
+    "Silver Age Chapter 1 Deck - Kayo (Brute)": {"tcgplayerProductId": "662578", "mcmId": "868421", "cardtraderId": "359433", "scgId": "SLD-FAB-INT-SAGE1-EN-KAYO", "bazaarofmagicId": "9152474"},
+    "Silver Age Chapter 1 Deck - Viserai (Runeblade)": {"tcgplayerProductId": "662580", "mcmId": "868424", "cardtraderId": "359434", "scgId": "SLD-FAB-INT-SAGE1-EN-VISERAI", "miniaturemarketId": "019ac224608971268fa75bd35be427e5", "bazaarofmagicId": "9152475"},
+    "Silver Age Chapter 1 Deck Display": {"tcgplayerProductId": "662575", "cardtraderId": "359435", "scgId": "SLD-FAB-INT-SAGE1-EN-DISPLAY"}
   },
   "G24525": {
-    "Silver Age Chapter 2 Deck - Arakni, Web of Deceit (Chaos Assassin)": {"tcgplayerProductId": "662589", "mcmId": "868300", "cardtraderId": "359426", "miniaturemarketId": "019ac224829171e98ff872e1977cecb9"},
-    "Silver Age Chapter 2 Deck - Azalea (Ranger)": {"tcgplayerProductId": "662584", "mcmId": "868302", "cardtraderId": "359425", "miniaturemarketId": "019ac2248e5370d3adb368e0ebaebccf"},
-    "Silver Age Chapter 2 Deck - Dorinthea (Warrior)": {"tcgplayerProductId": "662585", "cardtraderId": "359429", "miniaturemarketId": "019ac2249a89737cb2b3cfe53ba46ab3"},
-    "Silver Age Chapter 2 Deck - Enigma (Mystic Illusionist)": {"tcgplayerProductId": "662588", "cardtraderId": "359430", "miniaturemarketId": "019ac224a90e7035a565b798e9b0ab2c"},
-    "Silver Age Chapter 2 Deck - Fai (Draconic Ninja)": {"tcgplayerProductId": "662587", "cardtraderId": "359431", "miniaturemarketId": "019ac224b425706f99358d85a905284b"},
-    "Silver Age Chapter 2 Deck Display": {"tcgplayerProductId": "662576", "cardtraderId": "359436", "scgId": "SLD-FAB-INT-SAGE2-EN-DISPLAY", "miniaturemarketId": "019ac224774472618bae94278de3db61"}
+    "Silver Age Chapter 2 Deck - Arakni, Web of Deceit (Chaos Assassin)": {"tcgplayerProductId": "662589", "mcmId": "868300", "cardtraderId": "359426", "scgId": "SLD-FAB-INT-SAGE2-EN-ARAKNIWEB", "miniaturemarketId": "019ac224829171e98ff872e1977cecb9", "bazaarofmagicId": "9152477"},
+    "Silver Age Chapter 2 Deck - Azalea (Ranger)": {"tcgplayerProductId": "662584", "mcmId": "868302", "cardtraderId": "359425", "scgId": "SLD-FAB-INT-SAGE2-EN-AZALEA", "miniaturemarketId": "019ac2248e5370d3adb368e0ebaebccf", "bazaarofmagicId": "9152478"},
+    "Silver Age Chapter 2 Deck - Dorinthea (Warrior)": {"tcgplayerProductId": "662585", "mcmId": "868382", "cardtraderId": "359429", "scgId": "SLD-FAB-INT-SAGE2-EN-DORINTHEA", "miniaturemarketId": "019ac2249a89737cb2b3cfe53ba46ab3", "bazaarofmagicId": "9152479"},
+    "Silver Age Chapter 2 Deck - Enigma (Mystic Illusionist)": {"tcgplayerProductId": "662588", "mcmId": "868409", "cardtraderId": "359430", "scgId": "SLD-FAB-INT-SAGE2-EN-ENIGMA", "miniaturemarketId": "019ac224a90e7035a565b798e9b0ab2c", "bazaarofmagicId": "9152480"},
+    "Silver Age Chapter 2 Deck - Fai (Draconic Ninja)": {"tcgplayerProductId": "662587", "mcmId": "868281", "cardtraderId": "359431", "scgId": "SLD-FAB-INT-SAGE2-EN-FAI", "miniaturemarketId": "019ac224b425706f99358d85a905284b"},
+    "Silver Age Chapter 2 Deck Display": {"tcgplayerProductId": "662576", "cardtraderId": "359436", "scgId": "SLD-FAB-INT-SAGE2-EN-DISPLAY"}
   },
   "G24526": {
     "Armory Deck: Arakni": {"tcgplayerProductId": "662600", "mcmId": "861228", "cardtraderId": "359533", "miniaturemarketId": "e96f0ae4f4c17a376e053d6954bf0889", "bazaarofmagicId": "9149851"}
   },
   "G24706": {
-    "Silver Age Chapter 3 Deck - Blaze Firemind (Wizard)": {"tcgplayerProductId": "694833", "miniaturemarketId": "019d01e16cd672d6bc432ed222630e77"},
-    "Silver Age Chapter 3 Deck - Boltyn (Light Warrior)": {"tcgplayerProductId": "694834", "mcmId": "891100", "cardtraderId": "377953", "miniaturemarketId": "019d01e171fd712f97349946749d2309"},
-    "Silver Age Chapter 3 Deck - Briar (Elemental Runeblade)": {"tcgplayerProductId": "694835", "miniaturemarketId": "019d01e177ec72569a20e7025d697f0b"},
-    "Silver Age Chapter 3 Deck - Gravy Bones (Pirate Necromancer)": {"tcgplayerProductId": "694836", "mcmId": "891102", "cardtraderId": "377955", "miniaturemarketId": "019d01e17e4972cf9c75f9d5b1895b59"},
-    "Silver Age Chapter 3 Deck - Lyath Goldmane (Reviled Guardian)": {"tcgplayerProductId": "694837", "miniaturemarketId": "019d01e183f97385a6bf15ce7a79c504"},
-    "Silver Age Chapter 3 Deck Display": {"tcgplayerProductId": "694715", "cardtraderId": "377950", "scgId": "SLD-FAB-INT-SAGE3-EN-DISPLAY", "miniaturemarketId": "019d01e167bf7380a8594837d5e3d176"}
+    "Silver Age Chapter 3 Deck - Blaze Firemind (Wizard)": {"tcgplayerProductId": "694833", "mcmId": "891092", "cardtraderId": "377952", "scgId": "SLD-FAB-INT-SAGE3-EN-BLAZE", "miniaturemarketId": "019d01e16cd672d6bc432ed222630e77"},
+    "Silver Age Chapter 3 Deck - Boltyn (Light Warrior)": {"tcgplayerProductId": "694834", "mcmId": "891100", "cardtraderId": "377953", "scgId": "SLD-FAB-INT-SAGE3-EN-BOLTYN", "miniaturemarketId": "019d01e171fd712f97349946749d2309"},
+    "Silver Age Chapter 3 Deck - Briar (Elemental Runeblade)": {"tcgplayerProductId": "694835", "mcmId": "891101", "cardtraderId": "377954", "scgId": "SLD-FAB-INT-SAGE3-EN-BRIAR", "miniaturemarketId": "019d01e177ec72569a20e7025d697f0b"},
+    "Silver Age Chapter 3 Deck - Gravy Bones (Pirate Necromancer)": {"tcgplayerProductId": "694836", "mcmId": "891102", "cardtraderId": "377955", "scgId": "SLD-FAB-INT-SAGE3-EN-GRAVY", "miniaturemarketId": "019d01e17e4972cf9c75f9d5b1895b59"},
+    "Silver Age Chapter 3 Deck - Lyath Goldmane (Reviled Guardian)": {"tcgplayerProductId": "694837", "mcmId": "891099", "cardtraderId": "377956", "scgId": "SLD-FAB-INT-SAGE3-EN-LYATH", "miniaturemarketId": "019d01e183f97385a6bf15ce7a79c504"},
+    "Silver Age Chapter 3 Deck Display": {"tcgplayerProductId": "694715", "cardtraderId": "377950", "scgId": "SLD-FAB-INT-SAGE3-EN-DISPLAY"}
   },
   "G24915": {
     "Silver Age: Outbreak Deck - A-01, First Cogwarden": {"tcgplayerProductId": "723453", "mcmId": "926630", "cardtraderId": "425067", "miniaturemarketId": "01a1694e047670a09cd2b993e9fd2fb9"},
@@ -241,36 +252,37 @@
     "GEM Pack 6 Booster Pack": {"tcgplayerProductId": "719683", "mcmId": "920777", "cardtraderId": "422663"}
   },
   "HVY": {
-    "Heavy Hitters Blitz Deck Display": {"tcgplayerProductId": "529734", "mcmId": "750594", "cardtraderId": "272601", "scgId": "SLD-FAB-INT-HVYBLITZ-EN-SET6"},
+    "Heavy Hitters Blitz Deck Display": {"tcgplayerProductId": "529734", "mcmId": "750594", "cardtraderId": "272601", "scgId": "SLD-FAB-INT-HVYBLITZ-EN-SET6", "bazaarofmagicId": "9103678"},
     "Heavy Hitters Booster Box": {"tcgplayerProductId": "528086", "mcmId": "750589", "cardtraderId": "270688", "scgId": "SLD-FAB-BBX-HVY-EN", "bazaarofmagicId": "9103676"},
-    "Heavy Hitters Booster Box Case": {"tcgplayerProductId": "528087", "mcmId": "750592", "scgId": "SLD-FAB-BBX-HVYCASE-EN"},
+    "Heavy Hitters Booster Box Case": {"tcgplayerProductId": "528087", "mcmId": "750592", "cardtraderId": "273066", "scgId": "SLD-FAB-BBX-HVYCASE-EN"},
     "Heavy Hitters Booster Pack": {"tcgplayerProductId": "528085", "mcmId": "750593", "cardtraderId": "270689", "scgId": "SLD-FAB-PCK-HVY-EN", "bazaarofmagicId": "9103675"}
   },
   "IAR": {
     "Usurp the Shadow Throne Booster Box": {"tcgplayerProductId": "705070", "mcmId": "900763", "cardtraderId": "401927", "scgId": "SLD-FAB-BBX-IAR-EN", "miniaturemarketId": "019f6be0679272fbaa87d0b026100bb6", "bazaarofmagicId": "9167235"},
-    "Usurp the Shadow Throne Booster Box Case": {"tcgplayerProductId": "705071", "mcmId": "900766", "scgId": "SLD-FAB-BBX-IARCASE-EN"},
+    "Usurp the Shadow Throne Booster Box Case": {"tcgplayerProductId": "705071", "mcmId": "900766", "cardtraderId": "412995", "scgId": "SLD-FAB-BBX-IARCASE-EN"},
     "Usurp the Shadow Throne Booster Pack": {"tcgplayerProductId": "705069", "mcmId": "900762", "cardtraderId": "401928", "scgId": "SLD-FAB-PCK-IAR-EN", "miniaturemarketId": "019f6be075c67114bbd1687680b20814", "bazaarofmagicId": "9167236"}
   },
   "IAR-24776": {
     "Usurp the Shadow Throne Pre-release Kit": {"tcgplayerProductId": "705077", "mcmId": "910354", "cardtraderId": "401929", "bazaarofmagicId": "9167237"}
   },
   "KSU": {
-    "Hero Decks: Welcome to Rathe - Katsu [1st Edition]": {"tcgplayerProductId": "224718", "scgId": "SLD-FAB-INT-KSU-EN"}
+    "Hero Decks: Welcome to Rathe - Katsu [1st Edition]": {"tcgplayerProductId": "224718", "mcmId": "605102", "cardtraderId": "157308", "scgId": "SLD-FAB-INT-KSU-EN"}
   },
   "LEV": {
-    "Monarch Blitz Deck - Levia": {"tcgplayerProductId": "237755", "mcmId": "605095", "scgId": "SLD-FAB-INT-MONBLITZ-EN-LEVIA", "bazaarofmagicId": "9066000"}
+    "Monarch Blitz Deck - Levia": {"tcgplayerProductId": "237755", "mcmId": "605095", "cardtraderId": "157319", "scgId": "SLD-FAB-INT-MONBLITZ-EN-LEVIA", "bazaarofmagicId": "9066000"}
   },
   "LXI": {
-    "Tales of Aria Blitz Deck - Lexi": {"tcgplayerProductId": "245209", "mcmId": "605098", "scgId": "SLD-FAB-INT-TOABLITZ-EN-LEXI", "bazaarofmagicId": "9065960"}
+    "Tales of Aria Blitz Deck - Lexi": {"tcgplayerProductId": "245209", "mcmId": "605098", "cardtraderId": "162307", "scgId": "SLD-FAB-INT-TOABLITZ-EN-LEXI", "bazaarofmagicId": "9065960"}
   },
   "MON": {
-    "Monarch Blitz Deck Display": {"tcgplayerProductId": "237763", "scgId": "SLD-FAB-INT-MONBLITZ-EN-DISPLAY"},
-    "Monarch Booster Box Case [1st Edition]": {"tcgplayerProductId": "231039", "scgId": "SLD-FAB-BBX-MONCASE-EN-1ST"},
-    "Monarch Booster Box Case [Unlimited Edition]": {"tcgplayerProductId": "231042", "mcmId": "656171"},
+    "Monarch Blitz Deck Display": {"tcgplayerProductId": "237763", "mcmId": "806130", "cardtraderId": "162298", "scgId": "SLD-FAB-INT-MONBLITZ-EN-DISPLAY"},
+    "Monarch Blitz Deck [Set of 4]": {"tcgplayerProductId": "241421", "mcmId": "680862"},
+    "Monarch Booster Box Case [1st Edition]": {"tcgplayerProductId": "231039", "mcmId": "656172", "cardtraderId": "255553", "scgId": "SLD-FAB-BBX-MONCASE-EN-1ST"},
+    "Monarch Booster Box Case [Unlimited Edition]": {"tcgplayerProductId": "231042", "mcmId": "656171", "cardtraderId": "255554"},
     "Monarch Booster Box [1st Edition]": {"tcgplayerProductId": "231038", "mcmId": "605087", "cardtraderId": "216195", "scgId": "SLD-FAB-BBX-MON-EN-1ST"},
-    "Monarch Booster Box [Unlimited Edition]": {"tcgplayerProductId": "231041", "mcmId": "605088", "cardtraderId": "157314"},
+    "Monarch Booster Box [Unlimited Edition]": {"tcgplayerProductId": "231041", "mcmId": "605088", "cardtraderId": "157314", "bazaarofmagicId": "9065955"},
     "Monarch Booster Pack [1st Edition]": {"tcgplayerProductId": "231040", "mcmId": "605077", "cardtraderId": "216196", "scgId": "SLD-FAB-PCK-MON-EN-1ST"},
-    "Monarch Booster Pack [Unlimited Edition]": {"tcgplayerProductId": "231043", "mcmId": "605078", "cardtraderId": "157315", "scgId": "SLD-FAB-PCK-MON-EN-UNL"}
+    "Monarch Booster Pack [Unlimited Edition]": {"tcgplayerProductId": "231043", "mcmId": "605078", "cardtraderId": "157315", "scgId": "SLD-FAB-PCK-MON-EN-UNL", "bazaarofmagicId": "9065956"}
   },
   "MPA": {
     "Mastery Pack Assassin Booster Box": {"tcgplayerProductId": "711356", "mcmId": "922658", "cardtraderId": "409186", "scgId": "SLD-FAB-BBX-MPA-EN", "miniaturemarketId": "01a0f8b816e97018b425e61acbd96c0a", "bazaarofmagicId": "9175705"},
@@ -284,9 +296,9 @@
   },
   "MST": {
     "Part the Mistveil Booster Box": {"tcgplayerProductId": "543923", "mcmId": "769052", "cardtraderId": "283385", "scgId": "SLD-FAB-BBX-MST-EN", "bazaarofmagicId": "9111583"},
-    "Part the Mistveil Booster Box Case": {"tcgplayerProductId": "545006", "mcmId": "769053", "scgId": "SLD-FAB-BBX-MSTCASE-EN"},
+    "Part the Mistveil Booster Box Case": {"tcgplayerProductId": "545006", "mcmId": "769053", "cardtraderId": "283386", "scgId": "SLD-FAB-BBX-MSTCASE-EN"},
     "Part the Mistveil Booster Pack": {"tcgplayerProductId": "543922", "mcmId": "769051", "cardtraderId": "283379", "scgId": "SLD-FAB-PCK-MST-EN", "bazaarofmagicId": "9111584"},
-    "Part the Mistveil Collection Box": {"tcgplayerProductId": "543924", "cardtraderId": "283390"}
+    "Part the Mistveil Collection Box": {"tcgplayerProductId": "543924", "mcmId": "769054", "cardtraderId": "283390", "scgId": "SLD-FAB-INT-MSTBLITZ-EN-NOPRMCOLLECTION", "bazaarofmagicId": "9111585"}
   },
   "OBK": {
     "Outbreak Booster Box": {"tcgplayerProductId": "723448", "mcmId": "917388", "cardtraderId": "417572"},
@@ -294,7 +306,7 @@
     "Outbreak Booster Pack": {"tcgplayerProductId": "723449", "mcmId": "917384", "cardtraderId": "417574", "miniaturemarketId": "01a1694ded037283be59db818987e481"}
   },
   "OLD": {
-    "Tales of Aria Blitz Deck - Oldhim": {"tcgplayerProductId": "248244", "mcmId": "605099", "scgId": "SLD-FAB-INT-TOABLITZ-EN-OLDHIM", "bazaarofmagicId": "9065959"}
+    "Tales of Aria Blitz Deck - Oldhim": {"tcgplayerProductId": "248244", "mcmId": "605099", "cardtraderId": "169097", "scgId": "SLD-FAB-INT-TOABLITZ-EN-OLDHIM", "bazaarofmagicId": "9065959"}
   },
   "OMN": {
     "Omens of the Third Age Booster Box": {"tcgplayerProductId": "682814", "mcmId": "877661", "cardtraderId": "377935", "scgId": "SLD-FAB-BBX-OMN-EN", "miniaturemarketId": "019d01e147277121b1a200ea6c38ab52", "bazaarofmagicId": "9162896"},
@@ -309,7 +321,7 @@
     "Outsiders Blitz Deck Display": {"tcgplayerProductId": "477994", "mcmId": "704548", "cardtraderId": "236491", "scgId": "SLD-FAB-INT-OUTBLITZ-EN-DISPLAY"},
     "Outsiders Blitz Deck [Set of 6]": {"tcgplayerProductId": "477995", "bazaarofmagicId": "9085887"},
     "Outsiders Booster Box": {"tcgplayerProductId": "477233", "mcmId": "695242", "cardtraderId": "236492", "scgId": "SLD-FAB-BBX-OUT-EN"},
-    "Outsiders Booster Box Case": {"tcgplayerProductId": "477235", "mcmId": "695243", "scgId": "SLD-FAB-BBX-OUTCASE-EN"},
+    "Outsiders Booster Box Case": {"tcgplayerProductId": "477235", "mcmId": "695243", "cardtraderId": "255558", "scgId": "SLD-FAB-BBX-OUTCASE-EN"},
     "Outsiders Booster Pack": {"tcgplayerProductId": "477234", "mcmId": "695241", "cardtraderId": "236490", "scgId": "SLD-FAB-PCK-OUT-EN"}
   },
   "PEN": {
@@ -318,6 +330,7 @@
     "Compendium of Rathe Booster Pack": {"tcgplayerProductId": "664845", "mcmId": "874604", "cardtraderId": "358671", "scgId": "SLD-FAB-PCK-PEN-EN", "miniaturemarketId": "019adc2935a7721993a4155b4fa95ec1"}
   },
   "PR": {
+    "Faith & Torment Collector Series Set": {"tcgplayerProductId": "707207", "mcmId": "920111"},
     "Judge Pack Season 1": {"tcgplayerProductId": "502046", "mcmId": "722687", "cardtraderId": "272403"},
     "Judge Pack Season 10": {"tcgplayerProductId": "709897", "mcmId": "906838", "cardtraderId": "412600"},
     "Judge Pack Season 2": {"tcgplayerProductId": "524398", "mcmId": "747201", "cardtraderId": "272406"},
@@ -332,27 +345,27 @@
     "Tournament Pack": {"tcgplayerProductId": "686494", "mcmId": "873196", "cardtraderId": "374732"}
   },
   "PSM": {
-    "Monarch Blitz Deck - Prism": {"tcgplayerProductId": "237758", "mcmId": "605096", "scgId": "SLD-FAB-INT-MONBLITZ-EN-PRISM", "bazaarofmagicId": "9065998"}
+    "Monarch Blitz Deck - Prism": {"tcgplayerProductId": "237758", "mcmId": "605096", "cardtraderId": "157317", "scgId": "SLD-FAB-INT-MONBLITZ-EN-PRISM", "bazaarofmagicId": "9065998"}
   },
   "RNR": {
-    "Hero Decks: Welcome to Rathe - Rhinar [1st Edition]": {"tcgplayerProductId": "224719", "scgId": "SLD-FAB-INT-RNR-EN"}
+    "Hero Decks: Welcome to Rathe - Rhinar [1st Edition]": {"tcgplayerProductId": "224719", "mcmId": "605103", "cardtraderId": "157306", "scgId": "SLD-FAB-INT-RNR-EN"}
   },
   "ROS": {
-    "Rosetta Blitz Deck Collection Box": {"tcgplayerProductId": "555708", "mcmId": "776306", "cardtraderId": "291980"},
+    "Rosetta Blitz Deck Collection Box": {"tcgplayerProductId": "555708", "mcmId": "776306", "cardtraderId": "291980", "scgId": "SLD-FAB-INT-ROSBLITZ-EN-COLLECTION", "bazaarofmagicId": "9121377"},
     "Rosetta Booster Box": {"tcgplayerProductId": "555706", "mcmId": "776305", "cardtraderId": "291977", "scgId": "SLD-FAB-BBX-ROS-EN", "bazaarofmagicId": "9121376"},
     "Rosetta Booster Box Case": {"tcgplayerProductId": "555707", "mcmId": "785238", "cardtraderId": "291978"},
     "Rosetta Booster Pack": {"tcgplayerProductId": "557336", "mcmId": "776304", "cardtraderId": "291979", "scgId": "SLD-FAB-PCK-ROS-EN", "bazaarofmagicId": "9121375"}
   },
   "RVD-DVR": {
-    "Classic Battles: Rhinar vs. Dorinthea Box Set": {"tcgplayerProductId": "270492", "mcmId": "654281", "cardtraderId": "210033"}
+    "Classic Battles: Rhinar vs. Dorinthea Box Set": {"tcgplayerProductId": "270492", "mcmId": "654281", "cardtraderId": "210033", "scgId": "SLD-FAB-BXS-DVR-EN", "bazaarofmagicId": "9073422"}
   },
   "SAT": {
-    "Silver Age: Usurp the Shadow Throne Deck - Prism Advent of Thrones": {"tcgplayerProductId": "706588", "scgId": "SLD-FAB-SAD-SAT-EN", "miniaturemarketId": "019f6be0521a70ada39fafc8dfeff8b0"},
-    "Silver Age: Usurp the Shadow Throne Deck - Viserai Between Worlds": {"tcgplayerProductId": "706589", "scgId": "SLD-FAB-SAD-SBW-EN", "miniaturemarketId": "019f6be05d1f736292081b90523a22e5"},
+    "Silver Age: Usurp the Shadow Throne Deck - Prism Advent of Thrones": {"tcgplayerProductId": "706588", "mcmId": "902223", "scgId": "SLD-FAB-SAD-SAT-EN", "miniaturemarketId": "019f6be0521a70ada39fafc8dfeff8b0", "bazaarofmagicId": "9172122"},
+    "Silver Age: Usurp the Shadow Throne Deck - Viserai Between Worlds": {"tcgplayerProductId": "706589", "mcmId": "902222", "scgId": "SLD-FAB-SAD-SBW-EN", "miniaturemarketId": "019f6be05d1f736292081b90523a22e5", "bazaarofmagicId": "9172123"},
     "Silver Age: Usurp the Shadow Throne Deck Display": {"tcgplayerProductId": "706591", "scgId": "SLD-FAB-SAD-SAGEUSURP-EN-DISPLAY"}
   },
   "SPW": {
-    "Smash Palace: Chorus of Steel Box Set": {"tcgplayerProductId": "709988", "mcmId": "920116", "cardtraderId": "409189"},
+    "Smash Palace: Chorus of Steel Box Set": {"tcgplayerProductId": "709988", "mcmId": "920116", "cardtraderId": "409189", "scgId": "SLD-FAB-BUN-SPW-EN", "miniaturemarketId": "01a0448d3e5e700985769adb89b0b37c", "bazaarofmagicId": "9175668"},
     "Smash Palace: Chorus of Steel Event Deck": {"tcgplayerProductId": "710111", "cardtraderId": "409196"}
   },
   "SUP": {
@@ -366,16 +379,16 @@
     "Round the Table Blitz Deck - Ira": {"tcgplayerProductId": "516507", "mcmId": "732176", "cardtraderId": "262301", "scgId": "SLD-FAB-INT-TCCBLITZ-EN-IRA"},
     "Round the Table Blitz Deck - Melody": {"tcgplayerProductId": "516505", "mcmId": "732174", "cardtraderId": "262298", "scgId": "SLD-FAB-INT-TCCBLITZ-EN-MELODY"},
     "Round the Table Blitz Deck - The Professor": {"tcgplayerProductId": "516504", "mcmId": "732173", "cardtraderId": "262299", "scgId": "SLD-FAB-INT-TCCBLITZ-EN-PROF"},
-    "Round the Table: TCCxLSS Deck Set": {"tcgplayerProductId": "516503", "mcmId": "732172", "cardtraderId": "262297"}
+    "Round the Table: TCCxLSS Deck Set": {"tcgplayerProductId": "516503", "mcmId": "732172", "cardtraderId": "262297", "scgId": "SLD-FAB-BXS-TCCBLITZ-SET4PLAYMATBOX-EN", "bazaarofmagicId": "9098185"}
   },
   "TEA": {
-    "Hero Decks: Welcome to Rathe - Dorinthea [1st Edition]": {"tcgplayerProductId": "224717", "scgId": "SLD-FAB-INT-TEA-EN"}
+    "Hero Decks: Welcome to Rathe - Dorinthea [1st Edition]": {"tcgplayerProductId": "224717", "mcmId": "605101", "cardtraderId": "157309", "scgId": "SLD-FAB-INT-TEA-EN"}
   },
   "UPR": {
     "Uprising Blitz Deck Display": {"tcgplayerProductId": "270512", "mcmId": "662679", "cardtraderId": "210028"},
-    "Uprising Blitz Deck [Set of 2]": {"tcgplayerProductId": "270511", "bazaarofmagicId": "9110718"},
+    "Uprising Blitz Deck [Set of 2]": {"tcgplayerProductId": "270511", "mcmId": "680866", "bazaarofmagicId": "9110718"},
     "Uprising Booster Box": {"tcgplayerProductId": "270480", "mcmId": "654092", "cardtraderId": "210026", "scgId": "SLD-FAB-BBX-UPR-EN"},
-    "Uprising Booster Box Case": {"tcgplayerProductId": "270481", "mcmId": "656164", "scgId": "SLD-FAB-BBX-UPRCASE-EN"},
+    "Uprising Booster Box Case": {"tcgplayerProductId": "270481", "mcmId": "656164", "cardtraderId": "255550", "scgId": "SLD-FAB-BBX-UPRCASE-EN"},
     "Uprising Booster Pack": {"tcgplayerProductId": "270482", "mcmId": "654093", "cardtraderId": "210027", "scgId": "SLD-FAB-PCK-UPR-EN"}
   },
   "VER": {
@@ -383,10 +396,11 @@
   },
   "WTR": {
     "Hero Decks: Welcome to Rathe Display [1st Edition]": {"tcgplayerProductId": "224715", "cardtraderId": "162295"},
-    "Welcome to Rathe Booster Box Case [Unlimited Edition]": {"tcgplayerProductId": "224726", "mcmId": "679556"},
-    "Welcome to Rathe Booster Box [1st Edition]": {"tcgplayerProductId": "224712", "mcmId": "605091"},
-    "Welcome to Rathe Booster Box [Unlimited Edition]": {"tcgplayerProductId": "224727", "mcmId": "605092", "cardtraderId": "157304", "scgId": "SLD-FAB-BBX-WTR-EN-UNL"},
-    "Welcome to Rathe Booster Pack [1st Edition]": {"tcgplayerProductId": "224713", "mcmId": "605081"},
-    "Welcome to Rathe Booster Pack [Unlimited Edition]": {"tcgplayerProductId": "224728", "mcmId": "605082", "cardtraderId": "157305", "scgId": "SLD-FAB-PCK-WTR-EN-UNL"}
+    "Welcome to Rathe Booster Box Case [1st Edition]": {"tcgplayerProductId": "224714", "mcmId": "656177", "cardtraderId": "255545"},
+    "Welcome to Rathe Booster Box Case [Unlimited Edition]": {"tcgplayerProductId": "224726", "mcmId": "679556", "cardtraderId": "255544"},
+    "Welcome to Rathe Booster Box [1st Edition]": {"tcgplayerProductId": "224712", "mcmId": "605091", "cardtraderId": "215398"},
+    "Welcome to Rathe Booster Box [Unlimited Edition]": {"tcgplayerProductId": "224727", "mcmId": "605092", "cardtraderId": "157304", "scgId": "SLD-FAB-BBX-WTR-EN-UNL", "bazaarofmagicId": "9066003"},
+    "Welcome to Rathe Booster Pack [1st Edition]": {"tcgplayerProductId": "224713", "mcmId": "605081", "cardtraderId": "215399"},
+    "Welcome to Rathe Booster Pack [Unlimited Edition]": {"tcgplayerProductId": "224728", "mcmId": "605082", "cardtraderId": "157305", "scgId": "SLD-FAB-PCK-WTR-EN-UNL", "bazaarofmagicId": "9066004"}
   }
 }

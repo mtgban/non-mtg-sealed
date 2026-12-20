@@ -3,5 +3,8 @@ products:
   Outsider Blitz Deck - Azalea:
     identifiers:
       tcgplayerProductId: "477989"
+      mcmId: "707868"
       cardtraderId: "236494"
+      scgId: "SLD-FAB-INT-OUTBLITZ-EN-AZALEA"
+      bazaarofmagicId: "9085885"
     proposed: [cardtraderId]

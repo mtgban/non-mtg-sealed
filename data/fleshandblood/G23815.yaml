@@ -3,6 +3,10 @@ products:
   The Hunted Blitz Deck Collection Box:
     identifiers:
       tcgplayerProductId: "591299"
+      mcmId: "811634"
+      cardtraderId: "319533"
+      scgId: "SLD-FAB-INT-HNTBLITZ-EN-COLLECTION"
+      bazaarofmagicId: "9127513"
   The Hunted Booster Box:
     identifiers:
       tcgplayerProductId: "591274"

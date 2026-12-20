@@ -4,6 +4,7 @@ products:
     identifiers:
       tcgplayerProductId: "248244"
       mcmId: "605099"
+      cardtraderId: "169097"
       scgId: "SLD-FAB-INT-TOABLITZ-EN-OLDHIM"
       bazaarofmagicId: "9065959"
     proposed: [mcmId, scgId, bazaarofmagicId]

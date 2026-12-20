@@ -23,6 +23,7 @@ products:
     identifiers:
       tcgplayerProductId: "477235"
       mcmId: "695243"
+      cardtraderId: "255558"
       scgId: "SLD-FAB-BBX-OUTCASE-EN"
     proposed: [mcmId, scgId]
   Outsiders Booster Pack:

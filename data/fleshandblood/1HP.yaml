@@ -3,37 +3,70 @@ products:
   Historic Pack 1 Blitz Deck - Bravo:
     identifiers:
       tcgplayerProductId: "495223"
+      mcmId: "699662"
+      cardtraderId: "286040"
+      scgId: "SLD-FAB-INT-1HPBLITZ-EN-BRAVO"
+      bazaarofmagicId: "9100465"
   Historic Pack 1 Blitz Deck - Dorinthea:
     identifiers:
       tcgplayerProductId: "495222"
+      mcmId: "699664"
+      cardtraderId: "286038"
+      scgId: "SLD-FAB-INT-1HPBLITZ-EN-DORINTHEA"
+      bazaarofmagicId: "9100461"
   Historic Pack 1 Blitz Deck - Kano:
     identifiers:
       tcgplayerProductId: "495227"
+      mcmId: "699665"
+      cardtraderId: "286037"
+      scgId: "SLD-FAB-INT-1HPBLITZ-EN-KANO"
+      bazaarofmagicId: "9100466"
   Historic Pack 1 Blitz Deck - Rhinar:
     identifiers:
       tcgplayerProductId: "495225"
+      mcmId: "699666"
+      cardtraderId: "286036"
+      scgId: "SLD-FAB-INT-1HPBLITZ-EN-RHINAR"
+      bazaarofmagicId: "9100464"
   Historic Pack 1 Blitz Deck - Viserai:
     identifiers:
       tcgplayerProductId: "495224"
+      mcmId: "699667"
+      cardtraderId: "286035"
+      scgId: "SLD-FAB-INT-1HPBLITZ-EN-VISERAI"
+      bazaarofmagicId: "9100463"
   History Pack 1 Blitz Deck - Dash:
     identifiers:
       tcgplayerProductId: "495226"
       mcmId: "699663"
       cardtraderId: "286039"
       scgId: "SLD-FAB-INT-1HPBLITZ-EN-DASH"
+      bazaarofmagicId: "9100462"
     proposed: [mcmId, cardtraderId, scgId]
   History Pack 1 Blitz Deck Display:
     identifiers:
       tcgplayerProductId: "495228"
       mcmId: "699668"
       scgId: "SLD-FAB-INT-1HPBLITZ-EN-SET6"
+      bazaarofmagicId: "9100460"
     proposed: [mcmId, scgId]
   History Pack Vol.1 Booster Box:
     identifiers:
       tcgplayerProductId: "268764"
+      mcmId: "652492"
+      cardtraderId: "209173"
+      scgId: "SLD-FAB-BBX-1HP-EN"
+      bazaarofmagicId: "9073084"
   History Pack Vol.1 Booster Box Case:
     identifiers:
       tcgplayerProductId: "268763"
+      mcmId: "712822"
+      cardtraderId: "255551"
+      scgId: "SLD-FAB-BBX-1HPCASE-EN"
   History Pack Vol.1 Booster Pack:
     identifiers:
       tcgplayerProductId: "268765"
+      mcmId: "652493"
+      cardtraderId: "209184"
+      scgId: "SLD-FAB-PCK-1HP-EN"
+      bazaarofmagicId: "9073085"

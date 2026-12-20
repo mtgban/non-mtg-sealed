@@ -3,5 +3,8 @@ products:
   Outsider Blitz Deck - Benji:
     identifiers:
       tcgplayerProductId: "477990"
+      mcmId: "707869"
       cardtraderId: "236495"
+      scgId: "SLD-FAB-INT-OUTBLITZ-EN-BENJI"
+      bazaarofmagicId: "9085884"
     proposed: [cardtraderId]

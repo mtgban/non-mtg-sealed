@@ -3,5 +3,8 @@ products:
   Outsider Blitz Deck - Uzuri:
     identifiers:
       tcgplayerProductId: "477993"
+      mcmId: "707872"
       cardtraderId: "236498"
+      scgId: "SLD-FAB-INT-OUTBLITZ-EN-UZURI"
+      bazaarofmagicId: "9085883"
     proposed: [cardtraderId]

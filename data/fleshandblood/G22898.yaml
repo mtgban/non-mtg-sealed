@@ -3,5 +3,7 @@ products:
   Outsider Blitz Deck - Arakni:
     identifiers:
       tcgplayerProductId: "477988"
+      mcmId: "707867"
       cardtraderId: "236493"
+      scgId: "SLD-FAB-INT-OUTBLITZ-EN-ARAKNI"
     proposed: [cardtraderId]
