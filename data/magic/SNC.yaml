@@ -16,6 +16,9 @@ products:
   Streets of New Capenna Draft Booster Pack:
     identifiers:
       bazaarofmagicId: "9071232"
+  Streets of New Capenna Prerelease Pack Brokers:
+    identifiers:
+      bazaarofmagicId: "9071239"
   Streets of New Capenna Prerelease Pack Cabaretti:
     identifiers:
       bazaarofmagicId: "9071238"
@@ -25,6 +28,9 @@ products:
   Streets of New Capenna Prerelease Pack Riveteers:
     identifiers:
       bazaarofmagicId: "9071237"
+  Streets of New Capenna Prerelease Packs Set of 5:
+    identifiers:
+      bazaarofmagicId: "9071234"
   Streets of New Capenna Set Booster Box:
     identifiers:
       gamenerdzId: "52788"

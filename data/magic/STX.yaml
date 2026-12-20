@@ -3,6 +3,21 @@ products:
   'Strixhaven: School of Mages Bundle':
     identifiers:
       bazaarofmagicId: "9055308"
+  'Strixhaven: School of Mages Prerelease Pack Lorehold':
+    identifiers:
+      bazaarofmagicId: "9055315"
+  'Strixhaven: School of Mages Prerelease Pack Prismari':
+    identifiers:
+      bazaarofmagicId: "9055312"
+  'Strixhaven: School of Mages Prerelease Pack Quandrix':
+    identifiers:
+      bazaarofmagicId: "9055316"
+  'Strixhaven: School of Mages Prerelease Pack Silverquill':
+    identifiers:
+      bazaarofmagicId: "9055313"
+  'Strixhaven: School of Mages Prerelease Pack Witherbloom':
+    identifiers:
+      bazaarofmagicId: "9055314"
   'Strixhaven: School of Mages Prerelease Packs Set of 5':
     identifiers:
       bazaarofmagicId: "9055317"

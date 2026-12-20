@@ -12,3 +12,15 @@ products:
   Theros Fat Pack:
     identifiers:
       bazaarofmagicId: "9010733"
+  Theros Prerelease Kit Path of Battle:
+    identifiers:
+      bazaarofmagicId: "9011479"
+  Theros Prerelease Kit Path of Honor:
+    identifiers:
+      bazaarofmagicId: "9011476"
+  Theros Prerelease Kit Path of Might:
+    identifiers:
+      bazaarofmagicId: "9011480"
+  Theros Prerelease Kit Path of Wisdom:
+    identifiers:
+      bazaarofmagicId: "9011477"

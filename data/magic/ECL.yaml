@@ -1,5 +1,11 @@
 code: ECL
 products:
+  Lorwyn Eclipsed 60-Card Theme Deck Pirates:
+    identifiers:
+      bazaarofmagicId: "9145803"
+  Lorwyn Eclipsed 60-Card Theme Decks Set of 2:
+    identifiers:
+      bazaarofmagicId: "9145801"
   Lorwyn Eclipsed Bundle:
     identifiers:
       bazaarofmagicId: "9145791"

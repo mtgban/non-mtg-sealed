@@ -3,3 +3,33 @@ products:
   Dragon's Maze Fat Pack:
     identifiers:
       bazaarofmagicId: "9008235"
+  Dragon's Maze Prerelease Guild Kit Azorius:
+    identifiers:
+      bazaarofmagicId: "9008872"
+  Dragon's Maze Prerelease Guild Kit Boros:
+    identifiers:
+      bazaarofmagicId: "9008708"
+  Dragon's Maze Prerelease Guild Kit Dimir:
+    identifiers:
+      bazaarofmagicId: "9008867"
+  Dragon's Maze Prerelease Guild Kit Golgari:
+    identifiers:
+      bazaarofmagicId: "9008873"
+  Dragon's Maze Prerelease Guild Kit Gruul:
+    identifiers:
+      bazaarofmagicId: "9008865"
+  Dragon's Maze Prerelease Guild Kit Izzet:
+    identifiers:
+      bazaarofmagicId: "9008871"
+  Dragon's Maze Prerelease Guild Kit Orzhov:
+    identifiers:
+      bazaarofmagicId: "9008866"
+  Dragon's Maze Prerelease Guild Kit Rakdos:
+    identifiers:
+      bazaarofmagicId: "9008870"
+  Dragon's Maze Prerelease Guild Kit Selesnya:
+    identifiers:
+      bazaarofmagicId: "9008869"
+  Dragon's Maze Prerelease Guild Kit Simic:
+    identifiers:
+      bazaarofmagicId: "9008868"

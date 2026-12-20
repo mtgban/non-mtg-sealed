@@ -1,0 +1,11 @@
+code: M15
+products:
+  2015 Core Set Booster Box:
+    identifiers:
+      bazaarofmagicId: "9013712"
+  2015 Core Set Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9013711"
+  2015 Core Set Fat Pack:
+    identifiers:
+      bazaarofmagicId: "9013713"
