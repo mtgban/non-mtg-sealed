@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "712907"
       mcmId: "923827"
       cardtraderId: "415848"
+      miniaturemarketId: "019ffbf3dcc873ff965e94103555259c"
     proposed: [mcmId, cardtraderId]
   Double Pack Set Vol. 13 Display:
     identifiers:

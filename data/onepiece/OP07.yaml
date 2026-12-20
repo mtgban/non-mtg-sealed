@@ -23,6 +23,8 @@ products:
   500 Years in the Future - Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "532105"
+      mcmId: "782357"
+      cardtraderId: "296505"
   Double Pack Set Volume 4:
     identifiers:
       tcgplayerProductId: "549493"
@@ -32,6 +34,7 @@ products:
   Double Pack Set Volume 4 Display:
     identifiers:
       tcgplayerProductId: "549495"
+      cardtraderId: "414527"
   Double Pack Set Volume 4 Display Case:
     identifiers:
       tcgplayerProductId: "549496"

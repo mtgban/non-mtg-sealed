@@ -3,6 +3,8 @@ products:
   'Starter Deck 31: RED Monkey.D.Luffy':
     identifiers:
       tcgplayerProductId: "704885"
+      mcmId: "897426"
+      cardtraderId: "400453"
       miniaturemarketId: "019cc4c1288172a1b882b4557b5593b2"
     proposed: [miniaturemarketId]
   'Starter Deck 31: RED Monkey.D.Luffy Display':

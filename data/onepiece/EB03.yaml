@@ -7,19 +7,24 @@ products:
       cardtraderId: "358325"
       miniaturemarketId: "584f231a322964382b60d5d362e6650d"
       gamenerdzId: "338289"
+      bazaarofmagicId: "9150552"
     proposed: [mcmId, cardtraderId, miniaturemarketId]
   'Extra Booster: One Piece Heroines Edition Box Case':
     identifiers:
       tcgplayerProductId: "666892"
+      mcmId: "867332"
+      cardtraderId: "360492"
   'Extra Booster: One Piece Heroines Edition Pack':
     identifiers:
       tcgplayerProductId: "666727"
       mcmId: "867330"
       cardtraderId: "358327"
+      bazaarofmagicId: "9150531"
     proposed: [mcmId, cardtraderId]
   'Extra Booster: One Piece Heroines Edition Sleeved Booster Pack':
     identifiers:
       tcgplayerProductId: "679503"
+      mcmId: "878013"
   One Piece Heroines Campaign - Dash Pack:
     identifiers:
       tcgplayerProductId: "675744"

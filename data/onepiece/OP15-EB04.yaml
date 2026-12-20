@@ -38,10 +38,13 @@ products:
       tcgplayerProductId: "682789"
       mcmId: "882448"
       cardtraderId: "380550"
+      gamenerdzId: "346016"
+      bazaarofmagicId: "9150537"
     proposed: [mcmId, cardtraderId]
   Double Pack Set Vol. 10 Display:
     identifiers:
       tcgplayerProductId: "682790"
+      cardtraderId: "414533"
   Special DON!! Card Pack DP-10:
     identifiers:
       tcgplayerProductId: "689162"

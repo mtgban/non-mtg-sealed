@@ -120,9 +120,12 @@ products:
   Championship 2024 Top Player Pack:
     identifiers:
       tcgplayerProductId: "579379"
+      mcmId: "787245"
   Championship 2024 Top Player Pack Vol. 2:
     identifiers:
       tcgplayerProductId: "622717"
+      mcmId: "804532"
+      cardtraderId: "315228"
   DON!! Card Pack Vol. 1:
     identifiers:
       tcgplayerProductId: "493339"
@@ -200,6 +203,8 @@ products:
       tcgplayerProductId: "727129"
       mcmId: "923830"
       cardtraderId: "423253"
+      miniaturemarketId: "019ffbf38011736a88e691a81ab7a25e"
+      bazaarofmagicId: "9175844"
     proposed: [mcmId, cardtraderId]
   Gift Collection -ONE PIECE Heroines- Set Display:
     identifiers:
@@ -216,6 +221,7 @@ products:
   Gift Collection 2023 Promotion Pack:
     identifiers:
       tcgplayerProductId: "547692"
+      mcmId: "756228"
   Heroines Battle Pack:
     identifiers:
       tcgplayerProductId: "676678"
@@ -273,6 +279,8 @@ products:
   Official 9 Pocket Binder Vol.1 (Sealed Promotional Bundle):
     identifiers:
       tcgplayerProductId: "717458"
+      mcmId: "897460"
+      cardtraderId: "400460"
   Offline Regional Participation Pack 2024 Vol. 1:
     identifiers:
       tcgplayerProductId: "539204"
@@ -323,6 +331,7 @@ products:
       tcgplayerProductId: "733414"
       mcmId: "926610"
       cardtraderId: "423268"
+      miniaturemarketId: "019ffbf3991a70dd9903da04c81721a7"
     proposed: [mcmId, cardtraderId]
   One Piece Card Game Illustration Box Vol. 10 Case:
     identifiers:
@@ -390,6 +399,7 @@ products:
       tcgplayerProductId: "733411"
       mcmId: "926609"
       cardtraderId: "423266"
+      miniaturemarketId: "019ffbf3ae7372baad4540484db33f81"
     proposed: [mcmId, cardtraderId]
   One Piece Card Game Illustration Box Vol. 9 Case:
     identifiers:
@@ -397,29 +407,41 @@ products:
   One Piece Film Red Uta Promo Pack:
     identifiers:
       tcgplayerProductId: "488903"
-      cardtraderId: "244191"
-    proposed: [cardtraderId]
   One Piece Mini Case Set Vol. 3 -Boa Hancock- (Sunohara Artwork):
     identifiers:
       tcgplayerProductId: "725382"
+      cardtraderId: "398980"
+      bazaarofmagicId: "9173788"
   One Piece Mini Case Set Vol. 3 -Monkey.D.Luffy- (Ryuda Artwork):
     identifiers:
       tcgplayerProductId: "725385"
+      cardtraderId: "398978"
+      bazaarofmagicId: "9173792"
   One Piece Mini Case Set Vol. 3 -Monkey.D.Luffy- (Sunohara Artwork):
     identifiers:
       tcgplayerProductId: "725381"
+      cardtraderId: "398977"
+      bazaarofmagicId: "9173793"
   One Piece Mini Case Set Vol. 3 -Shanks- (Ryuda Artwork):
     identifiers:
       tcgplayerProductId: "725384"
+      cardtraderId: "398982"
+      bazaarofmagicId: "9173791"
   One Piece Mini Case Set Vol. 3 -Shanks- (Sunohara Artwork):
     identifiers:
       tcgplayerProductId: "725380"
+      cardtraderId: "398981"
+      bazaarofmagicId: "9173790"
   One Piece Mini Case Set Vol. 3 Boa Hancock (Ryuda Artwork):
     identifiers:
       tcgplayerProductId: "725386"
+      cardtraderId: "398979"
+      bazaarofmagicId: "9173789"
   One Piece Mini Case Set Vol. 3 Display:
     identifiers:
       tcgplayerProductId: "725379"
+      mcmId: "920184"
+      cardtraderId: "398993"
   One Piece Mini Case Set Vol. 3 Display Case:
     identifiers:
       tcgplayerProductId: "725378"
@@ -450,16 +472,20 @@ products:
     identifiers:
       tcgplayerProductId: "669273"
       mcmId: "869488"
+      cardtraderId: "364835"
+      bazaarofmagicId: "9150546"
     proposed: [mcmId]
   One Piece Tin Pack Set Vol. 2 -Portgas.D.Ace-:
     identifiers:
       tcgplayerProductId: "669277"
       mcmId: "869487"
+      cardtraderId: "364836"
     proposed: [mcmId]
   One Piece Tin Pack Set Vol. 2 -Sabo-:
     identifiers:
       tcgplayerProductId: "669278"
       mcmId: "869489"
+      cardtraderId: "364837"
     proposed: [mcmId]
   One Piece Tin Pack Set Vol. 2 Display:
     identifiers:
@@ -508,6 +534,7 @@ products:
   Premium Card Collection -6 assort vol.1-:
     identifiers:
       tcgplayerProductId: "649694"
+      mcmId: "854680"
       cardtraderId: "354270"
     proposed: [cardtraderId]
   Premium Card Collection -BANDAI CARD GAMES Fest. 23-24 Edition-:
@@ -624,9 +651,13 @@ products:
   Regional Participation Pack 2026 Vol. 2:
     identifiers:
       tcgplayerProductId: "738956"
+      mcmId: "911845"
+      cardtraderId: "414801"
   Round 1 Promotion Pack:
     identifiers:
       tcgplayerProductId: "708202"
+      mcmId: "901327"
+      cardtraderId: "399326"
   ST15 - ST20 Release Event Pack:
     identifiers:
       tcgplayerProductId: "588184"
@@ -648,6 +679,8 @@ products:
   Seven Warlords of the Sea Binder Set (Bundle):
     identifiers:
       tcgplayerProductId: "700808"
+      mcmId: "858376"
+      cardtraderId: "351431"
   Special DON!! Set Vol. 1 -Luffy-:
     identifiers:
       tcgplayerProductId: "620141"
@@ -711,6 +744,7 @@ products:
     identifiers:
       tcgplayerProductId: "668163"
       mcmId: "870123"
+      cardtraderId: "375725"
     proposed: [mcmId]
   Tournament Pack 2026 Vol. 2:
     identifiers:
@@ -781,9 +815,12 @@ products:
   Treasure Booster Set Display Case:
     identifiers:
       tcgplayerProductId: "646249"
+      mcmId: "786098"
   Uta Deck Battle Participation Pack (8 Cards):
     identifiers:
       tcgplayerProductId: "546889"
+      mcmId: "763460"
+      cardtraderId: "286344"
   Welcome Pack 2026 Vol.1:
     identifiers:
       tcgplayerProductId: "683970"

@@ -3,5 +3,6 @@ products:
   Adventure on Kami's Island - Release Event Pack:
     identifiers:
       tcgplayerProductId: "686456"
+      mcmId: "888533"
       cardtraderId: "380845"
     proposed: [cardtraderId]
