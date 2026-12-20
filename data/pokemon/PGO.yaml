@@ -165,6 +165,7 @@ products:
     identifiers:
       tcgplayerProductId: "271502"
       cardtraderId: "218107"
+      gamenerdzId: "368293"
     proposed: [cardtraderId]
   Pokemon GO Tin [Blissey]:
     identifiers:

@@ -22,12 +22,15 @@ products:
   Shining Fates Collection [Shiny Boltund V]:
     identifiers:
       tcgplayerProductId: "240191"
+      mcmId: "606922"
   Shining Fates Collection [Shiny Cramorant V]:
     identifiers:
       tcgplayerProductId: "240190"
+      mcmId: "606924"
   Shining Fates Collection [Shiny Eldegoss V]:
     identifiers:
       tcgplayerProductId: "240192"
+      mcmId: "606923"
   Shining Fates Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "228821"
@@ -81,18 +84,33 @@ products:
   Shining Fates Mini Tin [Celebi]:
     identifiers:
       tcgplayerProductId: "230958"
+      mcmId: "526050"
+      cardtraderId: "151482"
+    proposed: [mcmId, cardtraderId]
   Shining Fates Mini Tin [Kyogre]:
     identifiers:
       tcgplayerProductId: "230960"
+      mcmId: "526055"
+      cardtraderId: "151483"
+    proposed: [mcmId, cardtraderId]
   Shining Fates Mini Tin [Manaphy]:
     identifiers:
       tcgplayerProductId: "230959"
+      mcmId: "526060"
+      cardtraderId: "151484"
+    proposed: [mcmId, cardtraderId]
   Shining Fates Mini Tin [Reshiram]:
     identifiers:
       tcgplayerProductId: "230956"
+      mcmId: "526045"
+      cardtraderId: "151481"
+    proposed: [mcmId, cardtraderId]
   Shining Fates Mini Tin [Zarude]:
     identifiers:
       tcgplayerProductId: "230957"
+      mcmId: "526065"
+      cardtraderId: "151485"
+    proposed: [mcmId, cardtraderId]
   Shining Fates Premium Collection [Set of 2]:
     identifiers:
       tcgplayerProductId: "284772"

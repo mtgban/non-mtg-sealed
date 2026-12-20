@@ -21,6 +21,8 @@ products:
   Reshiram & Charizard GX Figure Collection:
     identifiers:
       tcgplayerProductId: "194597"
+      mcmId: "393987"
+      cardtraderId: "200829"
   Unbroken Bonds 3 Pack Blister [Sceptile]:
     identifiers:
       tcgplayerProductId: "188410"
@@ -44,6 +46,7 @@ products:
     identifiers:
       tcgplayerProductId: "185717"
       mcmId: "370620"
+      cardtraderId: "105882"
     proposed: [mcmId]
   Unbroken Bonds Booster Pack:
     identifiers:
@@ -75,15 +78,23 @@ products:
   Unbroken Bonds Single Pack Blister [Eevee]:
     identifiers:
       tcgplayerProductId: "188412"
+      mcmId: "585912"
+    proposed: [mcmId]
   Unbroken Bonds Single Pack Blister [Pikachu]:
     identifiers:
       tcgplayerProductId: "188413"
+      mcmId: "585911"
+    proposed: [mcmId]
   Unbroken Bonds Single Pack Blister [Steelix]:
     identifiers:
       tcgplayerProductId: "240188"
+      mcmId: "585914"
+    proposed: [mcmId]
   Unbroken Bonds Single Pack Blister [Wailord]:
     identifiers:
       tcgplayerProductId: "240189"
+      mcmId: "585913"
+    proposed: [mcmId]
   Unbroken Bonds Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "656707"

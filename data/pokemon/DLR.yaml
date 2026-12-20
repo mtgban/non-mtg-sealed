@@ -42,8 +42,9 @@ products:
   Delta Reign Build & Battle Box:
     identifiers:
       tcgplayerProductId: "712101"
+      mcmId: "903946"
       cardtraderId: "408229"
-    proposed: [cardtraderId]
+    proposed: [mcmId, cardtraderId]
   Delta Reign Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "712102"
@@ -78,16 +79,20 @@ products:
       tcgplayerProductId: "712106"
       mcmId: "903950"
       cardtraderId: "408233"
+      bazaarofmagicId: "9168886"
     proposed: [mcmId, cardtraderId]
   Delta Reign Premium Checklane Blister [Delphox Line]:
     identifiers:
       tcgplayerProductId: "712107"
       mcmId: "903951"
       cardtraderId: "408234"
+      bazaarofmagicId: "9168885"
     proposed: [mcmId, cardtraderId]
   Delta Reign Single Pack Blister (Target Exclusive) [Keldeo]:
     identifiers:
       tcgplayerProductId: "712109"
+      mcmId: "903952"
+      cardtraderId: "408235"
   Delta Reign Single Pack Blister (Target Exclusive) [Xerneas]:
     identifiers:
       tcgplayerProductId: "712110"
@@ -99,6 +104,7 @@ products:
       tcgplayerProductId: "712108"
       mcmId: "903949"
       cardtraderId: "408232"
+      bazaarofmagicId: "9170825"
     proposed: [mcmId, cardtraderId]
   Delta Reign Sleeved Booster Case:
     identifiers:

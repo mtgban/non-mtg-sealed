@@ -43,6 +43,7 @@ products:
     identifiers:
       tcgplayerProductId: "256137"
       mcmId: "583507"
+      cardtraderId: "200778"
     proposed: [mcmId]
   Brilliant Stars Build & Battle Box Display:
     identifiers:
@@ -50,6 +51,9 @@ products:
   Brilliant Stars Build & Battle Stadium:
     identifiers:
       tcgplayerProductId: "256139"
+      mcmId: "583508"
+      cardtraderId: "200788"
+    proposed: [mcmId, cardtraderId]
   Brilliant Stars Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "256138"
@@ -130,12 +134,12 @@ products:
   Glaceon VSTAR Special Collection:
     identifiers:
       tcgplayerProductId: "256146"
-      mcmId: "604989"
+      mcmId: "897941"
       cardtraderId: "275756"
     proposed: [mcmId, cardtraderId]
   Leafeon VSTAR Special Collection:
     identifiers:
       tcgplayerProductId: "256147"
-      mcmId: "604988"
+      mcmId: "897942"
       cardtraderId: "275755"
     proposed: [mcmId, cardtraderId]

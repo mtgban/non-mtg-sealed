@@ -38,6 +38,7 @@ products:
     identifiers:
       tcgplayerProductId: "229278"
       mcmId: "544801"
+      cardtraderId: "200813"
     proposed: [mcmId]
   Battle Styles Build & Battle Box Display:
     identifiers:
@@ -133,6 +134,8 @@ products:
   Spring 2021 Collector's Chest Tin:
     identifiers:
       tcgplayerProductId: "231293"
+      mcmId: "546846"
+    proposed: [mcmId]
   V Strikers Tin [Empoleon V]:
     identifiers:
       tcgplayerProductId: "236378"

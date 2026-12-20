@@ -27,15 +27,25 @@ products:
   'Dragon Majesty Special Collection: Salamence GX':
     identifiers:
       tcgplayerProductId: "180522"
+      mcmId: "362921"
+      cardtraderId: "105835"
   'Dragon Majesty Special Collection: White Kyurem GX':
     identifiers:
       tcgplayerProductId: "180526"
+      mcmId: "362922"
+      cardtraderId: "105836"
+    proposed: [mcmId, cardtraderId]
   Dragon Majesty Super-Premium Collection:
     identifiers:
       tcgplayerProductId: "175560"
+      mcmId: "552164"
+      cardtraderId: "200872"
   Legends of Unova GX Premium Collection:
     identifiers:
       tcgplayerProductId: "179033"
+      mcmId: "361537"
+      cardtraderId: "105838"
+    proposed: [mcmId, cardtraderId]
   Ultra Necrozma GX Figure Collection:
     identifiers:
       tcgplayerProductId: "179038"

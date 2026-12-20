@@ -16,15 +16,23 @@ products:
   BREAKpoint Collector Pin 3 Pack Blister [Mega Scizor]:
     identifiers:
       tcgplayerProductId: "117269"
+      mcmId: "586353"
+    proposed: [mcmId]
   BREAKpoint Collector Pin 3 Pack Blister [Shiny Mega Gyarados]:
     identifiers:
       tcgplayerProductId: "117268"
+      mcmId: "586352"
+    proposed: [mcmId]
   BREAKpoint Single Pack Blister [Hydreigon]:
     identifiers:
       tcgplayerProductId: "117270"
+      mcmId: "586355"
+    proposed: [mcmId]
   BREAKpoint Single Pack Blister [Pikachu]:
     identifiers:
       tcgplayerProductId: "117271"
+      mcmId: "586354"
+    proposed: [mcmId]
   BREAKpoint Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "276597"
@@ -48,12 +56,21 @@ products:
   Triple Power Tin [Machamp EX]:
     identifiers:
       tcgplayerProductId: "117699"
+      mcmId: "288910"
+      cardtraderId: "104598"
+    proposed: [mcmId, cardtraderId]
   Triple Power Tin [Mewtwo EX]:
     identifiers:
       tcgplayerProductId: "117698"
+      mcmId: "288912"
+      cardtraderId: "104600"
+    proposed: [mcmId, cardtraderId]
   Triple Power Tin [Shiny Gyarados EX]:
     identifiers:
       tcgplayerProductId: "117700"
+      mcmId: "288911"
+      cardtraderId: "104599"
+    proposed: [mcmId, cardtraderId]
   XY - BREAKpoint Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "542096"
@@ -69,6 +86,8 @@ products:
   XY BREAKpoint Booster Pack:
     identifiers:
       tcgplayerProductId: "111279"
+      mcmId: "287243"
+      cardtraderId: "105678"
   XY BREAKpoint Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "111280"

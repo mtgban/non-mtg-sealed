@@ -33,9 +33,13 @@ products:
   Furious Fists 2 Pack Blister [Dusknoir]:
     identifiers:
       tcgplayerProductId: "97773"
+      mcmId: "586401"
+    proposed: [mcmId]
   Furious Fists 2 Pack Blister [Unova Trio]:
     identifiers:
       tcgplayerProductId: "97772"
+      mcmId: "586402"
+    proposed: [mcmId]
   Furious Fists 3 Pack Blister [Slurpuff]:
     identifiers:
       tcgplayerProductId: "97768"
@@ -67,9 +71,13 @@ products:
   Furious Fists Single Pack Blister [Gogoat]:
     identifiers:
       tcgplayerProductId: "97770"
+      mcmId: "586403"
+    proposed: [mcmId]
   Furious Fists Single Pack Blister [Zoroark]:
     identifiers:
       tcgplayerProductId: "97771"
+      mcmId: "586404"
+    proposed: [mcmId]
   Furious Fists Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "550673"

@@ -3,6 +3,9 @@ products:
   'Battle Arena Decks: Keldeo EX vs Rayquaza EX':
     identifiers:
       tcgplayerProductId: "123439"
+      mcmId: "299107"
+      cardtraderId: "104498"
+    proposed: [mcmId, cardtraderId]
   Battle Heart Tin [Magearna EX]:
     identifiers:
       tcgplayerProductId: "123440"
@@ -50,6 +53,8 @@ products:
   Mega Gyarados Collection Box:
     identifiers:
       tcgplayerProductId: "177529"
+      mcmId: "701656"
+    proposed: [mcmId]
   Steam Siege 3 Pack Blister [Azelf]:
     identifiers:
       tcgplayerProductId: "120704"
@@ -75,9 +80,13 @@ products:
   Steam Siege Collectible Pin 3 Pack Blister [Shiny Mega Gardevoir]:
     identifiers:
       tcgplayerProductId: "120707"
+      mcmId: "586341"
+    proposed: [mcmId]
   Steam Siege Collectible Pin 3 Pack Blister [Volcanion]:
     identifiers:
       tcgplayerProductId: "120706"
+      mcmId: "586340"
+    proposed: [mcmId]
   Steam Siege Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "120697"
@@ -90,12 +99,19 @@ products:
   Steam Siege Prerelease Kit:
     identifiers:
       tcgplayerProductId: "121393"
+      mcmId: "319730"
+      cardtraderId: "105724"
+    proposed: [mcmId, cardtraderId]
   Steam Siege Single Pack Blister [Floette]:
     identifiers:
       tcgplayerProductId: "120703"
+      mcmId: "586336"
+    proposed: [mcmId]
   Steam Siege Single Pack Blister [Lucario]:
     identifiers:
       tcgplayerProductId: "120702"
+      mcmId: "586337"
+    proposed: [mcmId]
   Steam Siege Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "656718"

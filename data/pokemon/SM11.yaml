@@ -15,6 +15,9 @@ products:
   Power Partnership Tin [Garchomp & Giratina GX]:
     identifiers:
       tcgplayerProductId: "194737"
+      mcmId: "393982"
+      cardtraderId: "104636"
+    proposed: [mcmId, cardtraderId]
   Power Partnership Tin [Lucario & Melmetal GX]:
     identifiers:
       tcgplayerProductId: "194736"
@@ -47,6 +50,7 @@ products:
     identifiers:
       tcgplayerProductId: "191882"
       mcmId: "377487"
+      cardtraderId: "105892"
     proposed: [mcmId]
   Unified Minds Booster Pack:
     identifiers:
@@ -66,12 +70,18 @@ products:
   Unified Minds Mini Pack:
     identifiers:
       tcgplayerProductId: "686509"
+      mcmId: "564627"
+    proposed: [mcmId]
   Unified Minds Premium Checklane Blister [Espeon]:
     identifiers:
       tcgplayerProductId: "229580"
+      mcmId: "585907"
+    proposed: [mcmId]
   Unified Minds Premium Checklane Blister [Umbreon]:
     identifiers:
       tcgplayerProductId: "229579"
+      mcmId: "585908"
+    proposed: [mcmId]
   Unified Minds Prerelease Kit:
     identifiers:
       tcgplayerProductId: "195612"
@@ -81,9 +91,13 @@ products:
   Unified Minds Single Pack Blister [Pikachu]:
     identifiers:
       tcgplayerProductId: "191886"
+      mcmId: "585905"
+    proposed: [mcmId]
   Unified Minds Single Pack Blister [Sudowoodo]:
     identifiers:
       tcgplayerProductId: "191887"
+      mcmId: "585906"
+    proposed: [mcmId]
   Unified Minds Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "656716"

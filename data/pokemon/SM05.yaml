@@ -9,6 +9,8 @@ products:
   Legends of Johto GX Collection Box:
     identifiers:
       tcgplayerProductId: "246416"
+      mcmId: "316280"
+      cardtraderId: "104681"
   Legends of Johto GX Premium Collection Box:
     identifiers:
       tcgplayerProductId: "164232"
@@ -33,6 +35,9 @@ products:
   Spring 2018 Collector's Chest Tin:
     identifiers:
       tcgplayerProductId: "162044"
+      mcmId: "371780"
+      cardtraderId: "104634"
+    proposed: [mcmId, cardtraderId]
   Ultra Prism 3 Pack Blister [Alolan Vulpix]:
     identifiers:
       tcgplayerProductId: "162037"
@@ -82,9 +87,13 @@ products:
   Ultra Prism Single Pack Blister [Alolan Sandshrew]:
     identifiers:
       tcgplayerProductId: "162039"
+      mcmId: "585980"
+    proposed: [mcmId]
   Ultra Prism Single Pack Blister [Kirlia]:
     identifiers:
       tcgplayerProductId: "162040"
+      mcmId: "585981"
+    proposed: [mcmId]
   Ultra Prism Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "276581"

@@ -12,3 +12,6 @@ products:
   Neo Revelation Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "138146"
+      mcmId: "271856"
+      cardtraderId: "105216"
+    proposed: [mcmId, cardtraderId]

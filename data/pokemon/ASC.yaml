@@ -49,6 +49,9 @@ products:
   Ascended Heroes Focused Fighters Premium Collection (Sam's Club):
     identifiers:
       tcgplayerProductId: "706959"
+      mcmId: "895747"
+      cardtraderId: "399557"
+    proposed: [mcmId, cardtraderId]
   Ascended Heroes Mega Emboar ex Box:
     identifiers:
       tcgplayerProductId: "672734"
@@ -85,18 +88,33 @@ products:
   Ascended Heroes Mini Tin [Clefairy & Chikorita]:
     identifiers:
       tcgplayerProductId: "668535"
+      mcmId: "860570"
+      cardtraderId: "359479"
+    proposed: [mcmId, cardtraderId]
   Ascended Heroes Mini Tin [Pikachu & Tepig]:
     identifiers:
       tcgplayerProductId: "668531"
+      mcmId: "860568"
+      cardtraderId: "359477"
+    proposed: [mcmId, cardtraderId]
   Ascended Heroes Mini Tin [Riolu & Darumaka]:
     identifiers:
       tcgplayerProductId: "668532"
+      mcmId: "860569"
+      cardtraderId: "359478"
+    proposed: [mcmId, cardtraderId]
   Ascended Heroes Mini Tin [Togepi & Totodile]:
     identifiers:
       tcgplayerProductId: "668534"
+      mcmId: "860572"
+      cardtraderId: "359481"
+    proposed: [mcmId, cardtraderId]
   Ascended Heroes Mini Tin [Zorua & Cramorant]:
     identifiers:
       tcgplayerProductId: "668533"
+      mcmId: "860571"
+      cardtraderId: "359480"
+    proposed: [mcmId, cardtraderId]
   Ascended Heroes Mini Tins 5-Pack:
     identifiers:
       tcgplayerProductId: "668530"
@@ -112,12 +130,18 @@ products:
   Ascended Heroes Tin [Mega Emboar ex]:
     identifiers:
       tcgplayerProductId: "702496"
+      mcmId: "894470"
+    proposed: [mcmId]
   Ascended Heroes Tin [Mega Feraligatr ex]:
     identifiers:
       tcgplayerProductId: "702497"
+      mcmId: "894472"
+    proposed: [mcmId]
   Ascended Heroes Tin [Mega Meganium ex]:
     identifiers:
       tcgplayerProductId: "702498"
+      mcmId: "894469"
+    proposed: [mcmId]
   Ascended Heroes Tin [Set of 3]:
     identifiers:
       tcgplayerProductId: "702500"
@@ -145,9 +169,15 @@ products:
   'Mega Evolution: Ascended Heroes Tech Sticker Collection - Charmander':
     identifiers:
       tcgplayerProductId: "666908"
+      mcmId: "860565"
+      cardtraderId: "359475"
+    proposed: [mcmId, cardtraderId]
   'Mega Evolution: Ascended Heroes Tech Sticker Collection - Gastly':
     identifiers:
       tcgplayerProductId: "666909"
+      mcmId: "860566"
+      cardtraderId: "359476"
+    proposed: [mcmId, cardtraderId]
   'Mega Evolution: Ascended Heroes Tech Sticker Collection Case':
     identifiers:
       tcgplayerProductId: "681333"

@@ -3,6 +3,9 @@ products:
   'Battle Arena Decks: Black Kyurem EX vs White Kyurem EX':
     identifiers:
       tcgplayerProductId: "133810"
+      mcmId: "299108"
+      cardtraderId: "104499"
+    proposed: [mcmId, cardtraderId]
   Bewear GX Box:
     identifiers:
       tcgplayerProductId: "132238"
@@ -61,18 +64,29 @@ products:
   Guardians Rising Prerelease Kit:
     identifiers:
       tcgplayerProductId: "131273"
+      mcmId: "319729"
+      cardtraderId: "105760"
+    proposed: [mcmId, cardtraderId]
   Guardians Rising Single Pack Blister [Alolan Persian]:
     identifiers:
       tcgplayerProductId: "242964"
+      mcmId: "586006"
+    proposed: [mcmId]
   Guardians Rising Single Pack Blister [Crobat]:
     identifiers:
       tcgplayerProductId: "242963"
+      mcmId: "586005"
+    proposed: [mcmId]
   Guardians Rising Single Pack Blister [Lurantis]:
     identifiers:
       tcgplayerProductId: "184341"
+      mcmId: "586001"
+    proposed: [mcmId]
   Guardians Rising Single Pack Blister [Tsareena]:
     identifiers:
       tcgplayerProductId: "184342"
+      mcmId: "586002"
+    proposed: [mcmId]
   Guardians Rising Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "616825"
@@ -97,6 +111,9 @@ products:
   Incineroar GX Premium Collection:
     identifiers:
       tcgplayerProductId: "133807"
+      mcmId: "297722"
+      cardtraderId: "104756"
+    proposed: [mcmId, cardtraderId]
   Island Guardians Tin [Tapu Bulu GX]:
     identifiers:
       tcgplayerProductId: "131726"
@@ -148,6 +165,9 @@ products:
   Shiny Tapu Koko GX Box:
     identifiers:
       tcgplayerProductId: "137872"
+      mcmId: "298770"
+      cardtraderId: "104770"
+    proposed: [mcmId, cardtraderId]
   Solgaleo GX Challenge Box:
     identifiers:
       tcgplayerProductId: "218327"
@@ -163,15 +183,24 @@ products:
   Triple Effect Tin [Flareon]:
     identifiers:
       tcgplayerProductId: "177868"
+      mcmId: "301290"
+      cardtraderId: "104613"
+    proposed: [mcmId, cardtraderId]
   Triple Effect Tin [Jolteon]:
     identifiers:
       tcgplayerProductId: "177869"
+      mcmId: "301291"
+      cardtraderId: "104614"
+    proposed: [mcmId, cardtraderId]
   Triple Effect Tin [Set of 3]:
     identifiers:
       tcgplayerProductId: "177871"
   Triple Effect Tin [Vaporeon]:
     identifiers:
       tcgplayerProductId: "177870"
+      mcmId: "301289"
+      cardtraderId: "104612"
+    proposed: [mcmId, cardtraderId]
   Umbreon GX Premium Collection:
     identifiers:
       tcgplayerProductId: "137524"

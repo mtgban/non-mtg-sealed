@@ -3,21 +3,21 @@ products:
   Gym Heroes Booster Box [1st Edition]:
     identifiers:
       tcgplayerProductId: "208707"
-      mcmId: "271926"
-      cardtraderId: "105194"
-    proposed: [mcmId, cardtraderId]
   Gym Heroes Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "208708"
+      mcmId: "271926"
+      cardtraderId: "105194"
+    proposed: [mcmId, cardtraderId]
   Gym Heroes Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "138137"
-      mcmId: "271872"
-      cardtraderId: "105193"
-    proposed: [mcmId, cardtraderId]
   Gym Heroes Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "138138"
+      mcmId: "271872"
+      cardtraderId: "105193"
+    proposed: [mcmId, cardtraderId]
   Gym Heroes Theme Deck - "Brock":
     identifiers:
       tcgplayerProductId: "234502"

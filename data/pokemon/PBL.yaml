@@ -52,6 +52,8 @@ products:
   Pitch Black Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "693586"
+      mcmId: "885541"
+      cardtraderId: "389423"
   Pitch Black Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "692947"
@@ -68,6 +70,7 @@ products:
   Pitch Black Fun Pack:
     identifiers:
       tcgplayerProductId: "739399"
+      mcmId: "894254"
   Pitch Black Half Booster Box:
     identifiers:
       tcgplayerProductId: "692940"

@@ -19,5 +19,5 @@ products:
     identifiers:
       tcgplayerProductId: "488299"
       mcmId: "286523"
-      cardtraderId: "105273"
-    proposed: [mcmId, cardtraderId]
+      cardtraderId: "105272"
+    proposed: [mcmId]

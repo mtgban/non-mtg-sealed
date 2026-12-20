@@ -9,12 +9,20 @@ products:
   Trick or Trade BOOster Bundle 2024 (35 mini packs):
     identifiers:
       tcgplayerProductId: "558713"
+      mcmId: "775964"
+      cardtraderId: "292084"
+      bazaarofmagicId: "9116409"
   Trick or Trade BOOster Bundle 2024 (80 mini packs):
     identifiers:
       tcgplayerProductId: "566954"
+      mcmId: "789486"
+      cardtraderId: "301936"
   Trick or Trade BOOster Bundle 2024 - Mini Booster Pack:
     identifiers:
       tcgplayerProductId: "579930"
+      mcmId: "775963"
+      cardtraderId: "292085"
+      bazaarofmagicId: "9116410"
   Trick or Trade BOOster Bundle 2024 Case:
     identifiers:
       tcgplayerProductId: "558714"

@@ -11,6 +11,7 @@ products:
       tcgplayerProductId: "630430"
       mcmId: "824094"
       cardtraderId: "331818"
+      bazaarofmagicId: "9136640"
     proposed: [mcmId, cardtraderId]
   Black Bolt Booster Bundle:
     identifiers:
@@ -59,8 +60,10 @@ products:
   Black Bolt Tech Sticker Collection:
     identifiers:
       tcgplayerProductId: "630614"
+      mcmId: "829736"
       cardtraderId: "331823"
-    proposed: [cardtraderId]
+      bazaarofmagicId: "9140978"
+    proposed: [mcmId, cardtraderId]
   Unova Heavy Hitters Premium Collection:
     identifiers:
       tcgplayerProductId: "668632"
@@ -79,32 +82,56 @@ products:
   Unova Mini Tin [Alomomola & Axew]:
     identifiers:
       tcgplayerProductId: "630444"
+      mcmId: "824098"
+      cardtraderId: "331834"
+    proposed: [mcmId, cardtraderId]
   Unova Mini Tin [Chandelure & Zorua]:
     identifiers:
       tcgplayerProductId: "630439"
+      mcmId: "824099"
+      cardtraderId: "331827"
+    proposed: [mcmId, cardtraderId]
   Unova Mini Tin [Elektross & Galvantula]:
     identifiers:
       tcgplayerProductId: "630445"
+      mcmId: "824100"
+      cardtraderId: "331836"
   Unova Mini Tin [Garbodor & Amoonguss]:
     identifiers:
       tcgplayerProductId: "630438"
+      mcmId: "824101"
+      cardtraderId: "331826"
+    proposed: [mcmId, cardtraderId]
   Unova Mini Tin [Krookodile & Excadrill]:
     identifiers:
       tcgplayerProductId: "630440"
+      mcmId: "824102"
+      cardtraderId: "331828"
+    proposed: [mcmId, cardtraderId]
   Unova Mini Tin [Lilligant & Whimsicot]:
     identifiers:
       tcgplayerProductId: "630442"
+      mcmId: "824103"
+      cardtraderId: "331831"
+    proposed: [mcmId, cardtraderId]
   Unova Mini Tin [Mienshao & Klinklang]:
     identifiers:
       tcgplayerProductId: "630443"
+      mcmId: "824104"
+      cardtraderId: "331833"
+    proposed: [mcmId, cardtraderId]
   Unova Mini Tin [Volcarona & Emolga]:
     identifiers:
       tcgplayerProductId: "630441"
+      mcmId: "824105"
+      cardtraderId: "331829"
+    proposed: [mcmId, cardtraderId]
   Unova Poster Collection:
     identifiers:
       tcgplayerProductId: "630612"
       mcmId: "824096"
       cardtraderId: "331820"
+      bazaarofmagicId: "9136658"
     proposed: [mcmId, cardtraderId]
   Unova Poster Collection Case:
     identifiers:
@@ -114,6 +141,7 @@ products:
       tcgplayerProductId: "630615"
       mcmId: "824106"
       cardtraderId: "331821"
+      bazaarofmagicId: "9136657"
     proposed: [mcmId, cardtraderId]
   Unova Victini Illustration Collection Case:
     identifiers:

@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "704148"
       mcmId: "895556"
       cardtraderId: "399242"
+      bazaarofmagicId: "9166177"
     proposed: [mcmId, cardtraderId]
   30th Celebration Battle Deck Case:
     identifiers:
@@ -26,6 +27,7 @@ products:
   '30th Celebration Battle Deck: Umbreon ex/Espeon ex [Set of two]':
     identifiers:
       tcgplayerProductId: "726826"
+      bazaarofmagicId: "9166178"
   30th Celebration Binder Collection:
     identifiers:
       tcgplayerProductId: "704169"
@@ -89,12 +91,14 @@ products:
       tcgplayerProductId: "704193"
       mcmId: "895576"
       cardtraderId: "399241"
+      bazaarofmagicId: "9166188"
     proposed: [mcmId, cardtraderId]
   30th Celebration Figure Collection [Mewtwo]:
     identifiers:
       tcgplayerProductId: "704194"
       mcmId: "895575"
       cardtraderId: "399240"
+      bazaarofmagicId: "9166189"
     proposed: [mcmId, cardtraderId]
   30th Celebration Greninja ex Box:
     identifiers:
@@ -126,60 +130,70 @@ products:
       tcgplayerProductId: "704177"
       mcmId: "895572"
       cardtraderId: "399253"
+      bazaarofmagicId: "9166195"
     proposed: [mcmId, cardtraderId]
   30th Celebration Mini Tin [Espeon]:
     identifiers:
       tcgplayerProductId: "704176"
       mcmId: "895565"
       cardtraderId: "399252"
+      bazaarofmagicId: "9166193"
     proposed: [mcmId, cardtraderId]
   30th Celebration Mini Tin [Greninja]:
     identifiers:
       tcgplayerProductId: "704185"
       mcmId: "895566"
       cardtraderId: "399261"
+      bazaarofmagicId: "9166210"
     proposed: [mcmId, cardtraderId]
   30th Celebration Mini Tin [Lapras]:
     identifiers:
       tcgplayerProductId: "704179"
       mcmId: "895567"
       cardtraderId: "399254"
+      bazaarofmagicId: "9166197"
     proposed: [mcmId, cardtraderId]
   30th Celebration Mini Tin [Mew]:
     identifiers:
       tcgplayerProductId: "704178"
       mcmId: "895564"
       cardtraderId: "399255"
+      bazaarofmagicId: "9166196"
     proposed: [mcmId, cardtraderId]
   30th Celebration Mini Tin [Mewtwo]:
     identifiers:
       tcgplayerProductId: "704183"
       mcmId: "895568"
       cardtraderId: "399259"
+      bazaarofmagicId: "9166208"
     proposed: [mcmId, cardtraderId]
   30th Celebration Mini Tin [Moltres]:
     identifiers:
       tcgplayerProductId: "704180"
       mcmId: "895569"
       cardtraderId: "399256"
+      bazaarofmagicId: "9166198"
     proposed: [mcmId, cardtraderId]
   30th Celebration Mini Tin [Night Pikachu]:
     identifiers:
       tcgplayerProductId: "704184"
       mcmId: "895570"
       cardtraderId: "399260"
+      bazaarofmagicId: "9166209"
     proposed: [mcmId, cardtraderId]
   30th Celebration Mini Tin [Umbreon]:
     identifiers:
       tcgplayerProductId: "704182"
       mcmId: "895571"
       cardtraderId: "399258"
+      bazaarofmagicId: "9166207"
     proposed: [mcmId, cardtraderId]
   30th Celebration Mini Tin [Zapdos]:
     identifiers:
       tcgplayerProductId: "704181"
       mcmId: "895573"
       cardtraderId: "399257"
+      bazaarofmagicId: "9166194"
     proposed: [mcmId, cardtraderId]
   30th Celebration Pokemon Center Elite Trainer Box:
     identifiers:
@@ -193,6 +207,7 @@ products:
       mcmId: "895553"
       cardtraderId: "399233"
       gamenerdzId: "362041"
+      bazaarofmagicId: "9166199"
     proposed: [mcmId, cardtraderId]
   30th Celebration Poster Collection Case:
     identifiers:
@@ -212,22 +227,26 @@ products:
       tcgplayerProductId: "704145"
       mcmId: "895554"
       cardtraderId: "399244"
+      bazaarofmagicId: "9166202"
     proposed: [mcmId, cardtraderId]
   30th Celebration Tech Sticker Collection [Lucario]:
     identifiers:
       tcgplayerProductId: "704146"
       mcmId: "895555"
       cardtraderId: "399243"
+      bazaarofmagicId: "9166203"
     proposed: [mcmId, cardtraderId]
   30th Celebration Tech Sticker Collection [Set of 2]:
     identifiers:
       tcgplayerProductId: "704147"
+      bazaarofmagicId: "9166201"
   30th Celebration Ultra-Premium Collection Case:
     identifiers:
       tcgplayerProductId: "709029"
   30th Celebration Ultra-Premium Collection Set [Day & Night]:
     identifiers:
       tcgplayerProductId: "738951"
+      bazaarofmagicId: "9166204"
   30th Celebration Ultra-Premium Collection [Day]:
     identifiers:
       tcgplayerProductId: "704190"
@@ -259,6 +278,7 @@ products:
       tcgplayerProductId: "704150"
       mcmId: "895745"
       cardtraderId: "399250"
+      bazaarofmagicId: "9166830"
     proposed: [mcmId, cardtraderId]
   30th Celebration ex Tin [Greninja ex] (Retail Version):
     identifiers:
@@ -266,6 +286,7 @@ products:
   30th Celebration ex Tin [Set of 2] (International Version):
     identifiers:
       tcgplayerProductId: "704151"
+      bazaarofmagicId: "9166831"
   30th Celebration ex Tin [Set of 2] (Retail Version):
     identifiers:
       tcgplayerProductId: "718675"
@@ -274,6 +295,7 @@ products:
       tcgplayerProductId: "704149"
       mcmId: "895746"
       cardtraderId: "399251"
+      bazaarofmagicId: "9166829"
     proposed: [mcmId, cardtraderId]
   30th Celebration ex Tin [Sylveon ex] (Retail Version):
     identifiers:

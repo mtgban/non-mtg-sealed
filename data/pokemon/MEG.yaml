@@ -16,6 +16,7 @@ products:
     identifiers:
       tcgplayerProductId: "644298"
       mcmId: "834832"
+      cardtraderId: "341926"
       bazaarofmagicId: "9142023"
     proposed: [mcmId, bazaarofmagicId]
   Mega Evolution Booster Box Case:
@@ -48,10 +49,12 @@ products:
     identifiers:
       tcgplayerProductId: "644363"
       mcmId: "834822"
+      cardtraderId: "341939"
     proposed: [mcmId]
   Mega Evolution Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "644733"
+      mcmId: "834821"
       cardtraderId: "341940"
     proposed: [cardtraderId]
   Mega Evolution Elite Trainer Box Case:
@@ -73,7 +76,7 @@ products:
       mcmId: "834830"
       cardtraderId: "341896"
       bazaarofmagicId: "9142016"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+    proposed: [mcmId, cardtraderId]
   Mega Evolution Enhanced Booster Box:
     identifiers:
       tcgplayerProductId: "644300"
@@ -92,6 +95,8 @@ products:
   Mega Evolution Half Booster Box:
     identifiers:
       tcgplayerProductId: "644351"
+      mcmId: "834825"
+      cardtraderId: "341928"
   Mega Evolution Pokemon Center Elite Trainer Box (Exclusive) [Mega Gardevoir]:
     identifiers:
       tcgplayerProductId: "648415"
@@ -119,15 +124,27 @@ products:
   Mega Evolution Single Pack Blister [Drifblim:
     identifiers:
       tcgplayerProductId: "644359"
+      mcmId: "834818"
+      cardtraderId: "341949"
+    proposed: [mcmId, cardtraderId]
   Mega Evolution Single Pack Blister [Drifloon]:
     identifiers:
       tcgplayerProductId: "644358"
+      mcmId: "834817"
+      cardtraderId: "341948"
+    proposed: [mcmId, cardtraderId]
   Mega Evolution Single Pack Blister [Lycanroc]:
     identifiers:
       tcgplayerProductId: "657490"
+      mcmId: "834814"
+      cardtraderId: "341945"
+    proposed: [mcmId, cardtraderId]
   Mega Evolution Single Pack Blister [Wailord]:
     identifiers:
       tcgplayerProductId: "657489"
+      mcmId: "834813"
+      cardtraderId: "341944"
+    proposed: [mcmId, cardtraderId]
   Mega Evolution Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "650766"

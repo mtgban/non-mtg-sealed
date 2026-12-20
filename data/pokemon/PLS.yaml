@@ -3,6 +3,8 @@ products:
   Kanto Two Pack Blister [Legendary Birds]:
     identifiers:
       tcgplayerProductId: "99153"
+      mcmId: "927477"
+    proposed: [mcmId]
   Kanto Two Pack Blister [Starters]:
     identifiers:
       tcgplayerProductId: "99152"

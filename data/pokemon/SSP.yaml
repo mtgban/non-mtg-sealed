@@ -19,6 +19,7 @@ products:
     identifiers:
       tcgplayerProductId: "565606"
       mcmId: "784949"
+      cardtraderId: "299916"
       gamenerdzId: "245954"
       bazaarofmagicId: "9124161"
     proposed: [mcmId, bazaarofmagicId]
@@ -37,6 +38,8 @@ products:
   Surging Sparks Booster Bundle (Retail):
     identifiers:
       tcgplayerProductId: "679564"
+      mcmId: "784954"
+      cardtraderId: "299929"
   Surging Sparks Booster Bundle Case (LGS):
     identifiers:
       tcgplayerProductId: "594269"
@@ -84,6 +87,8 @@ products:
   Surging Sparks Half Booster Box:
     identifiers:
       tcgplayerProductId: "646039"
+      mcmId: "784951"
+      cardtraderId: "317163"
   Surging Sparks Pokemon Center Elite Trainer Box (Exclusive):
     identifiers:
       tcgplayerProductId: "565632"

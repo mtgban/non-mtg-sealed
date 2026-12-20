@@ -49,9 +49,13 @@ products:
   Burning Shadows Single Pack Blister [Jangmo-o]:
     identifiers:
       tcgplayerProductId: "136597"
+      mcmId: "585989"
+    proposed: [mcmId]
   Burning Shadows Single Pack Blister [Komala]:
     identifiers:
       tcgplayerProductId: "136598"
+      mcmId: "585990"
+    proposed: [mcmId]
   Burning Shadows Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "550677"
@@ -91,18 +95,29 @@ products:
   Mysterious Powers Tin [Ho-Oh GX]:
     identifiers:
       tcgplayerProductId: "148418"
+      mcmId: "301242"
+      cardtraderId: "104609"
+    proposed: [mcmId, cardtraderId]
   Mysterious Powers Tin [Marshadow GX]:
     identifiers:
       tcgplayerProductId: "148420"
+      mcmId: "301243"
+      cardtraderId: "104610"
+    proposed: [mcmId, cardtraderId]
   Mysterious Powers Tin [Necrozma GX]:
     identifiers:
       tcgplayerProductId: "148419"
+      mcmId: "301244"
+      cardtraderId: "104611"
+    proposed: [mcmId, cardtraderId]
   Mysterious Powers Tin [Set of 3]:
     identifiers:
       tcgplayerProductId: "148421"
   Tapu Lele Pin Collection:
     identifiers:
       tcgplayerProductId: "133775"
+      mcmId: "298771"
+    proposed: [mcmId]
   Team Skull Pin Collection:
     identifiers:
       tcgplayerProductId: "148417"

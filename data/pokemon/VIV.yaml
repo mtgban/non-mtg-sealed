@@ -12,9 +12,15 @@ products:
   Fall 2020 Collector's Chest Tin:
     identifiers:
       tcgplayerProductId: "222985"
+      mcmId: "494519"
+      cardtraderId: "149516"
+    proposed: [mcmId, cardtraderId]
   Galar Sidekicks Premium Collection:
     identifiers:
       tcgplayerProductId: "228978"
+      mcmId: "523075"
+      cardtraderId: "200894"
+    proposed: [mcmId, cardtraderId]
   Orbeetle V Box:
     identifiers:
       tcgplayerProductId: "226137"
@@ -70,6 +76,7 @@ products:
     identifiers:
       tcgplayerProductId: "221748"
       mcmId: "512730"
+      cardtraderId: "149519"
     proposed: [mcmId]
   Vivid Voltage Build & Battle Box Display:
     identifiers:
@@ -88,21 +95,33 @@ products:
   Vivid Voltage Premium Checklane Blister [Appletun]:
     identifiers:
       tcgplayerProductId: "230087"
+      mcmId: "585817"
+    proposed: [mcmId]
   Vivid Voltage Premium Checklane Blister [Chandelure Line]:
     identifiers:
       tcgplayerProductId: "739089"
+      mcmId: "585823"
+    proposed: [mcmId]
   Vivid Voltage Premium Checklane Blister [Luxray Line]:
     identifiers:
       tcgplayerProductId: "739090"
+      mcmId: "585825"
+    proposed: [mcmId]
   Vivid Voltage Premium Checklane Blister [Weezing]:
     identifiers:
       tcgplayerProductId: "230088"
+      mcmId: "585820"
+    proposed: [mcmId]
   Vivid Voltage Single Pack Blister [Grookey]:
     identifiers:
       tcgplayerProductId: "221746"
+      mcmId: "585810"
+    proposed: [mcmId]
   Vivid Voltage Single Pack Blister [Scorbunny]:
     identifiers:
       tcgplayerProductId: "221747"
+      mcmId: "585813"
+    proposed: [mcmId]
   Vivid Voltage Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "653200"

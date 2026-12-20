@@ -15,48 +15,93 @@ products:
   Mythical Pokemon Collection Box [Arceus]:
     identifiers:
       tcgplayerProductId: "121363"
+      mcmId: "289584"
+      cardtraderId: "105704"
+    proposed: [mcmId, cardtraderId]
   Mythical Pokemon Collection Box [Celebi]:
     identifiers:
       tcgplayerProductId: "114525"
+      mcmId: "288913"
+      cardtraderId: "105699"
+    proposed: [mcmId, cardtraderId]
   Mythical Pokemon Collection Box [Darkrai]:
     identifiers:
       tcgplayerProductId: "118342"
+      mcmId: "289040"
+      cardtraderId: "105701"
+    proposed: [mcmId, cardtraderId]
   Mythical Pokemon Collection Box [Genesect]:
     identifiers:
       tcgplayerProductId: "126569"
+      mcmId: "289587"
+      cardtraderId: "105707"
+    proposed: [mcmId, cardtraderId]
   Mythical Pokemon Collection Box [Jirachi]:
     identifiers:
       tcgplayerProductId: "116999"
+      mcmId: "289039"
+      cardtraderId: "105700"
+    proposed: [mcmId, cardtraderId]
   Mythical Pokemon Collection Box [Keldeo]:
     identifiers:
       tcgplayerProductId: "123740"
+      mcmId: "289586"
+      cardtraderId: "105706"
+    proposed: [mcmId, cardtraderId]
   Mythical Pokemon Collection Box [Manaphy]:
     identifiers:
       tcgplayerProductId: "118796"
+      mcmId: "289582"
+      cardtraderId: "105702"
+    proposed: [mcmId, cardtraderId]
   Mythical Pokemon Collection Box [Meloetta]:
     identifiers:
       tcgplayerProductId: "126568"
+      mcmId: "289588"
+      cardtraderId: "105697"
+    proposed: [mcmId, cardtraderId]
   Mythical Pokemon Collection Box [Mew]:
     identifiers:
       tcgplayerProductId: "113774"
+      mcmId: "288300"
+      cardtraderId: "105698"
+    proposed: [mcmId, cardtraderId]
   Mythical Pokemon Collection Box [Shaymin]:
     identifiers:
       tcgplayerProductId: "120114"
+      mcmId: "289583"
+      cardtraderId: "105703"
+    proposed: [mcmId, cardtraderId]
   Mythical Pokemon Collection Box [Victini]:
     identifiers:
       tcgplayerProductId: "123433"
+      mcmId: "289585"
+      cardtraderId: "105705"
+    proposed: [mcmId, cardtraderId]
   Red & Blue Collection [Blastoise EX]:
     identifiers:
       tcgplayerProductId: "118795"
+      mcmId: "289037"
+      cardtraderId: "105696"
+    proposed: [mcmId, cardtraderId]
   Red & Blue Collection [Charizard EX]:
     identifiers:
       tcgplayerProductId: "115598"
+      mcmId: "288958"
+      cardtraderId: "105693"
+    proposed: [mcmId, cardtraderId]
   Red & Blue Collection [Pikachu EX]:
     identifiers:
       tcgplayerProductId: "123432"
+      mcmId: "293296"
+      cardtraderId: "105695"
+    proposed: [mcmId, cardtraderId]
   Red & Blue Collection [Venusaur EX]:
     identifiers:
       tcgplayerProductId: "120700"
+      mcmId: "289038"
+      cardtraderId: "105694"
+    proposed: [mcmId, cardtraderId]
   Super-Premium Collection [Mew & Mewtwo]:
     identifiers:
       tcgplayerProductId: "147223"

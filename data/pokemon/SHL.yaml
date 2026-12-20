@@ -30,6 +30,9 @@ products:
   'Shining Legends Pin Collection: Marshadow':
     identifiers:
       tcgplayerProductId: "155596"
+      mcmId: "314372"
+      cardtraderId: "105782"
+    proposed: [mcmId, cardtraderId]
   'Shining Legends Pin Collection: Mewtwo':
     identifiers:
       tcgplayerProductId: "145848"
@@ -45,6 +48,9 @@ products:
   'Shining Legends Pin Collection: Zoroark':
     identifiers:
       tcgplayerProductId: "154717"
+      mcmId: "311203"
+      cardtraderId: "105778"
+    proposed: [mcmId, cardtraderId]
   Shining Legends Premium Powers Collection:
     identifiers:
       tcgplayerProductId: "209439"
@@ -71,3 +77,6 @@ products:
   'Shining Legends: Shiny Zygarde GX Box':
     identifiers:
       tcgplayerProductId: "169543"
+      mcmId: "358591"
+      cardtraderId: "104719"
+    proposed: [mcmId, cardtraderId]

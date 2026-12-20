@@ -39,6 +39,7 @@ products:
     identifiers:
       tcgplayerProductId: "236265"
       mcmId: "557970"
+      cardtraderId: "155357"
     proposed: [mcmId]
   Chilling Reign Build & Battle Box Display:
     identifiers:
@@ -96,9 +97,15 @@ products:
   Chilling Reign Single Pack Blister [Morpeko]:
     identifiers:
       tcgplayerProductId: "236273"
+      mcmId: "585717"
+      cardtraderId: "158203"
+    proposed: [mcmId, cardtraderId]
   Chilling Reign Single Pack Blister [Phanpy]:
     identifiers:
       tcgplayerProductId: "236272"
+      mcmId: "585718"
+      cardtraderId: "158204"
+    proposed: [mcmId, cardtraderId]
   Chilling Reign Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "657836"

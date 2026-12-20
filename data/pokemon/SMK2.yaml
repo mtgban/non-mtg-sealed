@@ -3,6 +3,8 @@ products:
   'Sun & Moon Trainer Kit: Alolan Sandslash & Alolan Ninetales':
     identifiers:
       tcgplayerProductId: "162111"
+      mcmId: "315505"
+      cardtraderId: "105820"
   'Sun & Moon Trainer Kit: Alolan Sandslash & Alolan Ninetales Display':
     identifiers:
       tcgplayerProductId: "253837"

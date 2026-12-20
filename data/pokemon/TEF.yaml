@@ -30,6 +30,7 @@ products:
     identifiers:
       tcgplayerProductId: "541017"
       mcmId: "750406"
+      cardtraderId: "275778"
     proposed: [mcmId]
   Temporal Forces Booster Pack:
     identifiers:
@@ -44,6 +45,7 @@ products:
     identifiers:
       tcgplayerProductId: "537411"
       mcmId: "750408"
+      cardtraderId: "275776"
     proposed: [mcmId]
   Temporal Forces Build & Battle Box Display:
     identifiers:
@@ -79,6 +81,8 @@ products:
   Temporal Forces Half Booster Box:
     identifiers:
       tcgplayerProductId: "649416"
+      mcmId: "750404"
+      cardtraderId: "289480"
   Temporal Forces Pokemon Center Elite Trainer Box (Exclusive) [Iron Leaves]:
     identifiers:
       tcgplayerProductId: "532853"
@@ -112,9 +116,15 @@ products:
   Temporal Forces Single Pack Blister [Bellibolt]:
     identifiers:
       tcgplayerProductId: "536594"
+      mcmId: "750417"
+      cardtraderId: "275768"
+    proposed: [mcmId, cardtraderId]
   Temporal Forces Single Pack Blister [Carvanha]:
     identifiers:
       tcgplayerProductId: "536284"
+      mcmId: "750418"
+      cardtraderId: "275767"
+    proposed: [mcmId, cardtraderId]
   Temporal Forces Single Pack Blister [Palafin]:
     identifiers:
       tcgplayerProductId: "617012"

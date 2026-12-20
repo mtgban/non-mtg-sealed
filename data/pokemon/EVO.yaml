@@ -3,16 +3,15 @@ products:
   Alola Collection [Lunala]:
     identifiers:
       tcgplayerProductId: "125740"
-      mcmId: "294709"
-    proposed: [mcmId]
+      cardtraderId: "106772"
   Alola Collection [Solgaleo]:
     identifiers:
       tcgplayerProductId: "125739"
-      mcmId: "294708"
-    proposed: [mcmId]
+      cardtraderId: "170300"
   Autumn 2016 Collector Chest:
     identifiers:
       tcgplayerProductId: "169636"
+      mcmId: "605072"
   BREAK Evolution Box [Arcanine]:
     identifiers:
       tcgplayerProductId: "126570"
@@ -46,6 +45,8 @@ products:
   Evolutions Mini Pack:
     identifiers:
       tcgplayerProductId: "686507"
+      mcmId: "564616"
+    proposed: [mcmId]
   Evolutions Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "276600"
@@ -88,12 +89,19 @@ products:
   Mega Beedrill EX Premium Collection:
     identifiers:
       tcgplayerProductId: "125563"
+      mcmId: "293308"
+      cardtraderId: "104718"
+    proposed: [mcmId, cardtraderId]
   Mega Garchomp EX Premium Collection:
     identifiers:
       tcgplayerProductId: "125738"
+      mcmId: "293329"
+      cardtraderId: "104720"
   Mega Salamence EX Premium Collection:
     identifiers:
       tcgplayerProductId: "125737"
+      mcmId: "293330"
+      cardtraderId: "104721"
   Mewtwo EX Box:
     identifiers:
       tcgplayerProductId: "125735"
@@ -121,9 +129,13 @@ products:
   XY - Evolutions 3 Pack Blister [Black Kyurem]:
     identifiers:
       tcgplayerProductId: "224946"
+      mcmId: "586327"
+    proposed: [mcmId]
   XY - Evolutions 3 Pack Blister [Braixen]:
     identifiers:
       tcgplayerProductId: "224945"
+      mcmId: "586328"
+    proposed: [mcmId]
   XY - Evolutions Pin Collection [Mega Blastoise]:
     identifiers:
       tcgplayerProductId: "229351"
@@ -166,6 +178,10 @@ products:
   XY Evolutions Single Pack Blister [Greninja]:
     identifiers:
       tcgplayerProductId: "603422"
+      mcmId: "586325"
+    proposed: [mcmId]
   XY Evolutions Single Pack Blister [Weezing]:
     identifiers:
       tcgplayerProductId: "603423"
+      mcmId: "586326"
+    proposed: [mcmId]

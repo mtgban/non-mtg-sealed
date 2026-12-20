@@ -56,6 +56,9 @@ products:
   Scarlet & Violet Build & Battle Stadium:
     identifiers:
       tcgplayerProductId: "478257"
+      mcmId: "692100"
+      cardtraderId: "237257"
+    proposed: [mcmId, cardtraderId]
   Scarlet & Violet Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "488776"
@@ -87,6 +90,8 @@ products:
   Scarlet & Violet Half Booster Box:
     identifiers:
       tcgplayerProductId: "649407"
+      mcmId: "692093"
+      cardtraderId: "317181"
   Scarlet & Violet Pokemon Center Elite Trainer Box (Exclusive) [Koraidon]:
     identifiers:
       tcgplayerProductId: "478758"
@@ -123,12 +128,18 @@ products:
   Scarlet & Violet Single Pack Blister [Espathra]:
     identifiers:
       tcgplayerProductId: "478766"
+      mcmId: "692408"
+      cardtraderId: "237289"
+    proposed: [mcmId, cardtraderId]
   Scarlet & Violet Single Pack Blister [Set of 2]:
     identifiers:
       tcgplayerProductId: "478767"
   Scarlet & Violet Single Pack Blister [Spidops]:
     identifiers:
       tcgplayerProductId: "478765"
+      mcmId: "692405"
+      cardtraderId: "237287"
+    proposed: [mcmId, cardtraderId]
   Scarlet & Violet Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "600076"

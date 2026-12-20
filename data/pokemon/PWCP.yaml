@@ -3,9 +3,16 @@ products:
   Pikachu World Collection Promo Set:
     identifiers:
       tcgplayerProductId: "161757"
+      mcmId: "577213"
+      cardtraderId: "200812"
   Pikachu World Collection Promo Set (2010):
     identifiers:
       tcgplayerProductId: "215162"
+      mcmId: "576924"
+      cardtraderId: "200810"
   Pikachu World Collection Promo Set (2010) (Green):
     identifiers:
       tcgplayerProductId: "215164"
+      mcmId: "576925"
+      cardtraderId: "200811"
+    proposed: [mcmId, cardtraderId]

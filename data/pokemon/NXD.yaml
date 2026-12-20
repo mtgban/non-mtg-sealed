@@ -15,6 +15,9 @@ products:
   EX Tin [Zekrom]:
     identifiers:
       tcgplayerProductId: "98638"
+      mcmId: "286858"
+      cardtraderId: "104551"
+    proposed: [mcmId, cardtraderId]
   Forces of Nature Collection:
     identifiers:
       tcgplayerProductId: "98639"

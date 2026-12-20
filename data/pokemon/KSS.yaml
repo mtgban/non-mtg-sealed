@@ -12,9 +12,18 @@ products:
   Kalos Starter Deck [Chespin]:
     identifiers:
       tcgplayerProductId: "97716"
+      mcmId: "286614"
+      cardtraderId: "105554"
+    proposed: [mcmId, cardtraderId]
   Kalos Starter Deck [Fennekin]:
     identifiers:
       tcgplayerProductId: "97717"
+      mcmId: "286615"
+      cardtraderId: "105555"
+    proposed: [mcmId, cardtraderId]
   Kalos Starter Deck [Froakie]:
     identifiers:
       tcgplayerProductId: "97718"
+      mcmId: "286616"
+      cardtraderId: "105556"
+    proposed: [mcmId, cardtraderId]

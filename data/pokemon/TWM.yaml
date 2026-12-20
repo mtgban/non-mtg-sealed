@@ -3,6 +3,8 @@ products:
   Twilight Masqueade Half Booster Box:
     identifiers:
       tcgplayerProductId: "649421"
+      mcmId: "761220"
+      cardtraderId: "289479"
   Twilight Masquerade 3 Pack Blister [Revavroom]:
     identifiers:
       tcgplayerProductId: "544172"
@@ -19,6 +21,7 @@ products:
     identifiers:
       tcgplayerProductId: "543846"
       mcmId: "761219"
+      cardtraderId: "289441"
       gamenerdzId: "197550"
     proposed: [mcmId]
   Twilight Masquerade Booster Box Case:
@@ -46,6 +49,7 @@ products:
     identifiers:
       tcgplayerProductId: "544386"
       mcmId: "761222"
+      cardtraderId: "282005"
     proposed: [mcmId]
   Twilight Masquerade Build & Battle Box Display:
     identifiers:
@@ -73,6 +77,7 @@ products:
     identifiers:
       tcgplayerProductId: "543844"
       mcmId: "761230"
+      cardtraderId: "282007"
     proposed: [mcmId]
   Twilight Masquerade Pokemon Center Elite Trainer Box (Exclusive) Case:
     identifiers:
@@ -80,21 +85,32 @@ products:
   Twilight Masquerade Premium Checklane Blister [Horsea]:
     identifiers:
       tcgplayerProductId: "544182"
+      mcmId: "764115"
+      cardtraderId: "315928"
   Twilight Masquerade Premium Checklane Blister [Lokix]:
     identifiers:
       tcgplayerProductId: "617190"
   Twilight Masquerade Premium Checklane Blister [Porygon]:
     identifiers:
       tcgplayerProductId: "544180"
+      mcmId: "764116"
+      cardtraderId: "315929"
+    proposed: [mcmId, cardtraderId]
   Twilight Masquerade Premium Checklane Blister [Steelix]:
     identifiers:
       tcgplayerProductId: "617189"
   Twilight Masquerade Single Pack Blister [Pupitar]:
     identifiers:
       tcgplayerProductId: "544177"
+      mcmId: "761225"
+      cardtraderId: "281996"
+    proposed: [mcmId, cardtraderId]
   Twilight Masquerade Single Pack Blister [Toxel]:
     identifiers:
       tcgplayerProductId: "544179"
+      mcmId: "761226"
+      cardtraderId: "281998"
+    proposed: [mcmId, cardtraderId]
   Twilight Masquerade Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "544170"

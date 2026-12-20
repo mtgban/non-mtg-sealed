@@ -19,6 +19,7 @@ products:
     identifiers:
       tcgplayerProductId: "501257"
       mcmId: "715465"
+      cardtraderId: "248439"
       gamenerdzId: "88821"
     proposed: [mcmId]
   Obsidian Flames Booster Box Case:
@@ -45,6 +46,7 @@ products:
     identifiers:
       tcgplayerProductId: "501268"
       mcmId: "715783"
+      cardtraderId: "248441"
     proposed: [mcmId]
   Obsidian Flames Build & Battle Box Display:
     identifiers:
@@ -52,8 +54,8 @@ products:
   Obsidian Flames Build & Battle Stadium:
     identifiers:
       tcgplayerProductId: "501267"
-      mcmId: "728726"
-      cardtraderId: "258587"
+      mcmId: "715784"
+      cardtraderId: "248444"
     proposed: [mcmId, cardtraderId]
   Obsidian Flames Elite Trainer Box:
     identifiers:
@@ -75,6 +77,8 @@ products:
   Obsidian Flames Half Booster Box:
     identifiers:
       tcgplayerProductId: "734560"
+      mcmId: "715782"
+      cardtraderId: "317174"
   Obsidian Flames Pokemon Center Elite Trainer Box (Exclusive):
     identifiers:
       tcgplayerProductId: "501266"
@@ -87,21 +91,33 @@ products:
   Obsidian Flames Single Blister Pack [Annihilape]:
     identifiers:
       tcgplayerProductId: "557084"
+      mcmId: "715776"
+      cardtraderId: "248449"
+    proposed: [mcmId, cardtraderId]
   Obsidian Flames Single Blister Pack [Houndstone]:
     identifiers:
       tcgplayerProductId: "557086"
   Obsidian Flames Single Blister Pack [Kingambit]:
     identifiers:
       tcgplayerProductId: "557085"
+      mcmId: "715775"
+      cardtraderId: "248448"
+    proposed: [mcmId, cardtraderId]
   Obsidian Flames Single Blister Pack [Revavroom]:
     identifiers:
       tcgplayerProductId: "557087"
   Obsidian Flames Single Pack Blister [Paldean Wooper]:
     identifiers:
       tcgplayerProductId: "512047"
+      mcmId: "720948"
+      cardtraderId: "258531"
+    proposed: [mcmId, cardtraderId]
   Obsidian Flames Single Pack Blister [Pawmi]:
     identifiers:
       tcgplayerProductId: "501262"
+      mcmId: "715774"
+      cardtraderId: "248447"
+    proposed: [mcmId, cardtraderId]
   Obsidian Flames Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "534087"

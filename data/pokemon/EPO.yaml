@@ -57,6 +57,9 @@ products:
   'Starter Figure Boxes: Outstanding Oshawott Box':
     identifiers:
       tcgplayerProductId: "177532"
+      mcmId: "287007"
+      cardtraderId: "104786"
+    proposed: [mcmId, cardtraderId]
   'Starter Figure Boxes: Super Snivy Box':
     identifiers:
       tcgplayerProductId: "177530"
@@ -66,6 +69,9 @@ products:
   'Starter Figure Boxes: Terrific Tepig Box':
     identifiers:
       tcgplayerProductId: "177531"
+      mcmId: "287073"
+      cardtraderId: "104828"
+    proposed: [mcmId, cardtraderId]
   Zekrom Box:
     identifiers:
       tcgplayerProductId: "98622"
