@@ -1,5 +1,8 @@
 code: PC2
 products:
+  Planechase 2012:
+    identifiers:
+      bazaarofmagicId: "9005747"
   Planechase 2012 Deck Chaos Reigns:
     identifiers:
       bazaarofmagicId: "9005748"

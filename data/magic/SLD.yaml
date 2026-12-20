@@ -39,6 +39,9 @@ products:
   Secret Lair Drop Artist Series Sidharth Chaturvedi:
     identifiers:
       bazaarofmagicId: "9078903"
+  Secret Lair Drop Artist Series Sidharth Chaturvedi Foil:
+    identifiers:
+      bazaarofmagicId: "9078904"
   Secret Lair Drop Artist Series Thomas Baxa:
     identifiers:
       bazaarofmagicId: "9068330"
@@ -159,6 +162,9 @@ products:
   Secret Lair Drop Crocodile Jackson's Monstrous Menagerie:
     identifiers:
       bazaarofmagicId: "9073483"
+  Secret Lair Drop Crocodile Jackson's Monstrous Menagerie Etched:
+    identifiers:
+      bazaarofmagicId: "9073482"
   Secret Lair Drop Culture Shocks Bant:
     identifiers:
       bazaarofmagicId: "9065969"
@@ -232,21 +238,34 @@ products:
     identifiers:
       cardtraderId: "374796"
     proposed: [cardtraderId]
+  Secret Lair Drop Felix the Cat Magic Bag of Tricks:
+    identifiers:
+      bazaarofmagicId: "9166063"
   Secret Lair Drop Finally Left Handed Magic Cards:
     identifiers:
       bazaarofmagicId: "9078907"
   Secret Lair Drop Finally Left Handed Magic Cards Foil:
     identifiers:
       bazaarofmagicId: "9078908"
+  Secret Lair Drop Garfield Our Only Thought is to Entertain You:
+    identifiers:
+      bazaarofmagicId: "9166061"
+  Secret Lair Drop God of War Greek:
+    identifiers:
+      bazaarofmagicId: "9146980"
   Secret Lair Drop God of War Norse:
     identifiers:
       gamenerdzId: "337173"
+      bazaarofmagicId: "9146981"
   Secret Lair Drop Happy Yargle Day:
     identifiers:
       bazaarofmagicId: "9053711"
   Secret Lair Drop Happy Yargle Day Foil:
     identifiers:
       bazaarofmagicId: "9053712"
+  Secret Lair Drop Horizon Into the Forbidden West:
+    identifiers:
+      bazaarofmagicId: "9146983"
   Secret Lair Drop Introducing Kaito Shizuki Foil:
     identifiers:
       bazaarofmagicId: "9077109"
@@ -274,6 +293,9 @@ products:
   Secret Lair Drop Math Is For Blockers Foil:
     identifiers:
       bazaarofmagicId: "9068335"
+  Secret Lair Drop More Borderless Planeswalkers:
+    identifiers:
+      bazaarofmagicId: "9088335"
   Secret Lair Drop Mother's Day 2021 Foil:
     identifiers:
       bazaarofmagicId: "9068083"
@@ -322,6 +344,12 @@ products:
   Secret Lair Drop Secret Lair x Brain Dead Staples Rainbow Foil:
     identifiers:
       bazaarofmagicId: "9118770"
+  Secret Lair Drop Secret Lair x Dungeons & Dragons Death is in the Eyes of the Beholder I:
+    identifiers:
+      bazaarofmagicId: "9122514"
+  Secret Lair Drop Secret Lair x Dungeons & Dragons Death is in the Eyes of the Beholder II:
+    identifiers:
+      bazaarofmagicId: "9122515"
   Secret Lair Drop Secret Lair x FINAL FANTASY Game Over Japanese:
     identifiers:
       bazaarofmagicId: "9141771"
@@ -331,6 +359,18 @@ products:
   Secret Lair Drop Secret Lair x Fortnite Landmarks and Locations:
     identifiers:
       bazaarofmagicId: "9078923"
+  Secret Lair Drop Secret Lair x Marvel's Black Panther:
+    identifiers:
+      bazaarofmagicId: "9127564"
+  Secret Lair Drop Secret Lair x Marvel's Black Panther Rainbow Foil:
+    identifiers:
+      bazaarofmagicId: "9127563"
+  Secret Lair Drop Secret Lair x Marvel's Captain America:
+    identifiers:
+      bazaarofmagicId: "9127557"
+  Secret Lair Drop Secret Lair x Marvel's Captain America Rainbow Foil:
+    identifiers:
+      bazaarofmagicId: "9127558"
   Secret Lair Drop Secret Lair x Marvel's Spider-Man Daily Bugle Breaking News:
     identifiers:
       bazaarofmagicId: "9149774"
@@ -361,6 +401,27 @@ products:
   Secret Lair Drop Secret Lair x Monty Python Monty Python and the Holy Grail Vol 2 Foil:
     identifiers:
       bazaarofmagicId: "9118780"
+  Secret Lair Drop Secret Lair x NALAC Nuestra Magia:
+    identifiers:
+      bazaarofmagicId: "9142836"
+  Secret Lair Drop Secret Lair x Sonic the Hedgehog Chasing Adventure:
+    identifiers:
+      bazaarofmagicId: "9145359"
+  Secret Lair Drop Secret Lair x Sonic the Hedgehog Chasing Adventure Rainbow Foil:
+    identifiers:
+      bazaarofmagicId: "9145360"
+  Secret Lair Drop Secret Lair x Sonic the Hedgehog Friends and Foes:
+    identifiers:
+      bazaarofmagicId: "9145352"
+  Secret Lair Drop Secret Lair x Sonic the Hedgehog Friends and Foes Rainbow Foil:
+    identifiers:
+      bazaarofmagicId: "9145356"
+  Secret Lair Drop Secret Lair x Sonic the Hedgehog Turbo Gear:
+    identifiers:
+      bazaarofmagicId: "9145361"
+  Secret Lair Drop Secret Lair x Sonic the Hedgehog Turbo Gear Rainbow Foil:
+    identifiers:
+      bazaarofmagicId: "9145362"
   Secret Lair Drop Seeing Visions:
     identifiers:
       bazaarofmagicId: "9043641"
@@ -382,6 +443,9 @@ products:
   Secret Lair Drop Showcase Kaldheim Part 2 Foil:
     identifiers:
       bazaarofmagicId: "9058713"
+  Secret Lair Drop Showcase Monster Anatomy 101 Etched:
+    identifiers:
+      bazaarofmagicId: "9071212"
   Secret Lair Drop Showcase Neon Dynasty Neon Ink Foil:
     identifiers:
       bazaarofmagicId: "9077114"
@@ -394,6 +458,9 @@ products:
   Secret Lair Drop Showcase Strixhaven Foil:
     identifiers:
       bazaarofmagicId: "9065965"
+  Secret Lair Drop Showcase Thrilling Tales of the Undead Foil:
+    identifiers:
+      bazaarofmagicId: "9071217"
   Secret Lair Drop Special Guest Matt Jukes:
     identifiers:
       bazaarofmagicId: "9078891"
@@ -406,36 +473,81 @@ products:
   Secret Lair Drop Spongebob Squarepants Lands Under the Sea:
     identifiers:
       bazaarofmagicId: "9136447"
+  Secret Lair Drop Stardew Valley Welcome to Stardew Valley:
+    identifiers:
+      bazaarofmagicId: "9167249"
   Secret Lair Drop Teferi's Time Trouble:
     identifiers:
       bazaarofmagicId: "9068338"
   Secret Lair Drop Thalia Beyond the Helvault:
     identifiers:
       bazaarofmagicId: "9046685"
+  Secret Lair Drop The Hobbit He Who Walks Unseen Out of Sight Foil:
+    identifiers:
+      bazaarofmagicId: "9173247"
   Secret Lair Drop The Hobbit Over the Edge of the Wild:
     identifiers:
       bazaarofmagicId: "9173250"
+  Secret Lair Drop The Last of Us Part I:
+    identifiers:
+      bazaarofmagicId: "9146978"
+  Secret Lair Drop The Last of Us Part I Foil:
+    identifiers:
+      bazaarofmagicId: "9149953"
+  Secret Lair Drop The Last of Us Part II:
+    identifiers:
+      bazaarofmagicId: "9146979"
+  Secret Lair Drop The Last of Us Part II Foil:
+    identifiers:
+      bazaarofmagicId: "9149954"
   Secret Lair Drop The Path Not Traveled:
     identifiers:
       bazaarofmagicId: "9051657"
   Secret Lair Drop The Space Beyond the Stars Foil:
     identifiers:
       bazaarofmagicId: "9088570"
+  Secret Lair Drop The Strange Sands Forest:
+    identifiers:
+      bazaarofmagicId: "9131882"
+  Secret Lair Drop The Strange Sands Mountain:
+    identifiers:
+      bazaarofmagicId: "9131884"
   Secret Lair Drop The Strange Sands Plains:
     identifiers:
       bazaarofmagicId: "9131881"
+  Secret Lair Drop The Strange Sands Swamp:
+    identifiers:
+      bazaarofmagicId: "9131883"
   Secret Lair Drop The Unfathomable Crushing Brutality of Basic Lands:
     identifiers:
       bazaarofmagicId: "9058703"
+  Secret Lair Drop Theros Stargazing Vol I Heliod:
+    identifiers:
+      bazaarofmagicId: "9047104"
+  Secret Lair Drop Theros Stargazing Vol II Thassa:
+    identifiers:
+      bazaarofmagicId: "9047105"
+  Secret Lair Drop Theros Stargazing Vol V Nylea:
+    identifiers:
+      bazaarofmagicId: "9047108"
   Secret Lair Drop Time Trouble Two:
     identifiers:
       bazaarofmagicId: "9088556"
   Secret Lair Drop Time Trouble Two Foil:
     identifiers:
       bazaarofmagicId: "9088555"
+  Secret Lair Drop Toby's Journey by Gary Baseman:
+    identifiers:
+      bazaarofmagicId: "9166067"
   Secret Lair Drop Transformers One Shall Stand One Shall Fall:
     identifiers:
       bazaarofmagicId: "9088562"
+  Secret Lair Drop Uncharted:
+    identifiers:
+      bazaarofmagicId: "9146982"
+  Secret Lair Drop Uncharted Foil:
+    identifiers:
+      bazaarofmagicId: "9149952"
   Secret Lair Drop Wizards of the Street Foil:
     identifiers:
       bazaarofmagicId: "9088545"

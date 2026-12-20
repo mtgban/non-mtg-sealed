@@ -23,10 +23,28 @@ products:
   'Avatar: The Last Airbender Play Booster Pack':
     identifiers:
       bazaarofmagicId: "9143309"
+  'Avatar: The Last Airbender Prerelease Pack Aang':
+    identifiers:
+      bazaarofmagicId: "9143433"
+  'Avatar: The Last Airbender Prerelease Pack Azula':
+    identifiers:
+      bazaarofmagicId: "9143435"
+  'Avatar: The Last Airbender Prerelease Pack Katara':
+    identifiers:
+      bazaarofmagicId: "9143434"
+  'Avatar: The Last Airbender Prerelease Pack Toph':
+    identifiers:
+      bazaarofmagicId: "9143437"
+  'Avatar: The Last Airbender Prerelease Pack Zuko':
+    identifiers:
+      bazaarofmagicId: "9143436"
   'Avatar: The Last Airbender Prerelease Packs Set of 5':
     identifiers:
       gamenerdzId: "308696"
       bazaarofmagicId: "9143438"
+  'Avatar: The Last Airbender Scene Box Set of 2':
+    identifiers:
+      bazaarofmagicId: "9143432"
   'Avatar: The Last Airbender Scene Box The Black Sun Invasion':
     identifiers:
       bazaarofmagicId: "9143429"

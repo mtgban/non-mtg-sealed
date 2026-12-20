@@ -1,8 +1,14 @@
 code: SOS
 products:
+  Secrets of Strixhaven 60-Card Theme Deck Eerie:
+    identifiers:
+      bazaarofmagicId: "9151817"
   Secrets of Strixhaven Bundle:
     identifiers:
       bazaarofmagicId: "9151802"
+  Secrets of Strixhaven Codex Bundle:
+    identifiers:
+      bazaarofmagicId: "9151816"
   Secrets of Strixhaven Collector Booster Pack:
     identifiers:
       bazaarofmagicId: "9151803"

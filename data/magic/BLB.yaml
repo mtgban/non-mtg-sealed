@@ -9,3 +9,6 @@ products:
   Bloomburrow Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9110784"
+  Bloomburrow Starter Kit:
+    identifiers:
+      bazaarofmagicId: "9110785"
