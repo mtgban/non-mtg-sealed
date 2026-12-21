@@ -18,3 +18,5 @@
   scraper: gamenerdz_sealed
 - id: bazaarofmagicId
   scraper: bazaarofmagic_sealed
+- id: cardgamecornerId
+  scraper: cardgamecorner_sealed
