@@ -2,7 +2,9 @@ code: BLB
 products:
   Bloomburrow Play Booster Box:
     identifiers:
+      gamenerdzId: "204307"
       bazaarofmagicId: "9110782"
+    proposed: [gamenerdzId]
   Bloomburrow Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9110781"
