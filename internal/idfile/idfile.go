@@ -152,19 +152,6 @@ type Game struct {
 	Review []Review
 }
 
-// Find answers the product holding id under idName, anywhere in the game.
-// Should several hold it, the first by set code then name answers.
-func (g *Game) Find(idName, id string) (setCode, name string, ok bool) {
-	for _, code := range slices.Sorted(maps.Keys(g.Sets)) {
-		for _, n := range slices.Sorted(maps.Keys(g.Sets[code])) {
-			if v, has := g.Sets[code][n].Identifiers[idName]; has && v == id {
-				return code, n, true
-			}
-		}
-	}
-	return "", "", false
-}
-
 // Slug is the form datastore-gen mints a created product's id from:
 // lowercased, each run of characters outside a-z0-9 one "-", trimmed.
 func Slug(name string) string {
