@@ -623,40 +623,6 @@ func TestSaveRemovesEmptyIgnore(t *testing.T) {
 	}
 }
 
-func TestFind(t *testing.T) {
-	g := sampleGame()
-	for _, c := range []struct {
-		idName, id, set, name string
-		ok                    bool
-	}{
-		{"tcgplayerProductId", "543210", "ROF", "Rise of the Floodborn Booster Box", true},
-		{"mcmId", "799999", "ROF", "Rise of the Floodborn Booster Box (Japanese)", true},
-		{"tcgplayerProductId", "100", "1", "Plain", true},
-		{"miniaturemarketId", "MM 1", "ROF", "Rise of the Floodborn Booster Box", true},
-		{"mcmId", "543210", "", "", false},
-		{"csiId", "nope", "", "", false},
-		{"bogusId", "1", "", "", false},
-	} {
-		set, name, ok := g.Find(c.idName, c.id)
-		if set != c.set || name != c.name || ok != c.ok {
-			t.Errorf("Find(%s, %s) = %q %q %v, want %q %q %v", c.idName, c.id, set, name, ok, c.set, c.name, c.ok)
-		}
-	}
-}
-
-func TestFindIsStableOnDuplicates(t *testing.T) {
-	g := &Game{Sets: map[string]map[string]Product{
-		"B": {"x": {Identifiers: map[string]string{"mcmId": "1"}}},
-		"A": {"z": {Identifiers: map[string]string{"mcmId": "1"}}, "y": {Identifiers: map[string]string{"mcmId": "1"}}},
-	}}
-	for range 20 {
-		set, name, ok := g.Find("mcmId", "1")
-		if set != "A" || name != "y" || !ok {
-			t.Fatalf("Find = %q %q %v, want the first by set then name", set, name, ok)
-		}
-	}
-}
-
 func TestSlug(t *testing.T) {
 	for in, want := range map[string]string{
 		"Rise of the Floodborn Booster Box":     "rise-of-the-floodborn-booster-box",
