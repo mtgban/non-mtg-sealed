@@ -281,7 +281,8 @@ products:
       cardtraderId: "296435"
       gamenerdzId: "244806"
       bazaarofmagicId: "9124184"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      cardgamecornerId: "154167"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
   Charizard ex Super-Premium Collection Case:
     identifiers:
       tcgplayerProductId: "649295"
@@ -503,7 +504,8 @@ products:
       cardtraderId: "327133"
       gamenerdzId: "307802"
       bazaarofmagicId: "9140236"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      cardgamecornerId: "181795"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
   Cyrus Premium Tournament Collection Box:
     identifiers:
       tcgplayerProductId: "477286"
@@ -559,7 +561,8 @@ products:
       tcgplayerProductId: "504250"
       mcmId: "720135"
       cardtraderId: "288016"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "122282"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]
   Deluxe Battle Deck [Miraidon ex]:
     identifiers:
       tcgplayerProductId: "564145"
@@ -577,13 +580,15 @@ products:
       tcgplayerProductId: "504252"
       mcmId: "720136"
       cardtraderId: "288018"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "122296"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]
   Deluxe Battle Deck [Zapdos ex]:
     identifiers:
       tcgplayerProductId: "539428"
       mcmId: "749929"
       cardtraderId: "288020"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "139364"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]
   'Deluxe Battle Deck: Miraidon ex/Koraidon ex  [Set of 2]':
     identifiers:
       tcgplayerProductId: "564248"
@@ -1062,7 +1067,8 @@ products:
       tcgplayerProductId: "639828"
       mcmId: "829738"
       cardtraderId: "336857"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "203728"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]
   Holiday Calendar 2025 Case:
     identifiers:
       tcgplayerProductId: "639830"
@@ -1763,7 +1769,8 @@ products:
       mcmId: "848362"
       cardtraderId: "352974"
       csiId: "425003"
-    proposed: [mcmId, cardtraderId, csiId]
+      cardgamecornerId: "211661"
+    proposed: [mcmId, cardtraderId, csiId, cardgamecornerId]
   Mega Zygarde ex Premium Collection:
     identifiers:
       tcgplayerProductId: "682939"
@@ -2784,7 +2791,8 @@ products:
       mcmId: "782517"
       cardtraderId: "296437"
       bazaarofmagicId: "9124180"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      cardgamecornerId: "154392"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
   Terapagos ex Ultra-Premium Collection Case:
     identifiers:
       tcgplayerProductId: "696827"
@@ -2883,7 +2891,8 @@ products:
       mcmId: "584310"
       cardtraderId: "311230"
       bazaarofmagicId: "9071159"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      cardgamecornerId: "79865"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
   V Battle Deck [Deoxys V]:
     identifiers:
       tcgplayerProductId: "280857"
@@ -2906,7 +2915,8 @@ products:
       tcgplayerProductId: "245733"
       mcmId: "573188"
       cardtraderId: "311234"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "79868"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]
   V Battle Deck [Rayquaza V]:
     identifiers:
       tcgplayerProductId: "245732"
@@ -3205,7 +3215,8 @@ products:
       tcgplayerProductId: "527674"
       mcmId: "723924"
       cardtraderId: "288007"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "126751"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]
   ex Battle Deck [Lucario ex]:
     identifiers:
       tcgplayerProductId: "484382"
@@ -3238,10 +3249,12 @@ products:
       tcgplayerProductId: "497841"
       mcmId: "709544"
       cardtraderId: "288009"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "107266"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]
   ex Battle Deck [Victini ex]:
     identifiers:
       tcgplayerProductId: "557326"
       mcmId: "767570"
       cardtraderId: "288025"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "163651"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]

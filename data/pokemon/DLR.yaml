@@ -13,7 +13,8 @@ products:
       mcmId: "903956"
       cardtraderId: "408224"
       bazaarofmagicId: "9168878"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      cardgamecornerId: "232124"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
   Delta Reign Booster Box Case:
     identifiers:
       tcgplayerProductId: "712096"

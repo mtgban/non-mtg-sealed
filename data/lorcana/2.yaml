@@ -82,4 +82,5 @@ products:
       cardtraderId: "262792"
       gamenerdzId: "175220"
       bazaarofmagicId: "9096088"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "130456"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]

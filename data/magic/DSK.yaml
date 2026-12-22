@@ -10,6 +10,10 @@ products:
     identifiers:
       gamenerdzId: "244173"
       bazaarofmagicId: "9116754"
+  'Duskmourn: House of Horror Play Booster Pack':
+    identifiers:
+      bazaarofmagicId: "9116753"
+    proposed: [bazaarofmagicId]
   'Duskmourn: House of Horror Prerelease Pack':
     identifiers:
       bazaarofmagicId: "9116755"

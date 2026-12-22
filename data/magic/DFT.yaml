@@ -9,6 +9,8 @@ products:
   Aetherdrift Collector Booster Pack:
     identifiers:
       bazaarofmagicId: "9128133"
+      cardgamecornerId: "162387"
+    proposed: [cardgamecornerId]
   Aetherdrift Finish Line Bundle:
     identifiers:
       bazaarofmagicId: "9128132"

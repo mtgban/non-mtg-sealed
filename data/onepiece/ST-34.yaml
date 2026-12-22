@@ -7,7 +7,8 @@ products:
       cardtraderId: "400456"
       miniaturemarketId: "019cbf3b931073eeb6761d2edd8318f8"
       bazaarofmagicId: "9150542"
-    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
+      cardgamecornerId: "220361"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, cardgamecornerId]
   'Starter Deck 34: PURPLE Charlotte Katakuri Display':
     identifiers:
       tcgplayerProductId: "704892"

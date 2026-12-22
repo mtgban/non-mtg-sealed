@@ -3,6 +3,8 @@ products:
   Doctor Who Commander Deck Blast From the Past:
     identifiers:
       bazaarofmagicId: "9091440"
+      cardgamecornerId: "28935"
+    proposed: [cardgamecornerId]
   Doctor Who Commander Deck Masters of Evil:
     identifiers:
       bazaarofmagicId: "9091439"

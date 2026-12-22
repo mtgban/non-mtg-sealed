@@ -21,7 +21,8 @@ products:
       mcmId: "715465"
       cardtraderId: "248439"
       gamenerdzId: "88821"
-    proposed: [mcmId]
+      cardgamecornerId: "92397"
+    proposed: [mcmId, cardgamecornerId]
   Obsidian Flames Booster Box Case:
     identifiers:
       tcgplayerProductId: "501258"

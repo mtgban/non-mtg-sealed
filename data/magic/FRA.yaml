@@ -3,6 +3,8 @@ products:
   Reality Fracture Bundle:
     identifiers:
       bazaarofmagicId: "9159012"
+      cardgamecornerId: "221675"
+    proposed: [cardgamecornerId]
   Reality Fracture Collector Booster Box:
     identifiers:
       gamenerdzId: "353735"
@@ -14,6 +16,8 @@ products:
   Reality Fracture Draft Night:
     identifiers:
       bazaarofmagicId: "9159016"
+      cardgamecornerId: "221669"
+    proposed: [cardgamecornerId]
   Reality Fracture Play Booster Box:
     identifiers:
       bazaarofmagicId: "9159011"

@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "509131"
       mcmId: "722646"
       cardtraderId: "273557"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "119278"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]
   2-Player Starter Set Display:
     identifiers:
       tcgplayerProductId: "514022"

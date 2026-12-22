@@ -35,3 +35,5 @@ products:
   Final Fantasy Starter Kit:
     identifiers:
       bazaarofmagicId: "9132445"
+      cardgamecornerId: "167317"
+    proposed: [cardgamecornerId]

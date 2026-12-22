@@ -12,6 +12,10 @@ products:
   Zendikar Rising Draft Booster Box:
     identifiers:
       bazaarofmagicId: "9048592"
+  Zendikar Rising Draft Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9048590"
+    proposed: [bazaarofmagicId]
   Zendikar Rising Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9048604"

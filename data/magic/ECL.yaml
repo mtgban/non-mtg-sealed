@@ -9,6 +9,8 @@ products:
   Lorwyn Eclipsed Bundle:
     identifiers:
       bazaarofmagicId: "9145791"
+      cardgamecornerId: "206214"
+    proposed: [cardgamecornerId]
   Lorwyn Eclipsed Collector Booster Box:
     identifiers:
       gamenerdzId: "330807"
@@ -19,6 +21,8 @@ products:
   Lorwyn Eclipsed Play Booster Box:
     identifiers:
       bazaarofmagicId: "9145799"
+      cardgamecornerId: "206231"
+    proposed: [cardgamecornerId]
   Lorwyn Eclipsed Play Booster Pack:
     identifiers:
       gamenerdzId: "346590"

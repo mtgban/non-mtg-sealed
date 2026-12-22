@@ -6,7 +6,8 @@ products:
       mcmId: "860578"
       cardtraderId: "359473"
       bazaarofmagicId: "9149923"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      cardgamecornerId: "218962"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
   Ascended Heroes Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "681339"

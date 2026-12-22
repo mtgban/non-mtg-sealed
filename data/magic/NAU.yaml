@@ -3,19 +3,32 @@ products:
   'Nauctis: The Sunken Realm Booster Box':
     identifiers:
       bazaarofmagicId: "9167223"
+      cardgamecornerId: "236340"
+    proposed: [cardgamecornerId]
   'Nauctis: The Sunken Realm Booster Pack':
     identifiers:
       bazaarofmagicId: "9167222"
   'Nauctis: The Sunken Realm Bundle':
     identifiers:
+      gamenerdzId: "376306"
       bazaarofmagicId: "9167206"
+      cardgamecornerId: "236341"
+    proposed: [gamenerdzId, cardgamecornerId]
   'Nauctis: The Sunken Realm Collector Booster Box':
     identifiers:
       gamenerdzId: "376301"
       bazaarofmagicId: "9167208"
+      cardgamecornerId: "236338"
+    proposed: [cardgamecornerId]
   'Nauctis: The Sunken Realm Collector Booster Pack':
     identifiers:
       bazaarofmagicId: "9167207"
   'Nauctis: The Sunken Realm Draft Night':
     identifiers:
       bazaarofmagicId: "9167219"
+      cardgamecornerId: "236344"
+    proposed: [cardgamecornerId]
+  'Nauctis: The Sunken Realm Secret Lair Bundle':
+    identifiers:
+      cardgamecornerId: "236362"
+    proposed: [cardgamecornerId]

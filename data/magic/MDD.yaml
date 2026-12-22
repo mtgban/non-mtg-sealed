@@ -6,6 +6,8 @@ products:
   'Marvel: Darkhold Destiny Booster Box':
     identifiers:
       bazaarofmagicId: "9172273"
+      cardgamecornerId: "231994"
+    proposed: [cardgamecornerId]
   'Marvel: Darkhold Destiny Booster Pack':
     identifiers:
       bazaarofmagicId: "9172272"

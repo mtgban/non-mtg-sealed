@@ -4,9 +4,17 @@ products:
     identifiers:
       gamenerdzId: "364645"
       bazaarofmagicId: "9166851"
+      cardgamecornerId: "229547"
+    proposed: [cardgamecornerId]
   Star Trek Bundle:
     identifiers:
       bazaarofmagicId: "9166844"
+      cardgamecornerId: "229532"
+    proposed: [cardgamecornerId]
+  Star Trek Collector Booster Box:
+    identifiers:
+      cardgamecornerId: "229538"
+    proposed: [cardgamecornerId]
   Star Trek Collector Booster Pack:
     identifiers:
       bazaarofmagicId: "9166847"
@@ -14,9 +22,13 @@ products:
     identifiers:
       gamenerdzId: "364651"
       bazaarofmagicId: "9166849"
+      cardgamecornerId: "229541"
+    proposed: [cardgamecornerId]
   Star Trek Play Booster Box:
     identifiers:
       bazaarofmagicId: "9166855"
+      cardgamecornerId: "229531"
+    proposed: [cardgamecornerId]
   Star Trek Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9166854"

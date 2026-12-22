@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "637643"
       mcmId: "834874"
       cardtraderId: "344074"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "175073"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]
   Doom of Dimensions Booster Box [1st Edition] Mini Box (Retail Exclusive):
     identifiers:
       tcgplayerProductId: "656636"
@@ -14,7 +15,8 @@ products:
       tcgplayerProductId: "637642"
       mcmId: "834873"
       cardtraderId: "344075"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "211879"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]
   Doom of Dimensions Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "680959"

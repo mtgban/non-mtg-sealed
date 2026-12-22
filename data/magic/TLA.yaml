@@ -3,9 +3,13 @@ products:
   'Avatar: The Last Airbender Beginner Box':
     identifiers:
       bazaarofmagicId: "9143426"
+      cardgamecornerId: "206170"
+    proposed: [cardgamecornerId]
   'Avatar: The Last Airbender Bundle':
     identifiers:
       bazaarofmagicId: "9143304"
+      cardgamecornerId: "203290"
+    proposed: [cardgamecornerId]
   'Avatar: The Last Airbender Collector Booster Box':
     identifiers:
       gamenerdzId: "308693"
@@ -23,6 +27,8 @@ products:
   'Avatar: The Last Airbender Play Booster Pack':
     identifiers:
       bazaarofmagicId: "9143309"
+      cardgamecornerId: "209256"
+    proposed: [cardgamecornerId]
   'Avatar: The Last Airbender Prerelease Pack Aang':
     identifiers:
       bazaarofmagicId: "9143433"
@@ -48,3 +54,5 @@ products:
   'Avatar: The Last Airbender Scene Box The Black Sun Invasion':
     identifiers:
       bazaarofmagicId: "9143429"
+      cardgamecornerId: "206172"
+    proposed: [cardgamecornerId]

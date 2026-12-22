@@ -40,7 +40,7 @@
   "GD02": {
     "Dual Impact Booster Box": {"tcgplayerProductId": "650748", "mcmId": "908779", "cardtraderId": "353541", "miniaturemarketId": "735681c52dbe2b9e14893e3faed8a309", "bazaarofmagicId": "9142025"},
     "Dual Impact Booster Box Case": {"tcgplayerProductId": "650749", "mcmId": "909660", "cardtraderId": "366665"},
-    "Dual Impact Booster Pack": {"tcgplayerProductId": "650747", "mcmId": "908772", "cardtraderId": "353542", "bazaarofmagicId": "9142026"}
+    "Dual Impact Booster Pack": {"tcgplayerProductId": "650747", "mcmId": "908772", "cardtraderId": "353542", "miniaturemarketId": "b3c922337774ba33ea5377f789b78f48", "bazaarofmagicId": "9142026"}
   },
   "GD03": {
     "Steel Requiem Booster Box": {"tcgplayerProductId": "662114", "mcmId": "908780", "cardtraderId": "359467", "miniaturemarketId": "77d33ac915b68bf8e8357f4ff58b75b2", "bazaarofmagicId": "9151844"},
@@ -114,15 +114,15 @@
     "Starter Deck 10: Generation Pulse": {"tcgplayerProductId": "693099", "mcmId": "908758", "cardtraderId": "376097"}
   },
   "ST11": {
-    "Starter Deck 11: Aquatic Assault": {"tcgplayerProductId": "710628", "mcmId": "908759", "cardtraderId": "376098", "bazaarofmagicId": "9172523"}
+    "Starter Deck 11: Aquatic Assault": {"tcgplayerProductId": "710628", "mcmId": "908759", "cardtraderId": "376098", "miniaturemarketId": "019f00849766737d991c3ede32e0207a", "bazaarofmagicId": "9172523"}
   },
   "ST12": {
-    "Starter Deck 12: Raging Onslaught": {"tcgplayerProductId": "710634", "mcmId": "908760", "cardtraderId": "376099", "bazaarofmagicId": "9172526"}
+    "Starter Deck 12: Raging Onslaught": {"tcgplayerProductId": "710634", "mcmId": "908760", "cardtraderId": "376099", "miniaturemarketId": "019f0084a19b7036be2aa2f4b1480d97", "bazaarofmagicId": "9172526"}
   },
   "ST13": {
-    "Starter Deck 13: Silent Barrage": {"tcgplayerProductId": "710638", "mcmId": "908761", "cardtraderId": "376100", "bazaarofmagicId": "9172525"}
+    "Starter Deck 13: Silent Barrage": {"tcgplayerProductId": "710638", "mcmId": "908761", "cardtraderId": "376100", "miniaturemarketId": "019f0084b1c370b18271a7d47c498879", "bazaarofmagicId": "9172525"}
   },
   "ST14": {
-    "Starter Deck 14: Heavy Dominion": {"tcgplayerProductId": "710643", "mcmId": "908762", "cardtraderId": "376101", "bazaarofmagicId": "9172524"}
+    "Starter Deck 14: Heavy Dominion": {"tcgplayerProductId": "710643", "mcmId": "908762", "cardtraderId": "376101", "miniaturemarketId": "019f0084c20a710ea57620741f59517d", "bazaarofmagicId": "9172524"}
   }
 }

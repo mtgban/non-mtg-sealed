@@ -5,8 +5,9 @@ products:
       tcgplayerProductId: "710634"
       mcmId: "908760"
       cardtraderId: "376099"
+      miniaturemarketId: "019f0084a19b7036be2aa2f4b1480d97"
       bazaarofmagicId: "9172526"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   'Starter Deck 12: Raging Onslaught Display':
     identifiers:
       tcgplayerProductId: "710635"

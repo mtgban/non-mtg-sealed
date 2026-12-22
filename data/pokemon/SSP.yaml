@@ -22,7 +22,8 @@ products:
       cardtraderId: "299916"
       gamenerdzId: "245954"
       bazaarofmagicId: "9124161"
-    proposed: [mcmId, bazaarofmagicId]
+      cardgamecornerId: "151678"
+    proposed: [mcmId, bazaarofmagicId, cardgamecornerId]
   Surging Sparks Booster Box Case:
     identifiers:
       tcgplayerProductId: "580708"
@@ -50,7 +51,8 @@ products:
       cardtraderId: "299915"
       gamenerdzId: "269287"
       bazaarofmagicId: "9124160"
-    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
+      cardgamecornerId: "151686"
+    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId, cardgamecornerId]
   Surging Sparks Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "565605"

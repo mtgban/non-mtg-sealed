@@ -7,7 +7,8 @@ products:
       cardtraderId: "400457"
       miniaturemarketId: "019cbf3b9cb3716ba27a9d4fd4b0ac5e"
       bazaarofmagicId: "9150543"
-    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
+      cardgamecornerId: "220367"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, cardgamecornerId]
   'Starter Deck 35: RED/BLACK Sabo Display':
     identifiers:
       tcgplayerProductId: "704895"

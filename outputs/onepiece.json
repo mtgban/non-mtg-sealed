@@ -136,8 +136,8 @@
     "Premium Card Collection -Best Selection Vol. 6-": {"tcgplayerProductId": "694874", "mcmId": "897457", "cardtraderId": "374940", "csiId": "445082"},
     "Premium Card Collection -Flame-Flame Fruit Coliseum Edition-": {"tcgplayerProductId": "717026", "mcmId": "906853", "cardtraderId": "402310"},
     "Premium Card Collection -Leader Collection-": {"tcgplayerProductId": "566951", "mcmId": "787251", "cardtraderId": "295852"},
-    "Premium Card Collection -Live Action Edition Vol.2 Baroque Works-": {"tcgplayerProductId": "690659", "mcmId": "912144", "cardtraderId": "388155"},
-    "Premium Card Collection -Live Action Edition Vol.2 Straw Hat Crew-": {"tcgplayerProductId": "690658", "mcmId": "912142", "cardtraderId": "388163"},
+    "Premium Card Collection -Live Action Edition Vol.2 Baroque Works-": {"tcgplayerProductId": "690659", "mcmId": "912144", "cardtraderId": "388155", "cardgamecornerId": "230863"},
+    "Premium Card Collection -Live Action Edition Vol.2 Straw Hat Crew-": {"tcgplayerProductId": "690658", "mcmId": "912142", "cardtraderId": "388163", "cardgamecornerId": "230858"},
     "Premium Card Collection -Live Action Edition-": {"tcgplayerProductId": "527128", "mcmId": "750523", "cardtraderId": "272156", "csiId": "446073"},
     "Premium Card Collection -ONE PIECE FILM RED Edition-": {"tcgplayerProductId": "504466", "mcmId": "703017", "cardtraderId": "265130"},
     "Premium Card Collection -Uta-": {"tcgplayerProductId": "538837", "mcmId": "756232", "cardtraderId": "266510"},
@@ -379,7 +379,7 @@
     "The Time of Battle - Release Event Pack": {"tcgplayerProductId": "697491", "mcmId": "891442", "cardtraderId": "395161"}
   },
   "OP17": {
-    "Double Pack Set Vol. 12": {"tcgplayerProductId": "704757", "mcmId": "875688", "cardtraderId": "399837", "bazaarofmagicId": "9170380"},
+    "Double Pack Set Vol. 12": {"tcgplayerProductId": "704757", "mcmId": "875688", "cardtraderId": "399837", "bazaarofmagicId": "9170380", "cardgamecornerId": "220362"},
     "Double Pack Set Vol. 12 Display": {"tcgplayerProductId": "704878", "cardtraderId": "414579"},
     "Special DON!! Card Pack DP-12": {"tcgplayerProductId": "737871", "mcmId": "910986", "cardtraderId": "406114"},
     "The World's Strongest Warriors Booster Box": {"tcgplayerProductId": "704752", "mcmId": "873067", "cardtraderId": "399833", "miniaturemarketId": "019cd43fbfde736bbaff8ff98f15648a", "gamenerdzId": "346674", "bazaarofmagicId": "9170165"},
@@ -394,7 +394,7 @@
     "Double Pack Set Vol. 13": {"tcgplayerProductId": "712907", "mcmId": "923827", "cardtraderId": "415848", "miniaturemarketId": "019ffbf3dcc873ff965e94103555259c"},
     "The Dominance of God Booster Box": {"tcgplayerProductId": "712901", "mcmId": "910146", "cardtraderId": "406520", "miniaturemarketId": "019ffbf3fb14706c9db6add1c97416ab", "bazaarofmagicId": "9175849"},
     "The Dominance of God Booster Box Case": {"tcgplayerProductId": "712902", "mcmId": "910145", "cardtraderId": "406594"},
-    "The Dominance of God Booster Pack": {"tcgplayerProductId": "712904", "mcmId": "910147", "cardtraderId": "406522", "miniaturemarketId": "019ffbf411d9703d8fd66dd516bf203c"},
+    "The Dominance of God Booster Pack": {"tcgplayerProductId": "712904", "mcmId": "910147", "cardtraderId": "406522", "miniaturemarketId": "019ffbf411d9703d8fd66dd516bf203c", "bazaarofmagicId": "9175850"},
     "The Dominance of God Sleeved Booster Pack": {"tcgplayerProductId": "712903", "cardtraderId": "415849"}
   },
   "OP19": {
@@ -532,13 +532,13 @@
     "Starter Deck 32: GREEN Roronoa Zoro": {"tcgplayerProductId": "704889", "mcmId": "897428", "cardtraderId": "400454", "miniaturemarketId": "019cbf3b8052734085ac9d8d0a4ead87"}
   },
   "ST-33": {
-    "Starter Deck 33: BLUE Kuzan": {"tcgplayerProductId": "704890", "mcmId": "897430", "cardtraderId": "400455", "miniaturemarketId": "019cbf3b8983707cbfdc806d580f92a2", "bazaarofmagicId": "9150541"}
+    "Starter Deck 33: BLUE Kuzan": {"tcgplayerProductId": "704890", "mcmId": "897430", "cardtraderId": "400455", "miniaturemarketId": "019cbf3b8983707cbfdc806d580f92a2", "bazaarofmagicId": "9150541", "cardgamecornerId": "220364"}
   },
   "ST-34": {
-    "Starter Deck 34: PURPLE Charlotte Katakuri": {"tcgplayerProductId": "704893", "mcmId": "897432", "cardtraderId": "400456", "miniaturemarketId": "019cbf3b931073eeb6761d2edd8318f8", "bazaarofmagicId": "9150542"}
+    "Starter Deck 34: PURPLE Charlotte Katakuri": {"tcgplayerProductId": "704893", "mcmId": "897432", "cardtraderId": "400456", "miniaturemarketId": "019cbf3b931073eeb6761d2edd8318f8", "bazaarofmagicId": "9150542", "cardgamecornerId": "220361"}
   },
   "ST-35": {
-    "Starter Deck 35: RED/BLACK Sabo": {"tcgplayerProductId": "704894", "mcmId": "897434", "cardtraderId": "400457", "miniaturemarketId": "019cbf3b9cb3716ba27a9d4fd4b0ac5e", "bazaarofmagicId": "9150543"}
+    "Starter Deck 35: RED/BLACK Sabo": {"tcgplayerProductId": "704894", "mcmId": "897434", "cardtraderId": "400457", "miniaturemarketId": "019cbf3b9cb3716ba27a9d4fd4b0ac5e", "bazaarofmagicId": "9150543", "cardgamecornerId": "220367"}
   },
   "ST-36": {
     "Starter Deck 36: YELLOW Eustass\"Captain\"Kid": {"tcgplayerProductId": "704897", "mcmId": "897435", "cardtraderId": "400458", "miniaturemarketId": "019cbf3ba52470a88308a1f68cf0ad58", "bazaarofmagicId": "9150544"}

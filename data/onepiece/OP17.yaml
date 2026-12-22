@@ -6,7 +6,8 @@ products:
       mcmId: "875688"
       cardtraderId: "399837"
       bazaarofmagicId: "9170380"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      cardgamecornerId: "220362"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
   Double Pack Set Vol. 12 Display:
     identifiers:
       tcgplayerProductId: "704878"

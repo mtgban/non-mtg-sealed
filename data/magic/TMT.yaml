@@ -3,6 +3,8 @@ products:
   Teenage Mutant Ninja Turtles Bundle:
     identifiers:
       bazaarofmagicId: "9145913"
+      cardgamecornerId: "206720"
+    proposed: [cardgamecornerId]
   Teenage Mutant Ninja Turtles Collector Booster Box:
     identifiers:
       gamenerdzId: "330767"
@@ -13,6 +15,8 @@ products:
   Teenage Mutant Ninja Turtles Draft Night:
     identifiers:
       bazaarofmagicId: "9145922"
+      cardgamecornerId: "216335"
+    proposed: [cardgamecornerId]
   Teenage Mutant Ninja Turtles Pizza Bundle:
     identifiers:
       bazaarofmagicId: "9145936"
@@ -20,6 +24,8 @@ products:
     identifiers:
       gamenerdzId: "330765"
       bazaarofmagicId: "9145929"
+      cardgamecornerId: "206754"
+    proposed: [cardgamecornerId]
   Teenage Mutant Ninja Turtles Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9145924"
@@ -48,3 +54,5 @@ products:
   Teenage Mutant Ninja Turtles Turtle Team-Up:
     identifiers:
       bazaarofmagicId: "9145939"
+      cardgamecornerId: "216334"
+    proposed: [cardgamecornerId]

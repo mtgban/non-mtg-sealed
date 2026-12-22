@@ -1,0 +1,6 @@
+code: MBC
+products:
+  Mystery Booster Commander Edition Booster Pack:
+    identifiers:
+      bazaarofmagicId: "9176525"
+    proposed: [bazaarofmagicId]

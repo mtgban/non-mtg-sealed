@@ -11,6 +11,8 @@ products:
     identifiers:
       gamenerdzId: "376313"
       bazaarofmagicId: "9167212"
+      cardgamecornerId: "236350"
+    proposed: [cardgamecornerId]
   'Nauctis: The Sunken Realm Commander Deck Merfolk Regiment Premium Edition':
     identifiers:
       bazaarofmagicId: "9175685"
@@ -18,6 +20,8 @@ products:
     identifiers:
       gamenerdzId: "376314"
       bazaarofmagicId: "9167213"
+      cardgamecornerId: "236349"
+    proposed: [cardgamecornerId]
   'Nauctis: The Sunken Realm Commander Deck Seal the Deal Premium Edition':
     identifiers:
       bazaarofmagicId: "9175683"
@@ -25,6 +29,8 @@ products:
     identifiers:
       gamenerdzId: "376315"
       bazaarofmagicId: "9167210"
+      cardgamecornerId: "236366"
+    proposed: [cardgamecornerId]
   'Nauctis: The Sunken Realm Commander Deck Terrors of the Abyss Premium Edition':
     identifiers:
       bazaarofmagicId: "9175684"

@@ -5,8 +5,9 @@ products:
       tcgplayerProductId: "710643"
       mcmId: "908762"
       cardtraderId: "376101"
+      miniaturemarketId: "019f0084c20a710ea57620741f59517d"
       bazaarofmagicId: "9172524"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   'Starter Deck 14: Heavy Dominion Display':
     identifiers:
       tcgplayerProductId: "710644"

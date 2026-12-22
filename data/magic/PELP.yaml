@@ -1,0 +1,10 @@
+code: PELP
+products:
+  Euro Lands Blue Pack:
+    identifiers:
+      cardgamecornerId: "147074"
+    proposed: [cardgamecornerId]
+  Euro Lands Purple Pack:
+    identifiers:
+      cardgamecornerId: "147075"
+    proposed: [cardgamecornerId]

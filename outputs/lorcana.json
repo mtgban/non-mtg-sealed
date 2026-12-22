@@ -20,8 +20,8 @@
     "Disney Lorcana: Whispers in the Well Booster Pack": {"tcgplayerProductId": "652701", "mcmId": "852848", "cardtraderId": "352663", "scgId": "SLD-LOR-PCK-010-EN", "bazaarofmagicId": "9145546"},
     "Disney Lorcana: Whispers in the Well Illumineer's Trove": {"tcgplayerProductId": "652709", "mcmId": "852857", "cardtraderId": "352721", "scgId": "SLD-LOR-TRV-010-EN", "bazaarofmagicId": "9145554"},
     "Disney Lorcana: Whispers in the Well Sleeved Booster Pack": {"tcgplayerProductId": "652705", "mcmId": "852849", "cardtraderId": "352664", "bazaarofmagicId": "9145558"},
-    "Disney Lorcana: Whispers in the Well Starter Deck (Amber & Emerald)": {"tcgplayerProductId": "652707", "mcmId": "852854", "cardtraderId": "352718", "csiId": "425260", "scgId": "SLD-LOR-INT-010-AMBEREMERALD", "bazaarofmagicId": "9145560"},
-    "Disney Lorcana: Whispers in the Well Starter Deck (Sapphire & Steel)": {"tcgplayerProductId": "652706", "mcmId": "852853", "cardtraderId": "352719", "scgId": "SLD-LOR-INT-010-SAPPHIRESTEEL", "bazaarofmagicId": "9145559"},
+    "Disney Lorcana: Whispers in the Well Starter Deck (Amber & Emerald)": {"tcgplayerProductId": "652707", "mcmId": "852854", "cardtraderId": "352718", "csiId": "425260", "scgId": "SLD-LOR-INT-010-AMBEREMERALD", "bazaarofmagicId": "9145560", "cardgamecornerId": "206262"},
+    "Disney Lorcana: Whispers in the Well Starter Deck (Sapphire & Steel)": {"tcgplayerProductId": "652706", "mcmId": "852853", "cardtraderId": "352719", "scgId": "SLD-LOR-INT-010-SAPPHIRESTEEL", "bazaarofmagicId": "9145559", "cardgamecornerId": "206255"},
     "Disney Lorcana: Whispers in the Well Starter Deck Display": {"tcgplayerProductId": "652708", "mcmId": "852856", "cardtraderId": "352720"},
     "Disney Lorcana: Whispers in the Well Starter Deck [Set of 2]": {"tcgplayerProductId": "655174", "mcmId": "852855", "gamenerdzId": "329083", "bazaarofmagicId": "9145561"}
   },
@@ -82,7 +82,7 @@
     "Disney Lorcana: Rise of the Floodborn Starter Deck (Amber & Sapphire)": {"tcgplayerProductId": "516290", "mcmId": "737373", "cardtraderId": "262791", "scgId": "SLD-LOR-INT-002-AMBERSAPPHIRE"},
     "Disney Lorcana: Rise of the Floodborn Starter Deck (Amethyst & Steel)": {"tcgplayerProductId": "516293", "mcmId": "737374", "cardtraderId": "262790", "scgId": "SLD-LOR-INT-002-AMETHYSTSTEEL", "bazaarofmagicId": "9096090"},
     "Disney Lorcana: Rise of the Floodborn Starter Deck Display": {"tcgplayerProductId": "518643", "mcmId": "737364", "cardtraderId": "264875"},
-    "Disney Lorcana: Rise of the Floodborn Starter Deck [Set of 2]": {"tcgplayerProductId": "518862", "mcmId": "737370", "cardtraderId": "262792", "gamenerdzId": "175220", "bazaarofmagicId": "9096088"}
+    "Disney Lorcana: Rise of the Floodborn Starter Deck [Set of 2]": {"tcgplayerProductId": "518862", "mcmId": "737370", "cardtraderId": "262792", "gamenerdzId": "175220", "bazaarofmagicId": "9096088", "cardgamecornerId": "130456"}
   },
   "3": {
     "Disney Lorcana: Into the Inklands Booster Box": {"tcgplayerProductId": "531521", "mcmId": "748253", "cardtraderId": "272384", "scgId": "SLD-LOR-BBX-003-EN", "gamenerdzId": "181087", "bazaarofmagicId": "9103759"},
@@ -120,7 +120,7 @@
     "Disney Lorcana: Shimmering Skies Starter Deck [Set of 2]": {"tcgplayerProductId": "555147", "mcmId": "774479", "cardtraderId": "291174", "gamenerdzId": "353498", "bazaarofmagicId": "9115376"}
   },
   "6": {
-    "Disney Lorcana: Azurite Sea Booster Box": {"tcgplayerProductId": "578093", "mcmId": "787719", "cardtraderId": "302010", "scgId": "SLD-LOR-BBX-006-EN", "gamenerdzId": "246363", "bazaarofmagicId": "9122494"},
+    "Disney Lorcana: Azurite Sea Booster Box": {"tcgplayerProductId": "578093", "mcmId": "787719", "cardtraderId": "302010", "scgId": "SLD-LOR-BBX-006-EN", "gamenerdzId": "246363", "bazaarofmagicId": "9122494", "cardgamecornerId": "154764"},
     "Disney Lorcana: Azurite Sea Booster Box Case": {"tcgplayerProductId": "578094", "mcmId": "787720", "cardtraderId": "302019"},
     "Disney Lorcana: Azurite Sea Booster Pack": {"tcgplayerProductId": "578095", "mcmId": "787717", "cardtraderId": "302011", "scgId": "SLD-LOR-PCK-006-EN", "bazaarofmagicId": "9122493"},
     "Disney Lorcana: Azurite Sea Illumineer's Trove": {"tcgplayerProductId": "578121", "mcmId": "787733", "cardtraderId": "302017", "scgId": "SLD-LOR-TRV-006-EN", "bazaarofmagicId": "9122495"},

@@ -6,6 +6,8 @@ products:
   Secrets of Strixhaven Bundle:
     identifiers:
       bazaarofmagicId: "9151802"
+      cardgamecornerId: "214203"
+    proposed: [cardgamecornerId]
   Secrets of Strixhaven Codex Bundle:
     identifiers:
       bazaarofmagicId: "9151816"
@@ -15,6 +17,8 @@ products:
   Secrets of Strixhaven Draft Night:
     identifiers:
       bazaarofmagicId: "9151809"
+      cardgamecornerId: "214504"
+    proposed: [cardgamecornerId]
   Secrets of Strixhaven Play Booster Box:
     identifiers:
       gamenerdzId: "346636"

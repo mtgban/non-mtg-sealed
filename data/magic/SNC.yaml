@@ -16,6 +16,8 @@ products:
   Streets of New Capenna Draft Booster Pack:
     identifiers:
       bazaarofmagicId: "9071232"
+      cardgamecornerId: "13781"
+    proposed: [cardgamecornerId]
   Streets of New Capenna Prerelease Pack Brokers:
     identifiers:
       bazaarofmagicId: "9071239"

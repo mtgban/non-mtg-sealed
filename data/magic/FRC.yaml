@@ -3,3 +3,5 @@ products:
   Reality Fracture Commander Deck Multiverse Reforged:
     identifiers:
       bazaarofmagicId: "9159015"
+      cardgamecornerId: "221673"
+    proposed: [cardgamecornerId]

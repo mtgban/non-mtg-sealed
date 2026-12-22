@@ -7,7 +7,8 @@ products:
       cardtraderId: "363127"
       scgId: "SLD-RIFT-BBX-UNL-EN"
       miniaturemarketId: "019c76fba85b717bae24875fe5dab748"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+      bazaarofmagicId: "9150701"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
   Unleashed - Booster Display Case:
     identifiers:
       tcgplayerProductId: "678152"

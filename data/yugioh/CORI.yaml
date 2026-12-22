@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "691167"
       mcmId: "880078"
       cardtraderId: "380911"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "217435"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]
   Chaos Origins Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "691168"

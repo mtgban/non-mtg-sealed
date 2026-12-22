@@ -1,5 +1,9 @@
 code: SLD
 products:
+  Secret Lair Commander Deck 20 Ways to Win:
+    identifiers:
+      cardgamecornerId: "234352"
+    proposed: [cardgamecornerId]
   Secret Lair Commander Deck Everyone's Invited!:
     identifiers:
       bazaarofmagicId: "9140062"
@@ -182,11 +186,19 @@ products:
       cardtraderId: "425351"
       bazaarofmagicId: "9176536"
     proposed: [cardtraderId]
+  Secret Lair Drop Dune Balance of Power Foil:
+    identifiers:
+      bazaarofmagicId: "9177230"
+    proposed: [bazaarofmagicId]
   Secret Lair Drop Dune Deserts of Arrakis:
     identifiers:
       cardtraderId: "425352"
       bazaarofmagicId: "9176535"
     proposed: [cardtraderId]
+  Secret Lair Drop Dune Deserts of Arrakis Foil:
+    identifiers:
+      bazaarofmagicId: "9177229"
+    proposed: [bazaarofmagicId]
   Secret Lair Drop Dungeons & Dragons Gale's Ambition:
     identifiers:
       bazaarofmagicId: "9152068"

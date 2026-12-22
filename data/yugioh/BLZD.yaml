@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "678156"
       mcmId: "867582"
       cardtraderId: "368314"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "214299"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]
   Blazing Dominion Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "678151"

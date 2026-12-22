@@ -6,6 +6,8 @@ products:
   Modern Horizons 3 Commander Deck Graveyard Overdrive:
     identifiers:
       bazaarofmagicId: "9109548"
+      cardgamecornerId: "136054"
+    proposed: [cardgamecornerId]
   Modern Horizons 3 Commander Deck Tricky Terrain:
     identifiers:
       bazaarofmagicId: "9109549"

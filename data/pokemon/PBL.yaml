@@ -16,7 +16,8 @@ products:
       mcmId: "885545"
       cardtraderId: "389419"
       bazaarofmagicId: "9161610"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      cardgamecornerId: "224581"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
   Pitch Black Booster Box Case:
     identifiers:
       tcgplayerProductId: "692941"
@@ -60,7 +61,8 @@ products:
       mcmId: "885542"
       cardtraderId: "389424"
       bazaarofmagicId: "9161612"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      cardgamecornerId: "224579"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
   Pitch Black Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "692948"

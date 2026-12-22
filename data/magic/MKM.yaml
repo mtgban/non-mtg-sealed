@@ -10,6 +10,8 @@ products:
   Murders at Karlov Manor Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9104094"
+      cardgamecornerId: "147296"
+    proposed: [cardgamecornerId]
   Murders at Karlov Manor Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9104092"

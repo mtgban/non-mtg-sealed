@@ -51,7 +51,8 @@ products:
       csiId: "425260"
       scgId: "SLD-LOR-INT-010-AMBEREMERALD"
       bazaarofmagicId: "9145560"
-    proposed: [mcmId, cardtraderId, csiId, scgId]
+      cardgamecornerId: "206262"
+    proposed: [mcmId, cardtraderId, csiId, scgId, cardgamecornerId]
   'Disney Lorcana: Whispers in the Well Starter Deck (Sapphire & Steel)':
     identifiers:
       tcgplayerProductId: "652706"
@@ -59,7 +60,8 @@ products:
       cardtraderId: "352719"
       scgId: "SLD-LOR-INT-010-SAPPHIRESTEEL"
       bazaarofmagicId: "9145559"
-    proposed: [mcmId, cardtraderId, scgId]
+      cardgamecornerId: "206255"
+    proposed: [mcmId, cardtraderId, scgId, cardgamecornerId]
   'Disney Lorcana: Whispers in the Well Starter Deck Display':
     identifiers:
       tcgplayerProductId: "652708"

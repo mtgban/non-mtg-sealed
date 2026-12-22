@@ -7,6 +7,8 @@ products:
   Marvel Super Heroes Bundle:
     identifiers:
       bazaarofmagicId: "9151785"
+      cardgamecornerId: "217445"
+    proposed: [cardgamecornerId]
   Marvel Super Heroes Collector Booster Box:
     identifiers:
       bazaarofmagicId: "9151843"
@@ -17,6 +19,8 @@ products:
     identifiers:
       gamenerdzId: "346610"
       bazaarofmagicId: "9151795"
+      cardgamecornerId: "221694"
+    proposed: [cardgamecornerId]
   Marvel Super Heroes Gift Bundle:
     identifiers:
       bazaarofmagicId: "9151783"
@@ -41,6 +45,8 @@ products:
   Marvel Super Heroes Scene Box Heroes United:
     identifiers:
       bazaarofmagicId: "9151800"
+      cardgamecornerId: "217456"
+    proposed: [cardgamecornerId]
   Marvel Super Heroes Scene Box Villains Unleashed:
     identifiers:
       bazaarofmagicId: "9151801"

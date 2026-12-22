@@ -1,0 +1,6 @@
+code: MOR
+products:
+  Morningtide Fat Pack:
+    identifiers:
+      cardgamecornerId: "135433"
+    proposed: [cardgamecornerId]

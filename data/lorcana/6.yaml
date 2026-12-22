@@ -8,7 +8,8 @@ products:
       scgId: "SLD-LOR-BBX-006-EN"
       gamenerdzId: "246363"
       bazaarofmagicId: "9122494"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      cardgamecornerId: "154764"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, cardgamecornerId]
   'Disney Lorcana: Azurite Sea Booster Box Case':
     identifiers:
       tcgplayerProductId: "578094"

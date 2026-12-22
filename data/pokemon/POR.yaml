@@ -16,7 +16,8 @@ products:
       mcmId: "865408"
       cardtraderId: "367209"
       bazaarofmagicId: "9154766"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      cardgamecornerId: "217075"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
   Perfect Order Booster Box Case:
     identifiers:
       tcgplayerProductId: "672395"
@@ -28,7 +29,8 @@ products:
       mcmId: "865404"
       cardtraderId: "367215"
       bazaarofmagicId: "9155206"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      cardgamecornerId: "217072"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
   Perfect Order Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "672397"
@@ -59,7 +61,8 @@ products:
       mcmId: "865406"
       cardtraderId: "367212"
       bazaarofmagicId: "9154767"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      cardgamecornerId: "217074"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
   Perfect Order Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "672402"

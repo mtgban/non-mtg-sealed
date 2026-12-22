@@ -91,8 +91,8 @@
     "Battles of Legend: Light's Revenge Booster Pack": {"tcgplayerProductId": "133738", "mcmId": "297733", "cardtraderId": "104166"}
   },
   "BLMM": {
-    "Battles of Legend: Monster Mayhem Booster Box [1st Edition]": {"tcgplayerProductId": "628482", "mcmId": "813997", "cardtraderId": "324127"},
-    "Battles of Legend: Monster Mayhem Booster Pack [1st Edition]": {"tcgplayerProductId": "628483", "mcmId": "813996", "cardtraderId": "326400"}
+    "Battles of Legend: Monster Mayhem Booster Box [1st Edition]": {"tcgplayerProductId": "628482", "mcmId": "813997", "cardtraderId": "324127", "cardgamecornerId": "167297"},
+    "Battles of Legend: Monster Mayhem Booster Pack [1st Edition]": {"tcgplayerProductId": "628483", "mcmId": "813996", "cardtraderId": "326400", "cardgamecornerId": "211877"}
   },
   "BLMR": {
     "Battles of Legend: Monstrous Revenge Booster Box": {"tcgplayerProductId": "485796", "mcmId": "699660", "cardtraderId": "243535"},
@@ -112,7 +112,7 @@
     "Blazing Vortex Booster Pack [1st Edition]": {"tcgplayerProductId": "228243", "mcmId": "509130", "cardtraderId": "151285"}
   },
   "BLZD": {
-    "Blazing Dominion Booster Box [1st Edition]": {"tcgplayerProductId": "678156", "mcmId": "867582", "cardtraderId": "368314"},
+    "Blazing Dominion Booster Box [1st Edition]": {"tcgplayerProductId": "678156", "mcmId": "867582", "cardtraderId": "368314", "cardgamecornerId": "214299"},
     "Blazing Dominion Booster Pack [1st Edition]": {"tcgplayerProductId": "678151", "mcmId": "867564", "cardtraderId": "368315"}
   },
   "BODE": {
@@ -139,7 +139,7 @@
     "Sealed Play Battle Kit 3": {"tcgplayerProductId": "213479", "mcmId": "268044", "cardtraderId": "103989"}
   },
   "BPRO": {
-    "Burst Protocol Booster Box [1st Edition]": {"tcgplayerProductId": "668601", "mcmId": "864327", "cardtraderId": "358705"},
+    "Burst Protocol Booster Box [1st Edition]": {"tcgplayerProductId": "668601", "mcmId": "864327", "cardtraderId": "358705", "cardgamecornerId": "206473"},
     "Burst Protocol Booster Pack [1st Edition]": {"tcgplayerProductId": "668602", "mcmId": "864326", "cardtraderId": "358706"},
     "Burst Protocol Sleeved Booster Pack": {"tcgplayerProductId": "680960", "cardtraderId": "380927"}
   },
@@ -196,7 +196,7 @@
     "Clash of Rebellions: Special Edition Box": {"tcgplayerProductId": "110438", "mcmId": "320875", "cardtraderId": "104054"}
   },
   "CORI": {
-    "Chaos Origins Booster Box [1st Edition]": {"tcgplayerProductId": "691167", "mcmId": "880078", "cardtraderId": "380911"},
+    "Chaos Origins Booster Box [1st Edition]": {"tcgplayerProductId": "691167", "mcmId": "880078", "cardtraderId": "380911", "cardgamecornerId": "217435"},
     "Chaos Origins Booster Pack [1st Edition]": {"tcgplayerProductId": "691168", "mcmId": "880077", "cardtraderId": "380914", "csiId": "437514"}
   },
   "COTD": {
@@ -381,8 +381,8 @@
     "Dimension of Chaos - Booster Pack": {"tcgplayerProductId": "106106", "mcmId": "285572", "cardtraderId": "104064"}
   },
   "DOOD": {
-    "Doom of Dimensions Booster Box [1st Edition]": {"tcgplayerProductId": "637643", "mcmId": "834874", "cardtraderId": "344074"},
-    "Doom of Dimensions Booster Pack [1st Edition]": {"tcgplayerProductId": "637642", "mcmId": "834873", "cardtraderId": "344075"}
+    "Doom of Dimensions Booster Box [1st Edition]": {"tcgplayerProductId": "637643", "mcmId": "834874", "cardtraderId": "344074", "cardgamecornerId": "175073"},
+    "Doom of Dimensions Booster Pack [1st Edition]": {"tcgplayerProductId": "637642", "mcmId": "834873", "cardtraderId": "344075", "cardgamecornerId": "211879"}
   },
   "DP03": {
     "Duelist Pack: Jaden Yuki 2 Booster Box [Unlimited Edition]": {"tcgplayerProductId": "213408", "mcmId": "611241", "cardtraderId": "208060"},
@@ -507,8 +507,8 @@
     "Duelist Alliance: Deluxe Edition": {"tcgplayerProductId": "93465", "mcmId": "269421", "cardtraderId": "103997"}
   },
   "DUNE": {
-    "Duelist Nexus Booster Box [1st Edition]": {"tcgplayerProductId": "490047", "mcmId": "703219", "cardtraderId": "243537"},
-    "Duelist Nexus Booster Pack [1st Edition]": {"tcgplayerProductId": "490050", "mcmId": "703220", "cardtraderId": "243538"}
+    "Duelist Nexus Booster Box [1st Edition]": {"tcgplayerProductId": "490047", "mcmId": "703219", "cardtraderId": "243537", "cardgamecornerId": "32402"},
+    "Duelist Nexus Booster Pack [1st Edition]": {"tcgplayerProductId": "490050", "mcmId": "703220", "cardtraderId": "243538", "cardgamecornerId": "158806"}
   },
   "DUOV": {
     "Duel Overload Booster Pack [1st Edition]": {"tcgplayerProductId": "210879", "mcmId": "426866", "cardtraderId": "108015"},
@@ -912,7 +912,7 @@
   "MGED": {
     "Maximum Gold: El Dorado Display [Unlimited Edition]": {"tcgplayerProductId": "729921", "mcmId": "574186", "cardtraderId": "166703"},
     "Maximum Gold: El Dorado Mini-Booster Pack [1st Edition]": {"tcgplayerProductId": "246445", "mcmId": "574190", "cardtraderId": "166704"},
-    "Maximum Gold: El Dorado Mini-Box Set [1st Edition]": {"tcgplayerProductId": "246446", "mcmId": "574189", "cardtraderId": "166705"}
+    "Maximum Gold: El Dorado Mini-Box Set [1st Edition]": {"tcgplayerProductId": "246446", "mcmId": "574189", "cardtraderId": "166705", "cardgamecornerId": "118683"}
   },
   "MIL1": {
     "Millennium Pack - Booster Box [1st Edition]": {"tcgplayerProductId": "115951", "mcmId": "288432", "cardtraderId": "104091"},
@@ -1017,7 +1017,7 @@
   },
   "MZTM": {
     "Maze of the Master Booster Box [1st Edition]": {"tcgplayerProductId": "594707", "mcmId": "800168", "cardtraderId": "317236"},
-    "Maze of the Master Booster Pack [1st Edition]": {"tcgplayerProductId": "594711", "mcmId": "800167", "cardtraderId": "317237"}
+    "Maze of the Master Booster Pack [1st Edition]": {"tcgplayerProductId": "594711", "mcmId": "800167", "cardtraderId": "317237", "cardgamecornerId": "206092"}
   },
   "NECH": {
     "The New Challengers Booster Box": {"tcgplayerProductId": "94105", "mcmId": "269772", "cardtraderId": "104014"},
@@ -1625,7 +1625,7 @@
     "Tournament Pack 8 Booster Pack": {"tcgplayerProductId": "518668", "mcmId": "297430", "cardtraderId": "103462"}
   },
   "TPSS": {
-    "2-Player Starter Set": {"tcgplayerProductId": "509131", "mcmId": "722646", "cardtraderId": "273557"},
+    "2-Player Starter Set": {"tcgplayerProductId": "509131", "mcmId": "722646", "cardtraderId": "273557", "cardgamecornerId": "119278"},
     "2-Player Starter Set Display": {"tcgplayerProductId": "514022", "mcmId": "722700"}
   },
   "TSHD": {
@@ -1650,7 +1650,7 @@
     "Wing Raiders Booster Pack [1st Edition]": {"tcgplayerProductId": "111852", "mcmId": "287718", "cardtraderId": "104082"}
   },
   "WISU": {
-    "Wild Survivors Booster Box [1st Edition]": {"tcgplayerProductId": "485088", "mcmId": "697059", "cardtraderId": "238492"},
+    "Wild Survivors Booster Box [1st Edition]": {"tcgplayerProductId": "485088", "mcmId": "697059", "cardtraderId": "238492", "cardgamecornerId": "99119"},
     "Wild Survivors Booster Pack [1st Edition]": {"tcgplayerProductId": "485089", "mcmId": "697060", "cardtraderId": "238493"}
   },
   "WSUP": {

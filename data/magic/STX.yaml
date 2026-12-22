@@ -3,6 +3,14 @@ products:
   'Strixhaven: School of Mages Bundle':
     identifiers:
       bazaarofmagicId: "9055308"
+  'Strixhaven: School of Mages Japanese Set Booster Box':
+    identifiers:
+      bazaarofmagicId: "9057325"
+    proposed: [bazaarofmagicId]
+  'Strixhaven: School of Mages Japanese Set Booster Pack':
+    identifiers:
+      bazaarofmagicId: "9057324"
+    proposed: [bazaarofmagicId]
   'Strixhaven: School of Mages Prerelease Pack Lorehold':
     identifiers:
       bazaarofmagicId: "9055315"

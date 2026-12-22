@@ -3,6 +3,8 @@ products:
   Modern Horizons Booster Box:
     identifiers:
       bazaarofmagicId: "9038464"
+      cardgamecornerId: "132786"
+    proposed: [cardgamecornerId]
   Modern Horizons Booster Pack:
     identifiers:
       bazaarofmagicId: "9038463"

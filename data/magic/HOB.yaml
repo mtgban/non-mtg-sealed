@@ -3,21 +3,31 @@ products:
   The Hobbit Bundle:
     identifiers:
       bazaarofmagicId: "9159020"
+      cardgamecornerId: "220325"
+    proposed: [cardgamecornerId]
   The Hobbit Collector Booster Box:
     identifiers:
       bazaarofmagicId: "9159022"
+      cardgamecornerId: "220328"
+    proposed: [cardgamecornerId]
   The Hobbit Collector Booster Pack:
     identifiers:
       bazaarofmagicId: "9159021"
   The Hobbit Draft Night:
     identifiers:
       bazaarofmagicId: "9159023"
+      cardgamecornerId: "220323"
+    proposed: [cardgamecornerId]
   The Hobbit Gift Bundle:
     identifiers:
       bazaarofmagicId: "9159024"
+      cardgamecornerId: "220327"
+    proposed: [cardgamecornerId]
   The Hobbit Play Booster Box:
     identifiers:
       bazaarofmagicId: "9159026"
+      cardgamecornerId: "220326"
+    proposed: [cardgamecornerId]
   The Hobbit Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9159025"

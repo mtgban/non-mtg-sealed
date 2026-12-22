@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "668601"
       mcmId: "864327"
       cardtraderId: "358705"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "206473"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]
   Burst Protocol Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "668602"

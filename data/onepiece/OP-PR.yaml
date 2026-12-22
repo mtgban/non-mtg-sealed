@@ -598,13 +598,15 @@ products:
       tcgplayerProductId: "690659"
       mcmId: "912144"
       cardtraderId: "388155"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "230863"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]
   Premium Card Collection -Live Action Edition Vol.2 Straw Hat Crew-:
     identifiers:
       tcgplayerProductId: "690658"
       mcmId: "912142"
       cardtraderId: "388163"
-    proposed: [mcmId, cardtraderId]
+      cardgamecornerId: "230858"
+    proposed: [mcmId, cardtraderId, cardgamecornerId]
   Premium Card Collection -Live Action Edition-:
     identifiers:
       tcgplayerProductId: "527128"

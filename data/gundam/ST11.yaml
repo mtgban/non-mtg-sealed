@@ -5,8 +5,9 @@ products:
       tcgplayerProductId: "710628"
       mcmId: "908759"
       cardtraderId: "376098"
+      miniaturemarketId: "019f00849766737d991c3ede32e0207a"
       bazaarofmagicId: "9172523"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   'Starter Deck 11: Aquatic Assault Display':
     identifiers:
       tcgplayerProductId: "710631"

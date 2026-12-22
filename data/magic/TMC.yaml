@@ -3,3 +3,5 @@ products:
   Teenage Mutant Ninja Turtles Commander Deck Turtle Power:
     identifiers:
       bazaarofmagicId: "9145915"
+      cardgamecornerId: "213023"
+    proposed: [cardgamecornerId]
