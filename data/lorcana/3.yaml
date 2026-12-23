@@ -52,8 +52,9 @@ products:
       tcgplayerProductId: "543932"
       mcmId: "748256"
       cardtraderId: "272394"
+      miniaturemarketId: "01a299e66daa729f9021b23c75cd88dd"
       bazaarofmagicId: "9103771"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   'Disney Lorcana: Into the Inklands Sleeved Booster Pack Art Bundle [Set of 3]':
     identifiers:
       tcgplayerProductId: "543931"
