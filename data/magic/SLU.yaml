@@ -1,5 +1,8 @@
 code: SLU
 products:
+  'Secret Lair: Ultimate Edition 2 Box Grey':
+    identifiers:
+      bazaarofmagicId: "9056362"
   'Secret Lair: Ultimate Edition Box':
     identifiers:
       bazaarofmagicId: "9046659"

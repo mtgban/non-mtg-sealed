@@ -1,5 +1,8 @@
 code: DGM
 products:
+  Dragon's Maze Booster Pack:
+    identifiers:
+      cardgamecornerId: "13844"
   Dragon's Maze Fat Pack:
     identifiers:
       bazaarofmagicId: "9008235"

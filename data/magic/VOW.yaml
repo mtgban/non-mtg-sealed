@@ -1,5 +1,8 @@
 code: VOW
 products:
+  'Innistrad: Crimson Vow 3-Booster Draft Pack':
+    identifiers:
+      bazaarofmagicId: "9090037"
   'Innistrad: Crimson Vow Draft Booster Pack':
     identifiers:
       bazaarofmagicId: "9065799"

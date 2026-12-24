@@ -3,6 +3,7 @@ products:
   'Marvel: Darkhold Destiny Arcanum Bundle':
     identifiers:
       bazaarofmagicId: "9172280"
+      cardgamecornerId: "231989"
   'Marvel: Darkhold Destiny Booster Box':
     identifiers:
       bazaarofmagicId: "9172273"
@@ -14,9 +15,11 @@ products:
   'Marvel: Darkhold Destiny Bundle':
     identifiers:
       bazaarofmagicId: "9172274"
+      cardgamecornerId: "231995"
   'Marvel: Darkhold Destiny Collector Booster Box':
     identifiers:
       bazaarofmagicId: "9172276"
+      cardgamecornerId: "231996"
   'Marvel: Darkhold Destiny Collector Booster Pack':
     identifiers:
       bazaarofmagicId: "9172275"
@@ -29,6 +32,7 @@ products:
   'Marvel: Darkhold Destiny Scene Box Set of 2':
     identifiers:
       bazaarofmagicId: "9172291"
+      cardgamecornerId: "231992"
   'Marvel: Darkhold Destiny Scene Box Skirmish at the Sanctum':
     identifiers:
       bazaarofmagicId: "9172290"

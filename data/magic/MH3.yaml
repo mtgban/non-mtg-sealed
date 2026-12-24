@@ -16,7 +16,6 @@ products:
     identifiers:
       gamenerdzId: "197730"
       cardgamecornerId: "136049"
-    proposed: [cardgamecornerId]
   Modern Horizons 3 Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9110088"

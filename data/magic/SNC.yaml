@@ -1,5 +1,8 @@
 code: SNC
 products:
+  Streets of New Capenna 3-Booster Draft Pack:
+    identifiers:
+      bazaarofmagicId: "9090039"
   Streets of New Capenna Bundle:
     identifiers:
       gamenerdzId: "52790"
