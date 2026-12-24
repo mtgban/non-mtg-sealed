@@ -5,8 +5,9 @@ products:
       tcgplayerProductId: "624348"
       mcmId: "818977"
       cardtraderId: "329508"
+      scgId: "SLD-FAB-BBX-SEA-EN"
       bazaarofmagicId: "9134323"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
   High Seas Booster Box Case:
     identifiers:
       tcgplayerProductId: "626559"
@@ -18,5 +19,6 @@ products:
       tcgplayerProductId: "624349"
       mcmId: "820337"
       cardtraderId: "329511"
+      scgId: "SLD-FAB-PCK-SEA-EN"
       bazaarofmagicId: "9134321"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]

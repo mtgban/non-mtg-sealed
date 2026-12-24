@@ -18,6 +18,8 @@ products:
     identifiers:
       gamenerdzId: "261232"
       bazaarofmagicId: "9128143"
+      cardgamecornerId: "161530"
+    proposed: [cardgamecornerId]
   Aetherdrift Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9128142"

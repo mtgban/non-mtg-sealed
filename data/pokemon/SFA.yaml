@@ -37,6 +37,9 @@ products:
       mcmId: "770955"
       cardtraderId: "287986"
     proposed: [mcmId]
+  Shrouded Fable Booster Bundle (Retail):
+    identifiers:
+      tcgplayerProductId: "739642"
   Shrouded Fable Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "635736"

@@ -23,7 +23,8 @@ products:
       cardtraderId: "363129"
       scgId: "SLD-RIFT-PCK-UNL-EN"
       miniaturemarketId: "019c76fbb2237266b56aaaf306c73b41"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId]
+      bazaarofmagicId: "9150709"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
   Unleashed - Champion Deck (Vex):
     identifiers:
       tcgplayerProductId: "678155"

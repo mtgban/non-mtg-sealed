@@ -5,5 +5,6 @@ products:
       tcgplayerProductId: "641715"
       mcmId: "848229"
       cardtraderId: "352626"
+      scgId: "SLD-FAB-INT-APS-EN"
       bazaarofmagicId: "9141010"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]

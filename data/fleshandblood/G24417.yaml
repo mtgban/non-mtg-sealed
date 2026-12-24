@@ -5,4 +5,5 @@ products:
       tcgplayerProductId: "648124"
       mcmId: "841951"
       cardtraderId: "329501"
-    proposed: [cardtraderId]
+      scgId: "SLD-FAB-ARM-APR-EN"
+    proposed: [cardtraderId, scgId]
