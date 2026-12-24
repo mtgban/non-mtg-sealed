@@ -6,6 +6,9 @@ products:
   'The Lord of the Rings: Tales of Middle-earth Draft Booster Pack':
     identifiers:
       bazaarofmagicId: "9088162"
+  'The Lord of the Rings: Tales of Middle-earth Jumpstart Booster Box':
+    identifiers:
+      bazaarofmagicId: "9166070"
   'The Lord of the Rings: Tales of Middle-earth Scene Box Aragorn at Helm''s Deep':
     identifiers:
       bazaarofmagicId: "9093743"

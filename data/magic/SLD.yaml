@@ -13,6 +13,9 @@ products:
   Secret Lair Drop A Box of Rocks Foil:
     identifiers:
       bazaarofmagicId: "9057042"
+  Secret Lair Drop A Devastation of Dragons Rainbow Foil:
+    identifiers:
+      cardgamecornerId: "167978"
   Secret Lair Drop Artist Series Chris Rahn:
     identifiers:
       bazaarofmagicId: "9080136"
@@ -185,6 +188,7 @@ products:
     identifiers:
       cardtraderId: "425351"
       bazaarofmagicId: "9176536"
+      cardgamecornerId: "237936"
     proposed: [cardtraderId]
   Secret Lair Drop Dune Balance of Power Foil:
     identifiers:
@@ -194,11 +198,15 @@ products:
     identifiers:
       cardtraderId: "425352"
       bazaarofmagicId: "9176535"
+      cardgamecornerId: "237962"
     proposed: [cardtraderId]
   Secret Lair Drop Dune Deserts of Arrakis Foil:
     identifiers:
       bazaarofmagicId: "9177229"
     proposed: [bazaarofmagicId]
+  Secret Lair Drop Dune Spice Halo Foil:
+    identifiers:
+      bazaarofmagicId: "9177231"
   Secret Lair Drop Dungeons & Dragons Gale's Ambition:
     identifiers:
       bazaarofmagicId: "9152068"
@@ -221,6 +229,7 @@ products:
     identifiers:
       gamenerdzId: "351878"
       bazaarofmagicId: "9151752"
+      cardgamecornerId: "220469"
   Secret Lair Drop Fallout Beyond Vault 33 Foil:
     identifiers:
       bazaarofmagicId: "9156263"
@@ -261,6 +270,7 @@ products:
     identifiers:
       gamenerdzId: "337173"
       bazaarofmagicId: "9146981"
+      cardgamecornerId: "211084"
   Secret Lair Drop Happy Yargle Day:
     identifiers:
       bazaarofmagicId: "9053711"
@@ -270,6 +280,7 @@ products:
   Secret Lair Drop Horizon Into the Forbidden West:
     identifiers:
       bazaarofmagicId: "9146983"
+      cardgamecornerId: "211086"
   Secret Lair Drop Introducing Kaito Shizuki Foil:
     identifiers:
       bazaarofmagicId: "9077109"
@@ -285,6 +296,9 @@ products:
   Secret Lair Drop Lofi Girl Beats to Cast To:
     identifiers:
       bazaarofmagicId: "9173240"
+  Secret Lair Drop MagicCon The Gathering:
+    identifiers:
+      cardgamecornerId: "206189"
   Secret Lair Drop Marvel Dan Hipp:
     identifiers:
       bazaarofmagicId: "9173241"
@@ -375,6 +389,9 @@ products:
   Secret Lair Drop Secret Lair x Marvel's Captain America Rainbow Foil:
     identifiers:
       bazaarofmagicId: "9127558"
+  Secret Lair Drop Secret Lair x Marvel's Deadpool April Pools Day:
+    identifiers:
+      cardgamecornerId: "170294"
   Secret Lair Drop Secret Lair x Marvel's Spider-Man Daily Bugle Breaking News:
     identifiers:
       bazaarofmagicId: "9149774"
@@ -384,15 +401,20 @@ products:
   Secret Lair Drop Secret Lair x Marvel's Spider-Man Heroic Deeds:
     identifiers:
       bazaarofmagicId: "9149781"
+      cardgamecornerId: "206186"
   Secret Lair Drop Secret Lair x Marvel's Spider-Man Heroic Deeds Foil:
     identifiers:
       bazaarofmagicId: "9149782"
+  Secret Lair Drop Secret Lair x Marvel's Spider-Man Venom Unleashed Colors:
+    identifiers:
+      cardgamecornerId: "206187"
   Secret Lair Drop Secret Lair x Marvel's Spider-Man Venom Unleashed Colors Foil:
     identifiers:
       bazaarofmagicId: "9149778"
   Secret Lair Drop Secret Lair x Marvel's Spider-Man Venom Unleashed Inks:
     identifiers:
       bazaarofmagicId: "9149779"
+      cardgamecornerId: "206184"
   Secret Lair Drop Secret Lair x Marvel's Spider-Man Venom Unleashed Inks Foil:
     identifiers:
       bazaarofmagicId: "9149780"
@@ -453,6 +475,9 @@ products:
   Secret Lair Drop Showcase Neon Dynasty Neon Ink Foil:
     identifiers:
       bazaarofmagicId: "9077114"
+  Secret Lair Drop Showcase Outlaws of Thunder Junction:
+    identifiers:
+      bazaarofmagicId: "9117101"
   Secret Lair Drop Showcase Outlaws of Thunder Junction Foil:
     identifiers:
       bazaarofmagicId: "9117102"
@@ -495,12 +520,14 @@ products:
   Secret Lair Drop The Last of Us Part I:
     identifiers:
       bazaarofmagicId: "9146978"
+      cardgamecornerId: "211083"
   Secret Lair Drop The Last of Us Part I Foil:
     identifiers:
       bazaarofmagicId: "9149953"
   Secret Lair Drop The Last of Us Part II:
     identifiers:
       bazaarofmagicId: "9146979"
+      cardgamecornerId: "211085"
   Secret Lair Drop The Last of Us Part II Foil:
     identifiers:
       bazaarofmagicId: "9149954"
@@ -549,6 +576,7 @@ products:
   Secret Lair Drop Uncharted:
     identifiers:
       bazaarofmagicId: "9146982"
+      cardgamecornerId: "211081"
   Secret Lair Drop Uncharted Foil:
     identifiers:
       bazaarofmagicId: "9149952"
