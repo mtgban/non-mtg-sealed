@@ -149,7 +149,9 @@ jobs:
           echo "code=$code" >> "$GITHUB_OUTPUT"
           exit "$code"
 
-      # Magic's output is keyed by the uuids of its datastore.
+      # Magic's output is keyed by the uuids of its datastore. Exit 4 wrote the
+      # output but left out ids a person has to move: it still commits, and the
+      # last step fails the job.
       - name: Build the output
         id: build
         if: ${{ steps.propose.outputs.code == '0' || steps.propose.outputs.code == '1' }}
@@ -161,7 +163,12 @@ jobs:
           if [ "$GAME" = "magic" ]; then
             args+=(-datastore "$GAME.json")
           fi
-          ./sealedids build "${args[@]}"
+          code=0
+          ./sealedids build "${args[@]}" || code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if [ "$code" != "4" ]; then
+            exit "$code"
+          fi
 
       # Staged under the game's own directory, so the commit job finds it
       # there however the download nests the artifacts. The status
@@ -198,6 +205,12 @@ jobs:
           CODE: ${{ steps.propose.outputs.code }}
         run: |
           echo "::error::propose exited ${CODE:-without a code}"
+          exit 1
+
+      - name: Fail if build left ids out
+        if: ${{ !cancelled() && steps.build.outputs.code == '4' }}
+        run: |
+          echo "::error::build left out ids MTGJSON no longer agrees with; its log names them"
           exit 1
 
   # The only job that writes to the branch, so the games cannot race on it.

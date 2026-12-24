@@ -953,9 +953,11 @@ func TestBuildMagicWrites(t *testing.T) {
 	}
 }
 
-func TestBuildMagicUnknownProductFails(t *testing.T) {
-	code, out, _, stderr := buildMagicRun(t, "code: DSK\nproducts:\n  Booster Box:\n    identifiers:\n      csiId: \"5\"\n")
-	if code != 1 || out != "" {
+// A product MTGJSON renamed is left out and named; the others are written.
+func TestBuildMagicUnknownProduct(t *testing.T) {
+	code, out, _, stderr := buildMagicRun(t, "code: DSK\nproducts:\n  Booster Box:\n    identifiers:\n      csiId: \"7\"\n"+
+		"  Duskmourn Bundle:\n    identifiers:\n      csiId: \"6\"\n")
+	if code != 4 || out != "{\n  \"u2\": {\"csiId\": \"6\"}\n}\n" {
 		t.Errorf("exit %d, out %q", code, out)
 	}
 	if !strings.Contains(stderr, `product "Booster Box" of set "DSK" is not a sealed product of the datastore`) {

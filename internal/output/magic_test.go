@@ -3,6 +3,7 @@ package output
 import (
 	"bytes"
 	"os"
+	"slices"
 	"strings"
 	"testing"
 
@@ -66,20 +67,22 @@ func TestBuildMagicEmpty(t *testing.T) {
 
 func TestBuildMagicUnknownName(t *testing.T) {
 	g := mg(sets{"DSK": {"Booster Box": pr("csiId", "1"), "Elsewhere": pr("csiId", "2")}, "XXX": {"Box": pr("csiId", "3")}})
-	_, _, err := BuildMagic(g, []datastore.MagicProduct{
+	g.Sets["DSK"]["Bundle"] = pr("csiId", "4")
+	got, rep, err := BuildMagic(g, []datastore.MagicProduct{
 		mp("DSK", "Duskmourn Booster Box", "u1"),
 		mp("DSK", "Bundle", "u2"),
 	})
-	if err == nil {
-		t.Fatal("no error")
+	if want := "{\n  \"u2\": {\"csiId\": \"4\"}\n}\n"; err != nil || string(got) != want {
+		t.Fatalf("got %q, %v, want %q", got, err, want)
 	}
+	unsettled := strings.Join(rep.Unsettled, "\n")
 	for _, want := range []string{
 		`product "Booster Box" of set "DSK" is not a sealed product of the datastore`,
 		`product "Box" of set "XXX" is not a sealed product of the datastore`,
 		`product "Elsewhere" of set "DSK"`,
 	} {
-		if !strings.Contains(err.Error(), want) {
-			t.Errorf("error %q lacks %q", err, want)
+		if !strings.Contains(unsettled, want) {
+			t.Errorf("unsettled %q lacks %q", unsettled, want)
 		}
 	}
 }
@@ -93,15 +96,13 @@ func TestBuildMagicPlainQuotes(t *testing.T) {
 }
 
 func TestBuildMagicDuplicate(t *testing.T) {
-	g := mg(sets{"A": {"One": pr("csiId", "9")}})
-	_, _, err := BuildMagic(g, []datastore.MagicProduct{mp("A", "One", "u1"), mp("A", "Two", "u2", "csiId", "9")})
-	if err == nil {
-		t.Fatal("no error")
+	g := mg(sets{"A": {"One": pr("csiId", "9", "scgId", "S")}})
+	got, rep, err := BuildMagic(g, []datastore.MagicProduct{mp("A", "One", "u1"), mp("A", "Two", "u2", "csiId", "9")})
+	if want := "{\n  \"u1\": {\"scgId\": \"S\"}\n}\n"; err != nil || string(got) != want {
+		t.Fatalf("got %q, %v, want %q", got, err, want)
 	}
-	for _, want := range []string{`"One"`, `"Two"`, `csiId "9"`} {
-		if !strings.Contains(err.Error(), want) {
-			t.Errorf("error %q lacks %q", err, want)
-		}
+	if want := []string{`product "One" of set "A": csiId "9" is also held by product "Two" of set "A" (u2)`}; !slices.Equal(rep.Unsettled, want) {
+		t.Errorf("unsettled %q, want %q", rep.Unsettled, want)
 	}
 	// MTGJSON's own duplicate is not ours to report.
 	g = mg(sets{"A": {"One": pr("csiId", "1")}})
@@ -175,7 +176,7 @@ func TestBuildMagicGoneProduct(t *testing.T) {
 	// One id confirmed by hand makes it a person's to move.
 	gone.Proposed = []string{"csiId"}
 	g.Sets["DSK"]["Old Name"] = gone
-	if _, _, err := BuildMagic(g, products); err == nil {
-		t.Error("a product with a confirmed id was left out")
+	if _, rep, err = BuildMagic(g, products); err != nil || len(rep.Gone) != 0 || len(rep.Unsettled) != 1 {
+		t.Errorf("report %+v, %v", rep, err)
 	}
 }

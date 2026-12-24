@@ -212,8 +212,9 @@ func build(args []string, stdout, stderr io.Writer) int {
 		return 1
 	}
 	var body []byte
+	var unsettled []string
 	if *game == idfile.Magic {
-		body, err = buildMagic(g, *store, stdout)
+		body, unsettled, err = buildMagic(g, *store, stdout)
 	} else {
 		body, err = output.Build(g)
 	}
@@ -225,15 +226,22 @@ func build(args []string, stdout, stderr io.Writer) int {
 		fmt.Fprintf(stderr, "sealedids: %v\n", err)
 		return 1
 	}
+	// Exit 4 tells the workflow the output is good to publish, and that a
+	// person has something to move.
+	if len(unsettled) > 0 {
+		printProblems(stderr, unsettled)
+		return 4
+	}
 	return 0
 }
 
 // buildMagic keys Magic's files by the uuids of the AllPrintings file at
-// path, printing what the files repeat of it or contradict to stdout.
-func buildMagic(g *idfile.Game, path string, stdout io.Writer) ([]byte, error) {
+// path, printing what the files repeat of it or contradict to stdout. It
+// returns the lines a person has to settle beside the output.
+func buildMagic(g *idfile.Game, path string, stdout io.Writer) ([]byte, []string, error) {
 	products, err := readMagic(path)
 	if err != nil {
-		return nil, err
+		return nil, nil, err
 	}
 	body, rep, err := output.BuildMagic(g, products)
 	for _, line := range rep.Redundant {
@@ -245,7 +253,7 @@ func buildMagic(g *idfile.Game, path string, stdout io.Writer) ([]byte, error) {
 	for _, line := range rep.Gone {
 		fmt.Fprintf(stdout, "gone: %s\n", line)
 	}
-	return body, err
+	return body, rep.Unsettled, err
 }
 
 // readMagic reads the sealed products of an AllPrintings file, refusing one
