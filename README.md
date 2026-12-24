@@ -139,7 +139,7 @@ CI refuses a pull request whose files are unsorted or whose output is stale.
 Run them from the repository root, for example
 `go run ./cmd/sealedids validate -game lorcana`.
 
-All take `-game` (required) and `-data` (default `data`); `build` also takes
+All but `games` take `-game` (required) and `-data` (default `data`); `build` also takes
 `-out` (default `outputs`). For `-game magic`, `build`, `propose` and
 `associate` require `-datastore <AllPrintings.json>`, MTGJSON's file. Exit codes: 0 success; 1 a problem
 with the files or the datastore, a store that failed, or for `associate`
@@ -197,6 +197,8 @@ out ids a person has to move. A
   `review.yaml` and lets a person settle each entry at the keyboard.
   `-store` names the one store to walk (by default every store). See
   "Associating by hand" below.
+- `sealedids games` lists the games, one a line. The workflows loop over it, so
+  a new game is added in `datastore.Games` alone.
 
 Running `validate`, `build` or `propose` twice on the same input changes
 nothing the second time.
