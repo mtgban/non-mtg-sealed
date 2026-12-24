@@ -73,13 +73,17 @@ func TestAnswersFollowARename(t *testing.T) {
 		{SetCode: "AAA", Name: "Given", UUID: "u3", Identifiers: map[string]string{"csiId": "7"}},
 	})
 	c.Fill(g)
-	propose.Apply(g, "csiId", c.Answers(g, "csiId", []prices.Listing{
+	answers, unknown := c.Answers(g, "csiId", []prices.Listing{
 		{StoreID: "1", ProductID: "u1"},
 		{StoreID: "2", ProductID: "u2"},
 		{StoreID: "7", ProductID: "u2"}, // MTGJSON has it on another product
 		{StoreID: "8", ProductID: "u3"}, // MTGJSON has another id there
 		{StoreID: "9", ProductID: "unknown"},
-	}))
+	})
+	if unknown != 1 {
+		t.Errorf("%d unknown, want 1", unknown)
+	}
+	propose.Apply(g, "csiId", answers)
 	want := map[string]idfile.Product{
 		"Old Box":    product(nil),
 		"New Box":    product([]string{"csiId"}, "csiId", "1"),

@@ -23,6 +23,37 @@ type Stats struct {
 	Proposed int // ids written
 	Known    int // ids already in the files or ignored
 	Reviewed int // ids it left for review
+	Unplaced int // answers whose product or id the files do not hold
+	Held     int // ids on products when it began
+	Priced   int // those of them the answers mention
+	// Ignored has a line for each id in ignore.yaml the answers still price:
+	// the scraper is wrong, or the reason no longer holds.
+	Ignored []string
+}
+
+// A store's prices are short when they mention under a quarter of its ids,
+// once it has minHeld of them on products. A store sells far from everything
+// it lists, so the line is low.
+const (
+	minHeld     = 20
+	shortFactor = 4
+)
+
+// Short reports prices that mention so few of the ids on products that the
+// scrape likely came back short.
+func (s Stats) Short() bool { return s.Held >= minHeld && s.Priced*shortFactor < s.Held }
+
+// Held counts the ids of store on g's products.
+func Held(g *idfile.Game, store string) int {
+	n := 0
+	for _, products := range g.Sets {
+		for _, p := range products {
+			if p.Identifiers[store] != "" {
+				n++
+			}
+		}
+	}
+	return n
 }
 
 // Apply adds one store's answers to g, in place. An id already in the files
@@ -31,6 +62,7 @@ func Apply(g *idfile.Game, store string, answers []Answer) Stats {
 	byTCG := map[string]idfile.Ref{}    // TCGplayer id -> product
 	holds := map[idfile.Ref]string{}    // product -> its id of store
 	settled := map[string]bool{}        // ids on a product or ignored
+	ignored := map[string]bool{}        // those of them ignored
 	inReview := map[string]bool{}       // ids review.yaml lists
 	held := map[string]bool{}           // those of them marked hold
 	on := map[string][]idfile.Ref{}     // id -> the products it is priced as
@@ -50,6 +82,7 @@ func Apply(g *idfile.Game, store string, answers []Answer) Stats {
 	for _, ig := range g.Ignore {
 		if ig.Store == store {
 			settled[ig.ID] = true
+			ignored[ig.ID] = true
 		}
 	}
 	for _, r := range g.Review {
@@ -58,13 +91,17 @@ func Apply(g *idfile.Game, store string, answers []Answer) Stats {
 			held[r.ID] = r.Hold
 		}
 	}
+	st := Stats{Held: len(holds)}
 	for _, a := range answers {
 		id, err := idfile.NormID(store, a.StoreID)
 		if err != nil {
+			st.Unplaced++
 			continue
 		}
 		ref, ok := place(g, byTCG, a.Product)
-		if ok && !slices.Contains(on[id], ref) {
+		if !ok {
+			st.Unplaced++
+		} else if !slices.Contains(on[id], ref) {
 			on[id] = append(on[id], ref)
 		}
 	}
@@ -75,11 +112,15 @@ func Apply(g *idfile.Game, store string, answers []Answer) Stats {
 		}
 	}
 
-	var st Stats
 	proposed := map[string]bool{}
 	for _, id := range ids {
 		if settled[id] {
 			st.Known++
+			if ignored[id] {
+				st.Ignored = append(st.Ignored, fmt.Sprintf("%s %q is ignored, yet priced as %s", store, id, joinRefs(on[id])))
+			} else {
+				st.Priced++
+			}
 			continue
 		}
 		if held[id] {

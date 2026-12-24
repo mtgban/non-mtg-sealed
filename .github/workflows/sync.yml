@@ -136,7 +136,7 @@ jobs:
 
       # Exit 1 (a store failed, the others saved) still builds and commits;
       # exit 2, 3 (files partly saved) or anything else skips the rest. The
-      # last step fails the job.
+      # last step fails the job. A warning passes, shown on the run's page.
       - name: Propose store ids
         id: propose
         continue-on-error: true
@@ -145,7 +145,8 @@ jobs:
         run: |
           set -euo pipefail
           code=0
-          ./sealedids propose -game "$GAME" -datastore "$GAME.json" -prices prices || code=$?
+          ./sealedids propose -game "$GAME" -datastore "$GAME.json" -prices prices 2>&1 |
+            sed 's/^sealedids: warning: /::warning::/' || code=$?
           echo "code=$code" >> "$GITHUB_OUTPUT"
           exit "$code"
 
