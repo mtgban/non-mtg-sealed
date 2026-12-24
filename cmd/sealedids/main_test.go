@@ -9,6 +9,7 @@ import (
 	"path/filepath"
 	"runtime"
 	"slices"
+	"strconv"
 	"strings"
 	"testing"
 
@@ -379,7 +380,7 @@ func TestProposeCommand(t *testing.T) {
 		t.Errorf("failed store not named: %q", stderr.String())
 	}
 	if !strings.Contains(stdout.String(), "pokemon: 2 added, 0 renamed, 0 moved, 0 adopted, 0 gone") ||
-		!strings.Contains(stdout.String(), "mcmId: 1 proposed, 0 known, 0 new in review") {
+		!strings.Contains(stdout.String(), "mcmId: 1 proposed, 0 known, 0 new in review, 1 not placed\n") {
 		t.Errorf("stdout %q", stdout.String())
 	}
 	after := snapshot(t, dir)
@@ -406,6 +407,46 @@ func TestProposeCommand(t *testing.T) {
 	}
 	if !maps.Equal(after, snapshot(t, dir)) {
 		t.Error("second run changed files")
+	}
+}
+
+// A store that goes quiet, comes back short or prices an ignored id is named,
+// and the run still passes.
+func TestProposeWarns(t *testing.T) {
+	root := t.TempDir()
+	products := map[string]idfile.Product{}
+	for i := range 20 {
+		n := strconv.Itoa(1000 + i)
+		products["Tin "+n] = idfile.Product{Identifiers: ids("tcgplayerProductId", n, "mcmId", n)}
+	}
+	products["Tin 1000"].Identifiers["csiId"] = "c-1"
+	seeded := &idfile.Game{
+		Sets:   sets{"SV3": products},
+		Ignore: []idfile.Ignored{{Store: "cardtraderId", ID: "9", Name: "Sleeves", Reason: "accessory"}},
+	}
+	if err := seeded.Save(filepath.Join(root, "data", "pokemon")); err != nil {
+		t.Fatal(err)
+	}
+	writeFile(t, filepath.Join(root, "ds.json"), pokemonFull)
+	writePrices(t, root, "cardmarket_sealed", "sv1-500", "77")
+	writePrices(t, root, "cardtrader_sealed", "sv1-500", "9")
+
+	var stdout, stderr bytes.Buffer
+	if got := run(proposeArgs(root), &stdout, &stderr); got != 0 {
+		t.Errorf("exit %d, want 0", got)
+	}
+	if want := "sealedids: warning: pokemon mcmId: its prices mention 0 of the 20 ids products hold, so they look short\n" +
+		"sealedids: warning: pokemon cardtraderId: 1 ignored ids are still priced; the log names them\n" +
+		"sealedids: warning: pokemon csiId: no prices, though products hold 1 of its ids\n"; stderr.String() != want {
+		t.Errorf("stderr %q, want %q", stderr.String(), want)
+	}
+	for _, want := range []string{
+		`cardtraderId "9" is ignored, yet priced as "Elite Trainer Box" (set "SV1")`,
+		"no prices from cardKingdomId, abuId, hareruyaId, csiId, scgId, ",
+	} {
+		if !strings.Contains(stdout.String(), want) {
+			t.Errorf("stdout %q lacks %q", stdout.String(), want)
+		}
 	}
 }
 

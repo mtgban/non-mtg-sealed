@@ -63,6 +63,30 @@ func gamesEqual(a, b *idfile.Game) bool {
 		})
 }
 
+func statsEqual(a, b Stats) bool {
+	return a.Proposed == b.Proposed && a.Known == b.Known && a.Reviewed == b.Reviewed &&
+		a.Unplaced == b.Unplaced && a.Held == b.Held && a.Priced == b.Priced && slices.Equal(a.Ignored, b.Ignored)
+}
+
+func TestShort(t *testing.T) {
+	for _, c := range []struct {
+		held, priced int
+		want         bool
+	}{{62, 12, true}, {62, 16, false}, {20, 4, true}, {20, 5, false}, {19, 0, false}, {0, 0, false}} {
+		if got := (Stats{Held: c.held, Priced: c.priced}).Short(); got != c.want {
+			t.Errorf("%d of %d: short = %v, want %v", c.priced, c.held, got, c.want)
+		}
+	}
+}
+
+func TestHeld(t *testing.T) {
+	for store, want := range map[string]int{"mcmId": 1, "csiId": 1, "cardtraderId": 0} {
+		if got := Held(base(), store); got != want {
+			t.Errorf("%s: %d, want %d", store, got, want)
+		}
+	}
+}
+
 func TestApply(t *testing.T) {
 	const gamma = `"Gamma Box" (set "BBB")`
 	for name, c := range map[string]struct {
@@ -77,18 +101,19 @@ func TestApply(t *testing.T) {
 			func(g *idfile.Game) { put(g, "AAA", "Beta Box", "62", "mcmId", "csiId") }, Stats{Proposed: 1}},
 		"on a created product": {[]Answer{made("64", "BBB", "Made Here")},
 			func(g *idfile.Game) { put(g, "BBB", "Made Here", "64", "mcmId") }, Stats{Proposed: 1}},
-		"known":                   {[]Answer{tcg("11", 100)}, func(*idfile.Game) {}, Stats{Known: 1}},
-		"known, priced elsewhere": {[]Answer{tcg("11", 300)}, func(*idfile.Game) {}, Stats{Known: 1}},
-		"ignored":                 {[]Answer{tcg("5", 300)}, func(*idfile.Game) {}, Stats{Known: 1}},
-		"held":                    {[]Answer{tcg("77", 300)}, func(*idfile.Game) {}, Stats{}},
+		"known":                   {[]Answer{tcg("11", 100)}, func(*idfile.Game) {}, Stats{Known: 1, Priced: 1}},
+		"known, priced elsewhere": {[]Answer{tcg("11", 300)}, func(*idfile.Game) {}, Stats{Known: 1, Priced: 1}},
+		"ignored": {[]Answer{tcg("5", 300)}, func(*idfile.Game) {},
+			Stats{Known: 1, Ignored: []string{`mcmId "5" is ignored, yet priced as ` + gamma}}},
+		"held": {[]Answer{tcg("77", 300)}, func(*idfile.Game) {}, Stats{}},
 		"out of review": {[]Answer{tcg("88", 300)}, func(g *idfile.Game) {
 			put(g, "BBB", "Gamma Box", "88", "mcmId")
 			g.Review = slices.Delete(g.Review, 1, 2)
 		}, Stats{Proposed: 1}},
 		"already in review":                           {[]Answer{tcg("88", 100)}, func(*idfile.Game) {}, Stats{}},
-		"product not in the files":                    {[]Answer{tcg("62", 999), made("63", "AAA", "Nope")}, func(*idfile.Game) {}, Stats{}},
-		"a created product by a name the catalog has": {[]Answer{made("63", "BBB", "Gamma Box")}, func(*idfile.Game) {}, Stats{}},
-		"an id the files cannot hold":                 {[]Answer{tcg(" 62", 300), tcg("", 300)}, func(*idfile.Game) {}, Stats{}},
+		"product not in the files":                    {[]Answer{tcg("62", 999), made("63", "AAA", "Nope")}, func(*idfile.Game) {}, Stats{Unplaced: 2}},
+		"a created product by a name the catalog has": {[]Answer{made("63", "BBB", "Gamma Box")}, func(*idfile.Game) {}, Stats{Unplaced: 1}},
+		"an id the files cannot hold":                 {[]Answer{tcg(" 62", 300), tcg("", 300)}, func(*idfile.Game) {}, Stats{Unplaced: 2}},
 		"product has one": {[]Answer{tcg("62", 100)}, func(g *idfile.Game) {
 			review(g, "62", "Alpha Box", `the store's prices file it under "Alpha Box" (set "AAA"), which already has mcmId "11"`)
 		}, Stats{Reviewed: 1}},
@@ -105,7 +130,8 @@ func TestApply(t *testing.T) {
 			c.want(want)
 			slices.SortStableFunc(g.Review, idfile.CompareReview)
 			slices.SortStableFunc(want.Review, idfile.CompareReview)
-			if st := Apply(g, "mcmId", c.answers); st != c.stats {
+			c.stats.Held = 1 // Alpha Box's
+			if st := Apply(g, "mcmId", c.answers); !statsEqual(st, c.stats) {
 				t.Errorf("stats = %+v, want %+v", st, c.stats)
 			}
 			if !gamesEqual(g, want) {

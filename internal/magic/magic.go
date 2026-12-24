@@ -86,8 +86,9 @@ func (c *Catalog) Fill(g *idfile.Game) []string {
 
 // Answers are the listings of store that MTGJSON does not settle. A proposed
 // id on a product MTGJSON dropped or renamed is taken off it when a listing
-// prices the id as a product MTGJSON has, so that it can move there.
-func (c *Catalog) Answers(g *idfile.Game, store string, listings []prices.Listing) []propose.Answer {
+// prices the id as a product MTGJSON has, so that it can move there. unknown
+// counts the listings priced as a product MTGJSON does not have.
+func (c *Catalog) Answers(g *idfile.Game, store string, listings []prices.Listing) (answers []propose.Answer, unknown int) {
 	stranded := map[string]idfile.Ref{} // id -> the product MTGJSON no longer has
 	for code, products := range g.Sets {
 		for name, p := range products {
@@ -97,10 +98,10 @@ func (c *Catalog) Answers(g *idfile.Game, store string, listings []prices.Listin
 			}
 		}
 	}
-	var answers []propose.Answer
 	for _, l := range listings {
 		p, ok := c.byUUID[l.ProductID]
 		if !ok {
+			unknown++
 			continue
 		}
 		id, err := idfile.NormID(store, l.StoreID)
@@ -114,7 +115,7 @@ func (c *Catalog) Answers(g *idfile.Game, store string, listings []prices.Listin
 		ref := refOf(p)
 		answers = append(answers, propose.Answer{StoreID: id, Product: datastore.Product{SetCode: ref.SetCode, Name: ref.Name}})
 	}
-	return answers
+	return answers, unknown
 }
 
 // dropProposed takes store's id off a product, replacing the product's map

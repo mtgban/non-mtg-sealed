@@ -303,8 +303,9 @@ func checkDir(dir string) error {
 	return nil
 }
 
-// answerer turns one store's listings into the products they are priced as.
-type answerer func(store string, listings []prices.Listing) []propose.Answer
+// answerer turns one store's listings into the products they are priced as,
+// and counts those priced as a product the datastore does not have.
+type answerer func(store string, listings []prices.Listing) (answers []propose.Answer, unknown int)
 
 // answersFor brings g in line with the datastore at path and answers from it.
 func answersFor(g *idfile.Game, path, game string, stdout io.Writer) (answerer, error) {
@@ -313,7 +314,7 @@ func answersFor(g *idfile.Game, path, game string, stdout io.Writer) (answerer, 
 		if err != nil {
 			return nil, err
 		}
-		return func(store string, listings []prices.Listing) []propose.Answer {
+		return func(store string, listings []prices.Listing) ([]propose.Answer, int) {
 			return catalog.Answers(g, store, listings)
 		}, nil
 	}
@@ -326,15 +327,16 @@ func answersFor(g *idfile.Game, path, game string, stdout io.Writer) (answerer, 
 	for _, p := range products {
 		byID[p.ID] = p
 	}
-	return func(_ string, listings []prices.Listing) []propose.Answer {
-		var answers []propose.Answer
+	return func(_ string, listings []prices.Listing) (answers []propose.Answer, unknown int) {
 		for _, l := range listings {
 			// Prices older than the datastore may name a product it dropped.
 			if p, ok := byID[l.ProductID]; ok {
 				answers = append(answers, propose.Answer{StoreID: l.StoreID, Product: p})
+			} else {
+				unknown++
 			}
 		}
-		return answers
+		return answers, unknown
 	}, nil
 }
 
@@ -370,6 +372,12 @@ func proposeIDs(args []string, stdout, stderr io.Writer) int {
 		return 1
 	}
 	failed := false
+	// A warning asks for a look; it does not fail the run, as nothing the
+	// files hold depends on a price being there.
+	warn := func(format string, a ...any) {
+		fmt.Fprintf(stderr, "sealedids: warning: %s %s\n", *game, fmt.Sprintf(format, a...))
+	}
+	var unpriced []string
 	for _, s := range idfile.StoreList {
 		listings, err := prices.Read(filepath.Join(*from, s.Scraper))
 		if err != nil {
@@ -378,10 +386,28 @@ func proposeIDs(args []string, stdout, stderr io.Writer) int {
 			continue
 		}
 		if len(listings) == 0 {
+			unpriced = append(unpriced, s.ID)
+			if n := propose.Held(g, s.ID); n > 0 {
+				warn("%s: no prices, though products hold %d of its ids", s.ID, n)
+			}
 			continue
 		}
-		st := propose.Apply(g, s.ID, answers(s.ID, listings))
-		fmt.Fprintf(stdout, "%s: %d proposed, %d known, %d new in review\n", s.ID, st.Proposed, st.Known, st.Reviewed)
+		found, unknown := answers(s.ID, listings)
+		st := propose.Apply(g, s.ID, found)
+		fmt.Fprintf(stdout, "%s: %d proposed, %d known, %d new in review, %d not placed\n",
+			s.ID, st.Proposed, st.Known, st.Reviewed, st.Unplaced+unknown)
+		for _, line := range st.Ignored {
+			fmt.Fprintln(stdout, line)
+		}
+		if n := len(st.Ignored); n > 0 {
+			warn("%s: %d ignored ids are still priced; the log names them", s.ID, n)
+		}
+		if st.Short() {
+			warn("%s: its prices mention %d of the %d ids products hold, so they look short", s.ID, st.Priced, st.Held)
+		}
+	}
+	if len(unpriced) > 0 {
+		fmt.Fprintf(stdout, "no prices from %s\n", strings.Join(unpriced, ", "))
 	}
 
 	if problems := check.Verify(g); len(problems) > 0 {

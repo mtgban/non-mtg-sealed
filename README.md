@@ -226,14 +226,29 @@ What it does with each id:
   price mentions stay too.
 
 For every store with prices it prints one line: how many ids it proposed, how
-many were already known, and how many are new in review. A store whose file
-cannot be read is named with the error and changes nothing; the others are
+many were already known, how many are new in review, and how many it could not
+place: priced as a product the datastore or the files do not have, or an id
+the files cannot hold. A last line lists the stores with no prices. Three
+things print a `warning:` line and pass, as nothing in the files depends on a
+price being there; `sync` shows them on the run's page:
+
+- a store has no prices, though products hold ids of it;
+- a store's prices mention under a quarter of its ids on products, once it
+  has 20, so the scrape likely came back short;
+- a store still prices an id that is in `ignore.yaml`. The scraper found the
+  product by its name, or the reason no longer holds, as when TCGplayer has
+  come to list the product. The log names each one: fix the scraper, or take
+  the entry out of `ignore.yaml` so that the id is proposed.
+
+A store whose file cannot be read is named with the error and changes nothing; the others are
 still saved, and the command exits 1.
 
 So an id appears once its product is priced, and `propose` never removes or
 moves one. The scrapers match by the published id, so a wrong one keeps being
 priced on the wrong product until a person corrects it: move the id to the
-right product, or to `ignore.yaml` with a reason.
+right product, or to `ignore.yaml` with a reason. The scrapers do not read
+`ignore.yaml`: an ignored id they still find by name is priced until the
+scraper refuses it.
 
 To settle a `review.yaml` entry, run `associate` (below), or do by hand
 what it does: put the id on the right product in the set file (under the
