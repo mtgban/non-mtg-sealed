@@ -10,6 +10,7 @@ products:
       tcgplayerProductId: "715296"
       mcmId: "900271"
       cardtraderId: "403216"
+      cardgamecornerId: "226679"
     proposed: [mcmId]
   Magnificent Maestros Display:
     identifiers:

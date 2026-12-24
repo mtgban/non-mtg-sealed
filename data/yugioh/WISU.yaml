@@ -12,4 +12,5 @@ products:
       tcgplayerProductId: "485089"
       mcmId: "697060"
       cardtraderId: "238493"
+      cardgamecornerId: "158802"
     proposed: [mcmId, cardtraderId]

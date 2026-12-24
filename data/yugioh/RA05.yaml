@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "668522"
       mcmId: "863266"
       cardtraderId: "364431"
+      cardgamecornerId: "212210"
     proposed: [mcmId, cardtraderId]
   Rarity Collection 5 Booster Pack:
     identifiers:

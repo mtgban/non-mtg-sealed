@@ -55,6 +55,10 @@
   name: 'Turbo Pack: Booster Five Booster'
   reason: English product TCGplayer does not list, so the datastore has no row
 - store: mcmId
+  id: "247431"
+  name: 'Gold Series 4: Pyramids Edition Booster Box'
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: mcmId
   id: "248160"
   name: 5D's Starter Deck 2008 (OCG)
   reason: Japanese, Korean or other non-English product
@@ -83,8 +87,20 @@
   name: 'Structure Deck: The Dark Emperor'
   reason: English product TCGplayer does not list, so the datastore has no row
 - store: mcmId
+  id: "254344"
+  name: 'Raging Battle: Special Edition'
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: mcmId
   id: "254348"
   name: 'Duelist Pack 1&2: Special Edition'
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: mcmId
+  id: "254405"
+  name: Duelist Pack Collection Tins 2008 - Blue
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: mcmId
+  id: "254406"
+  name: Duelist Pack Collection Tins 2008 - Green
   reason: English product TCGplayer does not list, so the datastore has no row
 - store: mcmId
   id: "254411"
@@ -147,8 +163,16 @@
   name: Twilight Edition
   reason: English product TCGplayer does not list, so the datastore has no row
 - store: mcmId
+  id: "262231"
+  name: Super Starter Power-Up Pack
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: mcmId
   id: "262878"
   name: Demo Pack Booster
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: mcmId
+  id: "263282"
+  name: 'BP02: Sealed Play Battle Kit 2'
   reason: English product TCGplayer does not list, so the datastore has no row
 - store: mcmId
   id: "263686"
@@ -161,6 +185,18 @@
 - store: mcmId
   id: "265376"
   name: 'Duelist Pack Collection: Yusei Fudo 3'
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: mcmId
+  id: "265542"
+  name: War of the Giants Reinforcements Booster Box
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: mcmId
+  id: "266002"
+  name: 'Battle Pack 2: War of the Giants - Round 2 Booster'
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: mcmId
+  id: "266003"
+  name: 'Battle Pack 2: War of the Giants - Round 2 Booster Box'
   reason: English product TCGplayer does not list, so the datastore has no row
 - store: mcmId
   id: "266179"
@@ -206,6 +242,10 @@
   id: "272339"
   name: Premium Gold 2 Booster Box (10 cards boosters)
   reason: English product TCGplayer does not list, so the datastore has no row
+- store: mcmId
+  id: "272341"
+  name: Premium Gold 2 Booster Box (US Version)
+  reason: second listing of a product that has its id
 - store: mcmId
   id: "272443"
   name: Premium Gold 2 Booster (10 cards)
@@ -3719,6 +3759,18 @@
   name: 'Rush Duel: Legend Awakening Pack Booster Box'
   reason: Japanese, Korean or other non-English product
 - store: mcmId
+  id: "701485"
+  name: Gold Series 1 Booster Box
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: mcmId
+  id: "701486"
+  name: Gold Series 2 Booster Box
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: mcmId
+  id: "701488"
+  name: 'Gold Series 5: Haunted Mine Booster Box'
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: mcmId
   id: "701928"
   name: 'Deck Build Pack: Wild Survivors Booster'
   reason: Japanese, Korean or other non-English product
@@ -3806,6 +3858,10 @@
   id: "710167"
   name: OTS Tournament Pack 22 Booster
   reason: English product TCGplayer does not list, so the datastore has no row
+- store: mcmId
+  id: "710805"
+  name: Legacy of Darkness Booster Box (36 Booster)
+  reason: a case, bundle or second pack count TCGplayer does not list
 - store: mcmId
   id: "712362"
   name: Starter Deck 2010
@@ -5735,6 +5791,10 @@
   name: 'Structure Deck: Spellcaster''s Command Card Pack'
   reason: loose cards, not sealed
 - store: cardtraderId
+  id: "103626"
+  name: 'Raging Battle: Special Edition'
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: cardtraderId
   id: "103642"
   name: 'Collector''s Tins 2009: Empty Power Tool Dragon Tin'
   reason: accessory or empty box
@@ -5786,6 +5846,10 @@
   id: "103668"
   name: 'Structure Deck: Machina Mayhem Card Pack'
   reason: loose cards, not sealed
+- store: cardtraderId
+  id: "103673"
+  name: Duelist Pack Collection Tins 2008 - Green
+  reason: English product TCGplayer does not list, so the datastore has no row
 - store: cardtraderId
   id: "103678"
   name: Duelist Pack Collection Tins 2010 - Yellow
@@ -5878,6 +5942,10 @@
   id: "103734"
   name: 'Turbo Pack: Booster Five Booster'
   reason: English product TCGplayer does not list, so the datastore has no row
+- store: cardtraderId
+  id: "103744"
+  name: 'Gold Series 4: Pyramids Edition Booster Box'
+  reason: a case, bundle or second pack count TCGplayer does not list
 - store: cardtraderId
   id: "103748"
   name: 'Structure Deck: Lost Sanctuary Card Pack'
@@ -6011,6 +6079,14 @@
   name: Astral Pack Two Booster
   reason: English product TCGplayer does not list, so the datastore has no row
 - store: cardtraderId
+  id: "103911"
+  name: 'BP02: Sealed Play Battle Kit 2'
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: cardtraderId
+  id: "103915"
+  name: Super Starter Power-Up Pack
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: cardtraderId
   id: "103924"
   name: 'Judgment of the Light: "Utopia Ray" Card Box'
   reason: accessory or empty box
@@ -6050,6 +6126,18 @@
   id: "103943"
   name: 'Legendary Collection 4: Joey''s World: Empty Box'
   reason: accessory or empty box
+- store: cardtraderId
+  id: "103952"
+  name: War of the Giants Reinforcements Booster Box
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: cardtraderId
+  id: "103953"
+  name: 'Battle Pack 2: War of the Giants - Round 2 Booster'
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: cardtraderId
+  id: "103954"
+  name: 'Battle Pack 2: War of the Giants - Round 2 Booster Box'
+  reason: English product TCGplayer does not list, so the datastore has no row
 - store: cardtraderId
   id: "103961"
   name: 'Legacy of the Valiant: "Gravekeeper" Card Box'
@@ -6411,6 +6499,14 @@
   name: OTS Tournament Pack 12 Booster
   reason: English product TCGplayer does not list, so the datastore has no row
 - store: cardtraderId
+  id: "108017"
+  name: Duel Overload
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: cardtraderId
+  id: "108018"
+  name: Duel Overload
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: cardtraderId
   id: "146291"
   name: The Dark Magicians Card Case
   reason: accessory or empty box
@@ -6662,6 +6758,10 @@
   id: "199813"
   name: Regional WCQ 2012 Portfolio
   reason: accessory or empty box
+- store: cardtraderId
+  id: "199824"
+  name: Duelist Pack Collection Tins 2008 - Blue
+  reason: English product TCGplayer does not list, so the datastore has no row
 - store: cardtraderId
   id: "199854"
   name: 'Collector''s Tins 2010: Empty Majestic Red Dragon Tin'
@@ -7615,6 +7715,10 @@
   name: 'Battles of Legend: Monster Mayhem Sleeved Booster'
   reason: English product TCGplayer does not list, so the datastore has no row
 - store: cardtraderId
+  id: "380923"
+  name: The Grand Creators Sleeved Booster
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: cardtraderId
   id: "380924"
   name: Wild Survivors Sleeved Booster
   reason: English product TCGplayer does not list, so the datastore has no row
@@ -7822,3 +7926,79 @@
   id: "426726"
   name: '"Immortal Phoenix" Field Center Card'
   reason: accessory or empty box
+- store: cardgamecornerId
+  id: "24223"
+  name: Yu-Gi-Oh! - Metal Card Collectible Replica - Baby Dragon Limited Edition English
+  reason: playmat, metal card or accessory bundle
+- store: cardgamecornerId
+  id: "64374"
+  name: Yu-Gi-Oh! - Metal Gold Card Collectible Replica - Marshmallon Limited Edition English
+  reason: playmat, metal card or accessory bundle
+- store: cardgamecornerId
+  id: "104541"
+  name: Playmat Hero Strike Elite English
+  reason: playmat, metal card or accessory bundle
+- store: cardgamecornerId
+  id: "104584"
+  name: Playmat - Yu-Gi-Oh! - Leggendari Collection Kaiba (Cardboard) English
+  reason: playmat, metal card or accessory bundle
+- store: cardgamecornerId
+  id: "104586"
+  name: Playmat- Yu-Gi-Oh! - Soul Fusion Sneak Peek English
+  reason: playmat, metal card or accessory bundle
+- store: cardgamecornerId
+  id: "106304"
+  name: Yu-Gi-Oh! - Metal Gold Card Collectible Replica - Summoned Skull Limited Edition English
+  reason: playmat, metal card or accessory bundle
+- store: cardgamecornerId
+  id: "106305"
+  name: Yu-Gi-Oh! - Metal Card Collectible Replica - Summoned Skull Limited Edition English
+  reason: playmat, metal card or accessory bundle
+- store: cardgamecornerId
+  id: "118683"
+  name: Maximum Gold El Dorado Single Box - Unl. English
+  reason: the unlimited mini box, which TCGplayer does not list; the product listed is the 1st Edition one
+- store: cardgamecornerId
+  id: "131864"
+  name: Playmat - Yu-Gi-Oh! - Judge 2023 - Fallen of Albaz English
+  reason: playmat, metal card or accessory bundle
+- store: cardgamecornerId
+  id: "133044"
+  name: Rarity Collection 2 25th Anniversary Booster Box English
+  reason: the 24-pack European box
+- store: cardgamecornerId
+  id: "146918"
+  name: Playmat - Yu-Gi-Oh! - Judge 2024 - Enemy Controller English
+  reason: playmat, metal card or accessory bundle
+- store: cardgamecornerId
+  id: "151814"
+  name: Playmat - Yu-Gi-Oh! - Grandopolis English
+  reason: playmat, metal card or accessory bundle
+- store: cardgamecornerId
+  id: "154097"
+  name: Playmat Yu-Gi-Oh! 2024 275th YCS Participation English
+  reason: playmat, metal card or accessory bundle
+- store: cardgamecornerId
+  id: "154098"
+  name: Playmat 2024 275th YCS Win-A-Mat Raigeki English
+  reason: playmat, metal card or accessory bundle
+- store: cardgamecornerId
+  id: "162759"
+  name: 'Playmat Yu-Gi-Oh! Structure Deck: Legend of the Crystal Beasts Release English'
+  reason: playmat, metal card or accessory bundle
+- store: cardgamecornerId
+  id: "167262"
+  name: Playmat Yu-Gi-Oh! Judge 2024 Veidos the Dragon of Endless Darkness English
+  reason: playmat, metal card or accessory bundle
+- store: cardgamecornerId
+  id: "176883"
+  name: Playmat Yu-Gi-Oh! Judge 2025 Anubis the Last Judge English
+  reason: playmat, metal card or accessory bundle
+- store: cardgamecornerId
+  id: "222439"
+  name: Playmat Yu-Gi-Oh! YCS 2026 Dortmund Event Exclusive English
+  reason: playmat, metal card or accessory bundle
+- store: cardgamecornerId
+  id: "226615"
+  name: Duel Set World Championship 2025 Limited Accessory Bundle English
+  reason: playmat, metal card or accessory bundle

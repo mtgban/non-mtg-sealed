@@ -8,6 +8,7 @@ products:
       tcgplayerProductId: "729921"
       mcmId: "574186"
       cardtraderId: "166703"
+      cardgamecornerId: "118684"
   'Maximum Gold: El Dorado Mini-Booster Pack [1st Edition]':
     identifiers:
       tcgplayerProductId: "246445"
@@ -18,5 +19,3 @@ products:
       tcgplayerProductId: "246446"
       mcmId: "574189"
       cardtraderId: "166705"
-      cardgamecornerId: "118683"
-    proposed: [cardgamecornerId]

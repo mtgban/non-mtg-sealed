@@ -3,6 +3,10 @@ products:
   'Battle Pack 2: War of the Giants - Round 2 - Reinforcements Pack':
     identifiers:
       tcgplayerProductId: "78833"
+      mcmId: "265541"
+      cardtraderId: "103951"
   'Battle Pack 2: War of the Giants Round 2 - Reinforcements Draft Box':
     identifiers:
       tcgplayerProductId: "78832"
+      mcmId: "265543"
+      cardtraderId: "103955"
