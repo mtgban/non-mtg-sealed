@@ -579,7 +579,8 @@ func (g *Game) Save(dir string) error {
 }
 
 // removeStale deletes set files, ignore.yaml and review.yaml that Save no
-// longer writes. A yaml file that does not start with "code:" is not ours and stays.
+// longer writes, and gives a set file named in another case its written name.
+// A yaml file that does not start with "code:" is not ours and stays.
 func removeStale(dir string, written []string) error {
 	ents, err := os.ReadDir(dir)
 	if err != nil {
@@ -596,7 +597,13 @@ func removeStale(dir string, written []string) error {
 				continue
 			}
 		} else {
-			if sameAsWritten(dir, name, written) {
+			if want, ok := writtenAs(dir, name, written); ok {
+				if want != name {
+					// Writing over a case variant keeps the file's old name.
+					if err := os.Rename(path, filepath.Join(dir, want)); err != nil {
+						return err
+					}
+				}
 				continue
 			}
 			data, err := os.ReadFile(path)
@@ -614,25 +621,25 @@ func removeStale(dir string, written []string) error {
 	return nil
 }
 
-// sameAsWritten reports whether name is a file Save just wrote: the exact
+// writtenAs is the name Save just wrote the file called name under: the exact
 // name, or a case variant that is the same file (a case-insensitive disk).
-func sameAsWritten(dir, name string, written []string) bool {
+func writtenAs(dir, name string, written []string) (string, bool) {
 	if slices.Contains(written, name) {
-		return true
+		return name, true
 	}
 	info, err := os.Stat(filepath.Join(dir, name))
 	if err != nil {
-		return false
+		return "", false
 	}
 	for _, w := range written {
 		if !strings.EqualFold(w, name) {
 			continue
 		}
 		if wi, err := os.Stat(filepath.Join(dir, w)); err == nil && os.SameFile(info, wi) {
-			return true
+			return w, true
 		}
 	}
-	return false
+	return "", false
 }
 
 func str(v string) *yaml.Node {
