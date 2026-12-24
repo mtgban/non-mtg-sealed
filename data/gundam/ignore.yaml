@@ -278,3 +278,7 @@
   id: "417401"
   name: Premium Goods Set | After War Gundam X
   reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: cardtraderId
+  id: "424028"
+  name: Judge Pack 03
+  reason: not listed by TCGplayer, so not in the datastore

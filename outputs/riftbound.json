@@ -3,12 +3,12 @@
     "Gift of the Rift Bundle": {"tcgplayerProductId": "714486", "mcmId": "917164", "cardtraderId": "404544", "scgId": "SLD-RIFT-BUN-GIFTRIFT-EN", "miniaturemarketId": "01a1216eb9e07104a3449b3f0cfbd49a"}
   },
   "LGC": {
-    "Legacy - Booster Display": {"tcgplayerProductId": "712806", "mcmId": "917595", "cardtraderId": "404545", "miniaturemarketId": "01a140abed20709cb8a2d3fc217fef3d"},
+    "Legacy - Booster Display": {"tcgplayerProductId": "712806", "mcmId": "917595", "cardtraderId": "404545", "miniaturemarketId": "01a140abed20709cb8a2d3fc217fef3d", "cardgamecornerId": "233223"},
     "Legacy - Booster Pack": {"tcgplayerProductId": "712807", "mcmId": "917597", "cardtraderId": "408619", "miniaturemarketId": "01a140abf9537243b02341ff94a10bda"},
     "Legacy - Champion Deck (Ashe)": {"tcgplayerProductId": "736054", "mcmId": "927130", "cardtraderId": "408620", "miniaturemarketId": "01a140ac02e97097b5d7be8605e1015c", "cardgamecornerId": "233214"},
     "Legacy - Champion Deck (Garen)": {"tcgplayerProductId": "736055", "mcmId": "927128", "cardtraderId": "408623", "miniaturemarketId": "01a140ac0e9570328bd263ff179e90b8", "cardgamecornerId": "233235"},
     "Legacy - Champion Deck (Lux)": {"tcgplayerProductId": "736056", "mcmId": "927129", "cardtraderId": "408622", "miniaturemarketId": "01a140ac1c0c700e940888c37af8645e", "cardgamecornerId": "233226"},
-    "Legacy - Champion Deck (Tryndamere)": {"tcgplayerProductId": "736053", "mcmId": "927131", "cardtraderId": "408621", "miniaturemarketId": "01a140ac256572d9951809bbddbf68c3"},
+    "Legacy - Champion Deck (Tryndamere)": {"tcgplayerProductId": "736053", "mcmId": "927131", "cardtraderId": "408621", "miniaturemarketId": "01a140ac256572d9951809bbddbf68c3", "cardgamecornerId": "233236"},
     "Legacy - Pre-Rift Kit": {"tcgplayerProductId": "712810", "cardtraderId": "425308"},
     "Legacy - Vault Bundle": {"tcgplayerProductId": "712813", "mcmId": "917596", "cardtraderId": "408699", "miniaturemarketId": "01a140ac330a70af87adbd78e160040e", "cardgamecornerId": "233225"}
   },
@@ -34,9 +34,9 @@
     "Radiance - Booster Pack": {"tcgplayerProductId": "711362", "mcmId": "897512", "cardtraderId": "399489", "csiId": "448238", "miniaturemarketId": "019fd3c2e3027048b7cb28dc3b8e2810", "bazaarofmagicId": "9172135"},
     "Radiance - Nexus Night Promo Pack": {"tcgplayerProductId": "732873", "mcmId": "917622", "cardtraderId": "419090"},
     "Radiance - Pre-Rift Kit": {"tcgplayerProductId": "711370", "mcmId": "897519", "cardtraderId": "399491"},
-    "Radiance - Showdown Decks: Evelynn vs Seraphine": {"tcgplayerProductId": "711368", "mcmId": "897517", "cardtraderId": "399493", "csiId": "448305", "scgId": "SLD-RIFT-STD-RAD-EN-SETOF2", "bazaarofmagicId": "9172138"},
+    "Radiance - Showdown Decks: Evelynn vs Seraphine": {"tcgplayerProductId": "711368", "mcmId": "897517", "cardtraderId": "399493", "csiId": "448305", "scgId": "SLD-RIFT-STD-RAD-EN-SETOF2", "bazaarofmagicId": "9172138", "cardgamecornerId": "224296"},
     "Radiance - Sleeved Booster Pack": {"tcgplayerProductId": "711363", "mcmId": "897513", "cardtraderId": "399490"},
-    "Radiance - Vault Bundle": {"tcgplayerProductId": "711372", "mcmId": "897518", "cardtraderId": "399492", "scgId": "SLD-RIFT-VLT-RAD-EN", "miniaturemarketId": "019fd3c2fa6d73ff8ccabbf7da1f9e39", "bazaarofmagicId": "9172139"}
+    "Radiance - Vault Bundle": {"tcgplayerProductId": "711372", "mcmId": "897518", "cardtraderId": "399492", "scgId": "SLD-RIFT-VLT-RAD-EN", "miniaturemarketId": "019fd3c2fa6d73ff8ccabbf7da1f9e39", "bazaarofmagicId": "9172139", "cardgamecornerId": "224294"}
   },
   "RFTB": {
     "Riftbound: Worlds Bundle 2026": {"tcgplayerProductId": "738952", "mcmId": "922931", "cardtraderId": "423033"}
@@ -48,7 +48,7 @@
     "Riftbound x K/DA: Couture Collection (Sealed Promotional Bundle)": {"tcgplayerProductId": "732649", "mcmId": "920098", "cardtraderId": "421567"}
   },
   "SFD": {
-    "Riftbound: Bulk Runes": {"tcgplayerProductId": "678130", "mcmId": "873123", "cardtraderId": "372438", "miniaturemarketId": "019a79b8da107190a3c105389e11d87c", "bazaarofmagicId": "9147816"},
+    "Riftbound: Bulk Runes": {"tcgplayerProductId": "678130", "mcmId": "873123", "cardtraderId": "372438", "miniaturemarketId": "019a79b8da107190a3c105389e11d87c", "bazaarofmagicId": "9147816", "cardgamecornerId": "215206"},
     "Spiritforged - Booster Display": {"tcgplayerProductId": "661934", "mcmId": "860997", "cardtraderId": "346724", "scgId": "SLD-RIFT-BBX-SFD-EN", "miniaturemarketId": "019a79b894fc730385b8cab0ccd7d8ef", "bazaarofmagicId": "9143888"},
     "Spiritforged - Booster Display Case": {"tcgplayerProductId": "661937", "mcmId": "860998", "cardtraderId": "361488"},
     "Spiritforged - Booster Pack": {"tcgplayerProductId": "661954", "mcmId": "860999", "cardtraderId": "346723", "miniaturemarketId": "019a79b8a10873f8841950de1379ee60", "bazaarofmagicId": "9143887"},

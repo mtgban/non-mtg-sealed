@@ -81,4 +81,5 @@ products:
       cardtraderId: "302018"
       scgId: "SLD-LOR-BXS-006COLLECTORS-EN"
       bazaarofmagicId: "9122511"
+      cardgamecornerId: "154763"
     proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]

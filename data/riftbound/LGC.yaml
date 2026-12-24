@@ -6,6 +6,7 @@ products:
       mcmId: "917595"
       cardtraderId: "404545"
       miniaturemarketId: "01a140abed20709cb8a2d3fc217fef3d"
+      cardgamecornerId: "233223"
     proposed: [mcmId, cardtraderId, miniaturemarketId]
   Legacy - Booster Display Case:
     identifiers:
@@ -47,6 +48,7 @@ products:
       mcmId: "927131"
       cardtraderId: "408621"
       miniaturemarketId: "01a140ac256572d9951809bbddbf68c3"
+      cardgamecornerId: "233236"
     proposed: [cardtraderId, miniaturemarketId]
   Legacy - Champion Deck Display:
     identifiers:

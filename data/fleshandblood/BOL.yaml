@@ -7,4 +7,5 @@ products:
       cardtraderId: "157316"
       scgId: "SLD-FAB-INT-MONBLITZ-EN-BOLTYN"
       bazaarofmagicId: "9065999"
+      cardgamecornerId: "39319"
     proposed: [mcmId, scgId, bazaarofmagicId]
