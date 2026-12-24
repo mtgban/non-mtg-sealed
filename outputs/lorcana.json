@@ -23,14 +23,14 @@
     "Disney Lorcana: Whispers in the Well Starter Deck (Amber & Emerald)": {"tcgplayerProductId": "652707", "mcmId": "852854", "cardtraderId": "352718", "csiId": "425260", "scgId": "SLD-LOR-INT-010-AMBEREMERALD", "bazaarofmagicId": "9145560", "cardgamecornerId": "206262"},
     "Disney Lorcana: Whispers in the Well Starter Deck (Sapphire & Steel)": {"tcgplayerProductId": "652706", "mcmId": "852853", "cardtraderId": "352719", "scgId": "SLD-LOR-INT-010-SAPPHIRESTEEL", "bazaarofmagicId": "9145559", "cardgamecornerId": "206255"},
     "Disney Lorcana: Whispers in the Well Starter Deck Display": {"tcgplayerProductId": "652708", "mcmId": "852856", "cardtraderId": "352720"},
-    "Disney Lorcana: Whispers in the Well Starter Deck [Set of 2]": {"tcgplayerProductId": "655174", "mcmId": "852855", "gamenerdzId": "329083", "bazaarofmagicId": "9145561"}
+    "Disney Lorcana: Whispers in the Well Starter Deck [Set of 2]": {"tcgplayerProductId": "655174", "mcmId": "852855", "gamenerdzId": "329083", "bazaarofmagicId": "9145561", "cardgamecornerId": "206261"}
   },
   "11": {
     "Disney Lorcana: Winterspell Booster Box": {"tcgplayerProductId": "664819", "mcmId": "861848", "cardtraderId": "360545", "scgId": "SLD-LOR-BBX-011-EN", "bazaarofmagicId": "9149726"},
     "Disney Lorcana: Winterspell Booster Box Case": {"tcgplayerProductId": "664820", "mcmId": "861849", "cardtraderId": "415518"},
     "Disney Lorcana: Winterspell Booster Pack": {"tcgplayerProductId": "664821", "mcmId": "861850", "cardtraderId": "360546", "scgId": "SLD-LOR-PCK-011-EN", "gamenerdzId": "338304", "bazaarofmagicId": "9149732"},
     "Disney Lorcana: Winterspell Collection Starter Set - Stitch Edition": {"tcgplayerProductId": "668330", "mcmId": "870101", "cardtraderId": "363135", "scgId": "SLD-LOR-BUN-011-EN", "bazaarofmagicId": "9149725"},
-    "Disney Lorcana: Winterspell Gift Box - Scrooge McDuck": {"tcgplayerProductId": "668328", "mcmId": "870100", "cardtraderId": "372429", "scgId": "SLD-LOR-BXS-011-EN", "bazaarofmagicId": "9149727"},
+    "Disney Lorcana: Winterspell Gift Box - Scrooge McDuck": {"tcgplayerProductId": "668328", "mcmId": "870100", "cardtraderId": "372429", "scgId": "SLD-LOR-BXS-011-EN", "bazaarofmagicId": "9149727", "cardgamecornerId": "212215"},
     "Disney Lorcana: Winterspell Illumineer's Trove": {"tcgplayerProductId": "664826", "mcmId": "861861", "cardtraderId": "360578", "scgId": "SLD-LOR-TRV-011-EN", "bazaarofmagicId": "9149728"},
     "Disney Lorcana: Winterspell Sleeved Booster Pack": {"tcgplayerProductId": "664822", "mcmId": "861852", "cardtraderId": "360588"}
   },
@@ -64,7 +64,7 @@
     "Disney Lorcana: Hyperia City Sleeved Booster Pack": {"tcgplayerProductId": "706242", "mcmId": "902469", "cardtraderId": "406651"}
   },
   "15": {
-    "Disney Lorcana: Into the Inkdark Booster Box": {"tcgplayerProductId": "723336", "mcmId": "922980", "cardtraderId": "418952", "miniaturemarketId": "01a1694e2919716d9c177eb82a4767ed"},
+    "Disney Lorcana: Into the Inkdark Booster Box": {"tcgplayerProductId": "723336", "mcmId": "922980", "cardtraderId": "418952", "miniaturemarketId": "01a1694e2919716d9c177eb82a4767ed", "cardgamecornerId": "237599"},
     "Disney Lorcana: Into the Inkdark Booster Box Case": {"tcgplayerProductId": "723337", "mcmId": "922982", "cardtraderId": "415515"},
     "Disney Lorcana: Into the Inkdark Booster Pack": {"tcgplayerProductId": "723341", "mcmId": "922977", "cardtraderId": "418947"},
     "Disney Lorcana: Into the Inkdark Collector Booster Display": {"tcgplayerProductId": "723333", "mcmId": "922981", "cardtraderId": "412604"},
@@ -129,10 +129,10 @@
     "Disney Lorcana: Azurite Sea Starter Deck (Emerald & Sapphire)": {"tcgplayerProductId": "578124", "mcmId": "787722", "cardtraderId": "302015", "scgId": "SLD-LOR-INT-006-EMERALDSAPPHIRE", "bazaarofmagicId": "9122502"},
     "Disney Lorcana: Azurite Sea Starter Deck Display": {"tcgplayerProductId": "578128", "mcmId": "787724", "cardtraderId": "302013"},
     "Disney Lorcana: Azurite Sea Starter Deck [Set of 2]": {"tcgplayerProductId": "578125", "mcmId": "787723", "cardtraderId": "302016", "bazaarofmagicId": "9122503"},
-    "Disney Lorcana: Stitch Collector's Gift Set": {"tcgplayerProductId": "578122", "mcmId": "787736", "cardtraderId": "302018", "scgId": "SLD-LOR-BXS-006COLLECTORS-EN", "bazaarofmagicId": "9122511"}
+    "Disney Lorcana: Stitch Collector's Gift Set": {"tcgplayerProductId": "578122", "mcmId": "787736", "cardtraderId": "302018", "scgId": "SLD-LOR-BXS-006COLLECTORS-EN", "bazaarofmagicId": "9122511", "cardgamecornerId": "154763"}
   },
   "7": {
-    "Disney Lorcana: Archazia's Island Booster Box": {"tcgplayerProductId": "607758", "mcmId": "807385", "cardtraderId": "319810", "scgId": "SLD-LOR-BBX-007-EN", "bazaarofmagicId": "9128149"},
+    "Disney Lorcana: Archazia's Island Booster Box": {"tcgplayerProductId": "607758", "mcmId": "807385", "cardtraderId": "319810", "scgId": "SLD-LOR-BBX-007-EN", "bazaarofmagicId": "9128149", "cardgamecornerId": "165119"},
     "Disney Lorcana: Archazia's Island Booster Box Case": {"tcgplayerProductId": "607759", "mcmId": "807386", "cardtraderId": "415516"},
     "Disney Lorcana: Archazia's Island Booster Pack": {"tcgplayerProductId": "607760", "mcmId": "814266", "cardtraderId": "319821", "scgId": "SLD-LOR-PCK-007-EN", "bazaarofmagicId": "9128150"},
     "Disney Lorcana: Archazia's Island Gift Box": {"tcgplayerProductId": "607765", "mcmId": "807396", "cardtraderId": "317171", "scgId": "SLD-LOR-BXS-007COLLECTORS-EN", "gamenerdzId": "261618", "bazaarofmagicId": "9128523"},
@@ -144,15 +144,15 @@
     "Disney Lorcana: Archazia's Island Starter Deck [Set of 2]": {"tcgplayerProductId": "614851", "mcmId": "807389", "cardtraderId": "319812", "bazaarofmagicId": "9128158"}
   },
   "8": {
-    "Disney Lorcana: Reign of Jafar Booster Box": {"tcgplayerProductId": "623064", "mcmId": "816985", "cardtraderId": "326490", "scgId": "SLD-LOR-BBX-008-EN", "gamenerdzId": "272371", "bazaarofmagicId": "9132962"},
+    "Disney Lorcana: Reign of Jafar Booster Box": {"tcgplayerProductId": "623064", "mcmId": "816985", "cardtraderId": "326490", "scgId": "SLD-LOR-BBX-008-EN", "gamenerdzId": "272371", "bazaarofmagicId": "9132962", "cardgamecornerId": "172543"},
     "Disney Lorcana: Reign of Jafar Booster Box Case": {"tcgplayerProductId": "623067", "mcmId": "816986", "cardtraderId": "326505"},
-    "Disney Lorcana: Reign of Jafar Booster Pack": {"tcgplayerProductId": "623063", "mcmId": "816982", "cardtraderId": "326496", "scgId": "SLD-LOR-PCK-008-EN", "bazaarofmagicId": "9132961"},
+    "Disney Lorcana: Reign of Jafar Booster Pack": {"tcgplayerProductId": "623063", "mcmId": "816982", "cardtraderId": "326496", "scgId": "SLD-LOR-PCK-008-EN", "bazaarofmagicId": "9132961", "cardgamecornerId": "177524"},
     "Disney Lorcana: Reign of Jafar Illumineer's Trove": {"tcgplayerProductId": "623061", "mcmId": "816991", "cardtraderId": "326491", "scgId": "SLD-LOR-BXS-008-EN", "miniaturemarketId": "e5f7d8e6aa01e73f96997a96ddf71796", "gamenerdzId": "307523", "bazaarofmagicId": "9132963"},
     "Disney Lorcana: Reign of Jafar Sleeved Booster Pack": {"tcgplayerProductId": "623062", "mcmId": "816983", "cardtraderId": "326497", "bazaarofmagicId": "9132967"},
     "Disney Lorcana: Reign of Jafar Starter Deck (Amber & Amethyst)": {"tcgplayerProductId": "623058", "mcmId": "816987", "cardtraderId": "326493", "csiId": "410738", "scgId": "SLD-LOR-INT-008-AMBERAMETHYST", "bazaarofmagicId": "9132965"},
     "Disney Lorcana: Reign of Jafar Starter Deck (Ruby & Steel)": {"tcgplayerProductId": "623059", "mcmId": "816988", "cardtraderId": "326494", "csiId": "410740", "scgId": "SLD-LOR-INT-008-RUBYSTEEL"},
     "Disney Lorcana: Reign of Jafar Starter Deck Display": {"tcgplayerProductId": "623060", "mcmId": "816990", "cardtraderId": "326495"},
-    "Disney Lorcana: Reign of Jafar Starter Deck [Set of 2]": {"tcgplayerProductId": "630012", "mcmId": "816989", "cardtraderId": "326492", "bazaarofmagicId": "9132966"}
+    "Disney Lorcana: Reign of Jafar Starter Deck [Set of 2]": {"tcgplayerProductId": "630012", "mcmId": "816989", "cardtraderId": "326492", "bazaarofmagicId": "9132966", "cardgamecornerId": "172539"}
   },
   "9": {
     "Disney Lorcana: Fabled Booster Box": {"tcgplayerProductId": "645298", "mcmId": "830057", "cardtraderId": "332061", "scgId": "SLD-LOR-BBX-009-EN"},

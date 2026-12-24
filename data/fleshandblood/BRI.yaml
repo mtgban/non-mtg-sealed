@@ -7,4 +7,5 @@ products:
       cardtraderId: "169098"
       scgId: "SLD-FAB-INT-TOABLITZ-EN-BRIAR"
       bazaarofmagicId: "9065961"
+      cardgamecornerId: "39313"
     proposed: [mcmId, scgId, bazaarofmagicId]
