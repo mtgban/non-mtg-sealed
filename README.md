@@ -15,8 +15,8 @@ other games' files, with these differences:
   an id it proposed earlier once MTGJSON settles it.
 - When MTGJSON renames or drops a product, the ids proposed on it stay in the
   file but leave the output, and move once a store prices them as a product
-  MTGJSON has. An id confirmed by hand on such a product fails `build` until
-  a person moves it.
+  MTGJSON has. An id confirmed by hand on such a product leaves the output
+  too, and `build` exits 4 until a person moves it.
 - The output is keyed by MTGJSON's uuids, so `build` and `associate` need
   `-datastore <AllPrintings.json>`, MTGJSON's file. `validate` takes none.
 
@@ -145,7 +145,8 @@ All take `-game` (required) and `-data` (default `data`); `build` also takes
 with the files or the datastore, a store that failed, or for `associate`
 input that could not be read; 2 a usage error; and for `propose` and
 `associate` only 3, the files could not all be saved and may be partly
-written. A
+written; and for `build -game magic` only 4, the output is written but leaves
+out ids a person has to move. A
 `<data>/<game>` directory that does not exist is a problem, except for
 `validate -datastore` and `propose`, which create it.
 
@@ -170,13 +171,13 @@ written. A
   field itself is left out. For `-game magic` it reads MTGJSON's
   `AllPrintings.json` (the `-datastore` file) and finds each product by set
   and name; the output is keyed by MTGJSON's uuid, `{"<uuid>": {"<idName>":
-  "<id>"}}`, holding only the ids the files give. It fails on a product
-  MTGJSON does not list, and on an id the files give to a product when
-  MTGJSON or another file product has it on another one. On stdout it
+  "<id>"}}`, holding only the ids the files give. It leaves out a product
+  MTGJSON does not list, and an id MTGJSON has on another product, names each
+  on stderr and exits 4. On stdout it
   prints a `redundant:` line for each id MTGJSON already has and a
   `conflict:` line for each one it has differently; both are still written,
   and go-mtgban decides at load. A product MTGJSON does not list whose ids are
-  all proposed is left out, with a `gone:` line, rather than a failure.
+  all proposed is left out with only a `gone:` line.
 
   ```json
   {
@@ -348,7 +349,8 @@ It needs four repository secrets:
 
 A red run means at least one game needs a look; its job's log names the
 step that failed. If a store's price file could not be read, the game's other stores were still
-saved, committed and uploaded. If `propose` could not read the game's files
+saved, committed and uploaded. So was everything else in Magic's files when
+`build` left out ids a person has to move. If `propose` could not read the game's files
 or its datastore, it saved nothing, and the game's committed and uploaded
 files stayed as they were. If a download or the build failed, `propose` was
 given a bad flag or could not save its files, or the game's job ran past its

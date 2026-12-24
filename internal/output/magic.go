@@ -14,23 +14,26 @@ import (
 // MagicReport lists what the files say that MTGJSON already says, or says
 // differently; both are still written, go-mtgban decides at load. Gone are the
 // products left out, as MTGJSON has them no more and all their ids are
-// proposed.
+// proposed. Unsettled is what else is left out, for a person to move: such a
+// product with an id confirmed by hand, and an id MTGJSON gives to another
+// product.
 type MagicReport struct {
-	Redundant, Conflicts, Gone []string
+	Redundant, Conflicts, Gone, Unsettled []string
 }
 
 type idKey struct{ idName, id string }
 
 // BuildMagic is outputs/magic.json: each product of g's files found in
 // products by set and name, keyed by uuid, with its identifiers in file
-// order. It fails on a product MTGJSON does not have, unless all its ids are
-// proposed, and on an id the files give to one product while MTGJSON or another file product gives it to
-// another; every such line is listed.
+// order. What MTGJSON no longer agrees with is left out and reported, so one
+// change there cannot hold back every other id. It fails on an id the files
+// give to two products, listing every such line.
 func BuildMagic(g *idfile.Game, products []datastore.MagicProduct) ([]byte, MagicReport, error) {
 	type ref struct{ set, name string }
 	byRef := map[ref]datastore.MagicProduct{}
 	names := map[string][]string{}
-	holders := map[idKey]map[string]string{} // uuid -> label
+	given := map[idKey]map[string]string{} // MTGJSON's uuid -> label
+	held := map[idKey]string{}             // the file product holding the id
 	label := func(set, name string) string { return fmt.Sprintf("product %q of set %q", name, set) }
 	for _, p := range products {
 		n := check.PlainQuotes(p.Name)
@@ -38,10 +41,10 @@ func BuildMagic(g *idfile.Game, products []datastore.MagicProduct) ([]byte, Magi
 		names[p.SetCode] = append(names[p.SetCode], n)
 		for idName, id := range p.Identifiers {
 			k := idKey{idName, id}
-			if holders[k] == nil {
-				holders[k] = map[string]string{}
+			if given[k] == nil {
+				given[k] = map[string]string{}
 			}
-			holders[k][p.UUID] = label(p.SetCode, p.Name)
+			given[k][p.UUID] = label(p.SetCode, p.Name)
 		}
 	}
 	var rep MagicReport
@@ -55,7 +58,7 @@ func BuildMagic(g *idfile.Game, products []datastore.MagicProduct) ([]byte, Magi
 				continue
 			}
 			if !ok {
-				errs = append(errs, fmt.Sprintf("%s is not a sealed product of the datastore%s", label(code, name), closest(names[code], check.PlainQuotes(name))))
+				rep.Unsettled = append(rep.Unsettled, fmt.Sprintf("%s is not a sealed product of the datastore%s", label(code, name), closest(names[code], check.PlainQuotes(name))))
 				continue
 			}
 			ids := g.Sets[code][name].Identifiers
@@ -70,19 +73,20 @@ func BuildMagic(g *idfile.Game, products []datastore.MagicProduct) ([]byte, Magi
 					errs = append(errs, fmt.Sprintf("%s: %v", label(code, name), err))
 					continue
 				}
-				norm[idName] = n
 				k := idKey{idName, n}
-				for uuid, other := range holders[k] {
-					// An id MTGJSON itself gives this product is redundant,
-					// not a new duplicate, whoever else MTGJSON gave it to.
-					if uuid != p.UUID && p.Identifiers[idName] != n {
-						errs = append(errs, fmt.Sprintf("%s: %s %q is also held by %s (%s)", label(code, name), idName, n, other, uuid))
+				if other, ok := held[k]; ok {
+					errs = append(errs, fmt.Sprintf("%s: %s %q is also held by %s", label(code, name), idName, n, other))
+				}
+				held[k] = label(code, name)
+				// An id MTGJSON itself gives this product is redundant,
+				// not a new duplicate, whoever else MTGJSON gave it to.
+				if others := given[k]; len(others) > 0 && p.Identifiers[idName] != n {
+					for uuid, other := range others {
+						rep.Unsettled = append(rep.Unsettled, fmt.Sprintf("%s: %s %q is also held by %s (%s)", label(code, name), idName, n, other, uuid))
 					}
+					continue
 				}
-				if holders[k] == nil {
-					holders[k] = map[string]string{}
-				}
-				holders[k][p.UUID] = label(code, name)
+				norm[idName] = n
 				switch have := p.Identifiers[idName]; {
 				case have == n:
 					rep.Redundant = append(rep.Redundant, fmt.Sprintf("%s: %s %q is already in the datastore", label(code, name), idName, n))
@@ -102,6 +106,7 @@ func BuildMagic(g *idfile.Game, products []datastore.MagicProduct) ([]byte, Magi
 	}
 	slices.Sort(rep.Redundant)
 	slices.Sort(rep.Conflicts)
+	slices.Sort(rep.Unsettled)
 	if len(errs) > 0 {
 		slices.Sort(errs)
 		return nil, rep, fmt.Errorf("%s", strings.Join(slices.Compact(errs), "\n"))
