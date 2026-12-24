@@ -188,6 +188,21 @@ out ids a person has to move. A
   }
   ```
 
+  Last comes the `ignored` section, the entries of `ignore.yaml` by id name,
+  each id with the store's name for the product. go-mtgban's sealed scrapers
+  skip these; datastore-gen passes over them. The reasons stay in
+  `ignore.yaml`:
+
+  ```json
+  {
+    "ignored": {
+      "mcmId": {
+        "731235": "Rise of the Floodborn Playmat"
+      }
+    }
+  }
+  ```
+
 - `sealedids propose -datastore file.json -prices <dir>` syncs the files to
   the datastore as `validate -datastore` does, then adds the store ids found
   in the price files. `-prices` holds the game's part of the `mtgban-dumps`
@@ -230,17 +245,19 @@ What it does with each id:
 For every store with prices it prints one line: how many ids it proposed, how
 many were already known, how many are new in review, and how many it could not
 place: priced as a product the datastore or the files do not have, or an id
-the files cannot hold. A last line lists the stores with no prices. Three
+the files cannot hold. A last line lists the stores with no prices. Four
 things print a `warning:` line and pass, as nothing in the files depends on a
 price being there; `sync` shows them on the run's page:
 
 - a store has no prices, though products hold ids of it;
 - a store's prices mention under a quarter of its ids on products, once it
   has 20, so the scrape likely came back short;
-- a store still prices an id that is in `ignore.yaml`. The scraper found the
-  product by its name, or the reason no longer holds, as when TCGplayer has
-  come to list the product. The log names each one: fix the scraper, or take
-  the entry out of `ignore.yaml` so that the id is proposed.
+- a store still prices an id that is in `ignore.yaml`. Its price is older than
+  the entry, or its scraper does not read the ignored ids;
+- an id in `ignore.yaml` has exactly the name of a product that holds no id of
+  the store, as when TCGplayer has come to list it. The log names each one:
+  where it is the product, take the entry out of `ignore.yaml` so that the id
+  is proposed.
 
 A store whose file cannot be read is named with the error and changes nothing; the others are
 still saved, and the command exits 1.
@@ -248,9 +265,8 @@ still saved, and the command exits 1.
 So an id appears once its product is priced, and `propose` never removes or
 moves one. The scrapers match by the published id, so a wrong one keeps being
 priced on the wrong product until a person corrects it: move the id to the
-right product, or to `ignore.yaml` with a reason. The scrapers do not read
-`ignore.yaml`: an ignored id they still find by name is priced until the
-scraper refuses it.
+right product, or to `ignore.yaml` with a reason. The scrapers skip
+an ignored id without a word or a price, in every game.
 
 To settle a `review.yaml` entry, run `associate` (below), or do by hand
 what it does: put the id on the right product in the set file (under the

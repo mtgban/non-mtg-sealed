@@ -27,7 +27,7 @@ const usage = `usage: sealedids <command> [flags]
 
 commands:
   validate   check the set files of a game
-  build      write a game's output file from its set files
+  build      write a game's output file from its data files
   propose    propose the store ids found in the published prices
   associate  settle review.yaml's entries by hand
   games      list the games the other commands accept
@@ -195,7 +195,7 @@ func printProblems(stderr io.Writer, problems []string) {
 	}
 }
 
-// build writes a game's output file from its set files.
+// build writes a game's output file from its set files and ignore.yaml.
 func build(args []string, stdout, stderr io.Writer) int {
 	set := flag.NewFlagSet("build", flag.ContinueOnError)
 	game := set.String("game", "", "the game to build")
@@ -395,6 +395,13 @@ func proposeIDs(args []string, stdout, stderr io.Writer) int {
 	}
 	var unpriced []string
 	for _, s := range idfile.StoreList {
+		listed := propose.NowListed(g, s.ID)
+		for _, line := range listed {
+			fmt.Fprintln(stdout, line)
+		}
+		if n := len(listed); n > 0 {
+			warn("%s: %d ignored ids have the name of a product; the log names them", s.ID, n)
+		}
 		listings, err := prices.Read(filepath.Join(*from, s.Scraper))
 		if err != nil {
 			fmt.Fprintf(stderr, "sealedids: %s failed: %v\n", s.ID, err)

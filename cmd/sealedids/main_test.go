@@ -958,7 +958,17 @@ func TestMagicProposeBuildAssociate(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	if want := "{\n  \"u1\": {\"gamenerdzId\": \"70\"},\n  \"u3\": {\"gamenerdzId\": \"71\"}\n}\n"; string(b) != want {
+	want := `{
+  "u1": {"gamenerdzId": "70"},
+  "u3": {"gamenerdzId": "71"},
+  "ignored": {
+    "gamenerdzId": {
+      "72": "Duskmourn Bundle"
+    }
+  }
+}
+`
+	if string(b) != want {
 		t.Errorf("output %q, want %q", b, want)
 	}
 }

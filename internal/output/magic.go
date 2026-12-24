@@ -25,7 +25,7 @@ type idKey struct{ idName, id string }
 
 // BuildMagic is outputs/magic.json: each product of g's files found in
 // products by set and name, keyed by uuid, with its identifiers in file
-// order. What MTGJSON no longer agrees with is left out and reported, so one
+// order, and last what ignore.yaml settles. What MTGJSON no longer agrees with is left out and reported, so one
 // change there cannot hold back every other id. It fails on an id the files
 // give to two products, listing every such line.
 func BuildMagic(g *idfile.Game, products []datastore.MagicProduct) ([]byte, MagicReport, error) {
@@ -111,12 +111,19 @@ func BuildMagic(g *idfile.Game, products []datastore.MagicProduct) ([]byte, Magi
 		slices.Sort(errs)
 		return nil, rep, fmt.Errorf("%s", strings.Join(slices.Compact(errs), "\n"))
 	}
-	if len(lines) == 0 {
-		return []byte("{}\n"), rep, nil
-	}
 	var out []string
 	for _, uuid := range slices.Sorted(maps.Keys(lines)) {
 		out = append(out, "  "+quote(uuid)+": "+lines[uuid])
+	}
+	section, err := ignored(g)
+	if err != nil {
+		return nil, rep, err
+	}
+	if section != "" {
+		out = append(out, section)
+	}
+	if len(out) == 0 {
+		return []byte("{}\n"), rep, nil
 	}
 	return []byte("{\n" + strings.Join(out, ",\n") + "\n}\n"), rep, nil
 }
