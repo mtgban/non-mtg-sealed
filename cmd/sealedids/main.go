@@ -152,22 +152,16 @@ func validate(args []string, stdout, stderr io.Writer) int {
 }
 
 func printSync(stdout io.Writer, game string, r check.Report) {
-	fmt.Fprintf(stdout, "%s: %d added, %d renamed, %d moved, %d adopted, %d gone\n",
-		game, r.Added, r.Renamed, r.Moved, len(r.Adopted), len(r.Gone))
-	for _, ref := range r.Adopted {
-		fmt.Fprintf(stdout, "adopted its TCGplayer id: %s\n", ref)
-	}
+	fmt.Fprintf(stdout, "%s: %d added, %d renamed, %d moved, %d gone\n",
+		game, r.Added, r.Renamed, r.Moved, len(r.Gone))
 	for _, ref := range r.Suffixed {
 		fmt.Fprintf(stdout, "named with its TCGplayer id, as another product holds the name: %s\n", ref)
 	}
 	for _, id := range r.Gone {
 		fmt.Fprintf(stdout, "gone: %s\n", id)
 	}
-	for _, ref := range r.NoSet {
-		fmt.Fprintf(stdout, "created in a set the datastore has no product of: %s\n", ref)
-	}
 	for _, ref := range r.Unknown {
-		fmt.Fprintf(stdout, "in the datastore with no TCGplayer id, and not in the files: %s\n", ref)
+		fmt.Fprintf(stdout, "in the datastore with no TCGplayer id, so left out: %s\n", ref)
 	}
 }
 
@@ -469,7 +463,7 @@ func associateIDs(args []string, stdin io.Reader, stdout, stderr io.Writer) int 
 	game := set.String("game", "", "the game to settle review entries of")
 	data := set.String("data", "data", "the directory holding each game's set files")
 	only := set.String("store", "", "the one store to settle, by id name (default: every store)")
-	store := set.String("datastore", "", "a datastore file, required for magic; a created product then takes only a set code it has")
+	store := set.String("datastore", "", "magic only: the AllPrintings file whose products the ids go on")
 	if code := parseFlags(set, args, stderr, game, idGames); code >= 0 {
 		return code
 	}
@@ -479,6 +473,10 @@ func associateIDs(args []string, stdin io.Reader, stdout, stderr io.Writer) int 
 	}
 	if *game == idfile.Magic && *store == "" {
 		fmt.Fprintf(stderr, "sealedids: associate -game %s needs -datastore\n", idfile.Magic)
+		return 2
+	}
+	if *game != idfile.Magic && *store != "" {
+		fmt.Fprintf(stderr, "sealedids: -datastore is for -game %s only\n", idfile.Magic)
 		return 2
 	}
 	dir := filepath.Join(*data, *game)
@@ -495,23 +493,11 @@ func associateIDs(args []string, stdin io.Reader, stdout, stderr io.Writer) int 
 		printProblems(stderr, problems)
 		return 1
 	}
-	var sets func(string) bool
 	if *game == idfile.Magic {
 		if _, err := fillMagic(g, *store, stdout); err != nil {
 			fmt.Fprintf(stderr, "sealedids: %v\n", err)
 			return 1
 		}
-	} else if *store != "" {
-		products, err := readDatastore(*store, *game)
-		if err != nil {
-			fmt.Fprintf(stderr, "sealedids: %v\n", err)
-			return 1
-		}
-		codes := map[string]bool{}
-		for _, p := range products {
-			codes[p.SetCode] = true
-		}
-		sets = func(code string) bool { return codes[code] }
 	}
 	if pending(g, *only) == 0 {
 		if *only == "" {
@@ -522,7 +508,7 @@ func associateIDs(args []string, stdin io.Reader, stdout, stderr io.Writer) int 
 		return 0
 	}
 	saveFailed := false
-	n, err := associate.Run(g, *only, sets, stdin, stdout, func() error {
+	n, err := associate.Run(g, *only, stdin, stdout, func() error {
 		err := g.Save(dir)
 		saveFailed = err != nil
 		return err

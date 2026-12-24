@@ -152,25 +152,6 @@ type Game struct {
 	Review []Review
 }
 
-// Slug is the form datastore-gen mints a created product's id from:
-// lowercased, each run of characters outside a-z0-9 one "-", trimmed.
-func Slug(name string) string {
-	var b strings.Builder
-	dash := false
-	for _, r := range strings.ToLower(name) {
-		if (r >= 'a' && r <= 'z') || (r >= '0' && r <= '9') {
-			if dash && b.Len() > 0 {
-				_ = b.WriteByte('-')
-			}
-			dash = false
-			_, _ = b.WriteRune(r)
-			continue
-		}
-		dash = true
-	}
-	return b.String()
-}
-
 const (
 	ignoreFile = "ignore.yaml"
 	reviewFile = "review.yaml"

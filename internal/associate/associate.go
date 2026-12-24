@@ -1,5 +1,5 @@
 // Package associate settles review.yaml entries by hand: a person picks
-// the product a store product is, ignores it, or creates a product for it.
+// the product a store product is, or ignores it.
 package associate
 
 import (
@@ -19,12 +19,11 @@ const (
 	pageSize      = 5
 	defaultReason = "not ours"
 	replaced      = "replaced by hand"
-	prompt        = "pick 0-4 or a name, m, b, i, c, s, q, h: "
+	prompt        = "pick 0-4 or a name, m, b, i, s, q, h: "
 	help          = `  empty or 0-4  pick that product for the store id
   a name        pick the product of that exact name
   m, b          the next or previous five products
   i             ignore the store product, with a reason
-  c             create a product for it
   s             skip it
   q             stop
 `
@@ -42,7 +41,6 @@ const (
 
 type session struct {
 	g     *idfile.Game
-	sets  func(string) bool
 	lines *bufio.Scanner
 	out   io.Writer
 	save  func() error
@@ -50,9 +48,9 @@ type session struct {
 
 // Run walks g's review entries of store, or of every store, reading actions
 // from in, prompting on out and calling save after each change; it returns
-// how many it settled. A non-nil sets limits a created product's set codes.
-func Run(g *idfile.Game, store string, sets func(code string) bool, in io.Reader, out io.Writer, save func() error) (int, error) {
-	s := &session{g: g, sets: sets, lines: bufio.NewScanner(in), out: out, save: save}
+// how many it settled.
+func Run(g *idfile.Game, store string, in io.Reader, out io.Writer, save func() error) (int, error) {
+	s := &session{g: g, lines: bufio.NewScanner(in), out: out, save: save}
 	var todo []idfile.Review
 	for _, r := range g.Review {
 		if store == "" || r.Store == store {
@@ -138,8 +136,6 @@ func (s *session) entry(r idfile.Review) (result, error) {
 			continue
 		case line == "i":
 			res, err = s.ignore(r)
-		case line == "c":
-			res, err = s.create(r)
 		case line == "s":
 			return skipped, nil
 		case line == "q":
@@ -241,73 +237,6 @@ func (s *session) ignore(r idfile.Review) (result, error) {
 	return s.apply(r, func() {
 		s.g.Ignore = append(s.g.Ignore, idfile.Ignored{Store: r.Store, ID: r.ID, Name: name, Reason: reason})
 	})
-}
-
-// create makes a product holding the entry's id, confirmed, in the set
-// and under the name given.
-func (s *session) create(r idfile.Review) (result, error) {
-	if s.g.Name == idfile.Magic {
-		return s.refuse("every magic product is MTGJSON's; pick one by its name")
-	}
-	code, ok := s.ask("set code: ")
-	if !ok {
-		return stopped, nil
-	}
-	if code == "" {
-		return s.refuse("no set code given")
-	}
-	if s.sets != nil && !s.sets(code) {
-		return s.refuse(fmt.Sprintf("the datastore has no sealed product in set %q", code))
-	}
-	if _, ok := s.g.Sets[code]; !ok {
-		yes, ok := s.ask(fmt.Sprintf("no %s yet, create a new set? [y/N] ", idfile.FileName(code)))
-		if !ok {
-			return stopped, nil
-		}
-		if yes != "y" && yes != "Y" {
-			return again, nil
-		}
-	}
-	name := strings.TrimSpace(check.PlainQuotes(idfile.CleanText(r.Name)))
-	typed, ok := s.ask(fmt.Sprintf("name [%s]: ", name))
-	if !ok {
-		return stopped, nil
-	}
-	if typed != "" {
-		name = check.PlainQuotes(typed)
-	}
-	if name == "" {
-		return s.refuse("a product needs a name")
-	}
-	if err := check.NameError(name, true); err != nil {
-		return s.refuse(fmt.Sprintf("%q %v", name, err))
-	}
-	if _, taken := s.g.Sets[code][name]; taken {
-		return s.refuse(fmt.Sprintf("set %q already has %q", code, name))
-	}
-	slug, err := check.CreatedSlug(name)
-	if err != nil {
-		return s.refuse(fmt.Sprintf("%q: %v", name, err))
-	}
-	for _, other := range slices.Sorted(maps.Keys(s.g.Sets[code])) {
-		if _, catalog := s.g.Sets[code][other].Identifiers[idfile.TCGplayerID]; !catalog && idfile.Slug(other) == slug {
-			return s.refuse(fmt.Sprintf("%q has the slug %q, as %q of set %q does", name, slug, other, code))
-		}
-	}
-	return s.apply(r, func() {
-		if s.g.Sets == nil {
-			s.g.Sets = map[string]map[string]idfile.Product{}
-		}
-		if s.g.Sets[code] == nil {
-			s.g.Sets[code] = map[string]idfile.Product{}
-		}
-		s.g.Sets[code][name] = idfile.Product{Identifiers: map[string]string{r.Store: r.ID}}
-	})
-}
-
-func (s *session) refuse(why string) (result, error) {
-	fmt.Fprintf(s.out, "refused: %s\n", why)
-	return again, nil
 }
 
 // apply makes change, takes the entry out of review, and saves; a change

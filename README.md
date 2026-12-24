@@ -9,7 +9,7 @@ the files under `data/magic/` hold only what it lacks. They work like the
 other games' files, with these differences:
 
 - They list only the products holding an id of ours. A product is MTGJSON's,
-  by set and name; none is created here.
+  by set and name.
 - An id MTGJSON gives to any product, or a store MTGJSON already has an id of
   on the product, is MTGJSON's to answer: `propose` leaves it out, and drops
   an id it proposed earlier once MTGJSON settles it.
@@ -68,9 +68,6 @@ products:
       mcmId: "731234"
       csiId: "390123"
     proposed: [mcmId, csiId]
-  Rise of the Floodborn Booster Box (Japanese):
-    identifiers:
-      mcmId: "799999"
 ```
 
 - A product is its name within its set. A name is unique within its set
@@ -87,19 +84,12 @@ products:
   language is a different product.
 - One store id sits on at most one product of a game, and so does one
   `tcgplayerProductId`.
-- A product with a `tcgplayerProductId` came from the datastore:
+- Outside Magic every product comes from the datastore and holds a
+  `tcgplayerProductId`:
   `validate -datastore` and `propose` add it, rename it and move it to its
   set from the datastore, so nobody maintains its name. When TCGplayer
   lists two products of a set under one name, the second takes
   `<name> [<tcgplayerProductId>]` until the clash is gone.
-- A product with no `tcgplayerProductId` was created here, for a store
-  product TCGplayer does not list, and holds at least one store id. Its set
-  and name are its identity: datastore-gen mints its id from them, so
-  renaming or moving it publishes it under a new id. The slug of its name
-  (lowercased, each run of characters outside `a-z0-9` one `-`, trimmed)
-  is not empty, not all digits, and unique among the set's created
-  products, and the name has no space around it. See "Created products"
-  below.
 - `proposed` lists, in store order, the stores whose id `propose` wrote and
   nobody has confirmed. It is left out when empty.
 - A product no store carries holds only its `tcgplayerProductId`, so the
@@ -154,11 +144,9 @@ out ids a person has to move. A
 - `sealedids validate [-datastore file.json]` checks the set files,
   `ignore.yaml` and `review.yaml`, and with a datastore first syncs the
   files to it: it adds new products, rewrites the names, moves a product
-  whose set changed, and gives a created product the `tcgplayerProductId`
-  the datastore lists under its set and name. It reports the products the
-  datastore no longer lists (kept as they are), the created products whose
-  set the datastore has no product of, and the datastore's products with no
-  TCGplayer id that the files lack. It always rewrites the order and the
+  whose set changed. It reports the products the datastore no longer lists
+  (kept as they are) and the datastore's products with no TCGplayer id, which
+  it leaves out. It always rewrites the order and the
   file names, and saves nothing if it finds a problem, a datastore that
   lists no sealed products among them. A datastore entry may give its
   TCGplayer id as `externalLinks.tcgPlayerId`, as
@@ -184,8 +172,7 @@ out ids a person has to move. A
   ```json
   {
     "ROF": {
-      "Rise of the Floodborn Booster Box": {"tcgplayerProductId": "543210", "mcmId": "731234", "csiId": "390123"},
-      "Rise of the Floodborn Booster Box (Japanese)": {"mcmId": "799999"}
+      "Rise of the Floodborn Booster Box": {"tcgplayerProductId": "543210", "mcmId": "731234", "csiId": "390123"}
     }
   }
   ```
@@ -210,7 +197,7 @@ out ids a person has to move. A
   in the price files. `-prices` holds the game's part of the `mtgban-dumps`
   bucket, decompressed: `<scraper>/retail/*.json` and
   `<scraper>/buylist/*.json`. See "Proposing" below.
-- `sealedids associate [-store mcmId] [-datastore file.json]` walks
+- `sealedids associate [-store mcmId]` walks
   `review.yaml` and lets a person settle each entry at the keyboard.
   `-store` names the one store to walk (by default every store). See
   "Associating by hand" below.
@@ -229,8 +216,7 @@ store's own id on each price. `propose` reads those files for each store of
 needs no store credential.
 
 A priced product reaches a product of the files by its TCGplayer id, or, for
-a Magic product and one created here that the datastore publishes, by its set
-and name. A price on a product the datastore or the files do not have is left out.
+a Magic product, by its set and name. A price on a product the datastore or the files do not have is left out.
 
 What it does with each id:
 
@@ -304,47 +290,16 @@ Then it reads one line:
 - `i`: ignore it. It asks for a reason (`not ours` if left empty) and adds
   the entry to `ignore.yaml`. An entry named as one of our products, as
   `propose` names them, is written as `filed under <product>`.
-- `c`: create a product for it (not for Magic). It asks for the set code, then the name,
-  offering the entry's name. A set with no file yet is made only after
-  `no <code>.yaml yet, create a new set? [y/N]`; with `-datastore` a set
-  code the datastore has no sealed product in is refused (the datastore is
-  read only for its set codes: nothing is synced). The name offered is
-  cleaned and trimmed. Typographic quotes in
-  the name are made plain, as datastore-gen does when it publishes names. A
-  name the set already has is refused, and so is one `validate` would
-  refuse, and one whose slug is empty, all digits, or another created
-  product's of the set. The product holds this one id, confirmed.
 - `s`: skip it, leaving it in `review.yaml`.
 - `q`, or the end of the input: stop.
 - `h`, or anything else: list the keys.
 
-Every pick, ignore and create takes the entry out of `review.yaml`, checks
+Every pick and ignore takes the entry out of `review.yaml`, checks
 the files as `validate` does, and saves the whole game at once, so stopping
 at any point loses nothing already settled. A change that check refuses is
 undone and the entry asked again. At the end it prints how many entries it
 settled and how many are left in review. When nothing is in review (for the
 store asked) it says so and changes nothing.
-
-## Created products
-
-A created product is one made here for a store product TCGplayer does not
-list: it has no `tcgplayerProductId`, only store ids. `associate`'s `c` key
-makes one; adding it to the set file by hand works too. It is in `build`'s
-output, and so in the uploaded file, at once, but it reaches a datastore
-only once datastore-gen publishes products from this list, minting the
-product's id from its set and name. Until then no scraper can price it.
-
-When the datastore later lists a TCGplayer product of the same set under
-exactly the created product's name, `validate -datastore` and `propose`
-give the created product that `tcgplayerProductId` and keep its store ids.
-
-When it lists it under another spelling, both products stay, and a person
-merges them in the set file: move each store id of the created product
-onto the TCGplayer product, leaving the store out of that product's
-`proposed`; where the TCGplayer product already holds an id of that store,
-keep the right one and put the other in `ignore.yaml` with a reason. Then
-delete the created product, run `validate`, and commit. The
-created product's own id is no longer published.
 
 ## Automation
 

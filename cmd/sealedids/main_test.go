@@ -120,7 +120,7 @@ func TestValidateSyncs(t *testing.T) {
 	if got := run([]string{"validate", "-game", "pokemon", "-datastore", ds, "-data", data}, &stdout, &stderr); got != 0 {
 		t.Fatalf("exit %d, stderr %q", got, stderr.String())
 	}
-	if !strings.Contains(stdout.String(), "pokemon: 2 added, 0 renamed, 0 moved, 0 adopted, 0 gone") {
+	if !strings.Contains(stdout.String(), "pokemon: 2 added, 0 renamed, 0 moved, 0 gone") {
 		t.Errorf("summary missing: %q", stdout.String())
 	}
 	g, err := idfile.Load(filepath.Join(data, "pokemon"))
@@ -393,7 +393,7 @@ func TestProposeCommand(t *testing.T) {
 	if !strings.Contains(stderr.String(), "csiId failed") {
 		t.Errorf("failed store not named: %q", stderr.String())
 	}
-	if !strings.Contains(stdout.String(), "pokemon: 2 added, 0 renamed, 0 moved, 0 adopted, 0 gone") ||
+	if !strings.Contains(stdout.String(), "pokemon: 2 added, 0 renamed, 0 moved, 0 gone") ||
 		!strings.Contains(stdout.String(), "mcmId: 1 proposed, 0 known, 0 new in review, 1 not placed\n") {
 		t.Errorf("stdout %q", stdout.String())
 	}
@@ -535,8 +535,8 @@ func TestProposeSaveFailure(t *testing.T) {
 	}
 }
 
-// smallStore has a product a created one adopts, one whose name another
-// product holds, and a created product the datastore publishes.
+// smallStore has a product whose name another product holds and one with no
+// TCGplayer id.
 const smallStore = `{"data":{"game":"pokemon","sealed":[
 {"name":"Elite Trainer Box","setCode":"SV1","externalLinks":{"tcgPlayerId":500}},
 {"name":"Booster Pack","setCode":"SV1","externalLinks":{"tcgPlayerId":200}},
@@ -551,8 +551,7 @@ func TestValidateThenBuild(t *testing.T) {
 	ds := filepath.Join(root, "ds.json")
 	writeFile(t, ds, smallStore)
 	save(t, data, &idfile.Game{Sets: sets{"SV1": {
-		"Elite Trainer Box": {Identifiers: ids("mcmId", "71", "csiId", "c-1"), Proposed: []string{"csiId"}},
-		"Japanese Box":      {Identifiers: ids("mcmId", "70")},
+		"Elite Trainer Box": {Identifiers: ids("tcgplayerProductId", "500", "mcmId", "71", "csiId", "c-1"), Proposed: []string{"csiId"}},
 		"Gone Tin":          {Identifiers: ids("tcgplayerProductId", "300", "scgId", "s-3")},
 	}}})
 	var stdout, stderr bytes.Buffer
@@ -560,8 +559,8 @@ func TestValidateThenBuild(t *testing.T) {
 		t.Fatalf("validate exit %d, stderr %q", got, stderr.String())
 	}
 	for _, want := range []string{
-		"pokemon: 3 added, 0 renamed, 0 moved, 1 adopted, 1 gone",
-		`adopted its TCGplayer id: "Elite Trainer Box" (set "SV1")`,
+		"pokemon: 3 added, 0 renamed, 0 moved, 1 gone",
+		`with no TCGplayer id, so left out: "Japanese Box" (set "SV1")`,
 		`another product holds the name: "Booster Pack [201]" (set "SV1")`,
 		"gone: 300",
 	} {
@@ -580,8 +579,7 @@ func TestValidateThenBuild(t *testing.T) {
 	want := `{
   "SV1": {
     "Elite Trainer Box": {"tcgplayerProductId": "500", "mcmId": "71", "csiId": "c-1"},
-    "Gone Tin": {"tcgplayerProductId": "300", "scgId": "s-3"},
-    "Japanese Box": {"mcmId": "70"}
+    "Gone Tin": {"tcgplayerProductId": "300", "scgId": "s-3"}
   }
 }
 `
@@ -607,7 +605,7 @@ func TestValidateThenBuild(t *testing.T) {
 func TestValidateRefusesTypographicName(t *testing.T) {
 	root := t.TempDir()
 	data := filepath.Join(root, "data")
-	save(t, data, &idfile.Game{Sets: sets{"SV1": {"Trainer’s Box": {Identifiers: ids("mcmId", "3")}}}})
+	save(t, data, &idfile.Game{Sets: sets{"SV1": {"Trainer’s Box": {Identifiers: ids("tcgplayerProductId", "3")}}}})
 	before := snapshot(t, data)
 	var stdout, stderr bytes.Buffer
 	if got := run([]string{"validate", "-game", "pokemon", "-data", data}, &stdout, &stderr); got != 1 {
@@ -662,7 +660,7 @@ func TestAssociateCommand(t *testing.T) {
 	}
 	save(t, data, g)
 
-	input := "Elite Trainer Box\ni\naccessory\nc\nSV1\n\nPaldea Evolved Booster Box\ny\n"
+	input := "Elite Trainer Box\ni\naccessory\ni\nJapanese\nPaldea Evolved Booster Box\ny\n"
 	code, out, errs := associateRun(data, input, "-store", "mcmId")
 	if code != 0 {
 		t.Fatalf("associate exit %d, stderr %q", code, errs)
@@ -677,14 +675,14 @@ func TestAssociateCommand(t *testing.T) {
 	if !maps.Equal(g.Sets["SV1"]["Elite Trainer Box"].Identifiers, ids("tcgplayerProductId", "500", "mcmId", "77")) {
 		t.Errorf("Elite Trainer Box = %+v", g.Sets["SV1"]["Elite Trainer Box"])
 	}
-	if !maps.Equal(g.Sets["SV1"]["Japanese Box"].Identifiers, ids("mcmId", "79")) {
-		t.Errorf("Japanese Box = %+v", g.Sets["SV1"]["Japanese Box"])
-	}
 	paldea := g.Sets["SV2"]["Paldea Evolved Booster Box"]
 	if !maps.Equal(paldea.Identifiers, ids("tcgplayerProductId", "600", "mcmId", "80")) || paldea.Proposed != nil {
 		t.Errorf("Paldea Evolved Booster Box = %+v", paldea)
 	}
-	if !slices.Equal(g.Ignore, []idfile.Ignored{{Store: "mcmId", ID: "78", Name: "Sleeves", Reason: "accessory"}}) {
+	if !slices.Equal(g.Ignore, []idfile.Ignored{
+		{Store: "mcmId", ID: "78", Name: "Sleeves", Reason: "accessory"},
+		{Store: "mcmId", ID: "79", Name: "Japanese Box", Reason: "Japanese"},
+	}) {
 		t.Errorf("ignore = %+v", g.Ignore)
 	}
 	held := []idfile.Review{{Store: "mcmId", ID: "60", Name: "Paldea Evolved Booster Box", Reason: "replaced by hand", Hold: true}}
@@ -716,6 +714,7 @@ func TestAssociateUsage(t *testing.T) {
 		"tcgplayer not store": {"-store", "tcgplayerProductId"},
 		"two stores":          {"-store", "mcmId,csiId"},
 		"argument":            {"extra"},
+		"datastore":           {"-datastore", "ds.json"},
 	} {
 		t.Run(name, func(t *testing.T) {
 			code, out, errs := associateRun(data, "", args...)
@@ -806,44 +805,6 @@ func TestAssociateRefusesBrokenFiles(t *testing.T) {
 	}
 }
 
-func TestAssociateDatastoreSets(t *testing.T) {
-	root := t.TempDir()
-	data := filepath.Join(root, "data")
-	ds := filepath.Join(root, "ds.json")
-	writeFile(t, ds, pokemonFull)
-	save(t, data, &idfile.Game{
-		Sets:   sets{"SV1": {"Elite Trainer Box": {Identifiers: ids("tcgplayerProductId", "500")}}},
-		Review: []idfile.Review{{Store: "mcmId", ID: "7", Name: "Japanese Box", Reason: "x"}},
-	})
-	code, out, errs := associateRun(data, "c\nSV9\nc\nSV2\ny\n\n", "-datastore", ds)
-	if code != 0 {
-		t.Fatalf("exit %d, stderr %q", code, errs)
-	}
-	if !strings.Contains(out, `refused: the datastore has no sealed product in set "SV9"`+"\n") ||
-		!strings.Contains(out, "no SV2.yaml yet, create a new set? [y/N] ") {
-		t.Errorf("output:\n%s", out)
-	}
-	g := load(t, filepath.Join(data, "pokemon"))
-	want := sets{
-		"SV1": {"Elite Trainer Box": {Identifiers: ids("tcgplayerProductId", "500")}},
-		"SV2": {"Japanese Box": {Identifiers: ids("mcmId", "7")}},
-	}
-	same := maps.EqualFunc(g.Sets, want, func(x, y map[string]idfile.Product) bool {
-		return maps.EqualFunc(x, y, func(a, b idfile.Product) bool {
-			return maps.Equal(a.Identifiers, b.Identifiers) && slices.Equal(a.Proposed, b.Proposed)
-		})
-	})
-	if !same {
-		t.Errorf("sets = %+v, want the new product and no sync", g.Sets)
-	}
-
-	writeFile(t, ds, `{"data":{"game":"pokemon","sealed":[]}}`)
-	code, _, errs = associateRun(data, "", "-datastore", ds)
-	if code != 1 || !strings.Contains(errs, "lists no sealed products") {
-		t.Errorf("empty datastore: exit %d, stderr %q", code, errs)
-	}
-}
-
 func TestAssociateSaveFailure(t *testing.T) {
 	data := filepath.Join(t.TempDir(), "data")
 	dir := filepath.Join(data, "pokemon")
@@ -851,12 +812,12 @@ func TestAssociateSaveFailure(t *testing.T) {
 		Sets:   sets{"SV1": {"Box": {Identifiers: ids("tcgplayerProductId", "5")}}},
 		Review: []idfile.Review{{Store: "mcmId", ID: "7", Name: "Tin", Reason: "x"}},
 	})
-	// A directory where the new set's file goes makes Save fail.
-	err := os.MkdirAll(filepath.Join(dir, "NEW.yaml"), 0o755)
+	// A directory where ignore.yaml goes makes Save fail.
+	err := os.MkdirAll(filepath.Join(dir, "ignore.yaml"), 0o755)
 	if err != nil {
 		t.Fatal(err)
 	}
-	code, _, errs := associateRun(data, "c\nNEW\ny\n\n")
+	code, _, errs := associateRun(data, "i\n\n")
 	if code != 3 {
 		t.Errorf("exit %d, want 3; stderr %q", code, errs)
 	}
@@ -947,10 +908,10 @@ func TestMagicProposeBuildAssociate(t *testing.T) {
 			t.Errorf("stdout %q lacks %q", out, want)
 		}
 	}
-	// Both entries are settled: a product made here is refused, then one id
-	// goes on a product no file listed, and the other is ignored.
-	out = step("c\nDuskmourn Gift Bundle\ni\n\n", "associate")
-	if !strings.Contains(out, "refused: every magic product is MTGJSON's") || !strings.Contains(out, "2 settled, 0 left") {
+	// Both entries are settled: one id goes on a product no file listed, and
+	// the other is ignored.
+	out = step("Duskmourn Gift Bundle\ni\n\n", "associate")
+	if !strings.Contains(out, "2 settled, 0 left") {
 		t.Errorf("stdout %q", out)
 	}
 	step("", "build", "-out", filepath.Join(root, "outputs"))

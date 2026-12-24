@@ -20,7 +20,6 @@ func base() *idfile.Game {
 			},
 			"BBB": {
 				"Gamma Box": {Identifiers: map[string]string{"tcgplayerProductId": "300"}},
-				"Made Here": {Identifiers: map[string]string{"scgId": "s-9"}},
 			},
 		},
 		Ignore: []idfile.Ignored{{Store: "mcmId", ID: "5", Name: "Sleeves", Reason: "accessory"}},
@@ -125,8 +124,6 @@ func TestApply(t *testing.T) {
 			func(g *idfile.Game) { put(g, "BBB", "Gamma Box", "62", "mcmId") }, Stats{Proposed: 1}},
 		"beside another store's": {[]Answer{tcg("62", 200)},
 			func(g *idfile.Game) { put(g, "AAA", "Beta Box", "62", "mcmId", "csiId") }, Stats{Proposed: 1}},
-		"on a created product": {[]Answer{made("64", "BBB", "Made Here")},
-			func(g *idfile.Game) { put(g, "BBB", "Made Here", "64", "mcmId") }, Stats{Proposed: 1}},
 		"known":                   {[]Answer{tcg("11", 100)}, func(*idfile.Game) {}, Stats{Known: 1, Priced: 1}},
 		"known, priced elsewhere": {[]Answer{tcg("11", 300)}, func(*idfile.Game) {}, Stats{Known: 1, Priced: 1}},
 		"ignored": {[]Answer{tcg("5", 300)}, func(*idfile.Game) {},
@@ -136,10 +133,10 @@ func TestApply(t *testing.T) {
 			put(g, "BBB", "Gamma Box", "88", "mcmId")
 			g.Review = slices.Delete(g.Review, 1, 2)
 		}, Stats{Proposed: 1}},
-		"already in review":                           {[]Answer{tcg("88", 100)}, func(*idfile.Game) {}, Stats{}},
-		"product not in the files":                    {[]Answer{tcg("62", 999), made("63", "AAA", "Nope")}, func(*idfile.Game) {}, Stats{Unplaced: 2}},
-		"a created product by a name the catalog has": {[]Answer{made("63", "BBB", "Gamma Box")}, func(*idfile.Game) {}, Stats{Unplaced: 1}},
-		"an id the files cannot hold":                 {[]Answer{tcg(" 62", 300), tcg("", 300)}, func(*idfile.Game) {}, Stats{Unplaced: 2}},
+		"already in review":                         {[]Answer{tcg("88", 100)}, func(*idfile.Game) {}, Stats{}},
+		"product not in the files":                  {[]Answer{tcg("62", 999), made("63", "AAA", "Nope")}, func(*idfile.Game) {}, Stats{Unplaced: 2}},
+		"no TCGplayer id, by a name the files have": {[]Answer{made("63", "BBB", "Gamma Box")}, func(*idfile.Game) {}, Stats{Unplaced: 1}},
+		"an id the files cannot hold":               {[]Answer{tcg(" 62", 300), tcg("", 300)}, func(*idfile.Game) {}, Stats{Unplaced: 2}},
 		"product has one": {[]Answer{tcg("62", 100)}, func(g *idfile.Game) {
 			review(g, "62", "Alpha Box", `the store's prices file it under "Alpha Box" (set "AAA"), which already has mcmId "11"`)
 		}, Stats{Reviewed: 1}},

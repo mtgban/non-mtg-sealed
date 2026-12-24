@@ -178,14 +178,14 @@ func Apply(g *idfile.Game, store string, answers []Answer) Stats {
 }
 
 // place finds the product of the files a datastore product is: by TCGplayer
-// id, or by set and name for a Magic product or one created here.
+// id, or a Magic product by set and name.
 func place(g *idfile.Game, byTCG map[string]idfile.Ref, p datastore.Product) (idfile.Ref, bool) {
 	if p.TCGplayerID != 0 {
 		ref, ok := byTCG[fmt.Sprint(p.TCGplayerID)]
 		return ref, ok
 	}
-	made, ok := g.Sets[p.SetCode][p.Name]
-	return idfile.Ref{SetCode: p.SetCode, Name: p.Name}, ok && (g.Name == idfile.Magic || made.Identifiers[idfile.TCGplayerID] == "")
+	_, ok := g.Sets[p.SetCode][p.Name]
+	return idfile.Ref{SetCode: p.SetCode, Name: p.Name}, ok && g.Name == idfile.Magic
 }
 
 func joinRefs(refs []idfile.Ref) string {

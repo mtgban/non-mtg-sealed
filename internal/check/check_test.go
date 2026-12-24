@@ -30,7 +30,7 @@ func tcg(id string, more ...string) idfile.Product {
 	return p
 }
 
-// made is a product our list created: store ids only.
+// made is a product with store ids only, as Magic's are.
 func made(more ...string) idfile.Product {
 	p := idfile.Product{Identifiers: map[string]string{}}
 	for i := 0; i+1 < len(more); i += 2 {
@@ -63,8 +63,8 @@ func clone(s sets) sets {
 
 func reportEqual(a, b Report) bool {
 	return a.Added == b.Added && a.Renamed == b.Renamed && a.Moved == b.Moved &&
-		slices.Equal(a.Adopted, b.Adopted) && slices.Equal(a.Suffixed, b.Suffixed) &&
-		slices.Equal(a.Gone, b.Gone) && slices.Equal(a.NoSet, b.NoSet) && slices.Equal(a.Unknown, b.Unknown)
+		slices.Equal(a.Suffixed, b.Suffixed) &&
+		slices.Equal(a.Gone, b.Gone) && slices.Equal(a.Unknown, b.Unknown)
 }
 
 func ref(set, name string) idfile.Ref { return idfile.Ref{SetCode: set, Name: name} }
@@ -97,41 +97,19 @@ func TestSync(t *testing.T) {
 		{"keeps gone", sets{"AAA": {"Nine": tcg("9", "mcmId", "5"), "Ten": tcg("10")}}, nil,
 			sets{"AAA": {"Nine": tcg("9", "mcmId", "5"), "Ten": tcg("10")}},
 			Report{Gone: []string{"9", "10"}}},
-		{"adopts", sets{"AAA": {"One": withProposed(made("mcmId", "7", "csiId", "c"), "csiId")}}, products()[:1],
-			sets{"AAA": {"One": withProposed(tcg("1", "mcmId", "7", "csiId", "c"), "csiId")}},
-			Report{Adopted: []idfile.Ref{ref("AAA", "One")}}},
-		{"adoption needs the exact name", sets{"AAA": {"one": made("mcmId", "7")}}, products()[:1],
-			sets{"AAA": {"one": made("mcmId", "7"), "One": tcg("1")}},
-			Report{Added: 1}},
-		{"adoption needs the set", sets{"BBB": {"One": made("mcmId", "7")}}, products()[:1],
-			sets{"BBB": {"One": made("mcmId", "7")}, "AAA": {"One": tcg("1")}},
-			Report{Added: 1, NoSet: []idfile.Ref{ref("BBB", "One")}}},
-		{"created left alone", sets{"AAA": {"Made": made("scgId", "s")}}, products()[:2],
-			sets{"AAA": {"Made": made("scgId", "s"), "One": tcg("1"), "Two": tcg("2")}},
-			Report{Added: 2}},
-		{"created in a set the datastore lacks", sets{"ZZZ": {"Made": made("scgId", "s")}}, products()[:1],
-			sets{"ZZZ": {"Made": made("scgId", "s")}, "AAA": {"One": tcg("1")}},
-			Report{Added: 1, NoSet: []idfile.Ref{ref("ZZZ", "Made")}}},
-		{"created entry found", sets{"AAA": {"Made": made("scgId", "s")}},
-			[]datastore.Product{{TCGplayerID: 1, Name: "One", SetCode: "AAA"}, {Name: "Made", SetCode: "AAA"}},
-			sets{"AAA": {"Made": made("scgId", "s"), "One": tcg("1")}},
-			Report{Added: 1}},
-		{"created entry unknown", sets{"AAA": {"Made": made("scgId", "s"), "Has": tcg("5")}},
-			[]datastore.Product{{TCGplayerID: 5, Name: "Has", SetCode: "AAA"}, {Name: "Has", SetCode: "AAA"}, {Name: "Other", SetCode: "AAA"}},
-			sets{"AAA": {"Made": made("scgId", "s"), "Has": tcg("5")}},
-			Report{Unknown: []idfile.Ref{ref("AAA", "Has"), ref("AAA", "Other")}}},
 		{"collision on an addition", sets{"AAA": {"One": tcg("9", "mcmId", "1")}}, products()[:1],
 			sets{"AAA": {"One": tcg("9", "mcmId", "1"), "One [1]": tcg("1")}},
 			Report{Added: 1, Suffixed: []idfile.Ref{ref("AAA", "One [1]")}, Gone: []string{"9"}}},
 		{"collision on a rename", sets{"AAA": {"One": tcg("9"), "Old": tcg("1", "mcmId", "4")}}, products()[:1],
 			sets{"AAA": {"One": tcg("9"), "One [1]": tcg("1", "mcmId", "4")}},
 			Report{Renamed: 1, Suffixed: []idfile.Ref{ref("AAA", "One [1]")}, Gone: []string{"9"}}},
-		{"collision with a created product on a rename", sets{"AAA": {"One": made("mcmId", "8"), "Old": tcg("1")}}, products()[:1],
-			sets{"AAA": {"One": made("mcmId", "8"), "One [1]": tcg("1")}},
-			Report{Renamed: 1, Suffixed: []idfile.Ref{ref("AAA", "One [1]")}}},
-		{"collision on a move", sets{"BBB": {"Three": made("csiId", "c")}, "OLD": {"Three": tcg("3", "mcmId", "2")}}, products()[2:],
-			sets{"BBB": {"Three": made("csiId", "c"), "Three [3]": tcg("3", "mcmId", "2")}},
-			Report{Moved: 1, Renamed: 1, Suffixed: []idfile.Ref{ref("BBB", "Three [3]")}}},
+		{"collision on a move", sets{"BBB": {"Three": tcg("9")}, "OLD": {"Three": tcg("3", "mcmId", "2")}}, products()[2:],
+			sets{"BBB": {"Three": tcg("9"), "Three [3]": tcg("3", "mcmId", "2")}},
+			Report{Moved: 1, Renamed: 1, Suffixed: []idfile.Ref{ref("BBB", "Three [3]")}, Gone: []string{"9"}}},
+		{"no TCGplayer id in the datastore", sets{"AAA": {"Has": tcg("5")}},
+			[]datastore.Product{{TCGplayerID: 5, Name: "Has", SetCode: "AAA"}, {Name: "Other", SetCode: "AAA"}, {Name: "Has", SetCode: "AAA"}},
+			sets{"AAA": {"Has": tcg("5")}},
+			Report{Unknown: []idfile.Ref{ref("AAA", "Has"), ref("AAA", "Other")}}},
 		{"suffix kept quietly", sets{"AAA": {"One": tcg("9"), "One [1]": tcg("1")}}, products()[:1],
 			sets{"AAA": {"One": tcg("9"), "One [1]": tcg("1")}},
 			Report{Gone: []string{"9"}}},
@@ -145,10 +123,10 @@ func TestSync(t *testing.T) {
 			[]datastore.Product{{TCGplayerID: 4, Name: "Box", SetCode: "S"}, {TCGplayerID: 5, Name: "Box", SetCode: "S"}},
 			sets{"S": {"Box": tcg("4"), "Box [5]": tcg("5")}},
 			Report{Added: 2, Suffixed: []idfile.Ref{ref("S", "Box [5]")}}},
-		{"suffixed name taken too", sets{"S": {"Box": tcg("4"), "Box [5]": made("mcmId", "1")}},
+		{"suffixed name taken too", sets{"S": {"Box": tcg("4"), "Box [5]": tcg("6")}},
 			[]datastore.Product{{TCGplayerID: 4, Name: "Box", SetCode: "S"}, {TCGplayerID: 5, Name: "Box", SetCode: "S"}},
-			sets{"S": {"Box": tcg("4"), "Box [5]": made("mcmId", "1"), "Box [5] [5]": tcg("5")}},
-			Report{Added: 1, Suffixed: []idfile.Ref{ref("S", "Box [5] [5]")}}},
+			sets{"S": {"Box": tcg("4"), "Box [5]": tcg("6"), "Box [5] [5]": tcg("5")}},
+			Report{Added: 1, Suffixed: []idfile.Ref{ref("S", "Box [5] [5]")}, Gone: []string{"6"}}},
 	}
 	for _, c := range cases {
 		t.Run(c.name, func(t *testing.T) {
@@ -161,7 +139,7 @@ func TestSync(t *testing.T) {
 				t.Errorf("report\n got %+v\nwant %+v", r, c.report)
 			}
 			again := Sync(g, c.products)
-			if again.Added != 0 || again.Renamed != 0 || again.Moved != 0 || len(again.Adopted) != 0 || len(again.Suffixed) != 0 {
+			if again.Added != 0 || again.Renamed != 0 || again.Moved != 0 || len(again.Suffixed) != 0 {
 				t.Errorf("second run changed something: %+v", again)
 			}
 			if !setsEqual(g.Sets, c.after) {
@@ -195,21 +173,19 @@ func TestVerify(t *testing.T) {
 	}{
 		{"clean", idfile.Game{Sets: sets{
 			"A": {
-				"One":  withProposed(tcg("1", "mcmId", "5"), "mcmId"),
-				"Two":  tcg("2"),
-				"Made": made("csiId", "c"),
-				"Also": made("scgId", "s"),
+				"One": withProposed(tcg("1", "mcmId", "5"), "mcmId"),
+				"Two": tcg("2"),
 			},
-			"B": {"Made": made("csiId", "d")},
+			"B": {"One": tcg("3", "csiId", "d")},
 		}, Ignore: []idfile.Ignored{{Store: "csiId", ID: "z", Name: "n", Reason: "r"}}}, nil},
 		{"shared tcgplayer id", idfile.Game{Sets: sets{
 			"A": {"x": tcg("4")}, "B": {"y": tcg("4")},
 		}}, []string{`products "x" (set "A"), "y" (set "B") share tcgplayerProductId "4"`}},
 		{"shared store id", idfile.Game{Sets: sets{
-			"A": {"x": tcg("7", "scgId", "q"), "y": made("scgId", "q")},
+			"A": {"x": tcg("7", "scgId", "q"), "y": tcg("8", "scgId", "q")},
 		}}, []string{`products "x" (set "A"), "y" (set "A") share scgId "q"`}},
 		{"same id two stores", idfile.Game{Sets: sets{
-			"A": {"x": tcg("7", "csiId", "q"), "y": made("scgId", "q")},
+			"A": {"x": tcg("7", "csiId", "q"), "y": tcg("8", "scgId", "q")},
 		}}, nil},
 		{"bad tcgplayer id", idfile.Game{Sets: sets{"A": {"x": tcg("0")}}},
 			[]string{`product "x" of set "A"`, "tcgplayerProductId"}},
@@ -227,17 +203,10 @@ func TestVerify(t *testing.T) {
 			[]string{`product "x" of set "A" proposes csiId but has no csiId id`}},
 		{"proposed tcgplayer", idfile.Game{Sets: sets{"A": {"x": withProposed(tcg("5"), "tcgplayerProductId")}}},
 			[]string{`product "x" of set "A"`, "tcgplayerProductId"}},
-		{"created without store id", idfile.Game{Sets: sets{"A": {"x": made()}}},
-			[]string{`product "x" of set "A" has neither a tcgplayerProductId nor a store id`}},
+		{"no tcgplayer id", idfile.Game{Sets: sets{"A": {"x": made("mcmId", "1")}}},
+			[]string{`product "x" of set "A" has no tcgplayerProductId`}},
 		{"empty name", idfile.Game{Sets: sets{"A": {"": tcg("5")}}},
 			[]string{`set "A" has a product with no name`}},
-		{"empty slug", idfile.Game{Sets: sets{"A": {"***": made("mcmId", "1")}}},
-			[]string{`product "***" of set "A"`, "slug"}},
-		{"digit slug", idfile.Game{Sets: sets{"A": {"2024!": made("mcmId", "1")}}},
-			[]string{`product "2024!" of set "A"`, "slug", `"2024"`}},
-		{"shared slug", idfile.Game{Sets: sets{"A": {"Big Box": made("mcmId", "1"), "big-box": made("mcmId", "2")}}},
-			[]string{`created products "Big Box", "big-box" of set "A" share the slug "big-box"`}},
-		{"slug of a catalog product is free", idfile.Game{Sets: sets{"A": {"***": tcg("5"), "Big Box": tcg("6"), "big-box": made("mcmId", "2")}}}, nil},
 		{"typographic quote", idfile.Game{Sets: sets{"A": {"Trainer’s Box": tcg("5")}}},
 			[]string{`product "Trainer’s Box" of set "A"`, "typographic"}},
 		{"typographic double quote", idfile.Game{Sets: sets{"A": {"“Box”": tcg("5")}}},
@@ -246,13 +215,11 @@ func TestVerify(t *testing.T) {
 			[]string{`products "x", "y" are in a set with an empty code`}},
 		{"control character", idfile.Game{Sets: sets{"A": {"evil\x1b[2J": tcg("5")}}},
 			[]string{`product "evil\x1b[2J" of set "A"`, "control character"}},
-		{"line break", idfile.Game{Sets: sets{"A": {"a\nb": made("mcmId", "1")}}},
+		{"line break", idfile.Game{Sets: sets{"A": {"a\nb": tcg("5")}}},
 			[]string{`product "a\nb" of set "A"`, "control character"}},
 		{"invalid utf-8", idfile.Game{Sets: sets{"A": {"Caf\xe9 Box": tcg("5")}}},
 			[]string{`product "Caf\xe9 Box" of set "A"`, "UTF-8"}},
-		{"space around a created name", idfile.Game{Sets: sets{"A": {"Box ": made("mcmId", "1")}}},
-			[]string{`product "Box " of set "A"`, "space around"}},
-		{"space around a catalog name is the datastore's", idfile.Game{Sets: sets{"A": {" Box": tcg("5")}}}, nil},
+		{"space around a name is the datastore's", idfile.Game{Sets: sets{"A": {" Box": tcg("5")}}}, nil},
 		{"in set and ignore", idfile.Game{Sets: sets{"A": {"x": tcg("9", "mcmId", "12")}},
 			Ignore: []idfile.Ignored{{Store: "mcmId", ID: "12", Name: "n", Reason: "r"}}},
 			[]string{`product "x" of set "A" has mcmId "12" that is also in ignore.yaml`}},
@@ -314,27 +281,25 @@ func TestVerify(t *testing.T) {
 
 func TestNameError(t *testing.T) {
 	for _, c := range []struct {
-		name    string
-		created bool
-		want    string // a substring of the error, "" for none
+		name string
+		want string // a substring of the error, "" for none
 	}{
-		{"Booster Box", true, ""},
-		{"Pokémon Box (Japanese)", true, ""},
-		{"", false, "no name"},
-		{"a\x00b", false, "control character"},
-		{"a\u0085b", true, "control character"},
-		{"\xff", false, "UTF-8"},
-		{"Ash’s Box", false, "typographic"},
-		{" Box", true, "space around"},
-		{" Box", false, ""},
-		{"Box\t", false, "control character"},
+		{"Booster Box", ""},
+		{"Pokémon Box (Japanese)", ""},
+		{"", "no name"},
+		{"a\x00b", "control character"},
+		{"a\u0085b", "control character"},
+		{"\xff", "UTF-8"},
+		{"Ash’s Box", "typographic"},
+		{" Box", ""},
+		{"Box\t", "control character"},
 	} {
-		err := NameError(c.name, c.created)
+		err := NameError(c.name)
 		switch {
 		case c.want == "" && err != nil:
-			t.Errorf("NameError(%q, %v) = %v", c.name, c.created, err)
+			t.Errorf("NameError(%q) = %v", c.name, err)
 		case c.want != "" && (err == nil || !strings.Contains(err.Error(), c.want)):
-			t.Errorf("NameError(%q, %v) = %v, want %q", c.name, c.created, err, c.want)
+			t.Errorf("NameError(%q) = %v, want %q", c.name, err, c.want)
 		}
 	}
 }
@@ -376,36 +341,13 @@ func TestPlainQuotes(t *testing.T) {
 	}
 }
 
-func TestCreatedSlug(t *testing.T) {
-	for _, tc := range []struct{ name, slug, err string }{
-		{"Big Box!", "big-box", ""},
-		{"***", "", "its name has an empty slug"},
-		{"2024!", "2024", `its name's slug "2024" is all digits`},
-		{"2024 Box", "2024-box", ""},
-	} {
-		slug, err := CreatedSlug(tc.name)
-		got := ""
-		if err != nil {
-			got = err.Error()
-		}
-		if slug != tc.slug || got != tc.err {
-			t.Errorf("CreatedSlug(%q) = %q, %q; want %q, %q", tc.name, slug, got, tc.slug, tc.err)
-		}
-	}
-}
-
 func magicGame(p idfile.Product) *idfile.Game {
 	return &idfile.Game{Name: idfile.Magic, Sets: sets{"DSK": {"Duskmourn Booster Box": p}}}
 }
 
-func TestVerifyMagicHasNoCreatedProducts(t *testing.T) {
+func TestVerifyMagicNeedsNoTCGplayerID(t *testing.T) {
 	if got := Verify(magicGame(made("csiId", "390123"))); len(got) != 0 {
 		t.Errorf("csiId only: %v", got)
-	}
-	// A name no slug could be minted from is fine: nothing is created here.
-	g := &idfile.Game{Name: idfile.Magic, Sets: sets{"DSK": {"12345": made("csiId", "1")}}}
-	if got := Verify(g); len(got) != 0 {
-		t.Errorf("all-digit name: %v", got)
 	}
 	if got := Verify(magicGame(withProposed(made("csiId", "390123"), "csiId"))); len(got) != 0 {
 		t.Errorf("proposed: %v", got)

@@ -20,11 +20,9 @@ type Report struct {
 	Added    int          // products new to the files
 	Renamed  int          // names rewritten from the datastore
 	Moved    int          // products moved to another set's file
-	Adopted  []idfile.Ref // created products that took the TCGplayer id listed under their name
 	Suffixed []idfile.Ref // products that took "<name> [<id>]" this run, their name being held
 	Gone     []string     // TCGplayer ids the datastore no longer lists, kept as they are
-	NoSet    []idfile.Ref // created products whose set the datastore lists no product of
-	Unknown  []idfile.Ref // datastore products with no TCGplayer id that match no product
+	Unknown  []idfile.Ref // datastore products with no TCGplayer id, which the files do not take
 }
 
 // placing is a product Sync is putting under a set and name.
@@ -37,8 +35,7 @@ type placing struct {
 }
 
 // Sync brings g in line with the datastore's products, in place. Products
-// are matched by TCGplayer id, and a created product by set and name; ids
-// are never touched but for the one a created product adopts.
+// are matched by TCGplayer id, and ids are never touched.
 func Sync(g *idfile.Game, products []datastore.Product) Report {
 	var r Report
 	if g.Sets == nil {
@@ -54,16 +51,12 @@ func Sync(g *idfile.Game, products []datastore.Product) Report {
 		}
 	}
 	listed := map[string]bool{}
-	dsSets := map[string]bool{}
 	var pending []placing
 	// Products that change place leave first, so a swap of two names or a
 	// name vacated this run is free for the product taking it.
 	for _, p := range products {
-		dsSets[p.SetCode] = true
 		if p.TCGplayerID == 0 {
-			if q, ok := g.Sets[p.SetCode][p.Name]; !ok || q.Identifiers[idfile.TCGplayerID] != "" {
-				r.Unknown = append(r.Unknown, idfile.Ref{SetCode: p.SetCode, Name: p.Name})
-			}
+			r.Unknown = append(r.Unknown, idfile.Ref{SetCode: p.SetCode, Name: p.Name})
 			continue
 		}
 		id := strconv.Itoa(p.TCGplayerID)
@@ -73,18 +66,6 @@ func Sync(g *idfile.Game, products []datastore.Product) Report {
 		listed[id] = true
 		at, found := where[id]
 		if !found {
-			q, ok := g.Sets[p.SetCode][p.Name]
-			if ok && q.Identifiers[idfile.TCGplayerID] == "" {
-				q.Identifiers = maps.Clone(q.Identifiers)
-				if q.Identifiers == nil {
-					q.Identifiers = map[string]string{}
-				}
-				q.Identifiers[idfile.TCGplayerID] = id
-				g.Sets[p.SetCode][p.Name] = q
-				where[id] = idfile.Ref{SetCode: p.SetCode, Name: p.Name}
-				r.Adopted = append(r.Adopted, where[id])
-				continue
-			}
 			pending = append(pending, placing{id: id, set: p.SetCode, name: p.Name})
 			continue
 		}
@@ -131,16 +112,6 @@ func Sync(g *idfile.Game, products []datastore.Product) Report {
 		y, _ := strconv.Atoi(b)
 		return cmp.Or(cmp.Compare(x, y), strings.Compare(a, b))
 	})
-	for _, code := range slices.Sorted(maps.Keys(g.Sets)) {
-		if dsSets[code] {
-			continue
-		}
-		for _, name := range slices.Sorted(maps.Keys(g.Sets[code])) {
-			if g.Sets[code][name].Identifiers[idfile.TCGplayerID] == "" {
-				r.NoSet = append(r.NoSet, idfile.Ref{SetCode: code, Name: name})
-			}
-		}
-	}
 	slices.SortFunc(r.Unknown, compareRefs)
 	return r
 }
@@ -170,22 +141,8 @@ var plain = strings.NewReplacer("‘", "'", "’", "'", "“", `"`, "”", `"`)
 // in every name it publishes.
 func PlainQuotes(s string) string { return plain.Replace(s) }
 
-// CreatedSlug is the slug of a created product's name, with an error when
-// datastore-gen could not mint an id from it: empty, or all digits.
-func CreatedSlug(name string) (string, error) {
-	s := idfile.Slug(name)
-	switch {
-	case s == "":
-		return s, errors.New("its name has an empty slug")
-	case strings.Trim(s, "0123456789") == "":
-		return s, fmt.Errorf("its name's slug %q is all digits", s)
-	}
-	return s, nil
-}
-
-// NameError says why a product cannot take name, or is nil. A created
-// product's name, which datastore-gen mints an id from, has no space around it.
-func NameError(name string, created bool) error {
+// NameError says why a product cannot take name, or is nil.
+func NameError(name string) error {
 	switch {
 	case name == "":
 		return errors.New("has no name")
@@ -193,8 +150,6 @@ func NameError(name string, created bool) error {
 		return errors.New("has a name that is not valid UTF-8 or holds a control character")
 	case strings.ContainsAny(name, typographic):
 		return errors.New("has a typographic quote in its name; datastore-gen publishes names with plain quotes")
-	case created && strings.TrimSpace(name) != name:
-		return errors.New("was created here and has space around its name")
 	}
 	return nil
 }
@@ -205,7 +160,6 @@ func Verify(g *idfile.Game) []string {
 	magic := g.Name == idfile.Magic
 	owners := map[string]map[string][]idfile.Ref{} // identifier name -> id -> products
 	for _, code := range slices.Sorted(maps.Keys(g.Sets)) {
-		slugs := map[string][]string{} // slug -> created products of the set
 		if code == "" && len(g.Sets[code]) > 0 {
 			out = append(out, fmt.Sprintf("products %s are in a set with an empty code", idfile.QuoteAll(slices.Sorted(maps.Keys(g.Sets[code])))))
 		}
@@ -215,10 +169,9 @@ func Verify(g *idfile.Game) []string {
 			_, catalog := p.Identifiers[idfile.TCGplayerID]
 			if name == "" {
 				out = append(out, fmt.Sprintf("set %q has a product with no name", code))
-			} else if err := NameError(name, !catalog && !magic); err != nil {
+			} else if err := NameError(name); err != nil {
 				out = append(out, label+" "+err.Error())
 			}
-			storeIDs := 0
 			for idName, id := range p.Identifiers {
 				if !slices.Contains(idfile.IDNames, idName) {
 					out = append(out, fmt.Sprintf("%s has unknown identifier %q", label, idName))
@@ -229,23 +182,13 @@ func Verify(g *idfile.Game) []string {
 					out = append(out, fmt.Sprintf("%s has %s %q, which is not an id the files hold", label, idName, id))
 					continue
 				}
-				if idName != idfile.TCGplayerID {
-					storeIDs++
-				}
 				if owners[idName] == nil {
 					owners[idName] = map[string][]idfile.Ref{}
 				}
 				owners[idName][id] = append(owners[idName][id], idfile.Ref{SetCode: code, Name: name})
 			}
 			if !catalog && !magic {
-				if storeIDs == 0 {
-					out = append(out, label+" has neither a tcgplayerProductId nor a store id")
-				}
-				if s, err := CreatedSlug(name); err != nil {
-					out = append(out, label+" was created here and "+err.Error())
-				} else {
-					slugs[s] = append(slugs[s], name)
-				}
+				out = append(out, label+" has no tcgplayerProductId")
 			}
 			for _, s := range p.Proposed {
 				switch {
@@ -254,11 +197,6 @@ func Verify(g *idfile.Game) []string {
 				case p.Identifiers[s] == "":
 					out = append(out, fmt.Sprintf("%s proposes %s but has no %s id", label, s, s))
 				}
-			}
-		}
-		for s, names := range slugs {
-			if len(names) > 1 {
-				out = append(out, fmt.Sprintf("created products %s of set %q share the slug %q", idfile.QuoteAll(names), code, s))
 			}
 		}
 	}

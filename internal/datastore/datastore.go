@@ -17,7 +17,7 @@ import (
 var Games = []string{"riftbound", "lorcana", "onepiece", "yugioh", "fleshandblood", "pokemon", "gundam", "palworld"}
 
 // Product is one sealed product: the datastore's own id for it, its TCGplayer
-// product id, 0 for a product our list created, and its name and set.
+// product id, 0 when it gives none, and its name and set.
 type Product struct {
 	ID          string
 	TCGplayerID int
@@ -129,7 +129,7 @@ func Read(r io.Reader, game string) ([]Product, error) {
 		}
 		products = append(products, Product{ID: e.ID, TCGplayerID: id, Name: e.Name, SetCode: e.SetCode})
 	}
-	// A product our list created has no TCGplayer id; those sort last.
+	// A product with no TCGplayer id sorts last.
 	key := func(p Product) int {
 		if p.TCGplayerID == 0 {
 			return math.MaxInt

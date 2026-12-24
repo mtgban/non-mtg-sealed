@@ -624,28 +624,6 @@ func TestSaveRemovesEmptyIgnore(t *testing.T) {
 	}
 }
 
-func TestSlug(t *testing.T) {
-	for in, want := range map[string]string{
-		"Rise of the Floodborn Booster Box":     "rise-of-the-floodborn-booster-box",
-		"  Booster -- Box (Japanese)!  ":        "booster-box-japanese",
-		"Pokémon":                               "pok-mon",
-		"Box \"Special\" 'Edition'":             "box-special-edition",
-		"2024":                                  "2024",
-		"***":                                   "",
-		"":                                      "",
-		"ABC123def":                             "abc123def",
-		"a_b":                                   "a-b",
-		"Booster Box [543210]":                  "booster-box-543210",
-		"Trainer\u2019s Toolkit":                "trainer-s-toolkit",
-		"-lead":                                 "lead",
-		"Rise of the Floodborn - Booster Box  ": "rise-of-the-floodborn-booster-box",
-	} {
-		if got := Slug(in); got != want {
-			t.Errorf("Slug(%q) = %q, want %q", in, got, want)
-		}
-	}
-}
-
 func TestIDNames(t *testing.T) {
 	if len(IDNames) != len(StoreList)+1 || IDNames[0] != TCGplayerID || !slices.Equal(IDNames[1:], Stores) {
 		t.Fatalf("IDNames = %v", IDNames)
