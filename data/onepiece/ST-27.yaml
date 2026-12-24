@@ -6,6 +6,7 @@ products:
       mcmId: "826850"
       cardtraderId: "334706"
       csiId: "403179"
+      cardgamecornerId: "175022"
     proposed: [mcmId, cardtraderId, csiId]
   'Starter Deck 27: BLACK Marshall.D.Teach Display':
     identifiers:

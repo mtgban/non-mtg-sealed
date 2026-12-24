@@ -23,7 +23,7 @@
     "Extra Booster: One Piece Heroines Edition Vol.2 - Sleeved Booster Pack": {"tcgplayerProductId": "711384", "mcmId": "923950", "cardtraderId": "423446"}
   },
   "EB06": {
-    "Extra Booster: East Blue Box": {"tcgplayerProductId": "733408", "cardtraderId": "425300"},
+    "Extra Booster: East Blue Box": {"tcgplayerProductId": "733408", "cardtraderId": "425300", "cardgamecornerId": "237578"},
     "Extra Booster: East Blue Pack": {"tcgplayerProductId": "733410", "cardtraderId": "425301"}
   },
   "LT01": {
@@ -36,7 +36,7 @@
     "One Piece Card Game: English Version 1st Anniversary Set (Sealed Promotional Bundle)": {"tcgplayerProductId": "536588", "mcmId": "753286", "cardtraderId": "282190"},
     "One Piece Card Game: Japanese 1st Anniversary Set (Sealed Promotional Bundle)": {"tcgplayerProductId": "536154", "cardtraderId": "282193"},
     "One Piece English Version 2nd Anniversary Set (Sealed Promotional Bundle)": {"tcgplayerProductId": "635482", "mcmId": "830646", "cardtraderId": "315239"},
-    "One Piece English Version 3rd Anniversary Set (Sealed Promotional Bundle)": {"tcgplayerProductId": "710691", "mcmId": "869915", "cardtraderId": "374926"},
+    "One Piece English Version 3rd Anniversary Set (Sealed Promotional Bundle)": {"tcgplayerProductId": "710691", "mcmId": "869915", "cardtraderId": "374926", "bazaarofmagicId": "9170381"},
     "One Piece Heroines Special Set (Sealed Promotional Bundle)": {"tcgplayerProductId": "717554", "mcmId": "884604", "cardtraderId": "388991", "bazaarofmagicId": "9172116"},
     "One Piece Japanese Version 2nd Anniversary Set (Sealed Promotional Bundle)": {"tcgplayerProductId": "617585", "mcmId": "814904", "cardtraderId": "297924"},
     "One Piece Japanese Version 3rd Anniversary Set (Sealed Promotional Bundle)": {"tcgplayerProductId": "680488", "mcmId": "869916", "cardtraderId": "364841"}
@@ -76,7 +76,7 @@
     "Event Pack Vol. 7": {"tcgplayerProductId": "646736", "mcmId": "840837", "cardtraderId": "337366"},
     "Event Pack Vol. 8": {"tcgplayerProductId": "675734", "mcmId": "878023", "cardtraderId": "375650"},
     "Event Pack Vol. 9": {"tcgplayerProductId": "709534", "mcmId": "911359", "cardtraderId": "403144"},
-    "Gift Collection -ONE PIECE Heroines- Set": {"tcgplayerProductId": "727129", "mcmId": "923830", "cardtraderId": "423253", "miniaturemarketId": "019ffbf38011736a88e691a81ab7a25e", "bazaarofmagicId": "9175844"},
+    "Gift Collection -ONE PIECE Heroines- Set": {"tcgplayerProductId": "727129", "mcmId": "923830", "cardtraderId": "423253", "miniaturemarketId": "019ffbf38011736a88e691a81ab7a25e", "bazaarofmagicId": "9175844", "cardgamecornerId": "232053"},
     "Gift Collection 2023": {"tcgplayerProductId": "484943", "mcmId": "740381", "cardtraderId": "266504"},
     "Gift Collection 2023 Promotion Pack": {"tcgplayerProductId": "547692", "mcmId": "756228"},
     "Heroines Battle Pack": {"tcgplayerProductId": "676678", "mcmId": "875034", "cardtraderId": "379644"},
@@ -97,15 +97,15 @@
     "Offline Regional Participation Pack Vol. 2": {"tcgplayerProductId": "514200", "mcmId": "729845", "cardtraderId": "268775"},
     "One Piece Card Game Illustration Box EX": {"tcgplayerProductId": "610118", "mcmId": "820963"},
     "One Piece Card Game Illustration Box Vol. 1": {"tcgplayerProductId": "610116", "mcmId": "820961", "cardtraderId": "345856", "csiId": "412484"},
-    "One Piece Card Game Illustration Box Vol. 10": {"tcgplayerProductId": "733414", "mcmId": "926610", "cardtraderId": "423268", "miniaturemarketId": "019ffbf3991a70dd9903da04c81721a7"},
+    "One Piece Card Game Illustration Box Vol. 10": {"tcgplayerProductId": "733414", "mcmId": "926610", "cardtraderId": "423268", "miniaturemarketId": "019ffbf3991a70dd9903da04c81721a7", "cardgamecornerId": "233247"},
     "One Piece Card Game Illustration Box Vol. 2": {"tcgplayerProductId": "610117", "mcmId": "820962", "cardtraderId": "345858"},
     "One Piece Card Game Illustration Box Vol. 3": {"tcgplayerProductId": "646591", "mcmId": "841980", "cardtraderId": "345859", "csiId": "434753"},
     "One Piece Card Game Illustration Box Vol. 4": {"tcgplayerProductId": "646592", "mcmId": "841981", "cardtraderId": "345860"},
     "One Piece Card Game Illustration Box Vol. 5": {"tcgplayerProductId": "669241", "mcmId": "866426", "cardtraderId": "364833", "csiId": "442735"},
     "One Piece Card Game Illustration Box Vol. 6": {"tcgplayerProductId": "669242", "mcmId": "866427", "cardtraderId": "364834"},
-    "One Piece Card Game Illustration Box Vol. 7": {"tcgplayerProductId": "694721", "mcmId": "897417", "cardtraderId": "395089", "gamenerdzId": "346582"},
+    "One Piece Card Game Illustration Box Vol. 7": {"tcgplayerProductId": "694721", "mcmId": "897417", "cardtraderId": "395089", "gamenerdzId": "346582", "cardgamecornerId": "226064"},
     "One Piece Card Game Illustration Box Vol. 8": {"tcgplayerProductId": "694722", "mcmId": "897418", "cardtraderId": "395090", "csiId": "447359"},
-    "One Piece Card Game Illustration Box Vol. 9": {"tcgplayerProductId": "733411", "mcmId": "926609", "cardtraderId": "423266", "miniaturemarketId": "019ffbf3ae7372baad4540484db33f81"},
+    "One Piece Card Game Illustration Box Vol. 9": {"tcgplayerProductId": "733411", "mcmId": "926609", "cardtraderId": "423266", "miniaturemarketId": "019ffbf3ae7372baad4540484db33f81", "cardgamecornerId": "233246"},
     "One Piece Mini Case Set Vol. 3 -Boa Hancock- (Sunohara Artwork)": {"tcgplayerProductId": "725382", "cardtraderId": "398980", "bazaarofmagicId": "9173788"},
     "One Piece Mini Case Set Vol. 3 -Monkey.D.Luffy- (Ryuda Artwork)": {"tcgplayerProductId": "725385", "cardtraderId": "398978", "bazaarofmagicId": "9173792"},
     "One Piece Mini Case Set Vol. 3 -Monkey.D.Luffy- (Sunohara Artwork)": {"tcgplayerProductId": "725381", "cardtraderId": "398977", "bazaarofmagicId": "9173793"},
@@ -345,7 +345,7 @@
     "Double Pack Set Vol. 9 Display": {"tcgplayerProductId": "666579", "cardtraderId": "414532"},
     "Special DON!! Card Pack DP-09": {"tcgplayerProductId": "675812", "mcmId": "874411"},
     "The Azure Sea's Seven - Dash Pack": {"tcgplayerProductId": "672372", "mcmId": "867188", "cardtraderId": "372223"},
-    "The Azure Sea's Seven Booster Box": {"tcgplayerProductId": "665598", "mcmId": "864452", "cardtraderId": "363143"},
+    "The Azure Sea's Seven Booster Box": {"tcgplayerProductId": "665598", "mcmId": "864452", "cardtraderId": "363143", "cardgamecornerId": "209167"},
     "The Azure Sea's Seven Booster Box Case": {"tcgplayerProductId": "665599", "mcmId": "864453", "cardtraderId": "363144"},
     "The Azure Sea's Seven Booster Pack": {"tcgplayerProductId": "666577", "mcmId": "864451", "cardtraderId": "363145", "gamenerdzId": "335025"},
     "The Azure Sea's Seven Sleeved Booster Pack": {"tcgplayerProductId": "666576", "mcmId": "874408", "cardtraderId": "408549"}
@@ -367,7 +367,7 @@
     "Adventure on Kami's Island - Release Event Pack": {"tcgplayerProductId": "686456", "mcmId": "888533", "cardtraderId": "380845"}
   },
   "OP16": {
-    "Double Pack Set Vol. 11": {"tcgplayerProductId": "693364", "mcmId": "891014", "cardtraderId": "394848", "bazaarofmagicId": "9165918"},
+    "Double Pack Set Vol. 11": {"tcgplayerProductId": "693364", "mcmId": "891014", "cardtraderId": "394848", "bazaarofmagicId": "9165918", "cardgamecornerId": "220377"},
     "Double Pack Set Vol. 11 Display": {"tcgplayerProductId": "693365", "cardtraderId": "414578"},
     "Special DON!! Card Pack DP-11": {"tcgplayerProductId": "701593", "mcmId": "891013"},
     "The Time of Battle Booster Box": {"tcgplayerProductId": "689336", "mcmId": "867938", "cardtraderId": "379023", "miniaturemarketId": "019cbf3aade9710597b030aad89f9e37", "bazaarofmagicId": "9150550"},
@@ -391,11 +391,14 @@
     "The World's Strongest Warriors - 4th Anniversary Tournament Pack": {"tcgplayerProductId": "712741", "mcmId": "904211", "cardtraderId": "406350"}
   },
   "OP18": {
-    "Double Pack Set Vol. 13": {"tcgplayerProductId": "712907", "mcmId": "923827", "cardtraderId": "415848", "miniaturemarketId": "019ffbf3dcc873ff965e94103555259c"},
-    "The Dominance of God Booster Box": {"tcgplayerProductId": "712901", "mcmId": "910146", "cardtraderId": "406520", "miniaturemarketId": "019ffbf3fb14706c9db6add1c97416ab", "bazaarofmagicId": "9175849"},
+    "Double Pack Set Vol. 13": {"tcgplayerProductId": "712907", "mcmId": "923827", "cardtraderId": "415848", "miniaturemarketId": "019ffbf3dcc873ff965e94103555259c", "cardgamecornerId": "230872"},
+    "The Dominance of God Booster Box": {"tcgplayerProductId": "712901", "mcmId": "910146", "cardtraderId": "406520", "miniaturemarketId": "019ffbf3fb14706c9db6add1c97416ab", "bazaarofmagicId": "9175849", "cardgamecornerId": "220363"},
     "The Dominance of God Booster Box Case": {"tcgplayerProductId": "712902", "mcmId": "910145", "cardtraderId": "406594"},
     "The Dominance of God Booster Pack": {"tcgplayerProductId": "712904", "mcmId": "910147", "cardtraderId": "406522", "miniaturemarketId": "019ffbf411d9703d8fd66dd516bf203c", "bazaarofmagicId": "9175850"},
     "The Dominance of God Sleeved Booster Pack": {"tcgplayerProductId": "712903", "cardtraderId": "415849"}
+  },
+  "OP18-RE": {
+    "The Dominance of God - 4th Anniversary Tournament Pack": {"tcgplayerProductId": "733372", "cardtraderId": "424341"}
   },
   "OP19": {
     "Come In, World Booster Box": {"tcgplayerProductId": "736730", "mcmId": "910143", "cardtraderId": "414191"},
@@ -409,13 +412,13 @@
     "Premium Booster - Sleeved Booster Pack": {"tcgplayerProductId": "622980", "mcmId": "824428", "cardtraderId": "332930"}
   },
   "PRB02": {
-    "Premium Booster Vol. 2 - Booster Box": {"tcgplayerProductId": "628452", "mcmId": "840415", "cardtraderId": "351217", "gamenerdzId": "320540"},
+    "Premium Booster Vol. 2 - Booster Box": {"tcgplayerProductId": "628452", "mcmId": "840415", "cardtraderId": "351217", "gamenerdzId": "320540", "cardgamecornerId": "178342"},
     "Premium Booster Vol. 2 - Booster Box Case": {"tcgplayerProductId": "628453", "mcmId": "840414", "cardtraderId": "341012"},
     "Premium Booster Vol. 2 - Booster Pack": {"tcgplayerProductId": "628451", "mcmId": "840412", "cardtraderId": "345031"},
     "Premium Booster Vol. 2 - Sleeved Booster Pack": {"tcgplayerProductId": "657211", "mcmId": "855015", "cardtraderId": "374358"}
   },
   "SD01": {
-    "Set Sail Deck Set": {"tcgplayerProductId": "694893", "mcmId": "909945", "cardtraderId": "408332", "csiId": "442736", "gamenerdzId": "353360", "bazaarofmagicId": "9171000"}
+    "Set Sail Deck Set": {"tcgplayerProductId": "694893", "mcmId": "909945", "cardtraderId": "408332", "csiId": "442736", "gamenerdzId": "353360", "bazaarofmagicId": "9171000", "cardgamecornerId": "220538"}
   },
   "ST-01": {
     "Starter Deck 1: Straw Hat Crew": {"tcgplayerProductId": "288221", "mcmId": "692262", "cardtraderId": "244401"},
@@ -512,17 +515,17 @@
     "Starter Deck 26: PURPLE/BLACK Monkey.D.Luffy": {"tcgplayerProductId": "627677", "mcmId": "826849", "cardtraderId": "334721", "csiId": "403174"}
   },
   "ST-27": {
-    "Starter Deck 27: BLACK Marshall.D.Teach": {"tcgplayerProductId": "627678", "mcmId": "826850", "cardtraderId": "334706", "csiId": "403179"}
+    "Starter Deck 27: BLACK Marshall.D.Teach": {"tcgplayerProductId": "627678", "mcmId": "826850", "cardtraderId": "334706", "csiId": "403179", "cardgamecornerId": "175022"}
   },
   "ST-28": {
     "Starter Deck 28: GREEN/YELLOW Yamato": {"tcgplayerProductId": "627681", "mcmId": "826851", "cardtraderId": "334713", "csiId": "403183"}
   },
   "ST-29": {
-    "Starter Deck 29: Egghead": {"tcgplayerProductId": "671479", "mcmId": "865560", "cardtraderId": "366331", "bazaarofmagicId": "9150323"},
+    "Starter Deck 29: Egghead": {"tcgplayerProductId": "671479", "mcmId": "865560", "cardtraderId": "366331", "bazaarofmagicId": "9150323", "cardgamecornerId": "215841"},
     "Starter Deck 29: Egghead Bonus Pack": {"tcgplayerProductId": "672894", "mcmId": "867337"}
   },
   "ST-30": {
-    "Starter Deck EX: Luffy & Ace": {"tcgplayerProductId": "692138", "mcmId": "891050", "cardtraderId": "394811"},
+    "Starter Deck EX: Luffy & Ace": {"tcgplayerProductId": "692138", "mcmId": "891050", "cardtraderId": "394811", "cardgamecornerId": "220373"},
     "Starter Deck EX: Luffy & Ace Bonus Pack": {"tcgplayerProductId": "692140", "mcmId": "891015"}
   },
   "ST-31": {

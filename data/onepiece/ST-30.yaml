@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "692138"
       mcmId: "891050"
       cardtraderId: "394811"
+      cardgamecornerId: "220373"
     proposed: [mcmId, cardtraderId]
   'Starter Deck EX: Luffy & Ace Bonus Pack':
     identifiers:

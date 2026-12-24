@@ -8,6 +8,7 @@ products:
       csiId: "442736"
       gamenerdzId: "353360"
       bazaarofmagicId: "9171000"
+      cardgamecornerId: "220538"
     proposed: [mcmId, cardtraderId, csiId]
   Set Sail Deck Set Display:
     identifiers:
