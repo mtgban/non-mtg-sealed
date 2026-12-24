@@ -95,6 +95,10 @@
   name: Duelist Pack Collection Tins 2010 - Purple
   reason: English product TCGplayer does not list, so the datastore has no row
 - store: mcmId
+  id: "254470"
+  name: Spell Ruler Booster Box
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: mcmId
   id: "254574"
   name: World Championship 2011 Card Pack Booster
   reason: loose cards, not sealed
@@ -145,6 +149,10 @@
 - store: mcmId
   id: "262878"
   name: Demo Pack Booster
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: mcmId
+  id: "263686"
+  name: Retro Pack Box
   reason: English product TCGplayer does not list, so the datastore has no row
 - store: mcmId
   id: "264310"
@@ -5471,6 +5479,10 @@
   name: 'Starter Deck: Yugi: Promotional Pack'
   reason: English product TCGplayer does not list, so the datastore has no row
 - store: cardtraderId
+  id: "102398"
+  name: Spell Ruler Booster Box
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: cardtraderId
   id: "102435"
   name: 'Starter Deck: Pegasus: Deluxe Edition Storage Box'
   reason: accessory or empty box
@@ -5669,6 +5681,10 @@
 - store: cardtraderId
   id: "103548"
   name: 'Champion Pack: Game Six Booster'
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: cardtraderId
+  id: "103550"
+  name: Retro Pack Box
   reason: English product TCGplayer does not list, so the datastore has no row
 - store: cardtraderId
   id: "103561"

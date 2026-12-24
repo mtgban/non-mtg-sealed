@@ -1,215 +1,79 @@
 - store: mcmId
   id: "693375"
   name: FILM RED Promotion Card Set
-  reason: unknown card name
-- store: mcmId
-  id: "696676"
-  name: Online Regional Participation Pack Vol.1
-  reason: unknown card name
-- store: mcmId
-  id: "696726"
-  name: Offline Regional Participation Pack 2023 Vol.1
-  reason: unknown card name
-- store: mcmId
-  id: "749438"
-  name: CS 2023 Event Pack Finalist Ver.
-  reason: unknown card name
-- store: mcmId
-  id: "749439"
-  name: CS 2023 Event Pack
-  reason: unknown card name
-- store: mcmId
-  id: "749440"
-  name: CS 2023 Top Players Pack [Finalist]
-  reason: unknown card name
-- store: mcmId
-  id: "749441"
-  name: CS 2023 Top Players Pack
-  reason: unknown card name
-- store: mcmId
-  id: "749450"
-  name: Store Championship 2023 Participation Pack Vol.2
-  reason: unknown card name
-- store: mcmId
-  id: "845917"
-  name: July Exchange Meeting 2025 Theme Pack
-  reason: unknown card name
-- store: mcmId
-  id: "847920"
-  name: The Best Premium Storage Box Set
-  reason: unknown card name
-- store: mcmId
-  id: "858375"
-  name: Special DON!! Card Pack TS01
-  reason: unknown card name
-- store: mcmId
-  id: "863581"
-  name: Emperors in the New World Sleeved Booster Pack Case (24x Packs)
-  reason: unknown card name
-- store: mcmId
-  id: "863582"
-  name: Royal Blood Sleeved Booster Pack Case (24x Packs)
-  reason: unknown card name
-- store: mcmId
-  id: "863583"
-  name: A Fist of Divine Speed Sleeved Booster Pack Case (24x Packs)
-  reason: unknown card name
-- store: mcmId
-  id: "863584"
-  name: Legacy of the Master Sleeved Booster Pack Case (24x Packs)
-  reason: unknown card name
-- store: mcmId
-  id: "863585"
-  name: Carrying on his Will Sleeved Booster Pack Case (24x Packs)
-  reason: unknown card name
-- store: mcmId
-  id: "863588"
-  name: The Best Vol.2 Sleeved Booster Pack Case (20x Packs)
-  reason: unknown card name
-- store: mcmId
-  id: "867235"
-  name: Treasure Chest Vol.1
-  reason: unknown card name
-- store: mcmId
-  id: "867237"
-  name: Premium Card Collection - One Piece Day 2025
-  reason: unknown card name
-- store: mcmId
-  id: "869914"
-  name: One Piece Base Shop Limited Card Collection Vol.1
-  reason: unknown card name
-- store: mcmId
-  id: "872484"
-  name: Admirable Collection Box Vol.1
-  reason: unknown card name
-- store: mcmId
-  id: "873740"
-  name: Special Card Set Vol.1 Booster Pack
-  reason: unknown card name
-- store: mcmId
-  id: "873741"
-  name: Special Card Set Vol.1 Booster Display
-  reason: unknown card name
-- store: mcmId
-  id: "873746"
-  name: Premium Card Collection - One Piece Day 2024
-  reason: unknown card name
-- store: mcmId
-  id: "874420"
-  name: The Azure's Sea Seven Sleeved Booster Pack Case (24x Packs)
-  reason: unknown card name
-- store: mcmId
-  id: "876894"
-  name: Heroines Battle Winner Pack
-  reason: unknown card name
-- store: mcmId
-  id: "878055"
-  name: Premium Collection Kumamoto Special Flagship 2026
-  reason: unknown card name
+  reason: possible match "One Piece Film Red Uta Promo Pack" (set "OP-PR"), not settled
 - store: mcmId
   id: "897455"
   name: Premium Card Collection - Best Selection Vol.7
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: mcmId
   id: "897464"
   name: Premium Card Collection - 29th Anniversary Edition
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: mcmId
   id: "911687"
   name: Premium Card Collection -Ace & Sabo & Luffy-
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: mcmId
   id: "911938"
   name: Premium Card Collection -6 Assort Vol.2-
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: mcmId
   id: "920177"
   name: Mini Case Set - Luffy (TS-03) (V.1)
-  reason: unknown card name
+  reason: possible match "One Piece Mini Case Set Vol. 3 -Monkey.D.Luffy- (Ryuda Artwork)" (set "OP-PR") or "One Piece Mini Case Set Vol. 3 -Monkey.D.Luffy- (Sunohara Artwork)" (set "OP-PR"), not settled
 - store: mcmId
   id: "920178"
   name: Mini Case Set - Luffy (TS-03) (V.2)
-  reason: unknown card name
+  reason: possible match "One Piece Mini Case Set Vol. 3 -Monkey.D.Luffy- (Ryuda Artwork)" (set "OP-PR") or "One Piece Mini Case Set Vol. 3 -Monkey.D.Luffy- (Sunohara Artwork)" (set "OP-PR"), not settled
 - store: mcmId
   id: "920179"
   name: Mini Case Set - Shanks (TS-03) (V.1)
-  reason: unknown card name
+  reason: possible match "One Piece Mini Case Set Vol. 3 -Shanks- (Ryuda Artwork)" (set "OP-PR") or "One Piece Mini Case Set Vol. 3 -Shanks- (Sunohara Artwork)" (set "OP-PR"), not settled
 - store: mcmId
   id: "920180"
   name: Mini Case Set - Shanks (TS-03) (V.2)
-  reason: unknown card name
+  reason: possible match "One Piece Mini Case Set Vol. 3 -Shanks- (Ryuda Artwork)" (set "OP-PR") or "One Piece Mini Case Set Vol. 3 -Shanks- (Sunohara Artwork)" (set "OP-PR"), not settled
 - store: mcmId
   id: "920181"
   name: Mini Case Set - Boa Hancock (TS-03) (V.1)
-  reason: unknown card name
+  reason: possible match "One Piece Mini Case Set Vol. 3 Boa Hancock (Ryuda Artwork)" (set "OP-PR") or "One Piece Mini Case Set Vol. 3 -Boa Hancock- (Sunohara Artwork)" (set "OP-PR"), not settled
 - store: mcmId
   id: "920182"
   name: Mini Case Set - Boa Hancock (TS-03) (V.2)
-  reason: unknown card name
+  reason: possible match "One Piece Mini Case Set Vol. 3 Boa Hancock (Ryuda Artwork)" (set "OP-PR") or "One Piece Mini Case Set Vol. 3 -Boa Hancock- (Sunohara Artwork)" (set "OP-PR"), not settled
 - store: mcmId
   id: "928366"
   name: One Piece Day 26 Premium Card Collection
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: mcmId
   id: "928367"
   name: Heroines Precious Box
-  reason: unknown card name
-- store: cardtraderId
-  id: "268774"
-  name: Offline Regional Participation Pack Vol.1
-  reason: unknown card name
-- store: cardtraderId
-  id: "268784"
-  name: Store Championship 2023 | Participation Pack Vol.2
-  reason: unknown card name
-- store: cardtraderId
-  id: "282239"
-  name: Online Regional Participation Pack Vol.1
-  reason: unknown card name
-- store: cardtraderId
-  id: "365709"
-  name: Admirable Collection vol.1 Vinsmoke Reiju
-  reason: unknown card name
-- store: cardtraderId
-  id: "374302"
-  name: One Piece Base Shop Limited Card Collection Vol.1
-  reason: unknown card name
-- store: cardtraderId
-  id: "374365"
-  name: 'PRB-02: The Best 2 - Sleeved Booster Pack Case'
-  reason: unknown card name
-- store: cardtraderId
-  id: "374944"
-  name: Premium Card Collection - One Piece Day 2024
-  reason: unknown card name
-- store: cardtraderId
-  id: "375506"
-  name: Premium Card Collection - Kumamoto Special
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: cardtraderId
   id: "399322"
   name: Premium Card Collection -29th Anniversary Edition-
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: cardtraderId
   id: "400459"
   name: Premium Card Collection Best Selection Vol.7
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: cardtraderId
   id: "404354"
   name: Premium Card Collection 6 Assort Vol.2
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: cardtraderId
   id: "405606"
   name: Premium Card Collection - Ace & Sabo & Luffy -
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: cardtraderId
   id: "414658"
   name: One Piece Heroines Precious Box
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: cardtraderId
   id: "414822"
   name: One Piece Card Game | 4th Anniversary Set
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: cardtraderId
   id: "423275"
   name: The Dominance of God | 4th Anniversary Tournament Pack
@@ -221,11 +85,11 @@
 - store: cardtraderId
   id: "425305"
   name: Premium Extra Booster - The Drawing of Your Dreams
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: cardtraderId
   id: "425306"
   name: Premium Extra Booster - The Drawing of Your Dreams
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: csiId
   id: "368636"
   name: Premium Card Collection 25th Edition

@@ -1,12 +1,8 @@
 - store: cardtraderId
-  id: "424028"
-  name: Judge Pack 03
-  reason: unknown card name
-- store: cardtraderId
   id: "426392"
   name: Cosmic Crisis Booster Pack
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: cardtraderId
   id: "426393"
   name: Cosmic Crisis Booster Box
-  reason: unknown card name
+  reason: TCGplayer does not list it yet

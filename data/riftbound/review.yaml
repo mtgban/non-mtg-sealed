@@ -1,87 +1,87 @@
 - store: mcmId
   id: "917598"
   name: Legacy Sleeved Booster
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: mcmId
   id: "927122"
   name: 'Legacy Pre-Rift Kit: Noxus'
-  reason: unknown card name
+  reason: possible match "Legacy - Pre-Rift Kit" (set "LGC"), not settled
 - store: mcmId
   id: "927123"
   name: 'Legacy Pre-Rift Kit: Ionia'
-  reason: unknown card name
+  reason: possible match "Legacy - Pre-Rift Kit" (set "LGC"), not settled
 - store: mcmId
   id: "927124"
   name: 'Legacy Pre-Rift Kit: Freljord'
-  reason: unknown card name
+  reason: possible match "Legacy - Pre-Rift Kit" (set "LGC"), not settled
 - store: mcmId
   id: "927125"
   name: 'Legacy Pre-Rift Kit: Bilgewater'
-  reason: unknown card name
+  reason: possible match "Legacy - Pre-Rift Kit" (set "LGC"), not settled
 - store: mcmId
   id: "927126"
   name: 'Legacy Pre-Rift Kit: Piltover & Zaun'
-  reason: unknown card name
+  reason: possible match "Legacy - Pre-Rift Kit" (set "LGC"), not settled
 - store: mcmId
   id: "927127"
   name: 'Legacy Pre-Rift Kit: Demacia'
-  reason: unknown card name
+  reason: possible match "Legacy - Pre-Rift Kit" (set "LGC"), not settled
 - store: mcmId
   id: "927140"
   name: Proving Grounds 2nd Edition
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: mcmId
   id: "927148"
   name: The Reckoning Booster Box
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: mcmId
   id: "927150"
   name: The Reckoning Booster
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: mcmId
   id: "927151"
   name: The Reckoning Vault
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: mcmId
   id: "927153"
   name: The Reckoning Case (6x Booster Box)
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: mcmId
   id: "927158"
   name: Vayne Champion Deck
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: mcmId
   id: "927160"
   name: Shyvana Champion Deck
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: mcmId
   id: "928430"
   name: Gift of the Rift Rune Pack (36 Runes)
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: cardtraderId
   id: "404546"
   name: 'Legacy: Proving Grounds'
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: cardtraderId
   id: "404547"
   name: The Reckoning Booster
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: cardtraderId
   id: "404548"
   name: The Reckoning Booster Box
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: cardtraderId
   id: "425071"
   name: The Reckoning Vault
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: cardtraderId
   id: "425072"
   name: 'The Reckoning: "Vayne" Champion Deck'
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: cardtraderId
   id: "425073"
   name: 'The Reckoning: "Shyvana" Champion Deck'
-  reason: unknown card name
+  reason: TCGplayer does not list it yet
 - store: cardtraderId
   id: "425309"
   name: Legacy Pre-Rift Kit
@@ -105,4 +105,4 @@
 - store: cardtraderId
   id: "426448"
   name: Gift of the Rift Rune Pack
-  reason: unknown card name
+  reason: TCGplayer does not list it yet

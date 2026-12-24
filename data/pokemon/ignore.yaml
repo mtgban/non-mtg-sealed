@@ -247,6 +247,18 @@
   name: '2007 Spring Collector''s Tins: Tyranitar Tin (North American)'
   reason: product not listed by TCGplayer
 - store: mcmId
+  id: "286884"
+  name: 'Diamond and Pearl Collector''s Tins: Torterra LV.X Tin'
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "286885"
+  name: 'Diamond and Pearl Collector''s Tins: Infernape LV.X Tin'
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "286886"
+  name: 'Diamond and Pearl Collector''s Tins: Empoleon LV.X Tin'
+  reason: product not listed by TCGplayer
+- store: mcmId
   id: "286887"
   name: Lucario Tin
   reason: product not listed by TCGplayer
@@ -351,12 +363,20 @@
   name: 'BW Knock Out Collection: Kyogre Collection'
   reason: product not listed by TCGplayer
 - store: mcmId
+  id: "286988"
+  name: Deoxys Box
+  reason: product not listed by TCGplayer
+- store: mcmId
   id: "286991"
   name: Groudon Box
   reason: product not listed by TCGplayer
 - store: mcmId
   id: "286993"
   name: Kyogre Box
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "286994"
+  name: Kyurem Box
   reason: product not listed by TCGplayer
 - store: mcmId
   id: "286995"
@@ -965,6 +985,10 @@
 - store: mcmId
   id: "489264"
   name: Darkness Ablaze Bonus Pack Display
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "489269"
+  name: Darkness Ablaze Bonus Pack
   reason: product not listed by TCGplayer
 - store: mcmId
   id: "494474"
@@ -2195,6 +2219,10 @@
   name: Hidden Fates Booster (6 Cards)
   reason: product not listed by TCGplayer
 - store: mcmId
+  id: "562405"
+  name: Unified Minds Booster (6 Cards)
+  reason: product not listed by TCGplayer
+- store: mcmId
   id: "562406"
   name: Unbroken Bonds Booster (6 Cards)
   reason: product not listed by TCGplayer
@@ -2249,6 +2277,10 @@
 - store: mcmId
   id: "562420"
   name: Steam Siege Booster (5 Cards)
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "562421"
+  name: Fates Collide Booster (5 Cards)
   reason: product not listed by TCGplayer
 - store: mcmId
   id: "562422"
@@ -3755,6 +3787,10 @@
   name: 'Chilling Reign: Pokémon Center Apology Blister'
   reason: product not listed by TCGplayer
 - store: mcmId
+  id: "585871"
+  name: 'Darkness Ablaze: Bonus Pack Blister'
+  reason: product not listed by TCGplayer
+- store: mcmId
   id: "585892"
   name: Island Guardians Collector's Pin Blister
   reason: product not listed by TCGplayer
@@ -3873,6 +3909,10 @@
 - store: mcmId
   id: "586366"
   name: 'BREAKthrough: Eelektross Premium Checklane Blister'
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "586373"
+  name: 'Ancient Origins: Kalos Starters 2-Pack Blister'
   reason: product not listed by TCGplayer
 - store: mcmId
   id: "586381"
@@ -5235,6 +5275,18 @@
   name: 'Pokémon Card Game Classic: Blastoise & Suicune ex Deck'
   reason: foreign product
 - store: mcmId
+  id: "745656"
+  name: 'Pokémon Trading Card Game Classic: Venusaur & Lugia ex Deck'
+  reason: one deck of Pokemon Trading Card Game Classic, which TCGplayer lists whole
+- store: mcmId
+  id: "745657"
+  name: 'Pokémon Trading Card Game Classic: Charizard & Ho-Oh ex Deck'
+  reason: one deck of Pokemon Trading Card Game Classic, which TCGplayer lists whole
+- store: mcmId
+  id: "745658"
+  name: 'Pokémon Trading Card Game Classic: Blastoise & Suicune ex Deck'
+  reason: one deck of Pokemon Trading Card Game Classic, which TCGplayer lists whole
+- store: mcmId
   id: "749090"
   name: Melmetal ex & Houndoom ex Battle Deck Display
   reason: product not listed by TCGplayer
@@ -5613,6 +5665,10 @@
 - store: mcmId
   id: "776347"
   name: 'Scarlet & Violet Products: Espathra 2-Pack Blister'
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "776417"
+  name: 'Pokémon Products: Pikachu 3-Pack Blister'
   reason: product not listed by TCGplayer
 - store: mcmId
   id: "778390"
@@ -7009,6 +7065,14 @@
 - store: mcmId
   id: "834207"
   name: WCD 2023 Display
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "836277"
+  name: 'Black Bolt: Tech Sticker Collection Display'
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "836279"
+  name: 'White Flare: Tech Sticker Collection Display'
   reason: product not listed by TCGplayer
 - store: mcmId
   id: "838381"
@@ -9199,6 +9263,18 @@
   name: '2007 Spring Collector''s Tins: Tyranitar Tin (North American)'
   reason: product not listed by TCGplayer
 - store: cardtraderId
+  id: "104577"
+  name: 'Diamond and Pearl Collector''s Tins: Torterra LV.X Tin'
+  reason: product not listed by TCGplayer
+- store: cardtraderId
+  id: "104578"
+  name: 'Diamond and Pearl Collector''s Tins: Infernape LV.X Tin'
+  reason: product not listed by TCGplayer
+- store: cardtraderId
+  id: "104579"
+  name: 'Diamond and Pearl Collector''s Tins: Empoleon LV.X Tin'
+  reason: product not listed by TCGplayer
+- store: cardtraderId
   id: "104580"
   name: Lucario Tin
   reason: product not listed by TCGplayer
@@ -9327,12 +9403,20 @@
   name: HGSS Series Collection
   reason: product not listed by TCGplayer
 - store: cardtraderId
+  id: "104763"
+  name: Mimikyu Pin Collection
+  reason: second listing of a product that already holds another id of the store
+- store: cardtraderId
   id: "104764"
   name: Platinum Series Collection
   reason: product not listed by TCGplayer
 - store: cardtraderId
   id: "104767"
   name: Kyogre Box
+  reason: product not listed by TCGplayer
+- store: cardtraderId
+  id: "104769"
+  name: Kyurem Box
   reason: product not listed by TCGplayer
 - store: cardtraderId
   id: "104771"
@@ -9353,6 +9437,10 @@
 - store: cardtraderId
   id: "104780"
   name: Thundurus GX Box
+  reason: product not listed by TCGplayer
+- store: cardtraderId
+  id: "104781"
+  name: Darkrai Premium Box
   reason: product not listed by TCGplayer
 - store: cardtraderId
   id: "104782"
@@ -9441,6 +9529,10 @@
 - store: cardtraderId
   id: "104835"
   name: 'BW Knock Out Collection: Kyogre Collection'
+  reason: product not listed by TCGplayer
+- store: cardtraderId
+  id: "104843"
+  name: Deoxys Box
   reason: product not listed by TCGplayer
 - store: cardtraderId
   id: "104846"
@@ -11485,6 +11577,10 @@
 - store: cardtraderId
   id: "147775"
   name: Demo Game Booster Pack
+  reason: product not listed by TCGplayer
+- store: cardtraderId
+  id: "147776"
+  name: Trainer Deck A (Brock's Deck)
   reason: product not listed by TCGplayer
 - store: cardtraderId
   id: "147777"
