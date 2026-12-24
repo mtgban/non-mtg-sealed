@@ -1,127 +1,87 @@
 - store: mcmId
   id: "286872"
   name: 'EX Collector''s Window Tins: Moltres ex Tin'
-  reason: unknown card name
+  reason: possible match "EX Series Collector's Tin" (set "MCAP"), not settled
 - store: mcmId
   id: "286873"
   name: 'EX Collector''s Window Tins: Articuno ex Tin'
-  reason: unknown card name
+  reason: possible match "EX Series Collector's Tin" (set "MCAP"), not settled
 - store: mcmId
   id: "286874"
   name: 'EX Collector''s Window Tins: Zapdos ex Tin'
-  reason: unknown card name
+  reason: possible match "EX Series Collector's Tin" (set "MCAP"), not settled
 - store: mcmId
   id: "286875"
   name: 'EX Collector''s Tins: Kyogre Tin'
-  reason: unknown card name
+  reason: possible match "EX Series Collector's Tin" (set "MCAP"), not settled
 - store: mcmId
   id: "286876"
   name: 'EX Collector''s Tins: Groudon Tin'
-  reason: unknown card name
+  reason: possible match "EX Series Collector's Tin" (set "MCAP"), not settled
 - store: mcmId
   id: "286877"
   name: 'EX Collector''s Tins: Rayquaza Tin'
-  reason: unknown card name
-- store: mcmId
-  id: "286884"
-  name: 'Diamond and Pearl Collector''s Tins: Torterra LV.X Tin'
-  reason: unknown card name
-- store: mcmId
-  id: "286885"
-  name: 'Diamond and Pearl Collector''s Tins: Infernape LV.X Tin'
-  reason: unknown card name
-- store: mcmId
-  id: "286886"
-  name: 'Diamond and Pearl Collector''s Tins: Empoleon LV.X Tin'
-  reason: unknown card name
-- store: mcmId
-  id: "286988"
-  name: Deoxys Box
-  reason: unknown card name
-- store: mcmId
-  id: "286994"
-  name: Kyurem Box
-  reason: unknown card name
+  reason: possible match "EX Series Collector's Tin" (set "MCAP"), not settled
 - store: mcmId
   id: "286996"
   name: MCharizard X EX Box
-  reason: unknown card name
+  reason: possible match "Mega Charizard X Collection" (set "FFI"), not settled
 - store: mcmId
   id: "311201"
   name: Marshadow Collection
-  reason: unknown card name
+  reason: possible match "Marshadow Figure Collection" (set "SM04"), not settled
 - store: mcmId
   id: "311202"
   name: Silvally Collection
-  reason: unknown card name
+  reason: possible match "Silvally Figure Collection" (set "SM04"), not settled
 - store: mcmId
   id: "370617"
   name: Generic Great Ball Tin
-  reason: unknown card name
+  reason: possible match "Pokemon - Poke Ball Tin - Great Ball" (set "MCAP"), not settled
 - store: mcmId
   id: "393997"
   name: Generic Premier Ball Tin
-  reason: unknown card name
+  reason: possible match "Pokemon - Poke Ball Tin - Premier Ball" (set "MCAP"), not settled
 - store: mcmId
   id: "465959"
   name: 'Legends of Galar Tins: Zacian V Tin'
-  reason: unknown card name
+  reason: possible match "Legends of Galar Tin [Zacian V]" (set "RCL") or "Legends of Galar Tin [Zacian V] (International Version)" (set "RCL"), not settled
 - store: mcmId
   id: "465964"
   name: 'Legends of Galar Tins: Zamazenta V Tin'
-  reason: unknown card name
-- store: mcmId
-  id: "489269"
-  name: Darkness Ablaze Bonus Pack
-  reason: unknown card name
+  reason: possible match "Legends of Galar Tin [Zamazenta V]" (set "RCL") or "Legends of Galar Tin [Zamazenta V] (International Version)" (set "RCL"), not settled
 - store: mcmId
   id: "496265"
   name: 'V Powers Tins: Eternatus V Tin'
-  reason: unknown card name
+  reason: possible match "V Powers Tin [Eternatus V]" (set "MCAP") or "V Powers Tin [Eternatus V] (International Version)" (set "MCAP"), not settled
 - store: mcmId
   id: "496270"
   name: 'V Powers Tins: Pikachu V Tin'
-  reason: unknown card name
+  reason: possible match "V Powers Tin [Pikachu V]" (set "MCAP") or "V Powers Tin [Pikachu V] (International Version)" (set "MCAP"), not settled
 - store: mcmId
   id: "496275"
   name: 'V Powers Tins: Eevee V Tin'
-  reason: unknown card name
-- store: mcmId
-  id: "562405"
-  name: Unified Minds Booster (6 Cards)
-  reason: unknown card name
+  reason: possible match "V Powers Tin [Eevee V]" (set "MCAP") or "V Powers Tin [Eevee V] (International Version)" (set "MCAP"), not settled
 - store: mcmId
   id: "562407"
   name: Team Up Booster (6 Cards)
-  reason: unknown card name
-- store: mcmId
-  id: "562421"
-  name: Fates Collide Booster (5 Cards)
-  reason: unknown card name
+  reason: possible match "Team Up - Mini Booster Pack" (set "SM9"), not settled
 - store: mcmId
   id: "563279"
   name: Black & White Sampling Pack (3 Cards)
-  reason: unknown card name
+  reason: possible match "Black and White Preview Pack" (set "BLW"), not settled
 - store: mcmId
   id: "564625"
   name: Team Up Dollar Tree Booster (3 Cards)
-  reason: unknown card name
+  reason: possible match "Team Up - Mini Booster Pack" (set "SM9"), not settled
 - store: mcmId
   id: "574907"
   name: Detective Pikachu Booster (2 Cards)
-  reason: unknown card name
+  reason: possible match "Detective Pikachu Special Promo Booster Pack" (set "DEP"), not settled
 - store: mcmId
   id: "585743"
   name: 'Battle Styles: Golisopod Stage 1 Blister'
-  reason: unknown card name
-- store: mcmId
-  id: "585871"
-  name: 'Darkness Ablaze: Bonus Pack Blister'
-  reason: unknown card name
-- store: mcmId
-  id: "586373"
-  name: 'Ancient Origins: Kalos Starters 2-Pack Blister'
-  reason: unknown card name
+  reason: possible match "Battle Styles Premium Checklane Blister [Golisopod]" (set "BST-2765"), which has mcmId "585733", not settled
 - store: mcmId
   id: "586386"
   name: 'Double Crisis: Team Magma 4-Pack Blister'
@@ -129,19 +89,19 @@
 - store: mcmId
   id: "586414"
   name: 'XY: Kanto Starters 2-Pack Blister'
-  reason: unknown card name
+  reason: possible match "XY Two Pack Blister [Kanto Trio]" (set "XY") or "Kanto Two Pack Blister [Starters]" (set "PLS"), not settled
 - store: mcmId
   id: "605980"
   name: 'Enhanced 2-Pack Blister: Genie Trio '
-  reason: unknown card name
+  reason: possible match "2 Pack Blister [Tornadus, Thundurus & Landorus]" (set "MCAP") or "Unova Two Pack Blister [Forces of Nature Trio]" (set "FST"), not settled
 - store: mcmId
   id: "606320"
   name: 2021 Eevee Collector Chest
-  reason: unknown card name
+  reason: possible match "Eevee Pokemon Treasure Chest Tin" (set "MCAP"), not settled
 - store: mcmId
   id: "606327"
   name: Quick Starter Gift Set
-  reason: unknown card name
+  reason: 'possible match "Pokemon TCG: Starter Gift Set" (set "MCAP"), not settled'
 - store: mcmId
   id: "650957"
   name: 'Double Crisis: Team Magma 3-Pack Blister'
@@ -149,119 +109,95 @@
 - store: mcmId
   id: "653674"
   name: Pokémon GO Special Set
-  reason: unknown card name
+  reason: possible match "Pokemon GO Special Collection [Set of 3]" (set "PGO"), not settled
 - store: mcmId
   id: "669613"
   name: 'Hidden Potential Tins: Rotom V Tin'
-  reason: unknown card name
+  reason: possible match "Hidden Potential Tin [Rotom V]" (set "MCAP") or "Hidden Potential Tin [Rotom V] (International Version)" (set "MCAP"), not settled
 - store: mcmId
   id: "669614"
   name: 'Hidden Potential Tins: Giratina V Tin'
-  reason: unknown card name
+  reason: possible match "Hidden Potential Tin [Giratina V]" (set "MCAP") or "Hidden Potential Tin [Giratina V] (International Version)" (set "MCAP"), not settled
 - store: mcmId
   id: "669615"
   name: 'Hidden Potential Tins: Gallade V Tin'
-  reason: unknown card name
+  reason: possible match "Hidden Potential Tin [Gallade V]" (set "MCAP") or "Hidden Potential Tin [Gallade V] (International Version)" (set "MCAP"), not settled
 - store: mcmId
   id: "677504"
   name: M Tyranitar EX Box
-  reason: unknown card name
+  reason: possible match "Tyranitar Ex Box" (set "MCAP"), not settled
 - store: mcmId
   id: "722923"
   name: Starter Gift Box
-  reason: unknown card name
-- store: mcmId
-  id: "745656"
-  name: 'Pokémon Trading Card Game Classic: Venusaur & Lugia ex Deck'
-  reason: unknown card name
-- store: mcmId
-  id: "745657"
-  name: 'Pokémon Trading Card Game Classic: Charizard & Ho-Oh ex Deck'
-  reason: unknown card name
-- store: mcmId
-  id: "745658"
-  name: 'Pokémon Trading Card Game Classic: Blastoise & Suicune ex Deck'
-  reason: unknown card name
+  reason: 'possible match "Pokemon TCG: Starter Gift Set" (set "MCAP"), not settled'
 - store: mcmId
   id: "750062"
   name: General Mills 2019 Booster (3 Cards)
-  reason: unknown card name
+  reason: possible match "General Mills Promo Booster Pack [Kanto]" (set "MCAP"), not settled
 - store: mcmId
   id: "750079"
   name: Pawmot 2-Pack Blister
-  reason: unknown card name
+  reason: possible match "Checklane 2-Pack Blister [Pawmot] (3-tab)" (set "MCAP"), not settled
 - store: mcmId
   id: "754785"
   name: Costco Scarlet & Violet 5-Pack Mini Tins - Paldea Pals
-  reason: unknown card name
+  reason: possible match "Paldea Friends Mini Tins 5-Pack" (set "MCAP"), not settled
 - store: mcmId
   id: "756233"
   name: 'Paldean Fates: Tech Sticker Collection Display'
-  reason: unknown card name
-- store: mcmId
-  id: "776417"
-  name: 'Pokémon Products: Pikachu 3-Pack Blister'
-  reason: unknown card name
+  reason: possible match "Paldean Fates Tech Sticker Collection Case" (set "PAF"), not settled
 - store: mcmId
   id: "782235"
   name: Tyranitar ex Premium Collection
-  reason: unknown card name
+  reason: possible match "Tyranitar Ex Box" (set "MCAP"), not settled
 - store: mcmId
   id: "794913"
   name: '151: Costco 5-Pack Mini Tin Bundle'
-  reason: unknown card name
+  reason: possible match "Costco Pokemon Scarlet & Violet 151 Mini Tin 5-pack (Magneton)" (set "MCAP") or "Costco Pokemon Scarlet & Violet 151 Mini Tin 5-pack (Meowth)" (set "MCAP"), not settled
 - store: mcmId
   id: "798929"
   name: 'Prismatic Evolutions: Tech Sticker Collection Display'
-  reason: unknown card name
+  reason: possible match "Prismatic Evolutions Tech Sticker Collection Case" (set "PRE"), not settled
 - store: mcmId
   id: "799925"
   name: 'Prismatic Evolutions: Pokémon Day 2025 Eevee 2-Pack Blister'
-  reason: unknown card name
+  reason: possible match "Prismatic Evolutions 2-Pack Blister [Eevee]" (set "PRE"), not settled
 - store: mcmId
   id: "810415"
   name: Lillie Premium Tournament Collection Display
-  reason: unknown card name
+  reason: possible match "Lillie Premium Tournament Collection Box Case" (set "MCAP"), not settled
 - store: mcmId
   id: "835600"
   name: Mega Evolution 6 Enhanced Booster Box Case
-  reason: unknown card name
-- store: mcmId
-  id: "836277"
-  name: 'Black Bolt: Tech Sticker Collection Display'
-  reason: unknown card name
-- store: mcmId
-  id: "836279"
-  name: 'White Flare: Tech Sticker Collection Display'
-  reason: unknown card name
+  reason: possible match "Mega Evolution Enhanced Booster Case" (set "MEG"), not settled
 - store: mcmId
   id: "860564"
   name: 'Ascended Heroes: Tech Sticker Collection Display'
-  reason: unknown card name
+  reason: 'possible match "Mega Evolution: Ascended Heroes Tech Sticker Collection Case" (set "ASC"), not settled'
 - store: mcmId
   id: "861525"
   name: MCharizard Y EX Box
-  reason: unknown card name
+  reason: possible match "Mega Charizard Y Collection" (set "FFI"), not settled
 - store: mcmId
   id: "877286"
   name: 'Chaos Rising: Reshiram Premium Checklane Blister'
-  reason: unknown card name
+  reason: possible match "Chaos Rising Single Pack Blister [Reshiram/Moltres]" (set "CRI"), not settled
 - store: mcmId
   id: "877287"
   name: 'Chaos Rising: Zacian Premium Checklane Blister'
-  reason: unknown card name
+  reason: possible match "Chaos Rising Single Pack Blister [Zacian/Mimikyu]" (set "CRI"), not settled
 - store: mcmId
   id: "882851"
   name: Kanto Power Mini Tin Bundle
-  reason: unknown card name
+  reason: possible match "Kanto Power Mini Tins 5-Pack" (set "MCAP"), which has mcmId "579732", not settled
 - store: mcmId
   id: "904320"
   name: 'Fossil: Zapdos 1-Pack Blister'
-  reason: unknown card name
+  reason: possible match "Fossil Blister Pack" (set "FO"), not settled
 - store: mcmId
   id: "916759"
   name: '30th Celebration: Tech Sticker Collection Display'
-  reason: unknown card name
+  reason: possible match "30th Celebration Tech Sticker Collection Case" (set "30C"), not settled
 - store: mcmId
   id: "927429"
   name: 'Dragon Vault: 3-Pack Blister (Latios)'
@@ -273,103 +209,71 @@
 - store: mcmId
   id: "927431"
   name: 'Dragon Vault: 3-Pack Blister (Druddigon)'
-  reason: unknown card name
+  reason: possible match "Dragon Vault 3 Pack Blister" (set "DRV"), not settled
 - store: mcmId
   id: "927432"
   name: 'Dragon Vault: 3-Pack Blister (Rayquaza)'
-  reason: unknown card name
+  reason: possible match "Dragon Vault 3 Pack Blister" (set "DRV"), not settled
 - store: mcmId
   id: "927433"
   name: 'Dragon Vault: 3-Pack Blister (Haxorus)'
-  reason: unknown card name
-- store: cardtraderId
-  id: "104577"
-  name: 'Diamond and Pearl Collector''s Tins: Torterra LV.X Tin'
-  reason: unknown card name
-- store: cardtraderId
-  id: "104578"
-  name: 'Diamond and Pearl Collector''s Tins: Infernape LV.X Tin'
-  reason: unknown card name
-- store: cardtraderId
-  id: "104579"
-  name: 'Diamond and Pearl Collector''s Tins: Empoleon LV.X Tin'
-  reason: unknown card name
+  reason: possible match "Dragon Vault 3 Pack Blister" (set "DRV"), not settled
 - store: cardtraderId
   id: "104629"
   name: Great Ball Tin
-  reason: unknown card name
+  reason: possible match "Pokemon - Poke Ball Tin - Great Ball" (set "MCAP"), which has cardtraderId "261407", not settled
 - store: cardtraderId
   id: "104637"
   name: Premier Ball Tin
-  reason: unknown card name
+  reason: possible match "Pokemon - Poke Ball Tin - Premier Ball" (set "MCAP"), which has cardtraderId "261410", not settled
 - store: cardtraderId
   id: "104657"
   name: 'Player''s Collection: Gyarados Collection'
-  reason: unknown card name
+  reason: possible match "Mega Gyarados Collection Box" (set "STS"), not settled
 - store: cardtraderId
   id: "104693"
   name: Shiny MGyarados EX Box
-  reason: unknown card name
+  reason: possible match "Shiny Mega Gyarados Collection" (set "BKP"), not settled
 - store: cardtraderId
   id: "104707"
   name: Marshadow Collection
-  reason: unknown card name
+  reason: possible match "Marshadow Figure Collection" (set "SM04"), not settled
 - store: cardtraderId
   id: "104708"
   name: Silvally Collection
-  reason: unknown card name
-- store: cardtraderId
-  id: "104763"
-  name: Mimikyu Pin Collection
-  reason: unknown card name
-- store: cardtraderId
-  id: "104769"
-  name: Kyurem Box
-  reason: unknown card name
-- store: cardtraderId
-  id: "104781"
-  name: Darkrai Premium Box
-  reason: unknown card name
+  reason: possible match "Silvally Figure Collection" (set "SM04"), not settled
 - store: cardtraderId
   id: "104793"
   name: Xerneas Collection
-  reason: unknown card name
+  reason: possible match "Xerneas Figure Collection" (set "XY"), not settled
 - store: cardtraderId
   id: "104794"
   name: Yveltal Collection
-  reason: unknown card name
-- store: cardtraderId
-  id: "104843"
-  name: Deoxys Box
-  reason: unknown card name
-- store: cardtraderId
-  id: "147776"
-  name: Trainer Deck A (Brock's Deck)
-  reason: unknown card name
+  reason: possible match "Yveltal Figure Collection" (set "XY"), not settled
 - store: cardtraderId
   id: "147815"
   name: EX Dragon Frontiers | Plusle Blister
-  reason: unknown card name
+  reason: possible match "EX Dragon Frontiers Single Blister Pack" (set "DF"), not settled
 - store: cardtraderId
   id: "147816"
   name: EX Dragon Frontiers| Minun Blister
-  reason: unknown card name
+  reason: possible match "EX Dragon Frontiers Single Blister Pack" (set "DF"), not settled
 - store: cardtraderId
   id: "147821"
   name: EX Power Keepers | Deoxys δ Blister
-  reason: unknown card name
+  reason: possible match "EX Power Keepers Single Blister Pack" (set "PK"), not settled
 - store: cardtraderId
   id: "147822"
   name: EX Power Keepers | Mew Blister
-  reason: unknown card name
+  reason: possible match "EX Power Keepers Single Blister Pack" (set "PK"), not settled
 - store: cardtraderId
   id: "147844"
   name: Diamond & Pearl Trainer Kit
-  reason: unknown card name
+  reason: possible match "DP Trainer Kit [Manaphy & Lucario]" (set "PR-1541"), which has cardtraderId "105369", not settled
 - store: cardtraderId
   id: "147847"
   name: Diamond & Pearl Gift Box
-  reason: unknown card name
+  reason: possible match "Diamond & Pearl Collector's Box" (set "MCAP"), not settled
 - store: cardtraderId
   id: "200804"
   name: Alolan Raichu Box
@@ -381,27 +285,27 @@
 - store: cardtraderId
   id: "219761"
   name: Lost Origin | Infernape 1-Pack Blister
-  reason: unknown card name
+  reason: possible match "Lost Origin Premium Checklane Blister [Infernape]" (set "LOR"), not settled
 - store: cardtraderId
   id: "219762"
   name: Lost Origin | Torterra 1-Pack Blister
-  reason: unknown card name
+  reason: possible match "Lost Origin Premium Checklane Blister [Torterra]" (set "LOR"), not settled
 - store: cardtraderId
   id: "242572"
   name: Morpeko V-UNION Set {Premium Collection | 4 Card Set}
-  reason: unknown card name
+  reason: possible match "Morpeko V-UNION Premium Treasures Collection" (set "CRZ") or "Morpeko V-UNION Special Collection" (set "MCAP"), not settled
 - store: cardtraderId
   id: "242576"
   name: Morpeko V-UNION Set {4 Card Set}
-  reason: unknown card name
+  reason: possible match "Morpeko V-UNION Premium Treasures Collection" (set "CRZ") or "Morpeko V-UNION Special Collection" (set "MCAP"), not settled
 - store: cardtraderId
   id: "258247"
   name: Trick or Trade 2023 BOOster Bundle Display {12 Packs}
-  reason: unknown card name
+  reason: possible match "Trick or Trade BOOster Bundle 2023 Case" (set "TTBB23"), not settled
 - store: cardtraderId
   id: "260734"
   name: Professor Juniper Premium Tournament Collection Display
-  reason: unknown card name
+  reason: possible match "Professor Juniper Premium Tournament Collection Box Case" (set "MCAP"), not settled
 - store: cardtraderId
   id: "261408"
   name: Poké Ball Tin
@@ -409,47 +313,47 @@
 - store: cardtraderId
   id: "292087"
   name: Trick or Trade 2024 BOOster Bundle Display {12 Packs}
-  reason: unknown card name
+  reason: possible match "Trick or Trade BOOster Bundle 2024 Case" (set "TTBB24"), not settled
 - store: cardtraderId
   id: "296434"
   name: Tyranitar ex Premium Collection
-  reason: unknown card name
+  reason: possible match "Tyranitar Ex Box" (set "MCAP"), not settled
 - store: cardtraderId
   id: "310246"
   name: 'Prismatic Evolutions: Tech Sticker Collection Display'
-  reason: unknown card name
+  reason: possible match "Prismatic Evolutions Tech Sticker Collection Case" (set "PRE"), not settled
 - store: cardtraderId
   id: "311015"
   name: 'Prismatic Evolutions: Pokémon Day 2025 Eevee 2-Pack Blister'
-  reason: unknown card name
+  reason: possible match "Prismatic Evolutions 2-Pack Blister [Eevee]" (set "PRE"), which has cardtraderId "315103", not settled
 - store: cardtraderId
   id: "315134"
   name: 151 Mini Tin 5-Pack
-  reason: unknown card name
+  reason: possible match "Costco Pokemon Scarlet & Violet 151 Mini Tin 5-pack (Magneton)" (set "MCAP") or "Costco Pokemon Scarlet & Violet 151 Mini Tin 5-pack (Meowth)" (set "MCAP"), not settled
 - store: cardtraderId
   id: "321711"
   name: Lillie Premium Tournament Collection Display
-  reason: unknown card name
+  reason: possible match "Lillie Premium Tournament Collection Box Case" (set "MCAP"), not settled
 - store: cardtraderId
   id: "356680"
   name: Morpeko V-UNION Set {4 Card Set}
-  reason: unknown card name
+  reason: possible match "Morpeko V-UNION Premium Treasures Collection" (set "CRZ") or "Morpeko V-UNION Special Collection" (set "MCAP"), not settled
 - store: cardtraderId
   id: "359486"
   name: 'Ascended Heroes: Tech Sticker Collection Display'
-  reason: unknown card name
+  reason: 'possible match "Mega Evolution: Ascended Heroes Tech Sticker Collection Case" (set "ASC"), not settled'
 - store: cardtraderId
   id: "377886"
   name: 'Chaos Rising: Reshiram Premium Checklane Blister'
-  reason: unknown card name
+  reason: possible match "Chaos Rising Single Pack Blister [Reshiram/Moltres]" (set "CRI"), not settled
 - store: cardtraderId
   id: "377888"
   name: 'Chaos Rising: Zacian Premium Checklane Blister'
-  reason: unknown card name
+  reason: possible match "Chaos Rising Single Pack Blister [Zacian/Mimikyu]" (set "CRI"), not settled
 - store: cardtraderId
   id: "417571"
   name: '30th Celebration: Tech Sticker Collection Display'
-  reason: unknown card name
+  reason: possible match "30th Celebration Tech Sticker Collection Case" (set "30C"), not settled
 - store: csiId
   id: "324442"
   name: Pokemon Trading Card Game Classic

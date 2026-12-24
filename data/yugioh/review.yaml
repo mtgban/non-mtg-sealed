@@ -1,27 +1,27 @@
 - store: mcmId
   id: "230038"
   name: Legend of Blue Eyes White Dragon Booster
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: mcmId
   id: "230041"
   name: Pharaoh's Servant Booster
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: mcmId
   id: "230042"
   name: Labyrinth of Nightmare Booster
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: mcmId
   id: "230043"
   name: Legacy of Darkness Booster
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: mcmId
   id: "230046"
   name: Dark Crisis Booster
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: mcmId
   id: "245066"
   name: Spell Ruler Booster
-  reason: unknown card name
+  reason: possible match "Spell Ruler Booster Pack [Unlimited Edition Worldwide English]" (set "SRL-EN"), not settled
 - store: mcmId
   id: "247431"
   name: 'Gold Series 4: Pyramids Edition Booster Box'
@@ -29,15 +29,15 @@
 - store: mcmId
   id: "254275"
   name: 'Starter Deck: Yugi'
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: mcmId
   id: "254276"
   name: 'Starter Deck: Kaiba'
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: mcmId
   id: "254334"
   name: 'Shadow of Infinity: Special Edition'
-  reason: unknown card name
+  reason: 'possible match "Shadow of Infinity: Special Edition Box" (set "SOI") or "Shadow of Infinity: Special Edition Box (EU)" (set "SOI"), not settled'
 - store: mcmId
   id: "254344"
   name: 'Raging Battle: Special Edition'
@@ -51,17 +51,13 @@
   name: Duelist Pack Collection Tins 2008 - Green
   reason: possible match in the datastore, not settled
 - store: mcmId
-  id: "254470"
-  name: Spell Ruler Booster Box
-  reason: unknown card name
-- store: mcmId
   id: "254472"
   name: Pharaoh's Servant Booster Box
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: mcmId
   id: "254473"
   name: Labyrinth of Nightmare Booster Box
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: mcmId
   id: "254474"
   name: Legacy of Darkness Booster Box (24 Booster)
@@ -69,11 +65,11 @@
 - store: mcmId
   id: "254476"
   name: Magician's Force Booster Box
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: mcmId
   id: "254477"
   name: Dark Crisis Booster Box
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: mcmId
   id: "255446"
   name: 'Gold Series 5: Haunted Mine Booster'
@@ -81,39 +77,35 @@
 - store: mcmId
   id: "262231"
   name: Super Starter Power-Up Pack
-  reason: unknown card name
+  reason: 'possible match "Super Starter: Power Box" (set "YS13"), not settled'
 - store: mcmId
   id: "263282"
   name: 'BP02: Sealed Play Battle Kit 2'
-  reason: unknown card name
-- store: mcmId
-  id: "263686"
-  name: Retro Pack Box
-  reason: unknown card name
+  reason: possible match "Sealed Play Battle Kit 2 (Obelisk)" (set "BP02") or "Sealed Play Battle Kit 2 (Ra)" (set "BP02") or "Sealed Play Battle Kit 2 (Slifer)" (set "BP02"), not settled
 - store: mcmId
   id: "263688"
   name: Retro Pack 2 Box
-  reason: unknown card name
+  reason: possible match "Retro Pack 2 Display (8-Pack)" (set "RP02"), not settled
 - store: mcmId
   id: "265541"
   name: War of the Giants Reinforcements Booster
-  reason: unknown card name
+  reason: 'possible match "Battle Pack 2: War of the Giants - Round 2 - Reinforcements Pack" (set "BPW2"), not settled'
 - store: mcmId
   id: "265542"
   name: War of the Giants Reinforcements Booster Box
-  reason: unknown card name
+  reason: 'possible match "Battle Pack 2: War of the Giants Round 2 - Reinforcements Draft Box" (set "BPW2"), not settled'
 - store: mcmId
   id: "265543"
   name: 'Battle Pack 2: War of the Giants Round 2 Sealed Play Battle Kit'
-  reason: unknown card name
+  reason: possible match "Sealed Play Battle Kit 2 (Obelisk)" (set "BP02") or "Sealed Play Battle Kit 2 (Ra)" (set "BP02") or "Sealed Play Battle Kit 2 (Slifer)" (set "BP02"), not settled
 - store: mcmId
   id: "266002"
   name: 'Battle Pack 2: War of the Giants - Round 2 Booster'
-  reason: unknown card name
+  reason: 'possible match "Battle Pack 2: War of the Giants - Round 2 - Reinforcements Pack" (set "BPW2"), not settled'
 - store: mcmId
   id: "266003"
   name: 'Battle Pack 2: War of the Giants - Round 2 Booster Box'
-  reason: unknown card name
+  reason: 'possible match "Battle Pack 2: War of the Giants Round 2 - Reinforcements Draft Box" (set "BPW2"), not settled'
 - store: mcmId
   id: "269779"
   name: 'Legendary Collection 5D''s: Promo Box'
@@ -121,7 +113,7 @@
 - store: mcmId
   id: "272341"
   name: Premium Gold 2 Booster Box (US Version)
-  reason: unknown card name
+  reason: 'possible match "Premium Gold: Return of the Bling Display" (set "PGL2"), which has mcmId "272340", not settled'
 - store: mcmId
   id: "297431"
   name: Gold Series 1 Booster
@@ -129,15 +121,15 @@
 - store: mcmId
   id: "701485"
   name: Gold Series 1 Booster Box
-  reason: unknown card name
+  reason: possible match "Gold Series 1 - Collector Set" (set "GLD1"), not settled
 - store: mcmId
   id: "701486"
   name: Gold Series 2 Booster Box
-  reason: unknown card name
+  reason: possible match "Gold Series 2009 - Collector Set" (set "GLD2"), not settled
 - store: mcmId
   id: "701488"
   name: 'Gold Series 5: Haunted Mine Booster Box'
-  reason: unknown card name
+  reason: 'possible match "Gold Series 5: Haunted Mine - Collector Set" (set "GLD5"), not settled'
 - store: mcmId
   id: "710805"
   name: Legacy of Darkness Booster Box (36 Booster)
@@ -157,55 +149,51 @@
 - store: cardtraderId
   id: "102392"
   name: Legend of Blue Eyes White Dragon Booster
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: cardtraderId
   id: "102394"
   name: 'Starter Deck: Kaiba'
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: cardtraderId
   id: "102396"
   name: 'Starter Deck: Yugi'
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: cardtraderId
   id: "102397"
   name: Spell Ruler Booster
-  reason: unknown card name
-- store: cardtraderId
-  id: "102398"
-  name: Spell Ruler Booster Box
-  reason: unknown card name
+  reason: possible match "Spell Ruler Booster Pack [Unlimited Edition Worldwide English]" (set "SRL-EN"), not settled
 - store: cardtraderId
   id: "102428"
   name: Pharaoh's Servant Booster
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: cardtraderId
   id: "102429"
   name: Pharaoh's Servant Booster Box
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: cardtraderId
   id: "102430"
   name: Labyrinth of Nightmare Booster
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: cardtraderId
   id: "102431"
   name: Labyrinth of Nightmare Booster Box
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: cardtraderId
   id: "102456"
   name: Magician's Force Booster Box
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: cardtraderId
   id: "102457"
   name: Dark Crisis Booster
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: cardtraderId
   id: "102458"
   name: Dark Crisis Booster Box
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: cardtraderId
   id: "102487"
   name: Legacy of Darkness Booster
-  reason: unknown card name
+  reason: the datastore has one product per print run and the store one listing, not settled
 - store: cardtraderId
   id: "102488"
   name: Legacy of Darkness Booster Box
@@ -213,15 +201,11 @@
 - store: cardtraderId
   id: "103460"
   name: 'Shadow of Infinity: Special Edition'
-  reason: unknown card name
+  reason: 'possible match "Shadow of Infinity: Special Edition Box" (set "SOI") or "Shadow of Infinity: Special Edition Box (EU)" (set "SOI"), not settled'
 - store: cardtraderId
   id: "103544"
   name: Gold Series 1 Booster
   reason: possible match in the datastore, not settled
-- store: cardtraderId
-  id: "103550"
-  name: Retro Pack Box
-  reason: unknown card name
 - store: cardtraderId
   id: "103626"
   name: 'Raging Battle: Special Edition'
@@ -229,7 +213,7 @@
 - store: cardtraderId
   id: "103630"
   name: Retro Pack 2 Box
-  reason: unknown card name
+  reason: possible match "Retro Pack 2 Display (8-Pack)" (set "RP02"), not settled
 - store: cardtraderId
   id: "103673"
   name: Duelist Pack Collection Tins 2008 - Green
@@ -245,31 +229,31 @@
 - store: cardtraderId
   id: "103911"
   name: 'BP02: Sealed Play Battle Kit 2'
-  reason: unknown card name
+  reason: possible match "Sealed Play Battle Kit 2 (Obelisk)" (set "BP02") or "Sealed Play Battle Kit 2 (Ra)" (set "BP02") or "Sealed Play Battle Kit 2 (Slifer)" (set "BP02"), not settled
 - store: cardtraderId
   id: "103915"
   name: Super Starter Power-Up Pack
-  reason: unknown card name
+  reason: 'possible match "Super Starter: Power Box" (set "YS13"), not settled'
 - store: cardtraderId
   id: "103951"
   name: War of the Giants Reinforcements Booster
-  reason: unknown card name
+  reason: 'possible match "Battle Pack 2: War of the Giants - Round 2 - Reinforcements Pack" (set "BPW2"), not settled'
 - store: cardtraderId
   id: "103952"
   name: War of the Giants Reinforcements Booster Box
-  reason: unknown card name
+  reason: 'possible match "Battle Pack 2: War of the Giants Round 2 - Reinforcements Draft Box" (set "BPW2"), not settled'
 - store: cardtraderId
   id: "103953"
   name: 'Battle Pack 2: War of the Giants - Round 2 Booster'
-  reason: unknown card name
+  reason: 'possible match "Battle Pack 2: War of the Giants - Round 2 - Reinforcements Pack" (set "BPW2"), not settled'
 - store: cardtraderId
   id: "103954"
   name: 'Battle Pack 2: War of the Giants - Round 2 Booster Box'
-  reason: unknown card name
+  reason: 'possible match "Battle Pack 2: War of the Giants Round 2 - Reinforcements Draft Box" (set "BPW2"), not settled'
 - store: cardtraderId
   id: "103955"
   name: 'Battle Pack 2: War of the Giants Round 2 Sealed Play Battle Kit'
-  reason: unknown card name
+  reason: possible match "Sealed Play Battle Kit 2 (Obelisk)" (set "BP02") or "Sealed Play Battle Kit 2 (Ra)" (set "BP02") or "Sealed Play Battle Kit 2 (Slifer)" (set "BP02"), not settled
 - store: cardtraderId
   id: "104011"
   name: 'Legendary Collection 5D''s: Promo Box'
@@ -277,11 +261,11 @@
 - store: cardtraderId
   id: "108017"
   name: Duel Overload
-  reason: unknown card name
+  reason: possible match "Duel Overload Box" (set "DUOV"), which has cardtraderId "108016" or "Duel Overload Booster Pack [1st Edition]" (set "DUOV"), which has cardtraderId "108015", not settled
 - store: cardtraderId
   id: "108018"
   name: Duel Overload
-  reason: unknown card name
+  reason: possible match "Duel Overload Box" (set "DUOV"), which has cardtraderId "108016" or "Duel Overload Booster Pack [1st Edition]" (set "DUOV"), which has cardtraderId "108015", not settled
 - store: cardtraderId
   id: "109203"
   name: 'Legendary Duelists: Season 1 Case | 12 Booster Boxes'
