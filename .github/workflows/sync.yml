@@ -44,11 +44,21 @@ jobs:
             exit 1
           fi
 
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.sha }}
+
+      - name: Set up Go
+        uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+
       - id: select
         env:
           SELECTED: ${{ inputs.game }}
         run: |
-          games='["riftbound","lorcana","onepiece","yugioh","fleshandblood","pokemon","gundam","palworld","magic"]'
+          set -euo pipefail
+          games=$(go run ./cmd/sealedids games | jq -Rnc '[inputs]')
           if [ -z "$SELECTED" ]; then
             selection=$games
           else

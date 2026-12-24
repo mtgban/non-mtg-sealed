@@ -30,6 +30,7 @@ commands:
   build      write a game's output file from its set files
   propose    propose the store ids found in the published prices
   associate  settle review.yaml's entries by hand
+  games      list the games the other commands accept
 `
 
 func main() {
@@ -57,6 +58,8 @@ func runIn(args []string, stdin io.Reader, stdout, stderr io.Writer) int {
 		return proposeIDs(args[1:], stdout, stderr)
 	case "associate":
 		return associateIDs(args[1:], stdin, stdout, stderr)
+	case "games":
+		return listGames(args[1:], stdout, stderr)
 	}
 	fmt.Fprintf(stderr, "sealedids: unknown command %q\n\n", args[0])
 	fmt.Fprint(stderr, usage)
@@ -66,6 +69,19 @@ func runIn(args []string, stdin io.Reader, stdout, stderr io.Writer) int {
 // idGames are the games every command accepts: the datastore's games and
 // Magic, whose products come from MTGJSON.
 var idGames = append(slices.Clone(datastore.Games), idfile.Magic)
+
+// listGames prints idGames, one a line, for the workflows to loop over.
+func listGames(args []string, stdout, stderr io.Writer) int {
+	if len(args) > 0 {
+		fmt.Fprintf(stderr, "sealedids: unexpected argument %q\n\n", args[0])
+		fmt.Fprint(stderr, usage)
+		return 2
+	}
+	for _, game := range idGames {
+		fmt.Fprintln(stdout, game)
+	}
+	return 0
+}
 
 // parseFlags parses args into set, which reports to stderr. It returns the
 // exit code to stop with, or -1 to go on. game must be one of games.

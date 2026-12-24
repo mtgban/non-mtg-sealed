@@ -13,6 +13,7 @@ import (
 	"strings"
 	"testing"
 
+	"github.com/mtgban/non-mtg-sealed/internal/datastore"
 	"github.com/mtgban/non-mtg-sealed/internal/idfile"
 	"github.com/mtgban/non-mtg-sealed/internal/output"
 )
@@ -37,6 +38,19 @@ func TestRunUsage(t *testing.T) {
 				t.Errorf("stdout = %q, want empty", stdout.String())
 			}
 		})
+	}
+}
+
+func TestGames(t *testing.T) {
+	var stdout, stderr bytes.Buffer
+	if got := run([]string{"games"}, &stdout, &stderr); got != 0 {
+		t.Errorf("exit %d, stderr %q", got, stderr.String())
+	}
+	if want := strings.Join(datastore.Games, "\n") + "\nmagic\n"; stdout.String() != want {
+		t.Errorf("stdout %q, want %q", stdout.String(), want)
+	}
+	if got := run([]string{"games", "-game"}, &stdout, &stderr); got != 2 {
+		t.Errorf("with an argument: exit %d, want 2", got)
 	}
 }
 
