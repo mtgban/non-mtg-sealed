@@ -6,6 +6,7 @@ products:
       mcmId: "895556"
       cardtraderId: "399242"
       bazaarofmagicId: "9166177"
+      cardgamecornerId: "229923"
     proposed: [mcmId, cardtraderId]
   30th Celebration Battle Deck Case:
     identifiers:
@@ -16,6 +17,7 @@ products:
       mcmId: "895562"
       cardtraderId: "399246"
       bazaarofmagicId: "9166179"
+      cardgamecornerId: "235557"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Battle Deck [Umbreon ex]:
     identifiers:
@@ -23,6 +25,7 @@ products:
       mcmId: "895563"
       cardtraderId: "399245"
       bazaarofmagicId: "9166180"
+      cardgamecornerId: "235554"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   '30th Celebration Battle Deck: Umbreon ex/Espeon ex [Set of two]':
     identifiers:
@@ -34,6 +37,7 @@ products:
       mcmId: "895560"
       cardtraderId: "399232"
       bazaarofmagicId: "9166181"
+      cardgamecornerId: "229920"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Binder Collection Case:
     identifiers:
@@ -44,6 +48,7 @@ products:
       mcmId: "895561"
       cardtraderId: "399248"
       bazaarofmagicId: "9166182"
+      cardgamecornerId: "230829"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Booster Bundle Case:
     identifiers:
@@ -67,6 +72,7 @@ products:
       mcmId: "895574"
       cardtraderId: "399234"
       bazaarofmagicId: "9166200"
+      cardgamecornerId: "235559"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Ditto Premium Collection Case:
     identifiers:
@@ -77,6 +83,7 @@ products:
       mcmId: "895551"
       cardtraderId: "399230"
       bazaarofmagicId: "9166183"
+      cardgamecornerId: "229924"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Elite Trainer Box Case:
     identifiers:
@@ -92,6 +99,7 @@ products:
       mcmId: "895576"
       cardtraderId: "399241"
       bazaarofmagicId: "9166188"
+      cardgamecornerId: "235552"
     proposed: [mcmId, cardtraderId]
   30th Celebration Figure Collection [Mewtwo]:
     identifiers:
@@ -99,6 +107,7 @@ products:
       mcmId: "895575"
       cardtraderId: "399240"
       bazaarofmagicId: "9166189"
+      cardgamecornerId: "235560"
     proposed: [mcmId, cardtraderId]
   30th Celebration Greninja ex Box:
     identifiers:
@@ -106,6 +115,7 @@ products:
       mcmId: "895558"
       cardtraderId: "399237"
       bazaarofmagicId: "9166185"
+      cardgamecornerId: "229916"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Knock Out Collection:
     identifiers:
@@ -121,6 +131,7 @@ products:
       tcgplayerProductId: "704186"
       mcmId: "895584"
       cardtraderId: "399249"
+      cardgamecornerId: "230822"
     proposed: [mcmId, cardtraderId]
   30th Celebration Mini Tin Display Case:
     identifiers:
@@ -208,6 +219,7 @@ products:
       cardtraderId: "399233"
       gamenerdzId: "362041"
       bazaarofmagicId: "9166199"
+      cardgamecornerId: "229921"
     proposed: [mcmId, cardtraderId]
   30th Celebration Poster Collection Case:
     identifiers:
@@ -218,10 +230,13 @@ products:
       mcmId: "895557"
       cardtraderId: "399236"
       bazaarofmagicId: "9166186"
+      cardgamecornerId: "229918"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Tech Sticker Collection Case:
     identifiers:
       tcgplayerProductId: "709034"
+      mcmId: "916759"
+      cardtraderId: "417571"
   30th Celebration Tech Sticker Collection [Alolan Exeggutor]:
     identifiers:
       tcgplayerProductId: "704145"
@@ -253,6 +268,7 @@ products:
       mcmId: "895577"
       cardtraderId: "399239"
       bazaarofmagicId: "9166205"
+      cardgamecornerId: "235553"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   30th Celebration Ultra-Premium Collection [Night]:
     identifiers:
@@ -261,6 +277,7 @@ products:
       cardtraderId: "399238"
       gamenerdzId: "362033"
       bazaarofmagicId: "9166206"
+      cardgamecornerId: "235561"
     proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
   30th Celebration ex Box Case:
     identifiers:
@@ -279,6 +296,7 @@ products:
       mcmId: "895745"
       cardtraderId: "399250"
       bazaarofmagicId: "9166830"
+      cardgamecornerId: "229922"
     proposed: [mcmId, cardtraderId]
   30th Celebration ex Tin [Greninja ex] (Retail Version):
     identifiers:
@@ -296,6 +314,7 @@ products:
       mcmId: "895746"
       cardtraderId: "399251"
       bazaarofmagicId: "9166829"
+      cardgamecornerId: "229919"
     proposed: [mcmId, cardtraderId]
   30th Celebration ex Tin [Sylveon ex] (Retail Version):
     identifiers:

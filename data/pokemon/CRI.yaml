@@ -16,6 +16,7 @@ products:
       mcmId: "877295"
       cardtraderId: "377880"
       bazaarofmagicId: "9157097"
+      cardgamecornerId: "220370"
     proposed: [mcmId, bazaarofmagicId]
   Chaos Rising Booster Box Case:
     identifiers:
@@ -28,6 +29,7 @@ products:
       mcmId: "877284"
       cardtraderId: "377884"
       bazaarofmagicId: "9157096"
+      cardgamecornerId: "220378"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Chaos Rising Booster Bundle Case:
     identifiers:
@@ -61,6 +63,7 @@ products:
       mcmId: "877294"
       cardtraderId: "377891"
       bazaarofmagicId: "9157099"
+      cardgamecornerId: "220371"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Chaos Rising Elite Trainer Box Case:
     identifiers:
@@ -95,10 +98,13 @@ products:
       mcmId: "877288"
       cardtraderId: "377889"
       bazaarofmagicId: "9157102"
+      cardgamecornerId: "220800"
     proposed: [mcmId, cardtraderId]
   Chaos Rising Single Pack Blister [Reshiram/Moltres]:
     identifiers:
       tcgplayerProductId: "696150"
+      mcmId: "877286"
+      cardtraderId: "377886"
   Chaos Rising Single Pack Blister [Toxel]:
     identifiers:
       tcgplayerProductId: "684457"
@@ -109,6 +115,8 @@ products:
   Chaos Rising Single Pack Blister [Zacian/Mimikyu]:
     identifiers:
       tcgplayerProductId: "696144"
+      mcmId: "877287"
+      cardtraderId: "377888"
   Chaos Rising Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "690684"

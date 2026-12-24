@@ -86,6 +86,7 @@ products:
   Mega Evolution Enhanced Booster Case:
     identifiers:
       tcgplayerProductId: "646173"
+      mcmId: "835600"
   Mega Evolution Fun Pack:
     identifiers:
       tcgplayerProductId: "715706"

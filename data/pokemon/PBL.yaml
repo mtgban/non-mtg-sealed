@@ -29,6 +29,7 @@ products:
       mcmId: "885539"
       cardtraderId: "389421"
       bazaarofmagicId: "9161609"
+      cardgamecornerId: "224578"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Pitch Black Booster Bundle Case:
     identifiers:

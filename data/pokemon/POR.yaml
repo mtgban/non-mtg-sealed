@@ -9,6 +9,7 @@ products:
       mcmId: "865398"
       cardtraderId: "367216"
       bazaarofmagicId: "9154764"
+      cardgamecornerId: "217070"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Perfect Order Booster Box:
     identifiers:
@@ -93,6 +94,7 @@ products:
       tcgplayerProductId: "672407"
       mcmId: "865400"
       cardtraderId: "367218"
+      cardgamecornerId: "217076"
     proposed: [mcmId, cardtraderId]
   Perfect Order Premium Checklane Blister [Clawitzer Line]:
     identifiers:

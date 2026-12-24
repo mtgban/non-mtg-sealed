@@ -55,6 +55,7 @@ products:
     identifiers:
       tcgplayerProductId: "209439"
       mcmId: "301245"
+      cardtraderId: "105780"
     proposed: [mcmId]
   'Shining Legends Special Collection: Raichu GX':
     identifiers:
@@ -72,8 +73,8 @@ products:
     identifiers:
       tcgplayerProductId: "148412"
       mcmId: "577548"
-      cardtraderId: "105780"
-    proposed: [mcmId, cardtraderId]
+      cardtraderId: "200818"
+    proposed: [mcmId]
   'Shining Legends: Shiny Zygarde GX Box':
     identifiers:
       tcgplayerProductId: "169543"

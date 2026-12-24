@@ -43,6 +43,7 @@ products:
       cardtraderId: "363644"
       gamenerdzId: "345727"
       bazaarofmagicId: "9149943"
+      cardgamecornerId: "217073"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Ascended Heroes First Partners Deluxe Pin Collection Case:
     identifiers:
@@ -182,6 +183,8 @@ products:
   'Mega Evolution: Ascended Heroes Tech Sticker Collection Case':
     identifiers:
       tcgplayerProductId: "681333"
+      mcmId: "860564"
+      cardtraderId: "359486"
   Premium Poster Collection Case:
     identifiers:
       tcgplayerProductId: "685000"

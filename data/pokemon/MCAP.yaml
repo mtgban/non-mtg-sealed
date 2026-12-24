@@ -39,6 +39,7 @@ products:
   2 Pack Blister [Tornadus, Thundurus & Landorus]:
     identifiers:
       tcgplayerProductId: "634329"
+      mcmId: "605980"
   2-Pack Blister Pack [Meganium, Typhlosion & Feraligatr]:
     identifiers:
       tcgplayerProductId: "482320"
@@ -48,6 +49,7 @@ products:
       tcgplayerProductId: "683264"
       mcmId: "876862"
       cardtraderId: "377821"
+      bazaarofmagicId: "9154762"
     proposed: [mcmId, cardtraderId]
   2-Pack Blister Pack [Raikou, Entei, & Suicune]:
     identifiers:
@@ -75,6 +77,7 @@ products:
       tcgplayerProductId: "714504"
       mcmId: "899353"
       cardtraderId: "403009"
+      cardgamecornerId: "226839"
   2-Pack Blister [Zarude] (3-Tab):
     identifiers:
       tcgplayerProductId: "706250"
@@ -156,6 +159,7 @@ products:
       mcmId: "810408"
       cardtraderId: "315095"
       bazaarofmagicId: "9132868"
+      cardgamecornerId: "169352"
   Azure Legends Tins [Set of 3]:
     identifiers:
       tcgplayerProductId: "619075"
@@ -439,6 +443,7 @@ products:
   Costco Pokemon Scarlet & Violet 151 Mini Tin 5-pack (Meowth):
     identifiers:
       tcgplayerProductId: "587746"
+      cardtraderId: "315134"
   Costco Pokemon Scarlet & Violet Paldean Fates Mini Tin 5-pack:
     identifiers:
       tcgplayerProductId: "594729"
@@ -549,6 +554,7 @@ products:
       mcmId: "903002"
       csiId: "451927"
       bazaarofmagicId: "9175545"
+      cardgamecornerId: "236359"
     proposed: [mcmId, csiId]
   Deluxe Battle Deck [Koraidon ex]:
     identifiers:
@@ -824,6 +830,7 @@ products:
       mcmId: "845850"
       cardtraderId: "349039"
       gamenerdzId: "335179"
+      cardgamecornerId: "212263"
     proposed: [mcmId, cardtraderId]
   Flareon VMAX Premium Collection:
     identifiers:
@@ -978,6 +985,7 @@ products:
   General Mills Promo Booster Pack [Kanto]:
     identifiers:
       tcgplayerProductId: "190359"
+      mcmId: "750062"
   General Mills Promo Booster Pack [Sun & Moon]:
     identifiers:
       tcgplayerProductId: "190360"
@@ -1389,12 +1397,14 @@ products:
       cardtraderId: "399229"
       gamenerdzId: "348275"
       bazaarofmagicId: "9161728"
+      cardgamecornerId: "220372"
     proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
   League Battle Deck [Miraidon ex]:
     identifiers:
       tcgplayerProductId: "516580"
       mcmId: "731699"
       cardtraderId: "288010"
+      cardgamecornerId: "123540"
     proposed: [mcmId, cardtraderId]
   League Battle Deck [Origin Forme Palkia VSTAR]:
     identifiers:
@@ -1552,6 +1562,7 @@ products:
       tcgplayerProductId: "685574"
       mcmId: "878511"
       cardtraderId: "380325"
+      cardgamecornerId: "221043"
     proposed: [mcmId, cardtraderId]
   Lumiose City Mini Tin Display Case:
     identifiers:
@@ -1593,6 +1604,7 @@ products:
     identifiers:
       tcgplayerProductId: "685580"
       bazaarofmagicId: "9161750"
+      cardgamecornerId: "221046"
     proposed: [bazaarofmagicId]
   Lycanroc V / Corviknight V Battle Decks [Set of 2]:
     identifiers:
@@ -1693,18 +1705,21 @@ products:
       tcgplayerProductId: "702506"
       mcmId: "894474"
       cardtraderId: "403245"
+      cardgamecornerId: "236988"
     proposed: [mcmId, cardtraderId]
   Mega Forces Tin [Mega Dragonite ex]:
     identifiers:
       tcgplayerProductId: "702505"
       mcmId: "894473"
       cardtraderId: "403243"
+      cardgamecornerId: "236986"
     proposed: [mcmId, cardtraderId]
   Mega Forces Tin [Mega Zeraora ex]:
     identifiers:
       tcgplayerProductId: "702507"
       mcmId: "894475"
       cardtraderId: "403244"
+      cardgamecornerId: "236979"
     proposed: [mcmId, cardtraderId]
   Mega Forces Tin [Set of 3]:
     identifiers:
@@ -1715,6 +1730,7 @@ products:
       mcmId: "884751"
       cardtraderId: "388485"
       bazaarofmagicId: "9161799"
+      cardgamecornerId: "224582"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Mega Greninja ex Premium Collection Case:
     identifiers:
@@ -1750,12 +1766,14 @@ products:
       mcmId: "878505"
       cardtraderId: "380381"
       bazaarofmagicId: "9161732"
+      cardgamecornerId: "221045"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Mega Moonlit Tin [Mega Gengar ex]:
     identifiers:
       tcgplayerProductId: "686437"
       mcmId: "878504"
       cardtraderId: "380380"
+      cardgamecornerId: "221042"
     proposed: [mcmId, cardtraderId]
   Mega Rayquaza ex Premium Tournament Collection:
     identifiers:
@@ -1777,6 +1795,7 @@ products:
       mcmId: "873312"
       cardtraderId: "374638"
       csiId: "434500"
+      cardgamecornerId: "219914"
     proposed: [mcmId, cardtraderId, csiId]
   Mega Zygarde ex Premium Collection Case:
     identifiers:
@@ -2182,6 +2201,7 @@ products:
   Pokemon - Poke Ball Tin - Great Ball:
     identifiers:
       tcgplayerProductId: "198519"
+      mcmId: "370617"
       cardtraderId: "261407"
     proposed: [cardtraderId]
   Pokemon - Poke Ball Tin - Great Ball (Q4 2024):
@@ -2236,6 +2256,7 @@ products:
   Pokemon - Poke Ball Tin - Premier Ball:
     identifiers:
       tcgplayerProductId: "198522"
+      mcmId: "393997"
       cardtraderId: "261410"
     proposed: [cardtraderId]
   Pokemon - Poke Ball Tin - Premier Ball (Q4 2024):
@@ -2321,6 +2342,7 @@ products:
       mcmId: "804349"
       cardtraderId: "314943"
       bazaarofmagicId: "9132865"
+      cardgamecornerId: "167665"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Pokemon Stacking Tin: Paradox Pokemon':
     identifiers:
@@ -2328,6 +2350,7 @@ products:
       mcmId: "804348"
       cardtraderId: "314942"
       bazaarofmagicId: "9132863"
+      cardgamecornerId: "167666"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Pokemon Stacking Tin: Psychic':
     identifiers:
@@ -2451,6 +2474,7 @@ products:
   'Pokemon TCG: Starter Gift Set':
     identifiers:
       tcgplayerProductId: "210197"
+      mcmId: "722923"
       cardtraderId: "147778"
     proposed: [cardtraderId]
   'Pokemon TCG: Tempest Gift Box':
@@ -2545,6 +2569,7 @@ products:
   Professor Juniper Premium Tournament Collection Box Case:
     identifiers:
       tcgplayerProductId: "278924"
+      cardtraderId: "260734"
   Rayquaza V / Noivern V Battle Decks [Set of 2]:
     identifiers:
       tcgplayerProductId: "245731"
@@ -2846,6 +2871,8 @@ products:
   Tyranitar Ex Box:
     identifiers:
       tcgplayerProductId: "596518"
+      mcmId: "782235"
+      cardtraderId: "296434"
   V Battle Deck Bundle [Deoxys V / Zeraora V]:
     identifiers:
       tcgplayerProductId: "280864"
@@ -3234,6 +3261,7 @@ products:
       tcgplayerProductId: "557327"
       mcmId: "767571"
       cardtraderId: "288026"
+      cardgamecornerId: "163652"
     proposed: [mcmId, cardtraderId]
   ex Battle Deck [Set of 2]:
     identifiers:

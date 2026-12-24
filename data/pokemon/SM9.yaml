@@ -33,6 +33,7 @@ products:
   Team Up - Mini Booster Pack:
     identifiers:
       tcgplayerProductId: "690691"
+      mcmId: "564625"
   Team Up 3 Pack Blister [Deoxys]:
     identifiers:
       tcgplayerProductId: "181700"
