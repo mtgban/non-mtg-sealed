@@ -1,4 +1,5 @@
-// Package output writes outputs/<game>.json, the file datastore-gen reads.
+// Package output writes outputs/<game>.json, the file datastore-gen and
+// go-mtgban read.
 package output
 
 import (
@@ -13,8 +14,9 @@ import (
 )
 
 // Build is outputs/<game>.json: set, product name, then identifiers in file
-// order, for every product holding a store id, sorted. It fails on an id or
-// identifier name the set files could not hold.
+// order, for every product holding a store id, sorted, and last what
+// ignore.yaml settles. It fails on an id or identifier name the data files
+// could not hold.
 func Build(g *idfile.Game) ([]byte, error) {
 	var sets []string
 	for _, code := range slices.Sorted(maps.Keys(g.Sets)) {
@@ -31,6 +33,13 @@ func Build(g *idfile.Game) ([]byte, error) {
 		if len(lines) > 0 {
 			sets = append(sets, "  "+quote(code)+": {\n"+strings.Join(lines, ",\n")+"\n  }")
 		}
+	}
+	section, err := ignored(g)
+	if err != nil {
+		return nil, err
+	}
+	if section != "" {
+		sets = append(sets, section)
 	}
 	if len(sets) == 0 {
 		return []byte("{}\n"), nil

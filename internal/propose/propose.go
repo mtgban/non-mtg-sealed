@@ -56,6 +56,27 @@ func Held(g *idfile.Game, store string) int {
 	return n
 }
 
+// NowListed has a line for each id of store in ignore.yaml whose name is
+// exactly that of a product holding no id of store. Scrapers skip an ignored
+// id, so no price says when TCGplayer has come to list the product.
+func NowListed(g *idfile.Game, store string) []string {
+	free := map[string][]idfile.Ref{}
+	for code, products := range g.Sets {
+		for name, p := range products {
+			if p.Identifiers[store] == "" {
+				free[name] = append(free[name], idfile.Ref{SetCode: code, Name: name})
+			}
+		}
+	}
+	var out []string
+	for _, ig := range g.Ignore {
+		if ig.Store == store && len(free[ig.Name]) > 0 {
+			out = append(out, fmt.Sprintf("%s %q is ignored, yet named as %s", store, ig.ID, joinRefs(free[ig.Name])))
+		}
+	}
+	return out
+}
+
 // Apply adds one store's answers to g, in place. An id already in the files
 // is never changed: the scrapers match by it, so their prices repeat it.
 func Apply(g *idfile.Game, store string, answers []Answer) Stats {

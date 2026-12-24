@@ -87,6 +87,26 @@ func TestHeld(t *testing.T) {
 	}
 }
 
+// An ignored id is reported once a product takes its exact name, unless the
+// product already holds an id of the store.
+func TestNowListed(t *testing.T) {
+	g := &idfile.Game{
+		Sets: map[string]map[string]idfile.Product{"A": {
+			"Tin":  {Identifiers: map[string]string{"tcgplayerProductId": "1"}},
+			"Case": {Identifiers: map[string]string{"mcmId": "3"}},
+		}},
+		Ignore: []idfile.Ignored{
+			{Store: "mcmId", ID: "4", Name: "Tin"},
+			{Store: "mcmId", ID: "5", Name: "Case"},
+			{Store: "mcmId", ID: "6", Name: "Sleeves"},
+		},
+	}
+	want := []string{`mcmId "4" is ignored, yet named as "Tin" (set "A")`}
+	if got := NowListed(g, "mcmId"); !slices.Equal(got, want) {
+		t.Errorf("got %q, want %q", got, want)
+	}
+}
+
 func TestApply(t *testing.T) {
 	const gamma = `"Gamma Box" (set "BBB")`
 	for name, c := range map[string]struct {

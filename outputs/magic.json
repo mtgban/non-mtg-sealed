@@ -878,5 +878,29 @@
   "fecb8997-5ccf-5bb1-b83d-257301b27532": {"bazaarofmagicId": "9003249"},
   "ff469cbf-fc78-50f8-9605-467623f670fc": {"bazaarofmagicId": "9100787"},
   "ff960410-4355-5136-b04e-afa9ce97ccd0": {"bazaarofmagicId": "9078907"},
-  "ffe20569-1726-5abf-921a-7667d2fbe138": {"bazaarofmagicId": "9088023"}
+  "ffe20569-1726-5abf-921a-7667d2fbe138": {"bazaarofmagicId": "9088023"},
+  "ignored": {
+    "cardtraderId": {
+      "374795": "Secret Lair Drop Series | Featuring: Kevin Eastman",
+      "374796": "Secret Lair Drop Series | Featuring: Kevin Eastman - Sketch Ink"
+    },
+    "bazaarofmagicId": {
+      "9030086": "Play tiles Explorers of Ixalan (incl. accessories)",
+      "9166069": "Mood Swings - First Edition",
+      "9175765": "Magic Mystery Gift Box 2027: Commander",
+      "9175767": "Magic Mystery Gift Box 2027: Collector",
+      "9175768": "Magic Mystery Gift Box 2027: Boosters"
+    },
+    "cardgamecornerId": {
+      "106709": "The Jewels Series: Mox Emerald Necklace English",
+      "106710": "The Jewels Series: Mox Jet Necklace English",
+      "106711": "The Jewels Series: Mox Sapphire - Broken Necklace English",
+      "176249": "Loot ARTY Box - Deckbox with bag strap English",
+      "206190": "The Amazing Spiderman Comic - Atlanta MagicCon 2025 Exclusive English",
+      "206353": "Black Lotus VIP Socks - MagicCon Atlanta 2025 English",
+      "206471": "Black Lotus VIP Bottle - MagicCon Vegas 2025 English",
+      "206568": "Black Lotus VIP Bottle - MagicCon Atlanta 2025 English",
+      "207282": "MagicCon Las Vegas 2025 Black Lotus VIP Cap English"
+    }
+  }
 }
