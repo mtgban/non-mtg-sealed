@@ -6,6 +6,7 @@ products:
       mcmId: "923827"
       cardtraderId: "415848"
       miniaturemarketId: "019ffbf3dcc873ff965e94103555259c"
+      cardgamecornerId: "230872"
     proposed: [mcmId, cardtraderId]
   Double Pack Set Vol. 13 Display:
     identifiers:
@@ -17,6 +18,7 @@ products:
       cardtraderId: "406520"
       miniaturemarketId: "019ffbf3fb14706c9db6add1c97416ab"
       bazaarofmagicId: "9175849"
+      cardgamecornerId: "220363"
     proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   The Dominance of God Booster Box Case:
     identifiers:

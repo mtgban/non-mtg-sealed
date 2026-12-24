@@ -4,6 +4,7 @@ products:
     identifiers:
       tcgplayerProductId: "733408"
       cardtraderId: "425300"
+      cardgamecornerId: "237578"
   'Extra Booster: East Blue Box Case':
     identifiers:
       tcgplayerProductId: "733409"

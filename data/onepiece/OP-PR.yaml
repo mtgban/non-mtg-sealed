@@ -205,6 +205,7 @@ products:
       cardtraderId: "423253"
       miniaturemarketId: "019ffbf38011736a88e691a81ab7a25e"
       bazaarofmagicId: "9175844"
+      cardgamecornerId: "232053"
     proposed: [mcmId, cardtraderId]
   Gift Collection -ONE PIECE Heroines- Set Display:
     identifiers:
@@ -332,6 +333,7 @@ products:
       mcmId: "926610"
       cardtraderId: "423268"
       miniaturemarketId: "019ffbf3991a70dd9903da04c81721a7"
+      cardgamecornerId: "233247"
     proposed: [mcmId, cardtraderId]
   One Piece Card Game Illustration Box Vol. 10 Case:
     identifiers:
@@ -380,6 +382,7 @@ products:
       mcmId: "897417"
       cardtraderId: "395089"
       gamenerdzId: "346582"
+      cardgamecornerId: "226064"
     proposed: [mcmId, cardtraderId]
   One Piece Card Game Illustration Box Vol. 7 Case:
     identifiers:
@@ -400,6 +403,7 @@ products:
       mcmId: "926609"
       cardtraderId: "423266"
       miniaturemarketId: "019ffbf3ae7372baad4540484db33f81"
+      cardgamecornerId: "233246"
     proposed: [mcmId, cardtraderId]
   One Piece Card Game Illustration Box Vol. 9 Case:
     identifiers:

@@ -75,14 +75,6 @@
   name: One Piece Card Game | 4th Anniversary Set
   reason: TCGplayer does not list it yet
 - store: cardtraderId
-  id: "423275"
-  name: The Dominance of God | 4th Anniversary Tournament Pack
-  reason: the store's matching places it on "The Dominance of God - 4th Anniversary Tournament Pack" (set "OP18-RE"), as it does cardtraderId "424341"
-- store: cardtraderId
-  id: "424341"
-  name: 4th Anniversary Tournament Pack
-  reason: the store's matching places it on "The Dominance of God - 4th Anniversary Tournament Pack" (set "OP18-RE"), as it does cardtraderId "423275"
-- store: cardtraderId
   id: "425305"
   name: Premium Extra Booster - The Drawing of Your Dreams
   reason: TCGplayer does not list it yet

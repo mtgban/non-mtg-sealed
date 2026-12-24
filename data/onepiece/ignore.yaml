@@ -2211,6 +2211,10 @@
   name: Ultimate Guard | Netflix Onepiece Flip'n'Tray Xenoskin 80+
   reason: accessory or bundle of accessories, not listed by TCGplayer
 - store: cardtraderId
+  id: "423275"
+  name: The Dominance of God | 4th Anniversary Tournament Pack
+  reason: second listing of the OP-18 4th Anniversary Tournament Pack (424341)
+- store: cardtraderId
   id: "424267"
   name: Promotion Pack EX Vol.5
   reason: printing for another language or market; CardTrader sells it in jp/zh-CN only
@@ -2235,6 +2239,22 @@
   name: 'One Piece TCG: Official Card Sleeves V17 (70ct) (Set of 4)'
   reason: accessory or bundle of accessories, not listed by TCGplayer
 - store: bazaarofmagicId
+  id: "9171591"
+  name: 'One Piece - Starter Deck: Ace & Newgate ST-22 (French)'
+  reason: printing for another language or market
+- store: bazaarofmagicId
   id: "9173787"
   name: One Piece - Tin Pack Set Vol. 3 (TS-03) (set of 6)
   reason: a bundle of another count, not listed by TCGplayer
+- store: cardgamecornerId
+  id: "132344"
+  name: Poster - Awakening of the New Era OP05
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: cardgamecornerId
+  id: "132345"
+  name: Poster - Kingdoms of Intrigue OP04
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: cardgamecornerId
+  id: "233244"
+  name: One Piece Card Game TS-03 Tin Pack Set Vol.3 ENG - 1 Piece
+  reason: one tin of the set of six, its design not stated

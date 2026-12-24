@@ -6,6 +6,7 @@ products:
       mcmId: "840415"
       cardtraderId: "351217"
       gamenerdzId: "320540"
+      cardgamecornerId: "178342"
     proposed: [mcmId, cardtraderId]
   Premium Booster Vol. 2 - Booster Box Case:
     identifiers:
