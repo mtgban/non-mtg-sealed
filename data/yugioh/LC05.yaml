@@ -3,6 +3,8 @@ products:
   Legendary Collection 5D's Collector Set:
     identifiers:
       tcgplayerProductId: "93826"
+      mcmId: "269779"
+      cardtraderId: "104011"
   Legendary Collection 5D's Mega Pack:
     identifiers:
       tcgplayerProductId: "93828"

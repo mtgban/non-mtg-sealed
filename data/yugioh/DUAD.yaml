@@ -11,6 +11,7 @@ products:
       tcgplayerProductId: "628481"
       mcmId: "816803"
       cardtraderId: "326398"
+      cardgamecornerId: "211775"
     proposed: [mcmId, cardtraderId]
   Duelist's Advance Sleeved Booster Pack:
     identifiers:

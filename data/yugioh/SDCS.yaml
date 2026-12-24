@@ -6,8 +6,10 @@ products:
   Cyber Strike Structure Deck [1st Edition]:
     identifiers:
       tcgplayerProductId: "240558"
+      cardgamecornerId: "102947"
   Cyber Strike Structure Deck [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "273622"
       mcmId: "562129"
       cardtraderId: "155795"
+      cardgamecornerId: "118685"

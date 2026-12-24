@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "736402"
       mcmId: "925800"
       cardtraderId: "418950"
+      cardgamecornerId: "232015"
     proposed: [mcmId, cardtraderId]
   Immortal Phoenix Booster Pack  [1st Edition]:
     identifiers:

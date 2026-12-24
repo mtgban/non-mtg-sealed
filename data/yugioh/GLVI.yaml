@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "713238"
       mcmId: "922479"
       cardtraderId: "418955"
+      cardgamecornerId: "227654"
     proposed: [mcmId, cardtraderId]
   Glorious Victors Booster Pack [1st Edition]:
     identifiers:
