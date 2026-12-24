@@ -77,6 +77,8 @@ products:
   Marshadow Figure Collection:
     identifiers:
       tcgplayerProductId: "152602"
+      mcmId: "311201"
+      cardtraderId: "104707"
   Mimikyu Sidekick Collection:
     identifiers:
       tcgplayerProductId: "166410"
@@ -98,6 +100,8 @@ products:
   Silvally Figure Collection:
     identifiers:
       tcgplayerProductId: "152601"
+      mcmId: "311202"
+      cardtraderId: "104708"
   Ultra Beasts GX Premium Collection [Buzzwole GX & Xurkitree GX]:
     identifiers:
       tcgplayerProductId: "149376"

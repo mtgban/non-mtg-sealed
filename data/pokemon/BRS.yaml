@@ -24,6 +24,7 @@ products:
       tcgplayerProductId: "256141"
       mcmId: "583512"
       cardtraderId: "200492"
+      cardgamecornerId: "79739"
     proposed: [mcmId, cardtraderId]
   Brilliant Stars Booster Box Case:
     identifiers:

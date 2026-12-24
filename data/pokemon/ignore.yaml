@@ -183,10 +183,6 @@
   name: 'Plasma Blast: Red Genesect Collection'
   reason: product not listed by TCGplayer
 - store: mcmId
-  id: "286802"
-  name: HS Trainer Kit
-  reason: product not listed by TCGplayer
-- store: mcmId
   id: "286859"
   name: 'Legendary EX Tins: Mewtwo-EX Tin'
   reason: product not listed by TCGplayer
@@ -222,6 +218,30 @@
   id: "286871"
   name: 'EX Deck Tins: Dragon Tin'
   reason: product not listed by TCGplayer
+- store: mcmId
+  id: "286872"
+  name: 'EX Collector''s Window Tins: Moltres ex Tin'
+  reason: EX-era window tin, TCGplayer lists no such product
+- store: mcmId
+  id: "286873"
+  name: 'EX Collector''s Window Tins: Articuno ex Tin'
+  reason: EX-era window tin, TCGplayer lists no such product
+- store: mcmId
+  id: "286874"
+  name: 'EX Collector''s Window Tins: Zapdos ex Tin'
+  reason: EX-era window tin, TCGplayer lists no such product
+- store: mcmId
+  id: "286875"
+  name: 'EX Collector''s Tins: Kyogre Tin'
+  reason: EX-era window tin, TCGplayer lists no such product
+- store: mcmId
+  id: "286876"
+  name: 'EX Collector''s Tins: Groudon Tin'
+  reason: EX-era window tin, TCGplayer lists no such product
+- store: mcmId
+  id: "286877"
+  name: 'EX Collector''s Tins: Rayquaza Tin'
+  reason: EX-era window tin, TCGplayer lists no such product
 - store: mcmId
   id: "286878"
   name: '2007 Spring Collector''s Tins: Tyranitar Tin (International)'
@@ -382,6 +402,10 @@
   id: "286995"
   name: Mega Mewtwo X Box
   reason: product not listed by TCGplayer
+- store: mcmId
+  id: "286996"
+  name: MCharizard X EX Box
+  reason: European box, not listed by TCGplayer
 - store: mcmId
   id: "287001"
   name: Palkia Premium Box
@@ -4047,6 +4071,10 @@
   name: Tamamushi City Gym Erika
   reason: product not listed by TCGplayer
 - store: mcmId
+  id: "606327"
+  name: Quick Starter Gift Set
+  reason: Japanese product
+- store: mcmId
   id: "606328"
   name: Yamabuki City Gym Natsume
   reason: foreign product
@@ -4495,6 +4523,10 @@
   name: Mysterious Mountains Booster
   reason: foreign product
 - store: mcmId
+  id: "650957"
+  name: 'Double Crisis: Team Magma 3-Pack Blister'
+  reason: 3-pack blister, TCGplayer lists no such product
+- store: mcmId
   id: "652085"
   name: McDonald's Collection 2018 FR Booster
   reason: foreign product
@@ -4510,6 +4542,10 @@
   id: "653673"
   name: Pokémon GO Card File Set
   reason: foreign product
+- store: mcmId
+  id: "653674"
+  name: Pokémon GO Special Set
+  reason: Japanese product
 - store: mcmId
   id: "653776"
   name: Mega Latios Box
@@ -4650,6 +4686,10 @@
   id: "677270"
   name: Galarian Slowking V Box
   reason: product not listed by TCGplayer
+- store: mcmId
+  id: "677504"
+  name: M Tyranitar EX Box
+  reason: European box, not listed by TCGplayer
 - store: mcmId
   id: "678838"
   name: 12th Pokémon Card Gym Promo Sword & Shield Booster
@@ -7423,6 +7463,10 @@
   name: Meowth's Little Tricks Booster
   reason: foreign product
 - store: mcmId
+  id: "861525"
+  name: MCharizard Y EX Box
+  reason: European box, not listed by TCGplayer
+- store: mcmId
   id: "861847"
   name: Presence of Champions Indonesian Collector Set
   reason: foreign product
@@ -8887,6 +8931,22 @@
   name: 'Dragons Exalted: Excadrill Stage 1 Blister'
   reason: product not listed by TCGplayer
 - store: mcmId
+  id: "927429"
+  name: 'Dragon Vault: 3-Pack Blister (Latios)'
+  reason: another promo of the one blister TCGplayer lists, which shows Druddigon (927431)
+- store: mcmId
+  id: "927430"
+  name: 'Dragon Vault: 3-Pack Blister (Latias)'
+  reason: another promo of the one blister TCGplayer lists, which shows Druddigon (927431)
+- store: mcmId
+  id: "927432"
+  name: 'Dragon Vault: 3-Pack Blister (Rayquaza)'
+  reason: another promo of the one blister TCGplayer lists, which shows Druddigon (927431)
+- store: mcmId
+  id: "927433"
+  name: 'Dragon Vault: 3-Pack Blister (Haxorus)'
+  reason: another promo of the one blister TCGplayer lists, which shows Druddigon (927431)
+- store: mcmId
   id: "927434"
   name: 'Boundaries Crossed: 3-Pack Blister (Empoleon)'
   reason: product not listed by TCGplayer
@@ -8970,6 +9030,78 @@
   id: "927478"
   name: Swords of Justice 2-Pack Blister
   reason: product not listed by TCGplayer
+- store: mcmId
+  id: "929131"
+  name: Wild Blaze Mega Battle Jumbo Pack
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929428"
+  name: 'CBB8C: Gem Pack Vol. 8 Booster'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929429"
+  name: 'CBB8C: Gem Pack Vol. 8 Booster Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929430"
+  name: 2027 Pokémon Lunar New Year Gift Box
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929437"
+  name: 'CM1C: Mega Sky Streak Coin Set'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929440"
+  name: 'CM1C: Mega Sky Streak Mini Card Set Bulbasaur & Shuckle & Celebi'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929441"
+  name: 'CM1C: Mega Sky Streak Mega Dragonite Pendant Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929442"
+  name: 'CM1C: Mega Sky Streak Mega Lucario Pendant Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929443"
+  name: 'CM1C: Mega Sky Streak Mega Charizard Pendant Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929444"
+  name: 'CM1C: Mega Sky Streak Mega Gardevoir Pendant Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929445"
+  name: 'CMTC: Winning Partners Booster'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929446"
+  name: 'CMTC: Winning Partners Collectible Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929447"
+  name: 'CMTC: Winning Partners Battle Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929449"
+  name: 'CMTC: Winning Partners N''s Zoroark Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929450"
+  name: 'CMTC: Winning Partners Marnie''s Grimmsnarl Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929451"
+  name: 'CMTC: Winning Partners Steven''s Metagross Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929452"
+  name: 'CMTC: Winning Partners Iono''s Bellibolt Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: mcmId
+  id: "929454"
+  name: 'CMTC: Winning Partners Team Rocket''s Mewtwo Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
 - store: cardtraderId
   id: "104441"
   name: 'WCD 2006: Suns and Moons Deck'
@@ -9331,9 +9463,21 @@
   name: 'Elemental Power Tins: Flareon EX Tin'
   reason: product not listed by TCGplayer
 - store: cardtraderId
+  id: "104629"
+  name: Great Ball Tin
+  reason: second listing of a product that already holds an id of this store (261407 holds 198519)
+- store: cardtraderId
+  id: "104637"
+  name: Premier Ball Tin
+  reason: second listing of a product that already holds an id of this store (261410 holds 198522)
+- store: cardtraderId
   id: "104650"
   name: Team Plasma Box
   reason: product not listed by TCGplayer
+- store: cardtraderId
+  id: "104657"
+  name: 'Player''s Collection: Gyarados Collection'
+  reason: European box, not listed by TCGplayer; the picture shows another box
 - store: cardtraderId
   id: "104658"
   name: 'Player''s Collection: Magmortar Collection'
@@ -9382,6 +9526,10 @@
   id: "104678"
   name: Collector's Poster Box
   reason: product not listed by TCGplayer
+- store: cardtraderId
+  id: "104693"
+  name: Shiny MGyarados EX Box
+  reason: European box, not listed by TCGplayer; the picture shows another box
 - store: cardtraderId
   id: "104713"
   name: Tsareena Box
@@ -9462,6 +9610,14 @@
   id: "104788"
   name: Rayquaza Box
   reason: product not listed by TCGplayer
+- store: cardtraderId
+  id: "104793"
+  name: Xerneas Collection
+  reason: European box, not listed by TCGplayer; the picture shows another box
+- store: cardtraderId
+  id: "104794"
+  name: Yveltal Collection
+  reason: European box, not listed by TCGplayer; the picture shows another box
 - store: cardtraderId
   id: "104796"
   name: Eevee GX Box
@@ -10691,10 +10847,6 @@
   name: 'HeartGold & SoulSilver: Totodile Coin'
   reason: 'accessory: memorabilia'
 - store: cardtraderId
-  id: "105446"
-  name: HS Trainer Kit
-  reason: product not listed by TCGplayer
-- store: cardtraderId
   id: "105447"
   name: 'HS Trainer Kit: Pikachu Coin (Gold)'
   reason: 'accessory: memorabilia'
@@ -11647,6 +11799,14 @@
   name: Value Box
   reason: product not listed by TCGplayer
 - store: cardtraderId
+  id: "147815"
+  name: EX Dragon Frontiers | Plusle Blister
+  reason: three-pack blister, TCGplayer lists the single pack only
+- store: cardtraderId
+  id: "147816"
+  name: EX Dragon Frontiers| Minun Blister
+  reason: three-pack blister, TCGplayer lists the single pack only
+- store: cardtraderId
   id: "147817"
   name: Trainer's Challenge Set
   reason: product not listed by TCGplayer
@@ -11662,6 +11822,14 @@
   id: "147820"
   name: Eeveelutions | Vaporeon Blister
   reason: product not listed by TCGplayer
+- store: cardtraderId
+  id: "147821"
+  name: EX Power Keepers | Deoxys δ Blister
+  reason: three-pack blister, TCGplayer lists the single pack only
+- store: cardtraderId
+  id: "147822"
+  name: EX Power Keepers | Mew Blister
+  reason: three-pack blister, TCGplayer lists the single pack only
 - store: cardtraderId
   id: "147823"
   name: EX Value Set
@@ -11739,6 +11907,10 @@
   name: Diamond & Pearl Pikachu Value Pack
   reason: product not listed by TCGplayer
 - store: cardtraderId
+  id: "147844"
+  name: Diamond & Pearl Trainer Kit
+  reason: second listing of a product that already holds an id of this store (105369 holds 98949)
+- store: cardtraderId
   id: "147845"
   name: Diamond & Pearl Trainer's Challenge Set
   reason: product not listed by TCGplayer
@@ -11746,6 +11918,10 @@
   id: "147846"
   name: Diamond & Pearl Gift Blister
   reason: product not listed by TCGplayer
+- store: cardtraderId
+  id: "147847"
+  name: Diamond & Pearl Gift Box
+  reason: TCGplayer lists no such product
 - store: cardtraderId
   id: "147848"
   name: Secret Wonders | Breloom Blister
@@ -12074,6 +12250,10 @@
   id: "200803"
   name: 25th Anniversary Collection Special Set Bundle Box
   reason: foreign product
+- store: cardtraderId
+  id: "200804"
+  name: Alolan Raichu Box
+  reason: second listing of a product that already holds an id of this store
 - store: cardtraderId
   id: "200805"
   name: 20th Anniversary Team Rocket Special Case
@@ -12751,6 +12931,14 @@
   name: 'Crown Zenith: Raikou, Entei & Suicune {3 Card Set | Alternate Art}'
   reason: product not listed by TCGplayer
 - store: cardtraderId
+  id: "242572"
+  name: Morpeko V-UNION Set {Premium Collection | 4 Card Set}
+  reason: V-UNION card set, not sealed product
+- store: cardtraderId
+  id: "242576"
+  name: Morpeko V-UNION Set {4 Card Set}
+  reason: V-UNION card set, not sealed product
+- store: cardtraderId
   id: "242598"
   name: Mewtwo V-UNION Set {4 Card Set}
   reason: foreign product
@@ -13090,6 +13278,10 @@
   id: "261395"
   name: Fall 2023 Collector Chest Mini Portfolio
   reason: 'accessory: album'
+- store: cardtraderId
+  id: "261408"
+  name: Poké Ball Tin
+  reason: second listing of a product that already holds an id of this store
 - store: cardtraderId
   id: "261415"
   name: Dragonite Coin {Pokémon Coin Collection Vol.3}
@@ -14494,6 +14686,10 @@
   id: "310252"
   name: Prismatic Evolutions Collection 9-Pocket Binder
   reason: 'accessory: album'
+- store: cardtraderId
+  id: "311015"
+  name: 'Prismatic Evolutions: Pokémon Day 2025 Eevee 2-Pack Blister'
+  reason: second listing of a product that already holds an id of this store (315103 holds 609716)
 - store: cardtraderId
   id: "311027"
   name: Fall 2024 Collector Chest 1-Pocket Mini Portfolio
@@ -16835,6 +17031,10 @@
   name: 'Journey Together: Ultra Pro 4-Pocket Binder'
   reason: 'accessory: album'
 - store: cardtraderId
+  id: "356680"
+  name: Morpeko V-UNION Set {4 Card Set}
+  reason: foreign product
+- store: cardtraderId
   id: "356681"
   name: Morpeko V-UNION Set {Premium Collection | 4 Card Set}
   reason: foreign product
@@ -18782,6 +18982,46 @@
   id: "426141"
   name: '30th Celebration: Ditto Premium Collection Display Frame'
   reason: 'accessory: memorabilia'
+- store: cardtraderId
+  id: "426878"
+  name: Gem Pack Vol. 7 Booster Box [CBB7C]
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "426879"
+  name: Gem Pack Vol. 7 Booster [CBB7C]
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427304"
+  name: Black Bolt Booster Box [CSV10.5C]
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427305"
+  name: Black Bolt Booster [CSV10.5C]
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427306"
+  name: White Flare Booster Box [CSV10.6C]
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427307"
+  name: White Flare Booster [CSV10.6C]
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427308"
+  name: White Flare Jumbo Booster Box [CSV10.6C]
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427309"
+  name: White Flare Jumbo Booster [CSV10.6C]
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427310"
+  name: Black Bolt Jumbo Booster [CSV10.5C]
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427312"
+  name: Black Bolt Jumbo Booster Box [CSV10.5C]
+  reason: foreign or Simplified Chinese printing; the datastore is English
 - store: bazaarofmagicId
   id: "9067849"
   name: 'Pokémon - Mini Portfolio: Sword & Shield - Brilliant Stars'

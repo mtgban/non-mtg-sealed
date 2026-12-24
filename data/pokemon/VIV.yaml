@@ -57,6 +57,7 @@ products:
       mcmId: "494509"
       cardtraderId: "149517"
       gamenerdzId: "43220"
+      cardgamecornerId: "229999"
     proposed: [mcmId, cardtraderId]
   Vivid Voltage Booster Box Case:
     identifiers:

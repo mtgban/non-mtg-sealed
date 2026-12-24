@@ -107,6 +107,7 @@ products:
     identifiers:
       tcgplayerProductId: "277331"
       mcmId: "672595"
+      cardtraderId: "219761"
     proposed: [mcmId]
   Lost Origin Premium Checklane Blister [Set of 2]:
     identifiers:
@@ -115,6 +116,7 @@ products:
     identifiers:
       tcgplayerProductId: "277334"
       mcmId: "672599"
+      cardtraderId: "219762"
     proposed: [mcmId]
   Lost Origin SWSH11 Build & Battle Box Case:
     identifiers:

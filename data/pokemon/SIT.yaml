@@ -29,6 +29,7 @@ products:
       mcmId: "672333"
       cardtraderId: "224160"
       bazaarofmagicId: "9079701"
+      cardgamecornerId: "237155"
     proposed: [mcmId, cardtraderId]
   Silver Tempest Booster Box Case:
     identifiers:
