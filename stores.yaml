@@ -22,3 +22,17 @@
   scraper: cardgamecorner_sealed
 - id: stompinggroundsId
   scraper: stompinggrounds_sealed
+- id: collectorstoreId
+  scraper: collectorstore_sealed
+- id: thegamecapitalId
+  scraper: thegamecapital_sealed
+- id: paladincardsId
+  scraper: paladincards_sealed
+- id: pokemonplugId
+  scraper: pokemonplug_sealed
+- id: magicmadhouseId
+  scraper: magicmadhouse_sealed
+- id: magicstrongholdId
+  scraper: magicstronghold_sealed
+- id: atomicempireId
+  scraper: atomicempire_sealed
