@@ -13,5 +13,6 @@
 # Local scratch
 .superpowers/
 
-# Compressed outputs, made only for the upload
+# What build writes; sync uploads it
+/outputs/
 *.xz

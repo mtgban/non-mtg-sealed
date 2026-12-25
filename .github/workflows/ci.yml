@@ -60,10 +60,9 @@ jobs:
       - name: go test -race ./...
         run: go test -race ./...
 
-      # The set files are sorted and the outputs are current, or the pull
-      # request changes what a run would write. No datastore and no secret
-      # is read here. Magic is only validated: its build reads the MTGJSON
-      # datastore, so outputs/magic.json is written by sync, not checked here.
+      # The set files are as the tool writes them, and build takes them. No
+      # datastore and no secret is read here. Magic is only validated: its
+      # build reads the MTGJSON datastore, so sync alone runs it.
       - name: Check the data files
         run: |
           games=$(go run ./cmd/sealedids games)
@@ -74,7 +73,7 @@ jobs:
             fi
           done
           git diff --exit-code
-          untracked=$(git status --porcelain -- data outputs | grep '^??' || true)
+          untracked=$(git status --porcelain -- data | grep '^??' || true)
           if [ -n "$untracked" ]; then
             echo "untracked files the tool wrote:"
             echo "$untracked"
