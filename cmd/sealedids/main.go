@@ -230,7 +230,7 @@ func build(args []string, stdout, stderr io.Writer) int {
 	var body []byte
 	var unsettled []string
 	if *game == idfile.Magic {
-		body, unsettled, err = buildMagic(g, *store, stdout)
+		body, unsettled, err = buildMagic(g, *store, stdout, stderr)
 	} else {
 		body, err = output.Build(g)
 	}
@@ -252,9 +252,10 @@ func build(args []string, stdout, stderr io.Writer) int {
 }
 
 // buildMagic keys Magic's files by the uuids of the AllPrintings file at
-// path, printing what the files repeat of it or contradict to stdout. It
-// returns the lines a person has to settle beside the output.
-func buildMagic(g *idfile.Game, path string, stdout io.Writer) ([]byte, []string, error) {
+// path, printing what the files repeat of it or contradict to stdout, and a
+// warning to stderr when it lacks products of theirs. It returns the lines a
+// person has to settle beside the output.
+func buildMagic(g *idfile.Game, path string, stdout, stderr io.Writer) ([]byte, []string, error) {
 	products, err := readMagic(path)
 	if err != nil {
 		return nil, nil, err
@@ -268,6 +269,9 @@ func buildMagic(g *idfile.Game, path string, stdout io.Writer) ([]byte, []string
 	}
 	for _, line := range rep.Gone {
 		fmt.Fprintf(stdout, "gone: %s\n", line)
+	}
+	if n := len(rep.Gone); n > 0 {
+		fmt.Fprintf(stderr, "sealedids: warning: %s: %d products left out, as the datastore no longer lists them; the log names them\n", idfile.Magic, n)
 	}
 	return body, rep.Unsettled, err
 }

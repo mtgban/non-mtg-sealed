@@ -177,7 +177,8 @@ out ids a person has to move. A
   prints a `redundant:` line for each id MTGJSON already has and a
   `conflict:` line for each one it has differently; both are still written,
   and go-mtgban decides at load. A product MTGJSON does not list whose ids are
-  all proposed is left out with only a `gone:` line.
+  all proposed is left out with a `gone:` line, and a `warning:` line on
+  stderr counts them; `sync` shows it on the run's page.
 
   ```json
   {
@@ -353,8 +354,8 @@ Magic gets only its `validate` line: its `build` needs MTGJSON's
 `AllPrintings.json`, which CI does not download, so its output is built by the
 `sync` workflow instead. It reads no datastore and no secret.
 
-The `sync` workflow runs every day at 16:17 UTC, a few hours after the
-datastores are published, for every game, in this repository
+The `sync` workflow is scheduled every day for 16:17 UTC, a few hours after the
+datastores are published (GitHub often starts it hours late), for every game, in this repository
 only (a fork's schedule does nothing). It can also be run by hand from `master`
 (Actions, `sync`, optionally one game); run from any other branch it fails at
 once. For each game it downloads the published datastore and the sealed price
@@ -396,10 +397,11 @@ still uploaded.
 
 The commit is pushed with the workflow's own token, so CI does not run on it,
 and a protected `master` must let the Actions bot push. A run works on the
-commit it started from, and it pushes even when it has nothing to commit: if
+commit at `master`'s head when it starts, and it pushes even when it has nothing to commit: if
 `master` moved meanwhile the push is refused, nothing is uploaded and nothing
 is lost, so an older tree never reaches the bucket. GitHub's "Re-run failed
 jobs" reuses the same commit and artifacts and is refused again once
 `master` has moved, so dispatch a new `sync` run instead. Two runs never
-overlap: one that starts while another is running waits for it, and GitHub
+overlap: one triggered while another is running waits for it, then takes
+`master` as that one left it. GitHub
 keeps only the newest waiting run, cancelling an older one still waiting.
