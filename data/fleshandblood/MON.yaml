@@ -39,8 +39,9 @@ products:
       tcgplayerProductId: "231041"
       mcmId: "605088"
       cardtraderId: "157314"
+      scgId: "SLD-FAB-BBX-MON-EN-UNL"
       bazaarofmagicId: "9065955"
-    proposed: [mcmId, cardtraderId]
+    proposed: [mcmId, cardtraderId, scgId]
   Monarch Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "231040"
