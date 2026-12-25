@@ -6,6 +6,8 @@ products:
   Edge of Eternities Play Booster Box:
     identifiers:
       gamenerdzId: "277814"
+      stompinggroundsId: "15106111406240"
+    proposed: [stompinggroundsId]
   Edge of Eternities Play Booster Pack:
     identifiers:
       gamenerdzId: "346442"

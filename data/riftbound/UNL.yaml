@@ -31,7 +31,8 @@ products:
       mcmId: "877298"
       cardtraderId: "363131"
       scgId: "SLD-RIFT-STD-UNL-EN-VEX"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "15659777294496"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   Unleashed - Champion Deck (Vex) Display:
     identifiers:
       tcgplayerProductId: "678153"
@@ -41,7 +42,8 @@ products:
       mcmId: "877275"
       cardtraderId: "363130"
       scgId: "SLD-RIFT-STD-UNL-EN-VI"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "15659285446816"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   Unleashed - Champion Deck (Vi) Display:
     identifiers:
       tcgplayerProductId: "678154"

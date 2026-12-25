@@ -41,7 +41,8 @@ products:
       mcmId: "861001"
       cardtraderId: "346725"
       scgId: "SLD-RIFT-INT-SFD-EN-FIORA"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "15264880722080"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   Spiritforged - Champion Deck (Fiora) Display:
     identifiers:
       tcgplayerProductId: "661949"

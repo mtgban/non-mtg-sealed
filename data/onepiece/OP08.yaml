@@ -24,7 +24,8 @@ products:
       mcmId: "753001"
       cardtraderId: "295737"
       gamenerdzId: "243577"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "14564248060064"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Two Legends - Booster Box Case:
     identifiers:
       tcgplayerProductId: "542505"

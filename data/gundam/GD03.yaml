@@ -7,7 +7,8 @@ products:
       cardtraderId: "359467"
       miniaturemarketId: "77d33ac915b68bf8e8357f4ff58b75b2"
       bazaarofmagicId: "9151844"
-    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
+      stompinggroundsId: "15287793057952"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]
   Steel Requiem Booster Box Case:
     identifiers:
       tcgplayerProductId: "662115"

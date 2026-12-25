@@ -7,6 +7,8 @@ products:
     identifiers:
       gamenerdzId: "176937"
       bazaarofmagicId: "9104095"
+      stompinggroundsId: "11765682176160"
+    proposed: [stompinggroundsId]
   Murders at Karlov Manor Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9104094"

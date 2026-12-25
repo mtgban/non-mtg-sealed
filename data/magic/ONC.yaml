@@ -6,3 +6,5 @@ products:
   'Phyrexia: All Will Be One Commander Decks Set of 2':
     identifiers:
       bazaarofmagicId: "9084861"
+      stompinggroundsId: "8005415174304"
+    proposed: [stompinggroundsId]

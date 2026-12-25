@@ -19,7 +19,8 @@ products:
       mcmId: "824107"
       cardtraderId: "331812"
       bazaarofmagicId: "9136646"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15097459769504"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Black Bolt Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "630432"
@@ -69,7 +70,8 @@ products:
       tcgplayerProductId: "668632"
       mcmId: "867792"
       cardtraderId: "359077"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15264586104992"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Unova Mini Tin Display:
     identifiers:
       tcgplayerProductId: "630446"
@@ -132,7 +134,8 @@ products:
       mcmId: "824096"
       cardtraderId: "331820"
       bazaarofmagicId: "9136658"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15097492439200"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Unova Poster Collection Case:
     identifiers:
       tcgplayerProductId: "630613"

@@ -8,13 +8,15 @@ products:
       tcgplayerProductId: "565635"
       mcmId: "784957"
       cardtraderId: "299919"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "14586056442016"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Surging Sparks 3 Pack Blisters [Zapdos]:
     identifiers:
       tcgplayerProductId: "565634"
       mcmId: "784958"
       cardtraderId: "299918"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "14586053984416"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Surging Sparks Booster Box:
     identifiers:
       tcgplayerProductId: "565606"
@@ -23,7 +25,8 @@ products:
       gamenerdzId: "245954"
       bazaarofmagicId: "9124161"
       cardgamecornerId: "151678"
-    proposed: [mcmId, bazaarofmagicId, cardgamecornerId]
+      stompinggroundsId: "14585944146080"
+    proposed: [mcmId, bazaarofmagicId, cardgamecornerId, stompinggroundsId]
   Surging Sparks Booster Box Case:
     identifiers:
       tcgplayerProductId: "580708"
@@ -61,7 +64,8 @@ products:
       tcgplayerProductId: "565599"
       mcmId: "784966"
       cardtraderId: "299922"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "14585965052064"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Surging Sparks Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "565600"
@@ -74,7 +78,8 @@ products:
       mcmId: "784963"
       cardtraderId: "299925"
       gamenerdzId: "245956"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "14585960595616"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Surging Sparks Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "565631"

@@ -9,6 +9,8 @@ products:
   Foundations Play Booster Box:
     identifiers:
       bazaarofmagicId: "9119797"
+      stompinggroundsId: "14616592089248"
+    proposed: [stompinggroundsId]
   Foundations Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9119796"

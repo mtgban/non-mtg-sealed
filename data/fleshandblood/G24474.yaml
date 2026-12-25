@@ -7,7 +7,8 @@ products:
       cardtraderId: "356843"
       miniaturemarketId: "b56cc465b748f46d0a8b587f76ee8f84"
       bazaarofmagicId: "9152329"
-    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
+      stompinggroundsId: "15219350438048"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]
   'Armory Deck: Rhinar Case':
     identifiers:
       tcgplayerProductId: "656947"

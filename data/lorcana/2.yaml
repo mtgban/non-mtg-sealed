@@ -60,7 +60,8 @@ products:
       mcmId: "737373"
       cardtraderId: "262791"
       scgId: "SLD-LOR-INT-002-AMBERSAPPHIRE"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "11603936903328"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Disney Lorcana: Rise of the Floodborn Starter Deck (Amethyst & Steel)':
     identifiers:
       tcgplayerProductId: "516293"
@@ -68,7 +69,8 @@ products:
       cardtraderId: "262790"
       scgId: "SLD-LOR-INT-002-AMETHYSTSTEEL"
       bazaarofmagicId: "9096090"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "11603905839264"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Disney Lorcana: Rise of the Floodborn Starter Deck Display':
     identifiers:
       tcgplayerProductId: "518643"

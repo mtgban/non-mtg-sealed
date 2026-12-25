@@ -3,6 +3,8 @@ products:
   Eternal Ascent Blue•Purple Trial Deck:
     identifiers:
       tcgplayerProductId: "738004"
+      stompinggroundsId: "16018765185184"
+    proposed: [stompinggroundsId]
   Eternal Ascent Blue•Purple Trial Deck Display:
     identifiers:
       tcgplayerProductId: "738005"

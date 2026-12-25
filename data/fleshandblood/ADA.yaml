@@ -7,7 +7,8 @@ products:
       cardtraderId: "296180"
       scgId: "SLD-FAB-INT-AAZ-EN"
       bazaarofmagicId: "9121193"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      stompinggroundsId: "15070780784800"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId]
   'Armory Deck: Azalea Case':
     identifiers:
       tcgplayerProductId: "558191"

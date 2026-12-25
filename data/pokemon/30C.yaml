@@ -38,7 +38,8 @@ products:
       cardtraderId: "399232"
       bazaarofmagicId: "9166181"
       cardgamecornerId: "229920"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15862960259232"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   30th Celebration Binder Collection Case:
     identifiers:
       tcgplayerProductId: "709032"
@@ -49,7 +50,8 @@ products:
       cardtraderId: "399248"
       bazaarofmagicId: "9166182"
       cardgamecornerId: "230829"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15863027204256"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   30th Celebration Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "709017"
@@ -73,7 +75,8 @@ products:
       cardtraderId: "399234"
       bazaarofmagicId: "9166200"
       cardgamecornerId: "235559"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15870503452832"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   30th Celebration Ditto Premium Collection Case:
     identifiers:
       tcgplayerProductId: "709018"
@@ -100,7 +103,8 @@ products:
       cardtraderId: "399241"
       bazaarofmagicId: "9166188"
       cardgamecornerId: "235552"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15872339542176"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   30th Celebration Figure Collection [Mewtwo]:
     identifiers:
       tcgplayerProductId: "704194"
@@ -108,7 +112,8 @@ products:
       cardtraderId: "399240"
       bazaarofmagicId: "9166189"
       cardgamecornerId: "235560"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15870513053856"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   30th Celebration Greninja ex Box:
     identifiers:
       tcgplayerProductId: "704168"
@@ -122,7 +127,8 @@ products:
       tcgplayerProductId: "704152"
       mcmId: "895559"
       cardtraderId: "399235"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15809027244192"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   30th Celebration Knock Out Collection Case:
     identifiers:
       tcgplayerProductId: "709035"
@@ -132,7 +138,8 @@ products:
       mcmId: "895584"
       cardtraderId: "399249"
       cardgamecornerId: "230822"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15813028511904"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   30th Celebration Mini Tin Display Case:
     identifiers:
       tcgplayerProductId: "709030"
@@ -220,7 +227,8 @@ products:
       gamenerdzId: "362041"
       bazaarofmagicId: "9166199"
       cardgamecornerId: "229921"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15808027558048"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   30th Celebration Poster Collection Case:
     identifiers:
       tcgplayerProductId: "709033"
@@ -269,7 +277,8 @@ products:
       cardtraderId: "399239"
       bazaarofmagicId: "9166205"
       cardgamecornerId: "235553"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15863850205344"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   30th Celebration Ultra-Premium Collection [Night]:
     identifiers:
       tcgplayerProductId: "704191"

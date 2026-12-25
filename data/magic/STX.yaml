@@ -3,6 +3,8 @@ products:
   'Strixhaven: School of Mages Bundle':
     identifiers:
       bazaarofmagicId: "9055308"
+      stompinggroundsId: "11600687759520"
+    proposed: [stompinggroundsId]
   'Strixhaven: School of Mages Japanese Set Booster Box':
     identifiers:
       bazaarofmagicId: "9057325"

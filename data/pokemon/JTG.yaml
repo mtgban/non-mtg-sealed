@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "610948"
       mcmId: "805586"
       cardtraderId: "316526"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15020772688032"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Journey Together 3 Pack Blister [Set of 2]:
     identifiers:
       tcgplayerProductId: "631972"
@@ -14,7 +15,8 @@ products:
       tcgplayerProductId: "610940"
       mcmId: "805585"
       cardtraderId: "316525"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15020768198816"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Journey Together Booster Box:
     identifiers:
       tcgplayerProductId: "610931"
@@ -32,7 +34,8 @@ products:
       tcgplayerProductId: "610953"
       mcmId: "805584"
       cardtraderId: "316518"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15019306188960"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Journey Together Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "625584"
@@ -52,7 +55,8 @@ products:
       mcmId: "805591"
       cardtraderId: "316523"
       gamenerdzId: "272318"
-    proposed: [mcmId, gamenerdzId]
+      stompinggroundsId: "15020765315232"
+    proposed: [mcmId, gamenerdzId, stompinggroundsId]
   Journey Together Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "629568"

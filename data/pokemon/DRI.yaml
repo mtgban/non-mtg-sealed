@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "625683"
       mcmId: "818579"
       cardtraderId: "327013"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15062555328672"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Destined Rivals 3 Pack Blister [Set of 2]:
     identifiers:
       tcgplayerProductId: "635328"
@@ -23,7 +24,8 @@ products:
       cardtraderId: "326985"
       gamenerdzId: "303481"
       bazaarofmagicId: "9136061"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15062571614368"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Destined Rivals Booster Box Case:
     identifiers:
       tcgplayerProductId: "624678"
@@ -35,7 +37,8 @@ products:
       tcgplayerProductId: "625670"
       mcmId: "818578"
       cardtraderId: "327019"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15062575087776"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Destined Rivals Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "628428"

@@ -12,7 +12,8 @@ products:
       mcmId: "812462"
       cardtraderId: "325394"
       csiId: "413783"
-    proposed: [mcmId, cardtraderId, csiId]
+      stompinggroundsId: "15078286491808"
+    proposed: [mcmId, cardtraderId, csiId, stompinggroundsId]
   A Fist of Divine Speed Booster Box Case:
     identifiers:
       tcgplayerProductId: "620181"

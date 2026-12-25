@@ -14,7 +14,8 @@ products:
       tcgplayerProductId: "609716"
       mcmId: "799925"
       cardtraderId: "315103"
-    proposed: [cardtraderId]
+      stompinggroundsId: "14960352690336"
+    proposed: [cardtraderId, stompinggroundsId]
   Prismatic Evolutions Accessory Pouch Special Collection:
     identifiers:
       tcgplayerProductId: "606881"
@@ -22,7 +23,8 @@ products:
       cardtraderId: "310236"
       gamenerdzId: "303661"
       bazaarofmagicId: "9124918"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "14966975660192"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Prismatic Evolutions Accessory Pouch Special Collection Case:
     identifiers:
       tcgplayerProductId: "629828"
@@ -39,7 +41,8 @@ products:
       mcmId: "798924"
       cardtraderId: "310225"
       bazaarofmagicId: "9124914"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "14955155914912"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Prismatic Evolutions Booster Bundle + Surprise Box Bundle (Sam's Club):
     identifiers:
       tcgplayerProductId: "678555"
@@ -69,7 +72,8 @@ products:
       mcmId: "798930"
       cardtraderId: "310247"
       bazaarofmagicId: "9124915"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "14908914958496"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Prismatic Evolutions Elite Trainer Box (Dollar General Exclusive):
     identifiers:
       tcgplayerProductId: "670607"
@@ -163,7 +167,8 @@ products:
       cardtraderId: "310238"
       gamenerdzId: "252666"
       bazaarofmagicId: "9124920"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "14909051207840"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Prismatic Evolutions Poster Collection Case:
     identifiers:
       tcgplayerProductId: "598486"
@@ -173,7 +178,8 @@ products:
       mcmId: "834800"
       cardtraderId: "352632"
       bazaarofmagicId: "9145844"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15239364477088"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Prismatic Evolutions Premium Figure Collection Case:
     identifiers:
       tcgplayerProductId: "650804"
@@ -187,7 +193,8 @@ products:
       cardtraderId: "323060"
       csiId: "410036"
       bazaarofmagicId: "9136620"
-    proposed: [mcmId, cardtraderId, csiId, bazaarofmagicId]
+      stompinggroundsId: "15062544122016"
+    proposed: [mcmId, cardtraderId, csiId, bazaarofmagicId, stompinggroundsId]
   Prismatic Evolutions Super-Premium Collection Case:
     identifiers:
       tcgplayerProductId: "638058"
@@ -197,7 +204,8 @@ products:
       mcmId: "798947"
       cardtraderId: "310239"
       bazaarofmagicId: "9124919"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "14960369631392"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Prismatic Evolutions Surprise Box Case:
     identifiers:
       tcgplayerProductId: "598470"
@@ -219,6 +227,8 @@ products:
   Prismatic Evolutions Tech Sticker Collection [Set of 3]:
     identifiers:
       tcgplayerProductId: "598490"
+      stompinggroundsId: "14908963487904"
+    proposed: [stompinggroundsId]
   Prismatic Evolutions Tech Sticker Collection [Sylveon]:
     identifiers:
       tcgplayerProductId: "593450"

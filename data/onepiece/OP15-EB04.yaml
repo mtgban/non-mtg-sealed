@@ -40,7 +40,8 @@ products:
       cardtraderId: "380550"
       gamenerdzId: "346016"
       bazaarofmagicId: "9150537"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15636059160736"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Double Pack Set Vol. 10 Display:
     identifiers:
       tcgplayerProductId: "682790"

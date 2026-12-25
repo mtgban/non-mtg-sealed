@@ -60,7 +60,8 @@ products:
       tcgplayerProductId: "285776"
       mcmId: "672606"
       cardtraderId: "224191"
-    proposed: [mcmId]
+      stompinggroundsId: "7871309545632"
+    proposed: [mcmId, stompinggroundsId]
   Silver Tempest Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "285775"
@@ -69,7 +70,8 @@ products:
       tcgplayerProductId: "285042"
       mcmId: "672607"
       cardtraderId: "224190"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "7753137422496"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Silver Tempest Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "283401"

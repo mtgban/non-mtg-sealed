@@ -11,10 +11,12 @@ products:
       mcmId: "900271"
       cardtraderId: "403216"
       cardgamecornerId: "226679"
-    proposed: [mcmId]
+      stompinggroundsId: "15968237289632"
+    proposed: [mcmId, stompinggroundsId]
   Magnificent Maestros Display:
     identifiers:
       tcgplayerProductId: "711214"
       mcmId: "900272"
       cardtraderId: "403217"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15968296435872"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]

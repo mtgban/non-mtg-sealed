@@ -6,7 +6,8 @@ products:
       mcmId: "863266"
       cardtraderId: "364431"
       cardgamecornerId: "212210"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15287606444192"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Rarity Collection 5 Booster Pack:
     identifiers:
       tcgplayerProductId: "668523"

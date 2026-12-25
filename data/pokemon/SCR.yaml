@@ -11,7 +11,8 @@ products:
       tcgplayerProductId: "557337"
       mcmId: "776333"
       cardtraderId: "292096"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "14123549982880"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Stellar Crown Booster Box:
     identifiers:
       tcgplayerProductId: "557354"
@@ -52,7 +53,8 @@ products:
       tcgplayerProductId: "557330"
       mcmId: "776335"
       cardtraderId: "292098"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "14123776540832"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Stellar Crown Build & Battle Box [Set of 10]:
     identifiers:
       tcgplayerProductId: "557366"

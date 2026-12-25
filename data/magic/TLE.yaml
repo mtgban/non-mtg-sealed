@@ -1,5 +1,9 @@
 code: TLE
 products:
+  Avatar The Last Airbender Jumpstart Booster Box:
+    identifiers:
+      stompinggroundsId: "15193752567968"
+    proposed: [stompinggroundsId]
   Avatar The Last Airbender Jumpstart Booster Pack:
     identifiers:
       gamenerdzId: "346589"

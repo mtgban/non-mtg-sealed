@@ -6,7 +6,8 @@ products:
       mcmId: "767755"
       cardtraderId: "291178"
       bazaarofmagicId: "9115387"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "14361626640544"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   'Disney Lorcana: Gateway Case':
     identifiers:
       tcgplayerProductId: "564487"
@@ -18,7 +19,8 @@ products:
       scgId: "SLD-LOR-BBX-005-EN"
       gamenerdzId: "243574"
       bazaarofmagicId: "9115367"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      stompinggroundsId: "14361291686048"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId]
   'Disney Lorcana: Shimmering Skies Booster Box Case':
     identifiers:
       tcgplayerProductId: "555131"
@@ -62,7 +64,8 @@ products:
       cardtraderId: "291176"
       scgId: "SLD-LOR-INT-005-AMETHYSTRUBY"
       bazaarofmagicId: "9115386"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "14361441894560"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Disney Lorcana: Shimmering Skies Starter Deck (Emerald & Steel)':
     identifiers:
       tcgplayerProductId: "555145"
@@ -70,7 +73,8 @@ products:
       cardtraderId: "291175"
       scgId: "SLD-LOR-INT-005-EMERALDSTEEL"
       bazaarofmagicId: "9115380"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "14361406832800"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Disney Lorcana: Shimmering Skies Starter Deck Display':
     identifiers:
       tcgplayerProductId: "555146"

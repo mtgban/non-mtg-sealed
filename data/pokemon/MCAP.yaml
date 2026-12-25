@@ -122,7 +122,8 @@ products:
       mcmId: "754818"
       cardtraderId: "286878"
       bazaarofmagicId: "9113054"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "13406926438560"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Ascended Heroes Elite Trainer Box and Pokeball (Sam's Club):
     identifiers:
       tcgplayerProductId: "723301"
@@ -274,7 +275,8 @@ products:
       csiId: "412480"
       gamenerdzId: "308126"
       bazaarofmagicId: "9140973"
-    proposed: [mcmId, cardtraderId, csiId, gamenerdzId, bazaarofmagicId]
+      stompinggroundsId: "15058588139680"
+    proposed: [mcmId, cardtraderId, csiId, gamenerdzId, bazaarofmagicId, stompinggroundsId]
   Charizard ex Special Collection Case:
     identifiers:
       tcgplayerProductId: "639446"
@@ -510,7 +512,8 @@ products:
       gamenerdzId: "307802"
       bazaarofmagicId: "9140236"
       cardgamecornerId: "181795"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
+      stompinggroundsId: "15062588686496"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId, stompinggroundsId]
   Cyrus Premium Tournament Collection Box:
     identifiers:
       tcgplayerProductId: "477286"
@@ -561,7 +564,8 @@ products:
       tcgplayerProductId: "564146"
       mcmId: "773881"
       cardtraderId: "290686"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "14979117056160"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Deluxe Battle Deck [Meowscarada ex]:
     identifiers:
       tcgplayerProductId: "504250"
@@ -574,7 +578,8 @@ products:
       tcgplayerProductId: "564145"
       mcmId: "773882"
       cardtraderId: "290687"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "14979072360608"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Deluxe Battle Deck [Ninetales ex]:
     identifiers:
       tcgplayerProductId: "539429"
@@ -1123,7 +1128,8 @@ products:
       tcgplayerProductId: "545403"
       mcmId: "751837"
       cardtraderId: "281419"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "14098449957024"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Iono Premium Tournament Collection Display:
     identifiers:
       tcgplayerProductId: "545404"
@@ -1136,7 +1142,8 @@ products:
       mcmId: "807399"
       cardtraderId: "319158"
       bazaarofmagicId: "9136249"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15020786352288"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Iron Valiant ex Box:
     identifiers:
       tcgplayerProductId: "516578"
@@ -1377,7 +1384,8 @@ products:
       tcgplayerProductId: "271947"
       mcmId: "650946"
       cardtraderId: "257408"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "7651533947040"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   League Battle Deck [Inteleon VMAX]:
     identifiers:
       tcgplayerProductId: "236379"
@@ -1398,7 +1406,8 @@ products:
       gamenerdzId: "348275"
       bazaarofmagicId: "9161728"
       cardgamecornerId: "220372"
-    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
+      stompinggroundsId: "15807950422176"
+    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId, stompinggroundsId]
   League Battle Deck [Miraidon ex]:
     identifiers:
       tcgplayerProductId: "516580"
@@ -1427,7 +1436,8 @@ products:
       tcgplayerProductId: "271946"
       mcmId: "650945"
       cardtraderId: "257409"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "7651533521056"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   League Battle Deck [Shadow Rider/Ice Rider Calyrex VMAX] [Set of 2]:
     identifiers:
       tcgplayerProductId: "271997"
@@ -1533,7 +1543,8 @@ products:
       tcgplayerProductId: "626605"
       mcmId: "810414"
       cardtraderId: "321710"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15062586654880"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Lillie Premium Tournament Collection Box Case:
     identifiers:
       tcgplayerProductId: "657111"
@@ -1657,13 +1668,15 @@ products:
       tcgplayerProductId: "659193"
       mcmId: "841990"
       cardtraderId: "345798"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15223341187232"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Mega Battle Deck (Mega Gengar ex):
     identifiers:
       tcgplayerProductId: "659192"
       mcmId: "841989"
       cardtraderId: "345797"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15223348592800"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Mega Battle Deck Display (Mega Gengar ex/Mega Diancie ex):
     identifiers:
       tcgplayerProductId: "661998"
@@ -1693,7 +1706,8 @@ products:
       csiId: "425001"
       gamenerdzId: "329081"
       bazaarofmagicId: "9149338"
-    proposed: [mcmId, cardtraderId, csiId, gamenerdzId]
+      stompinggroundsId: "15211364122784"
+    proposed: [mcmId, cardtraderId, csiId, gamenerdzId, stompinggroundsId]
   Mega Charizard X ex Ultra Premium Collection Case:
     identifiers:
       tcgplayerProductId: "664895"
@@ -1731,7 +1745,8 @@ products:
       cardtraderId: "388485"
       bazaarofmagicId: "9161799"
       cardgamecornerId: "224582"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15775451119776"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Mega Greninja ex Premium Collection Case:
     identifiers:
       tcgplayerProductId: "690661"
@@ -1747,7 +1762,8 @@ products:
       tcgplayerProductId: "654188"
       mcmId: "838385"
       cardtraderId: "344923"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15197913743520"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Mega Lucario ex Premium Figure Collection:
     identifiers:
       tcgplayerProductId: "656487"
@@ -1788,7 +1804,8 @@ products:
       cardtraderId: "352974"
       csiId: "425003"
       cardgamecornerId: "211661"
-    proposed: [mcmId, cardtraderId, csiId, cardgamecornerId]
+      stompinggroundsId: "15259423277216"
+    proposed: [mcmId, cardtraderId, csiId, cardgamecornerId, stompinggroundsId]
   Mega Zygarde ex Premium Collection:
     identifiers:
       tcgplayerProductId: "682939"
@@ -1796,7 +1813,8 @@ products:
       cardtraderId: "374638"
       csiId: "434500"
       cardgamecornerId: "219914"
-    proposed: [mcmId, cardtraderId, csiId]
+      stompinggroundsId: "15782006030496"
+    proposed: [mcmId, cardtraderId, csiId, stompinggroundsId]
   Mega Zygarde ex Premium Collection Case:
     identifiers:
       tcgplayerProductId: "682940"
@@ -2170,6 +2188,8 @@ products:
   Poke Ball Tin Display (Q4 2025):
     identifiers:
       tcgplayerProductId: "654590"
+      stompinggroundsId: "15264812171424"
+    proposed: [stompinggroundsId]
   Poke Ball with Two Mini Tins (Sam's Club):
     identifiers:
       tcgplayerProductId: "683004"
@@ -2419,7 +2439,8 @@ products:
       tcgplayerProductId: "497853"
       mcmId: "709523"
       cardtraderId: "261398"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15309555564704"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   'Pokemon TCG: Back to School Eraser Blister [Pikachu]':
     identifiers:
       tcgplayerProductId: "273608"
@@ -2433,7 +2454,8 @@ products:
       tcgplayerProductId: "497856"
       mcmId: "709524"
       cardtraderId: "261397"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15309573390496"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   'Pokemon TCG: Back to School Pencil Case':
     identifiers:
       tcgplayerProductId: "273613"
@@ -2528,13 +2550,15 @@ products:
       tcgplayerProductId: "564274"
       mcmId: "781909"
       cardtraderId: "295808"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "14996931051680"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   'Pokemon TCG: Trainer''s Toolkit (2025)':
     identifiers:
       tcgplayerProductId: "653203"
       mcmId: "841988"
       cardtraderId: "345800"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15223352656032"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   'Pokemon TCG: Twin Mini Portfolio & Booster Packs [Mega Mewtwo & Guzzlord]':
     identifiers:
       tcgplayerProductId: "624518"
@@ -2601,7 +2625,8 @@ products:
       tcgplayerProductId: "623015"
       mcmId: "813965"
       cardtraderId: "323140"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15062513975456"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Roaring Moon ex Box:
     identifiers:
       tcgplayerProductId: "516577"
@@ -2618,7 +2643,8 @@ products:
       tcgplayerProductId: "653899"
       mcmId: "838384"
       cardtraderId: "357912"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15208541651104"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Shaymin VSTAR Premium Collection:
     identifiers:
       tcgplayerProductId: "286619"

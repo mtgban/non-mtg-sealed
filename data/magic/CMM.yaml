@@ -1,5 +1,9 @@
 code: CMM
 products:
+  Commander Masters Collector Booster Box:
+    identifiers:
+      stompinggroundsId: "8807667663008"
+    proposed: [stompinggroundsId]
   Commander Masters Commander Deck Eldrazi Unbound:
     identifiers:
       bazaarofmagicId: "9088435"
@@ -15,3 +19,9 @@ products:
   Commander Masters Commander Decks Set of 4:
     identifiers:
       bazaarofmagicId: "9088439"
+      stompinggroundsId: "8807674904736"
+    proposed: [stompinggroundsId]
+  Commander Masters Draft Booster Box:
+    identifiers:
+      stompinggroundsId: "8807657275552"
+    proposed: [stompinggroundsId]

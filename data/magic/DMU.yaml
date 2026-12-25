@@ -1,5 +1,9 @@
 code: DMU
 products:
+  Dominaria United Bundle:
+    identifiers:
+      stompinggroundsId: "7643564048544"
+    proposed: [stompinggroundsId]
   Dominaria United Jumpstart Booster Box:
     identifiers:
       bazaarofmagicId: "9076779"

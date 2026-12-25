@@ -3,6 +3,8 @@ products:
   Eternal Ascent Red•Green Trial Deck:
     identifiers:
       tcgplayerProductId: "738001"
+      stompinggroundsId: "16018752602272"
+    proposed: [stompinggroundsId]
   Eternal Ascent Red•Green Trial Deck Display:
     identifiers:
       tcgplayerProductId: "738002"

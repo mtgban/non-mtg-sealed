@@ -36,7 +36,8 @@ products:
       mcmId: "605089"
       cardtraderId: "216224"
       scgId: "SLD-FAB-BBX-TOA-EN-1ST"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "6995550732448"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   Tales of Aria Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "253572"
@@ -44,7 +45,8 @@ products:
       cardtraderId: "162269"
       scgId: "SLD-FAB-BBX-TOA-EN-UNL"
       bazaarofmagicId: "9066337"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "7222134341792"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   Tales of Aria Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "245204"

@@ -3,6 +3,8 @@ products:
   Legends Awaken Booster Box:
     identifiers:
       tcgplayerProductId: "716519"
+      stompinggroundsId: "15907642474656"
+    proposed: [stompinggroundsId]
   Legends Awaken Booster Box Case:
     identifiers:
       tcgplayerProductId: "716520"

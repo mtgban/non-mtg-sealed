@@ -7,4 +7,5 @@ products:
       cardtraderId: "329516"
       miniaturemarketId: "0af111aee960eb5f43255c6e02c63640"
       bazaarofmagicId: "9134324"
-    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
+      stompinggroundsId: "15145297805472"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]

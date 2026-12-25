@@ -12,13 +12,16 @@ products:
   March of the Machine Jumpstart Booster Box:
     identifiers:
       cardgamecornerId: "126754"
-    proposed: [cardgamecornerId]
+      stompinggroundsId: "8005219909792"
+    proposed: [cardgamecornerId, stompinggroundsId]
   March of the Machine Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9088020"
   March of the Machine Set Booster Box:
     identifiers:
       bazaarofmagicId: "9088024"
+      stompinggroundsId: "8005168398496"
+    proposed: [stompinggroundsId]
   March of the Machine Set Booster Pack:
     identifiers:
       bazaarofmagicId: "9088023"

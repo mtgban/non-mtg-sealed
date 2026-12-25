@@ -9,7 +9,8 @@ products:
       mcmId: "877290"
       cardtraderId: "377885"
       bazaarofmagicId: "9157098"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15669345419424"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Chaos Rising Booster Box:
     identifiers:
       tcgplayerProductId: "684444"
@@ -17,7 +18,8 @@ products:
       cardtraderId: "377880"
       bazaarofmagicId: "9157097"
       cardgamecornerId: "220370"
-    proposed: [mcmId, bazaarofmagicId]
+      stompinggroundsId: "15669337620640"
+    proposed: [mcmId, bazaarofmagicId, stompinggroundsId]
   Chaos Rising Booster Box Case:
     identifiers:
       tcgplayerProductId: "684445"
@@ -30,7 +32,8 @@ products:
       cardtraderId: "377884"
       bazaarofmagicId: "9157096"
       cardgamecornerId: "220378"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15669321924768"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Chaos Rising Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "688949"
@@ -50,7 +53,8 @@ products:
       mcmId: "877282"
       cardtraderId: "377882"
       gamenerdzId: "348280"
-    proposed: [mcmId]
+      stompinggroundsId: "15669332803744"
+    proposed: [mcmId, stompinggroundsId]
   Chaos Rising Build & Battle Display:
     identifiers:
       tcgplayerProductId: "684455"
@@ -64,7 +68,8 @@ products:
       cardtraderId: "377891"
       bazaarofmagicId: "9157099"
       cardgamecornerId: "220371"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15669349548192"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Chaos Rising Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "684451"
@@ -111,7 +116,8 @@ products:
       mcmId: "877285"
       cardtraderId: "377887"
       bazaarofmagicId: "9157100"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15750302924960"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Chaos Rising Single Pack Blister [Zacian/Mimikyu]:
     identifiers:
       tcgplayerProductId: "696144"

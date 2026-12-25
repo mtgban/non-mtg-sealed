@@ -26,7 +26,8 @@ products:
       miniaturemarketId: "019cd43fbfde736bbaff8ff98f15648a"
       gamenerdzId: "346674"
       bazaarofmagicId: "9170165"
-    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
+      stompinggroundsId: "15811853353120"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]
   The World's Strongest Warriors Booster Box Case:
     identifiers:
       tcgplayerProductId: "704754"

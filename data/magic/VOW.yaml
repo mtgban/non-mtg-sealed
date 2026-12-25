@@ -3,12 +3,22 @@ products:
   'Innistrad: Crimson Vow 3-Booster Draft Pack':
     identifiers:
       bazaarofmagicId: "9090037"
+  'Innistrad: Crimson Vow Collector Booster Box':
+    identifiers:
+      stompinggroundsId: "7222175596704"
+    proposed: [stompinggroundsId]
   'Innistrad: Crimson Vow Draft Booster Pack':
     identifiers:
       bazaarofmagicId: "9065799"
   'Innistrad: Crimson Vow Prerelease Pack':
     identifiers:
       bazaarofmagicId: "9065814"
+      stompinggroundsId: "14994648891552"
+    proposed: [stompinggroundsId]
+  'Innistrad: Crimson Vow Set Booster Box':
+    identifiers:
+      stompinggroundsId: "7222164160672"
+    proposed: [stompinggroundsId]
   'Innistrad: Crimson Vow Theme Booster Pack Blue':
     identifiers:
       bazaarofmagicId: "9065855"

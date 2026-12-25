@@ -12,7 +12,8 @@ products:
       mcmId: "730469"
       cardtraderId: "258468"
       scgId: "SLD-LOR-BBX-TFC-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "8805134532768"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Disney Lorcana: The First Chapter Booster Box Case':
     identifiers:
       tcgplayerProductId: "485258"
@@ -75,14 +76,16 @@ products:
       cardtraderId: "258475"
       scgId: "SLD-LOR-INT-TFC-EMERALDRUBY"
       bazaarofmagicId: "9088536"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "8805299552416"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Disney Lorcana: The First Chapter Starter Deck (Sapphire & Steel)':
     identifiers:
       tcgplayerProductId: "482419"
       mcmId: "731691"
       cardtraderId: "258476"
       scgId: "SLD-LOR-INT-TFC-SAPPHIRESTEEL"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "8805763907744"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Disney Lorcana: The First Chapter Starter Deck Display':
     identifiers:
       tcgplayerProductId: "485257"

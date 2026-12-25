@@ -7,7 +7,8 @@ products:
       cardtraderId: "408231"
       bazaarofmagicId: "9168875"
       cardgamecornerId: "232140"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15911291191456"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Delta Reign Booster Box:
     identifiers:
       tcgplayerProductId: "712094"
@@ -15,7 +16,8 @@ products:
       cardtraderId: "408224"
       bazaarofmagicId: "9168878"
       cardgamecornerId: "232124"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
+      stompinggroundsId: "15909921325216"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId, stompinggroundsId]
   Delta Reign Booster Box Case:
     identifiers:
       tcgplayerProductId: "712096"
@@ -27,7 +29,8 @@ products:
       mcmId: "903945"
       cardtraderId: "408228"
       cardgamecornerId: "232131"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15910230556832"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Delta Reign Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "712098"
@@ -56,7 +59,8 @@ products:
       gamenerdzId: "368496"
       bazaarofmagicId: "9168883"
       cardgamecornerId: "232127"
-    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
+      stompinggroundsId: "15910208503968"
+    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId, stompinggroundsId]
   Delta Reign Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "712103"

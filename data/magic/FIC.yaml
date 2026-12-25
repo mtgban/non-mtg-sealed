@@ -17,6 +17,10 @@ products:
     identifiers:
       gamenerdzId: "303980"
       bazaarofmagicId: "9132448"
+  Final Fantasy Commander Deck Limit Break Game Edition:
+    identifiers:
+      stompinggroundsId: "15241366536352"
+    proposed: [stompinggroundsId]
   Final Fantasy Commander Deck Revival Trance:
     identifiers:
       bazaarofmagicId: "9132442"

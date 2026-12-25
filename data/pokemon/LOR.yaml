@@ -196,7 +196,8 @@ products:
       tcgplayerProductId: "282401"
       mcmId: "670732"
       cardtraderId: "226093"
-    proposed: [mcmId]
+      stompinggroundsId: "7651518939296"
+    proposed: [mcmId, stompinggroundsId]
   'Sword & Shield Ultra-Premium Collection: Charizard Case':
     identifiers:
       tcgplayerProductId: "454377"

@@ -6,4 +6,5 @@ products:
       mcmId: "841951"
       cardtraderId: "329501"
       scgId: "SLD-FAB-ARM-APR-EN"
-    proposed: [cardtraderId, scgId]
+      stompinggroundsId: "15139377610912"
+    proposed: [cardtraderId, scgId, stompinggroundsId]

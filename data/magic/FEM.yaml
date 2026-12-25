@@ -1,0 +1,6 @@
+code: FEM
+products:
+  Fallen Empires Booster Box:
+    identifiers:
+      stompinggroundsId: "9504828850336"
+    proposed: [stompinggroundsId]

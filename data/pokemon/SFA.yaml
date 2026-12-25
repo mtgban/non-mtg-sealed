@@ -30,13 +30,15 @@ products:
       tcgplayerProductId: "553007"
       mcmId: "770957"
       cardtraderId: "287990"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "13704447885472"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Shrouded Fable Booster Bundle:
     identifiers:
       tcgplayerProductId: "553031"
       mcmId: "770955"
       cardtraderId: "287986"
-    proposed: [mcmId]
+      stompinggroundsId: "13704498970784"
+    proposed: [mcmId, stompinggroundsId]
   Shrouded Fable Booster Bundle (Retail):
     identifiers:
       tcgplayerProductId: "739642"
@@ -119,7 +121,8 @@ products:
     identifiers:
       tcgplayerProductId: "553009"
       bazaarofmagicId: "9116402"
-    proposed: [bazaarofmagicId]
+      stompinggroundsId: "13704579809440"
+    proposed: [bazaarofmagicId, stompinggroundsId]
   Shrouded Fable Pokemon Center Elite Trainer Box (Exclusive):
     identifiers:
       tcgplayerProductId: "552998"

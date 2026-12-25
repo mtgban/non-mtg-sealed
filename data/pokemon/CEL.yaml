@@ -53,7 +53,8 @@ products:
       tcgplayerProductId: "242811"
       mcmId: "570895"
       cardtraderId: "161102"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "7355410350240"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Celebrations Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "251895"
@@ -136,7 +137,8 @@ products:
       tcgplayerProductId: "245139"
       mcmId: "570906"
       cardtraderId: "161107"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "7391234457760"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Celebrations Premium Playmat Collection [Pikachu V-UNION]:
     identifiers:
       tcgplayerProductId: "251217"

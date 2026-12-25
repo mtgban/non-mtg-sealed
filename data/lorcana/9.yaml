@@ -6,7 +6,8 @@ products:
       mcmId: "830057"
       cardtraderId: "332061"
       scgId: "SLD-LOR-BBX-009-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "15146311450784"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Disney Lorcana: Fabled Booster Box Case':
     identifiers:
       tcgplayerProductId: "645300"
@@ -70,14 +71,16 @@ products:
       mcmId: "830060"
       cardtraderId: "346029"
       scgId: "SLD-LOR-INT-009-EN-AMBERSAPPHIRE"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "15146338255008"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Disney Lorcana: Fabled Starter Deck (Emerald & Ruby)':
     identifiers:
       tcgplayerProductId: "645305"
       mcmId: "830059"
       cardtraderId: "346030"
       scgId: "SLD-LOR-INT-009-EN-EMERALDRUBY"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "15146333733024"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Disney Lorcana: Fabled Starter Deck Display':
     identifiers:
       tcgplayerProductId: "645313"

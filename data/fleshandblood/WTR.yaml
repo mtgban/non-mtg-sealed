@@ -21,7 +21,8 @@ products:
       tcgplayerProductId: "224712"
       mcmId: "605091"
       cardtraderId: "215398"
-    proposed: [mcmId]
+      stompinggroundsId: "7651549905056"
+    proposed: [mcmId, stompinggroundsId]
   Welcome to Rathe Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "224727"
@@ -29,7 +30,8 @@ products:
       cardtraderId: "157304"
       scgId: "SLD-FAB-BBX-WTR-EN-UNL"
       bazaarofmagicId: "9066003"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "6995500564640"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   Welcome to Rathe Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "224713"

@@ -60,7 +60,8 @@ products:
       mcmId: "761229"
       cardtraderId: "282006"
       gamenerdzId: "197551"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "13114241155232"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Twilight Masquerade Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "544385"

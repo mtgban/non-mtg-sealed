@@ -7,7 +7,8 @@ products:
       cardtraderId: "359473"
       bazaarofmagicId: "9149923"
       cardgamecornerId: "218962"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
+      stompinggroundsId: "15314414960800"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId, stompinggroundsId]
   Ascended Heroes Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "681339"
@@ -29,7 +30,8 @@ products:
       mcmId: "860574"
       cardtraderId: "359471"
       bazaarofmagicId: "9149924"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15314333368480"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Ascended Heroes Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "679558"
@@ -44,7 +46,8 @@ products:
       gamenerdzId: "345727"
       bazaarofmagicId: "9149943"
       cardgamecornerId: "217073"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15314379669664"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Ascended Heroes First Partners Deluxe Pin Collection Case:
     identifiers:
       tcgplayerProductId: "672392"
@@ -173,13 +176,15 @@ products:
       tcgplayerProductId: "666908"
       mcmId: "860565"
       cardtraderId: "359475"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15298199093408"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   'Mega Evolution: Ascended Heroes Tech Sticker Collection - Gastly':
     identifiers:
       tcgplayerProductId: "666909"
       mcmId: "860566"
       cardtraderId: "359476"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15298201714848"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   'Mega Evolution: Ascended Heroes Tech Sticker Collection Case':
     identifiers:
       tcgplayerProductId: "681333"

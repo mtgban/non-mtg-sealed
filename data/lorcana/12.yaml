@@ -27,7 +27,8 @@ products:
       scgId: "SLD-LOR-BBX-012-EN"
       miniaturemarketId: "019ca0758e1d7238a4688590edc3f8e3"
       bazaarofmagicId: "9154992"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
+      stompinggroundsId: "15659125211296"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]
   'Disney Lorcana: Wilds Unknown Booster Box Case':
     identifiers:
       tcgplayerProductId: "678166"
@@ -49,7 +50,8 @@ products:
       cardtraderId: "379255"
       scgId: "SLD-LOR-TRV-012-EN"
       bazaarofmagicId: "9154986"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      stompinggroundsId: "15659240423584"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId]
   'Disney Lorcana: Wilds Unknown Illumineer''s Trove Case':
     identifiers:
       tcgplayerProductId: "691669"

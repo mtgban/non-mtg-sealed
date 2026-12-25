@@ -25,6 +25,8 @@ products:
   'The Lord of the Rings: Tales of Middle-earth Set Booster Box':
     identifiers:
       bazaarofmagicId: "9088165"
+      stompinggroundsId: "8287292457120"
+    proposed: [stompinggroundsId]
   'The Lord of the Rings: Tales of Middle-earth Set Booster Pack':
     identifiers:
       bazaarofmagicId: "9088164"

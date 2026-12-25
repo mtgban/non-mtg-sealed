@@ -7,7 +7,8 @@ products:
       cardtraderId: "257672"
       scgId: "SLD-FAB-BBX-EVOBOX-EN"
       bazaarofmagicId: "9096075"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      stompinggroundsId: "10809587466400"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId]
   Bright Lights Booster Box Case:
     identifiers:
       tcgplayerProductId: "510031"

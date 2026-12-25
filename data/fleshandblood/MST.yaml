@@ -7,7 +7,8 @@ products:
       cardtraderId: "283385"
       scgId: "SLD-FAB-BBX-MST-EN"
       bazaarofmagicId: "9111583"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      stompinggroundsId: "13132639699104"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId]
   Part the Mistveil Booster Box Case:
     identifiers:
       tcgplayerProductId: "545006"
@@ -30,4 +31,5 @@ products:
       cardtraderId: "283390"
       scgId: "SLD-FAB-INT-MSTBLITZ-EN-NOPRMCOLLECTION"
       bazaarofmagicId: "9111585"
-    proposed: [cardtraderId]
+      stompinggroundsId: "13146740424864"
+    proposed: [cardtraderId, stompinggroundsId]

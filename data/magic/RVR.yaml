@@ -3,6 +3,8 @@ products:
   Ravnica Remastered Draft Booster Box:
     identifiers:
       bazaarofmagicId: "9100636"
+      stompinggroundsId: "11555750805664"
+    proposed: [stompinggroundsId]
   Ravnica Remastered Draft Booster Pack:
     identifiers:
       bazaarofmagicId: "9100635"

@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "656958"
       mcmId: "857554"
       cardtraderId: "357348"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15219398934688"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Phantom Revenge Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "656957"

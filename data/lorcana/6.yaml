@@ -31,7 +31,8 @@ products:
       cardtraderId: "302017"
       scgId: "SLD-LOR-TRV-006-EN"
       bazaarofmagicId: "9122495"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      stompinggroundsId: "14636934398112"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId]
   'Disney Lorcana: Azurite Sea Illumineer''s Trove Case':
     identifiers:
       tcgplayerProductId: "690741"
@@ -52,7 +53,8 @@ products:
       cardtraderId: "302014"
       scgId: "SLD-LOR-INT-006-AMBERRUBY"
       bazaarofmagicId: "9122501"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "14636926271648"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Disney Lorcana: Azurite Sea Starter Deck (Emerald & Sapphire)':
     identifiers:
       tcgplayerProductId: "578124"
@@ -60,7 +62,8 @@ products:
       cardtraderId: "302015"
       scgId: "SLD-LOR-INT-006-EMERALDSAPPHIRE"
       bazaarofmagicId: "9122502"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "14636930498720"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Disney Lorcana: Azurite Sea Starter Deck Display':
     identifiers:
       tcgplayerProductId: "578128"

@@ -3,6 +3,8 @@ products:
   2022 World Championship Deck [Set of 4]:
     identifiers:
       tcgplayerProductId: "477232"
+      stompinggroundsId: "8125667967136"
+    proposed: [stompinggroundsId]
   '2022 World Championship Deck: Andre Chiasson (The Shape of Mew)':
     identifiers:
       tcgplayerProductId: "475656"

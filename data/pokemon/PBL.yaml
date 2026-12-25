@@ -9,7 +9,8 @@ products:
       mcmId: "885533"
       cardtraderId: "389432"
       bazaarofmagicId: "9161607"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15749122097312"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Pitch Black Booster Box:
     identifiers:
       tcgplayerProductId: "692939"
@@ -17,7 +18,8 @@ products:
       cardtraderId: "389419"
       bazaarofmagicId: "9161610"
       cardgamecornerId: "224581"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
+      stompinggroundsId: "15749118623904"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId, stompinggroundsId]
   Pitch Black Booster Box Case:
     identifiers:
       tcgplayerProductId: "692941"
@@ -30,7 +32,8 @@ products:
       cardtraderId: "389421"
       bazaarofmagicId: "9161609"
       cardgamecornerId: "224578"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15749120688288"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Pitch Black Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "692943"
@@ -63,7 +66,8 @@ products:
       cardtraderId: "389424"
       bazaarofmagicId: "9161612"
       cardgamecornerId: "224579"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
+      stompinggroundsId: "15749121409184"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId, stompinggroundsId]
   Pitch Black Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "692948"
@@ -118,7 +122,8 @@ products:
       tcgplayerProductId: "692955"
       mcmId: "885534"
       cardtraderId: "389428"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15749124358304"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Pitch Black Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "692956"

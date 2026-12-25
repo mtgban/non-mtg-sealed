@@ -49,7 +49,8 @@ products:
       mcmId: "699668"
       scgId: "SLD-FAB-INT-1HPBLITZ-EN-SET6"
       bazaarofmagicId: "9100460"
-    proposed: [mcmId, scgId]
+      stompinggroundsId: "9212670214304"
+    proposed: [mcmId, scgId, stompinggroundsId]
   History Pack Vol.1 Booster Box:
     identifiers:
       tcgplayerProductId: "268764"
@@ -57,6 +58,8 @@ products:
       cardtraderId: "209173"
       scgId: "SLD-FAB-BBX-1HP-EN"
       bazaarofmagicId: "9073084"
+      stompinggroundsId: "7501485899936"
+    proposed: [stompinggroundsId]
   History Pack Vol.1 Booster Box Case:
     identifiers:
       tcgplayerProductId: "268763"

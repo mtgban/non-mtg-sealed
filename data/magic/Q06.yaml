@@ -3,3 +3,7 @@ products:
   Pioneer Challenger Deck 2021 Mono Red Burn:
     identifiers:
       bazaarofmagicId: "9063132"
+  Pioneer Challenger Decks 2021 Set of 4:
+    identifiers:
+      stompinggroundsId: "7650005614752"
+    proposed: [stompinggroundsId]

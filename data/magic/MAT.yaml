@@ -6,6 +6,8 @@ products:
   'March of the Machine: The Aftermath Epilogue Booster Box':
     identifiers:
       bazaarofmagicId: "9088337"
+      stompinggroundsId: "8546430877856"
+    proposed: [stompinggroundsId]
   'March of the Machine: The Aftermath Epilogue Booster Pack':
     identifiers:
       bazaarofmagicId: "9088336"

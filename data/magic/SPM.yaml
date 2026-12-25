@@ -5,10 +5,14 @@ products:
       gamenerdzId: "303780"
       bazaarofmagicId: "9132589"
       cardgamecornerId: "177245"
+      stompinggroundsId: "15133974429856"
+    proposed: [stompinggroundsId]
   Marvel's Spider-Man Collector Booster Box:
     identifiers:
       gamenerdzId: "303779"
       bazaarofmagicId: "9132592"
+      stompinggroundsId: "15133977804960"
+    proposed: [stompinggroundsId]
   Marvel's Spider-Man Collector Booster Pack:
     identifiers:
       bazaarofmagicId: "9132590"
@@ -18,13 +22,19 @@ products:
   Marvel's Spider-Man Play Booster Box:
     identifiers:
       bazaarofmagicId: "9132593"
+      stompinggroundsId: "15133977542816"
+    proposed: [stompinggroundsId]
   Marvel's Spider-Man Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9132591"
   Marvel's Spider-Man Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9132594"
+      stompinggroundsId: "15133978296480"
+    proposed: [stompinggroundsId]
   Marvel's Spider-Man Scene Box:
     identifiers:
       gamenerdzId: "303781"
       bazaarofmagicId: "9132601"
+      stompinggroundsId: "15133976330400"
+    proposed: [stompinggroundsId]

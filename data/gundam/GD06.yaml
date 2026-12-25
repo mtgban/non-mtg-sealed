@@ -7,7 +7,8 @@ products:
       cardtraderId: "376109"
       miniaturemarketId: "019fd36d60c170f4831c1ea6480c94a4"
       bazaarofmagicId: "9175643"
-    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
+      stompinggroundsId: "15915139137696"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]
   Stardust Trails Booster Box Case:
     identifiers:
       tcgplayerProductId: "710653"

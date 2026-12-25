@@ -21,7 +21,8 @@ products:
       mcmId: "846746"
       cardtraderId: "349984"
       bazaarofmagicId: "9149333"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15198647681184"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Phantasmal Flames Booster Box Case:
     identifiers:
       tcgplayerProductId: "655281"
@@ -35,7 +36,8 @@ products:
       cardtraderId: "349986"
       gamenerdzId: "329077"
       bazaarofmagicId: "9149336"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15198651416736"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Phantasmal Flames Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "654162"
@@ -68,7 +70,8 @@ products:
       mcmId: "846744"
       cardtraderId: "349988"
       bazaarofmagicId: "9149337"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15198650990752"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Phantasmal Flames Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "654170"

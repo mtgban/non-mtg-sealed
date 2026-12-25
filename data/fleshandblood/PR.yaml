@@ -63,7 +63,8 @@ products:
       tcgplayerProductId: "648064"
       mcmId: "845586"
       cardtraderId: "356701"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15139364241568"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Second Anniversary Kit - Alpha Investments:
     identifiers:
       tcgplayerProductId: "252744"

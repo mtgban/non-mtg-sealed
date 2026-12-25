@@ -8,7 +8,8 @@ products:
       scgId: "SLD-LOR-BBX-007-EN"
       bazaarofmagicId: "9128149"
       cardgamecornerId: "165119"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      stompinggroundsId: "14977289322656"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId]
   'Disney Lorcana: Archazia''s Island Booster Box Case':
     identifiers:
       tcgplayerProductId: "607759"
@@ -65,7 +66,8 @@ products:
       cardtraderId: "319816"
       scgId: "SLD-LOR-INT-007-EN-AMETHYSTSTEEL"
       bazaarofmagicId: "9128159"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "15025322983584"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Disney Lorcana: Archazia''s Island Starter Deck (Ruby & Sapphire)':
     identifiers:
       tcgplayerProductId: "607802"
@@ -73,7 +75,8 @@ products:
       cardtraderId: "319813"
       scgId: "SLD-LOR-INT-007-EN-RUBYSAPPHIRE"
       bazaarofmagicId: "9128160"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "15025321836704"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Disney Lorcana: Archazia''s Island Starter Deck Display':
     identifiers:
       tcgplayerProductId: "607804"

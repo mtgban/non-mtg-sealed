@@ -7,10 +7,17 @@ products:
     identifiers:
       bazaarofmagicId: "9151802"
       cardgamecornerId: "214203"
-    proposed: [cardgamecornerId]
+      stompinggroundsId: "15627593973920"
+    proposed: [cardgamecornerId, stompinggroundsId]
   Secrets of Strixhaven Codex Bundle:
     identifiers:
       bazaarofmagicId: "9151816"
+      stompinggroundsId: "15660193448096"
+    proposed: [stompinggroundsId]
+  Secrets of Strixhaven Collector Booster Box:
+    identifiers:
+      stompinggroundsId: "15627560190112"
+    proposed: [stompinggroundsId]
   Secrets of Strixhaven Collector Booster Pack:
     identifiers:
       bazaarofmagicId: "9151803"
@@ -18,7 +25,8 @@ products:
     identifiers:
       bazaarofmagicId: "9151809"
       cardgamecornerId: "214504"
-    proposed: [cardgamecornerId]
+      stompinggroundsId: "15627590992032"
+    proposed: [cardgamecornerId, stompinggroundsId]
   Secrets of Strixhaven Play Booster Box:
     identifiers:
       gamenerdzId: "346636"
@@ -43,3 +51,5 @@ products:
     identifiers:
       bazaarofmagicId: "9151856"
       cardgamecornerId: "214204"
+      stompinggroundsId: "15627598954656"
+    proposed: [stompinggroundsId]

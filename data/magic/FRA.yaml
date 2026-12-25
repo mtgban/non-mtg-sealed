@@ -4,12 +4,15 @@ products:
     identifiers:
       bazaarofmagicId: "9159012"
       cardgamecornerId: "221675"
-    proposed: [cardgamecornerId]
+      stompinggroundsId: "15827613450400"
+    proposed: [cardgamecornerId, stompinggroundsId]
   Reality Fracture Collector Booster Box:
     identifiers:
       gamenerdzId: "353735"
       bazaarofmagicId: "9159014"
       cardgamecornerId: "221667"
+      stompinggroundsId: "15827633963168"
+    proposed: [stompinggroundsId]
   Reality Fracture Collector Booster Pack:
     identifiers:
       gamenerdzId: "353736"
@@ -18,11 +21,14 @@ products:
     identifiers:
       bazaarofmagicId: "9159016"
       cardgamecornerId: "221669"
-    proposed: [cardgamecornerId]
+      stompinggroundsId: "15827629998240"
+    proposed: [cardgamecornerId, stompinggroundsId]
   Reality Fracture Play Booster Box:
     identifiers:
       bazaarofmagicId: "9159011"
       cardgamecornerId: "221670"
+      stompinggroundsId: "15827593265312"
+    proposed: [stompinggroundsId]
   Reality Fracture Play Booster Pack:
     identifiers:
       gamenerdzId: "353734"
@@ -34,3 +40,5 @@ products:
     identifiers:
       bazaarofmagicId: "9159019"
       cardgamecornerId: "221683"
+      stompinggroundsId: "15827840729248"
+    proposed: [stompinggroundsId]

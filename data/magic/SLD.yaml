@@ -7,6 +7,10 @@ products:
   Secret Lair Commander Deck Everyone's Invited!:
     identifiers:
       bazaarofmagicId: "9140062"
+  Secret Lair Commander Deck From Cute to Brute:
+    identifiers:
+      stompinggroundsId: "14994598133920"
+    proposed: [stompinggroundsId]
   Secret Lair Drop A Box of Rocks:
     identifiers:
       bazaarofmagicId: "9057043"
@@ -16,6 +20,10 @@ products:
   Secret Lair Drop A Devastation of Dragons Rainbow Foil:
     identifiers:
       cardgamecornerId: "167978"
+  Secret Lair Drop Artist Series Aleksi Briclot Foil:
+    identifiers:
+      stompinggroundsId: "14578366677152"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Artist Series Chris Rahn:
     identifiers:
       bazaarofmagicId: "9080136"
@@ -91,6 +99,8 @@ products:
   Secret Lair Drop Astrology Lands Capricorn Foil:
     identifiers:
       bazaarofmagicId: "9073494"
+      stompinggroundsId: "15199603490976"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Astrology Lands Gemini:
     identifiers:
       bazaarofmagicId: "9088689"
@@ -169,6 +179,8 @@ products:
   Secret Lair Drop Crocodile Jackson's Monstrous Menagerie:
     identifiers:
       bazaarofmagicId: "9073483"
+      stompinggroundsId: "15050142253216"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Crocodile Jackson's Monstrous Menagerie Etched:
     identifiers:
       bazaarofmagicId: "9073482"
@@ -186,20 +198,20 @@ products:
       bazaarofmagicId: "9065970"
   Secret Lair Drop Dune Balance of Power:
     identifiers:
-      cardtraderId: "425351"
       bazaarofmagicId: "9176536"
       cardgamecornerId: "237936"
-    proposed: [cardtraderId]
+      stompinggroundsId: "15998102274208"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Dune Balance of Power Foil:
     identifiers:
       bazaarofmagicId: "9177230"
     proposed: [bazaarofmagicId]
   Secret Lair Drop Dune Deserts of Arrakis:
     identifiers:
-      cardtraderId: "425352"
       bazaarofmagicId: "9176535"
       cardgamecornerId: "237962"
-    proposed: [cardtraderId]
+      stompinggroundsId: "15997790257312"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Dune Deserts of Arrakis Foil:
     identifiers:
       bazaarofmagicId: "9177229"
@@ -242,6 +254,8 @@ products:
   Secret Lair Drop Fblthp Completely Utterly Totally Lost Foil:
     identifiers:
       bazaarofmagicId: "9073485"
+      stompinggroundsId: "15049637757088"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Featuring Andrew Maclean:
     identifiers:
       bazaarofmagicId: "9118775"
@@ -263,6 +277,10 @@ products:
   Secret Lair Drop Garfield Our Only Thought is to Entertain You:
     identifiers:
       bazaarofmagicId: "9166061"
+  Secret Lair Drop Goblingram Rainbow Foil:
+    identifiers:
+      stompinggroundsId: "15115029708960"
+    proposed: [stompinggroundsId]
   Secret Lair Drop God of War Greek:
     identifiers:
       bazaarofmagicId: "9146980"
@@ -271,6 +289,8 @@ products:
       gamenerdzId: "337173"
       bazaarofmagicId: "9146981"
       cardgamecornerId: "211084"
+      stompinggroundsId: "15259967422624"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Happy Yargle Day:
     identifiers:
       bazaarofmagicId: "9053711"
@@ -281,6 +301,12 @@ products:
     identifiers:
       bazaarofmagicId: "9146983"
       cardgamecornerId: "211086"
+      stompinggroundsId: "15259960770720"
+    proposed: [stompinggroundsId]
+  Secret Lair Drop Horizon Into the Forbidden West Foil:
+    identifiers:
+      stompinggroundsId: "15290181648544"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Introducing Kaito Shizuki Foil:
     identifiers:
       bazaarofmagicId: "9077109"
@@ -326,6 +352,14 @@ products:
   Secret Lair Drop My Little Pony The Lands of Equestria Foil:
     identifiers:
       bazaarofmagicId: "9168322"
+  Secret Lair Drop Outlaw Anthology Vol 1 Rebellious Renegades Rainbow Foil:
+    identifiers:
+      stompinggroundsId: "15115704139936"
+    proposed: [stompinggroundsId]
+  Secret Lair Drop Outlaw Anthology Vol 2 Sinister Scoundrels Rainbow Foil:
+    identifiers:
+      stompinggroundsId: "15115677335712"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Party Hard Shred Harder:
     identifiers:
       bazaarofmagicId: "9057047"
@@ -335,6 +369,10 @@ products:
   Secret Lair Drop Pictures of the Floating World Foil:
     identifiers:
       bazaarofmagicId: "9077105"
+  Secret Lair Drop Poker Faces Rainbow Foil:
+    identifiers:
+      stompinggroundsId: "15115881709728"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Prime Slime:
     identifiers:
       bazaarofmagicId: "9051658"
@@ -377,6 +415,10 @@ products:
   Secret Lair Drop Secret Lair x Fortnite Landmarks and Locations:
     identifiers:
       bazaarofmagicId: "9078923"
+  Secret Lair Drop Secret Lair x Jurassic World Dr Ian Malcolm Rainbow Foil:
+    identifiers:
+      stompinggroundsId: "15049610461344"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Secret Lair x Marvel's Black Panther:
     identifiers:
       bazaarofmagicId: "9127564"
@@ -448,6 +490,22 @@ products:
   Secret Lair Drop Secret Lair x Sonic the Hedgehog Turbo Gear Rainbow Foil:
     identifiers:
       bazaarofmagicId: "9145362"
+  Secret Lair Drop Secret Lair x Stranger Things:
+    identifiers:
+      stompinggroundsId: "15199612338336"
+    proposed: [stompinggroundsId]
+  Secret Lair Drop Secret Lair x Stranger Things Foil:
+    identifiers:
+      stompinggroundsId: "15116333514912"
+    proposed: [stompinggroundsId]
+  Secret Lair Drop Secret Lair x The Princess Bride Foil:
+    identifiers:
+      stompinggroundsId: "15232737181856"
+    proposed: [stompinggroundsId]
+  Secret Lair Drop Secret Lair x Tomb Raider Foil:
+    identifiers:
+      stompinggroundsId: "15275969478816"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Seeing Visions:
     identifiers:
       bazaarofmagicId: "9043641"
@@ -469,6 +527,10 @@ products:
   Secret Lair Drop Showcase Kaldheim Part 2 Foil:
     identifiers:
       bazaarofmagicId: "9058713"
+  Secret Lair Drop Showcase Midnight Hunt Foil:
+    identifiers:
+      stompinggroundsId: "15176671953056"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Showcase Monster Anatomy 101 Etched:
     identifiers:
       bazaarofmagicId: "9071212"
@@ -511,6 +573,12 @@ products:
   Secret Lair Drop Thalia Beyond the Helvault:
     identifiers:
       bazaarofmagicId: "9046685"
+      stompinggroundsId: "7385115590816"
+    proposed: [stompinggroundsId]
+  Secret Lair Drop The 90s Binder Experience Foil:
+    identifiers:
+      stompinggroundsId: "15077505466528"
+    proposed: [stompinggroundsId]
   Secret Lair Drop The Hobbit He Who Walks Unseen Out of Sight Foil:
     identifiers:
       bazaarofmagicId: "9173247"
@@ -528,6 +596,8 @@ products:
     identifiers:
       bazaarofmagicId: "9146979"
       cardgamecornerId: "211085"
+      stompinggroundsId: "15259916894368"
+    proposed: [stompinggroundsId]
   Secret Lair Drop The Last of Us Part II Foil:
     identifiers:
       bazaarofmagicId: "9149954"
@@ -555,9 +625,17 @@ products:
   Secret Lair Drop Theros Stargazing Vol I Heliod:
     identifiers:
       bazaarofmagicId: "9047104"
+      stompinggroundsId: "15047649132704"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Theros Stargazing Vol II Thassa:
     identifiers:
       bazaarofmagicId: "9047105"
+      stompinggroundsId: "15047652442272"
+    proposed: [stompinggroundsId]
+  Secret Lair Drop Theros Stargazing Vol IV Purphoros:
+    identifiers:
+      stompinggroundsId: "15047657324704"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Theros Stargazing Vol V Nylea:
     identifiers:
       bazaarofmagicId: "9047108"
@@ -577,9 +655,17 @@ products:
     identifiers:
       bazaarofmagicId: "9146982"
       cardgamecornerId: "211081"
+      stompinggroundsId: "15259967586464"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Uncharted Foil:
     identifiers:
       bazaarofmagicId: "9149952"
+      stompinggroundsId: "15290198261920"
+    proposed: [stompinggroundsId]
+  Secret Lair Drop Valentine's Day 2021 Foil:
+    identifiers:
+      stompinggroundsId: "15049017622688"
+    proposed: [stompinggroundsId]
   Secret Lair Drop Wizards of the Street Foil:
     identifiers:
       bazaarofmagicId: "9088545"

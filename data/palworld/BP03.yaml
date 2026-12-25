@@ -3,6 +3,8 @@ products:
   Eternal Ascent Booster Box:
     identifiers:
       tcgplayerProductId: "730047"
+      stompinggroundsId: "16018729369760"
+    proposed: [stompinggroundsId]
   Eternal Ascent Booster Box Case:
     identifiers:
       tcgplayerProductId: "723330"

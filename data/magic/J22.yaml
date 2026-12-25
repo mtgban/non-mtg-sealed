@@ -1,5 +1,9 @@
 code: J22
 products:
+  Jumpstart 2022 Booster Box:
+    identifiers:
+      stompinggroundsId: "7650009448608"
+    proposed: [stompinggroundsId]
   Jumpstart 2022 Booster Pack:
     identifiers:
       bazaarofmagicId: "9080127"

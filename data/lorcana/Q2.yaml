@@ -7,4 +7,5 @@ products:
       cardtraderId: "326498"
       scgId: "SLD-LOR-BXS-008QUEST-EN"
       bazaarofmagicId: "9132978"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      stompinggroundsId: "15062610116768"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId]

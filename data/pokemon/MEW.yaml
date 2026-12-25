@@ -14,7 +14,8 @@ products:
       tcgplayerProductId: "502000"
       mcmId: "719695"
       cardtraderId: "258621"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "9973522989216"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   151 Booster Bundle Bulk Case:
     identifiers:
       tcgplayerProductId: "530105"
@@ -44,7 +45,8 @@ products:
       tcgplayerProductId: "503313"
       mcmId: "719691"
       cardtraderId: "258656"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "9926052774048"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   151 Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "506640"
@@ -55,7 +57,8 @@ products:
       tcgplayerProductId: "502008"
       mcmId: "719711"
       cardtraderId: "258628"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "9973571879072"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   151 Mini Tin Display Case:
     identifiers:
       tcgplayerProductId: "668357"
@@ -140,7 +143,8 @@ products:
       tcgplayerProductId: "502001"
       mcmId: "719696"
       cardtraderId: "258650"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "9973488222368"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   151 Poster Collection Case:
     identifiers:
       tcgplayerProductId: "502002"
@@ -149,7 +153,8 @@ products:
       tcgplayerProductId: "502005"
       mcmId: "719698"
       cardtraderId: "258646"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "9973719793824"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   151 Ultra-Premium Collection Case:
     identifiers:
       tcgplayerProductId: "515970"
@@ -171,7 +176,8 @@ products:
       mcmId: "807118"
       cardtraderId: "315107"
       gamenerdzId: "256284"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "14966959505568"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Blooming Waters Premium Collection Case:
     identifiers:
       tcgplayerProductId: "737883"

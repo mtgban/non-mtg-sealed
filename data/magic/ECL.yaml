@@ -10,11 +10,14 @@ products:
     identifiers:
       bazaarofmagicId: "9145791"
       cardgamecornerId: "206214"
-    proposed: [cardgamecornerId]
+      stompinggroundsId: "15195560181920"
+    proposed: [cardgamecornerId, stompinggroundsId]
   Lorwyn Eclipsed Collector Booster Box:
     identifiers:
       gamenerdzId: "330807"
       bazaarofmagicId: "9145793"
+      stompinggroundsId: "15195553792160"
+    proposed: [stompinggroundsId]
   Lorwyn Eclipsed Collector Booster Pack:
     identifiers:
       bazaarofmagicId: "9145792"
@@ -22,7 +25,8 @@ products:
     identifiers:
       bazaarofmagicId: "9145799"
       cardgamecornerId: "206231"
-    proposed: [cardgamecornerId]
+      stompinggroundsId: "15195529314464"
+    proposed: [cardgamecornerId, stompinggroundsId]
   Lorwyn Eclipsed Play Booster Pack:
     identifiers:
       gamenerdzId: "346590"

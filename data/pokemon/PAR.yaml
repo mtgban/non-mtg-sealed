@@ -138,7 +138,8 @@ products:
       tcgplayerProductId: "514223"
       mcmId: "728735"
       cardtraderId: "258578"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "11046418284704"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Paradox Rift Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "641808"

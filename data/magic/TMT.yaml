@@ -4,11 +4,14 @@ products:
     identifiers:
       bazaarofmagicId: "9145913"
       cardgamecornerId: "206720"
-    proposed: [cardgamecornerId]
+      stompinggroundsId: "15271567655072"
+    proposed: [cardgamecornerId, stompinggroundsId]
   Teenage Mutant Ninja Turtles Collector Booster Box:
     identifiers:
       gamenerdzId: "330767"
       bazaarofmagicId: "9145927"
+      stompinggroundsId: "15271698006176"
+    proposed: [stompinggroundsId]
   Teenage Mutant Ninja Turtles Collector Booster Pack:
     identifiers:
       bazaarofmagicId: "9145914"
@@ -16,7 +19,8 @@ products:
     identifiers:
       bazaarofmagicId: "9145922"
       cardgamecornerId: "216335"
-    proposed: [cardgamecornerId]
+      stompinggroundsId: "15271573749920"
+    proposed: [cardgamecornerId, stompinggroundsId]
   Teenage Mutant Ninja Turtles Pizza Bundle:
     identifiers:
       bazaarofmagicId: "9145936"
@@ -25,7 +29,8 @@ products:
       gamenerdzId: "330765"
       bazaarofmagicId: "9145929"
       cardgamecornerId: "206754"
-    proposed: [cardgamecornerId]
+      stompinggroundsId: "15271698038944"
+    proposed: [cardgamecornerId, stompinggroundsId]
   Teenage Mutant Ninja Turtles Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9145924"
@@ -55,4 +60,5 @@ products:
     identifiers:
       bazaarofmagicId: "9145939"
       cardgamecornerId: "216334"
-    proposed: [cardgamecornerId]
+      stompinggroundsId: "15271675560096"
+    proposed: [cardgamecornerId, stompinggroundsId]

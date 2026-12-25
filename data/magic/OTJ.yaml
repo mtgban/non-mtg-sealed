@@ -13,9 +13,13 @@ products:
     identifiers:
       gamenerdzId: "181398"
       bazaarofmagicId: "9108849"
+      stompinggroundsId: "12602507886752"
+    proposed: [stompinggroundsId]
   Outlaws of Thunder Junction Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9108827"
   Outlaws of Thunder Junction Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9108851"
+      stompinggroundsId: "12602531086496"
+    proposed: [stompinggroundsId]

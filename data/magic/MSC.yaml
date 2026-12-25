@@ -29,8 +29,12 @@ products:
       gamenerdzId: "346620"
       bazaarofmagicId: "9151849"
       cardgamecornerId: "217443"
+      stompinggroundsId: "15685894865056"
+    proposed: [stompinggroundsId]
   Marvel Super Heroes Commander Decks Set of 4:
     identifiers:
       gamenerdzId: "346619"
       bazaarofmagicId: "9151850"
       cardgamecornerId: "217442"
+      stompinggroundsId: "15685892735136"
+    proposed: [stompinggroundsId]

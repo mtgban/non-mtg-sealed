@@ -5,13 +5,15 @@ products:
       tcgplayerProductId: "478761"
       mcmId: "692097"
       cardtraderId: "237284"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "7750872662176"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Scarlet & Violet 3 Pack Blister [Dondozo]:
     identifiers:
       tcgplayerProductId: "478762"
       mcmId: "692098"
       cardtraderId: "237286"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "7750824001696"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Scarlet & Violet 3 Pack Blister [Set of 2]:
     identifiers:
       tcgplayerProductId: "478763"
@@ -58,7 +60,8 @@ products:
       tcgplayerProductId: "478257"
       mcmId: "692100"
       cardtraderId: "237257"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "7751071957152"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Scarlet & Violet Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "488776"

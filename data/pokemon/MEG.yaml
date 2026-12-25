@@ -30,7 +30,8 @@ products:
       tcgplayerProductId: "644362"
       mcmId: "834826"
       cardtraderId: "347728"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15135082545312"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Mega Evolution Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "644730"
@@ -69,20 +70,23 @@ products:
       mcmId: "834831"
       cardtraderId: "341898"
       bazaarofmagicId: "9142015"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15135078613152"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Mega Evolution Elite Trainer Box [Mega Lucario]:
     identifiers:
       tcgplayerProductId: "648394"
       mcmId: "834830"
       cardtraderId: "341896"
       bazaarofmagicId: "9142016"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15146905960608"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Mega Evolution Enhanced Booster Box:
     identifiers:
       tcgplayerProductId: "644300"
       mcmId: "834827"
       cardtraderId: "341934"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15135081169056"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Mega Evolution Enhanced Booster Case:
     identifiers:
       tcgplayerProductId: "646173"

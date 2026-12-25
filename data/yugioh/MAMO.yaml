@@ -11,7 +11,8 @@ products:
       mcmId: "888392"
       cardtraderId: "391558"
       cardgamecornerId: "220997"
-    proposed: [mcmId]
+      stompinggroundsId: "15840032161952"
+    proposed: [mcmId, stompinggroundsId]
   Magnificent Monsters Display:
     identifiers:
       tcgplayerProductId: "694826"

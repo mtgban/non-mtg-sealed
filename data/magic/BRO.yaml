@@ -6,12 +6,18 @@ products:
   The Brothers' War Bundle:
     identifiers:
       bazaarofmagicId: "9078835"
+      stompinggroundsId: "7643602059424"
+    proposed: [stompinggroundsId]
   The Brothers' War Draft Booster Box:
     identifiers:
       bazaarofmagicId: "9078875"
   The Brothers' War Draft Booster Pack:
     identifiers:
       bazaarofmagicId: "9078847"
+  The Brothers' War Gift Bundle:
+    identifiers:
+      stompinggroundsId: "7643603402912"
+    proposed: [stompinggroundsId]
   The Brothers' War Jumpstart Booster Box:
     identifiers:
       bazaarofmagicId: "9078878"

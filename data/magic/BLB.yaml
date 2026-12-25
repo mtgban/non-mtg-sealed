@@ -4,7 +4,8 @@ products:
     identifiers:
       gamenerdzId: "204307"
       bazaarofmagicId: "9110782"
-    proposed: [gamenerdzId]
+      stompinggroundsId: "13902427717792"
+    proposed: [gamenerdzId, stompinggroundsId]
   Bloomburrow Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9110781"

@@ -8,7 +8,8 @@ products:
       scgId: "SLD-FAB-BBX-IAR-EN"
       miniaturemarketId: "019f6be0679272fbaa87d0b026100bb6"
       bazaarofmagicId: "9167235"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
+      stompinggroundsId: "15845609865376"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]
   Usurp the Shadow Throne Booster Box Case:
     identifiers:
       tcgplayerProductId: "705071"

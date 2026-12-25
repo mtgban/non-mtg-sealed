@@ -8,7 +8,8 @@ products:
       scgId: "SLD-FAB-BUN-SPW-EN"
       miniaturemarketId: "01a0448d3e5e700985769adb89b0b37c"
       bazaarofmagicId: "9175668"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "15946620567712"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   'Smash Palace: Chorus of Steel Box Set Case':
     identifiers:
       tcgplayerProductId: "709989"

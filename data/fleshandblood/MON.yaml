@@ -33,7 +33,8 @@ products:
       mcmId: "605087"
       cardtraderId: "216195"
       scgId: "SLD-FAB-BBX-MON-EN-1ST"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "6995537789088"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   Monarch Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "231041"
@@ -41,7 +42,8 @@ products:
       cardtraderId: "157314"
       scgId: "SLD-FAB-BBX-MON-EN-UNL"
       bazaarofmagicId: "9065955"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "6995534610592"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   Monarch Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "231040"

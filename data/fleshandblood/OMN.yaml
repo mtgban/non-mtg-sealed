@@ -8,7 +8,8 @@ products:
       scgId: "SLD-FAB-BBX-OMN-EN"
       miniaturemarketId: "019d01e147277121b1a200ea6c38ab52"
       bazaarofmagicId: "9162896"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
+      stompinggroundsId: "15660081381536"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]
   Omens of the Third Age Booster Box Case:
     identifiers:
       tcgplayerProductId: "682815"

@@ -213,4 +213,5 @@ products:
       tcgplayerProductId: "270710"
       mcmId: "653702"
       cardtraderId: "218114"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "7751639335072"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]

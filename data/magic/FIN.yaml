@@ -6,6 +6,8 @@ products:
   Final Fantasy Chocobo Bundle:
     identifiers:
       bazaarofmagicId: "9145763"
+      stompinggroundsId: "15241305850016"
+    proposed: [stompinggroundsId]
   Final Fantasy Collector Booster Pack:
     identifiers:
       gamenerdzId: "307893"
@@ -20,6 +22,8 @@ products:
     identifiers:
       gamenerdzId: "266414"
       bazaarofmagicId: "9132439"
+      stompinggroundsId: "15034392838304"
+    proposed: [stompinggroundsId]
   Final Fantasy Scene Box Children of Fate:
     identifiers:
       bazaarofmagicId: "9145766"
@@ -29,6 +33,8 @@ products:
   Final Fantasy Scene Box Set of 4:
     identifiers:
       bazaarofmagicId: "9145764"
+      stompinggroundsId: "15241352872096"
+    proposed: [stompinggroundsId]
   Final Fantasy Scene Box The Siege of Alexandria:
     identifiers:
       bazaarofmagicId: "9145768"
@@ -36,4 +42,5 @@ products:
     identifiers:
       bazaarofmagicId: "9132445"
       cardgamecornerId: "167317"
-    proposed: [cardgamecornerId]
+      stompinggroundsId: "15034399817888"
+    proposed: [cardgamecornerId, stompinggroundsId]

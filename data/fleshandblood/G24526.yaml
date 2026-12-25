@@ -7,7 +7,8 @@ products:
       cardtraderId: "359533"
       miniaturemarketId: "e96f0ae4f4c17a376e053d6954bf0889"
       bazaarofmagicId: "9149851"
-    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
+      stompinggroundsId: "15219413057696"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]
   'Armory Deck: Arakni Case':
     identifiers:
       tcgplayerProductId: "662605"

@@ -21,7 +21,8 @@ products:
       mcmId: "830647"
       cardtraderId: "339305"
       bazaarofmagicId: "9143689"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      stompinggroundsId: "15135108694176"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Legacy of the Master Booster Box Case:
     identifiers:
       tcgplayerProductId: "628347"

@@ -34,7 +34,8 @@ products:
       miniaturemarketId: "e5f7d8e6aa01e73f96997a96ddf71796"
       gamenerdzId: "307523"
       bazaarofmagicId: "9132963"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
+      stompinggroundsId: "15062607364256"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]
   'Disney Lorcana: Reign of Jafar Illumineer''s Trove Case':
     identifiers:
       tcgplayerProductId: "690743"
@@ -53,7 +54,8 @@ products:
       csiId: "410738"
       scgId: "SLD-LOR-INT-008-AMBERAMETHYST"
       bazaarofmagicId: "9132965"
-    proposed: [mcmId, cardtraderId, csiId, scgId]
+      stompinggroundsId: "15062605004960"
+    proposed: [mcmId, cardtraderId, csiId, scgId, stompinggroundsId]
   'Disney Lorcana: Reign of Jafar Starter Deck (Ruby & Steel)':
     identifiers:
       tcgplayerProductId: "623059"
@@ -61,7 +63,8 @@ products:
       cardtraderId: "326494"
       csiId: "410740"
       scgId: "SLD-LOR-INT-008-RUBYSTEEL"
-    proposed: [mcmId, cardtraderId, csiId, scgId]
+      stompinggroundsId: "15062606512288"
+    proposed: [mcmId, cardtraderId, csiId, scgId, stompinggroundsId]
   'Disney Lorcana: Reign of Jafar Starter Deck Display':
     identifiers:
       tcgplayerProductId: "623060"

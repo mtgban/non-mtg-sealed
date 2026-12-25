@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "270512"
       mcmId: "662679"
       cardtraderId: "210028"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "7651582705824"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Uprising Blitz Deck [Set of 2]:
     identifiers:
       tcgplayerProductId: "270511"
@@ -18,7 +19,8 @@ products:
       mcmId: "654092"
       cardtraderId: "210026"
       scgId: "SLD-FAB-BBX-UPR-EN"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "7501446906016"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   Uprising Booster Box Case:
     identifiers:
       tcgplayerProductId: "270481"

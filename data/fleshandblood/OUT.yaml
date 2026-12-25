@@ -6,7 +6,8 @@ products:
       mcmId: "704548"
       cardtraderId: "236491"
       scgId: "SLD-FAB-INT-OUTBLITZ-EN-DISPLAY"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "7717325635744"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   Outsiders Blitz Deck [Set of 6]:
     identifiers:
       tcgplayerProductId: "477995"

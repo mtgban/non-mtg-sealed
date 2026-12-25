@@ -1,0 +1,14 @@
+code: AFR
+products:
+  2021 Arena Starter Kit:
+    identifiers:
+      stompinggroundsId: "7745518960800"
+    proposed: [stompinggroundsId]
+  Adventures in the Forgotten Realms Gift Bundle:
+    identifiers:
+      stompinggroundsId: "7222239101088"
+    proposed: [stompinggroundsId]
+  Adventures in the Forgotten Realms Set Booster Box:
+    identifiers:
+      stompinggroundsId: "7222236479648"
+    proposed: [stompinggroundsId]

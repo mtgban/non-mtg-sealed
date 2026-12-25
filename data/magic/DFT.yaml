@@ -3,6 +3,8 @@ products:
   Aetherdrift Bundle:
     identifiers:
       bazaarofmagicId: "9128131"
+      stompinggroundsId: "14977279885472"
+    proposed: [stompinggroundsId]
   Aetherdrift Collector Booster Box:
     identifiers:
       bazaarofmagicId: "9128144"
@@ -19,10 +21,13 @@ products:
       gamenerdzId: "261232"
       bazaarofmagicId: "9128143"
       cardgamecornerId: "161530"
-    proposed: [cardgamecornerId]
+      stompinggroundsId: "14977274609824"
+    proposed: [cardgamecornerId, stompinggroundsId]
   Aetherdrift Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9128142"
   Aetherdrift Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9128145"
+      stompinggroundsId: "14977266057376"
+    proposed: [stompinggroundsId]

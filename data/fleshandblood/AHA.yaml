@@ -7,7 +7,8 @@ products:
       cardtraderId: "385307"
       scgId: "SLD-FAB-ARM-AHA-EN"
       miniaturemarketId: "019c76fc2c91735e97c7c340fd679955"
-    proposed: [mcmId, cardtraderId, scgId]
+      stompinggroundsId: "15666512691360"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Armory Deck Origins: Hala Case':
     identifiers:
       tcgplayerProductId: "677330"

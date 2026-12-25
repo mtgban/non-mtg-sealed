@@ -8,7 +8,8 @@ products:
       scgId: "SLD-FAB-BBX-MPA-EN"
       miniaturemarketId: "01a0f8b816e97018b425e61acbd96c0a"
       bazaarofmagicId: "9175705"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
+      stompinggroundsId: "15968317407392"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]
   Mastery Pack Assassin Booster Box Case:
     identifiers:
       tcgplayerProductId: "711357"

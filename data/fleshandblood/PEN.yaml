@@ -8,7 +8,8 @@ products:
       scgId: "SLD-FAB-BBX-PEN-EN"
       miniaturemarketId: "019adc292a0e730aa126a4437d39096f"
       bazaarofmagicId: "9152333"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
+      stompinggroundsId: "15287104864416"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]
   Compendium of Rathe Booster Box Case:
     identifiers:
       tcgplayerProductId: "664846"

@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "545399"
       mcmId: "776438"
       cardtraderId: "296499"
-    proposed: [mcmId, cardtraderId]
+      stompinggroundsId: "16051185352864"
+    proposed: [mcmId, cardtraderId, stompinggroundsId]
   Premium Booster - Booster Box Case:
     identifiers:
       tcgplayerProductId: "545400"

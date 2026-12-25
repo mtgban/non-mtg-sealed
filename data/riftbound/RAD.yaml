@@ -50,7 +50,8 @@ products:
       scgId: "SLD-RIFT-STD-RAD-EN-SETOF2"
       bazaarofmagicId: "9172138"
       cardgamecornerId: "224296"
-    proposed: [mcmId, cardtraderId, csiId, bazaarofmagicId]
+      stompinggroundsId: "15905366999200"
+    proposed: [mcmId, cardtraderId, csiId, bazaarofmagicId, stompinggroundsId]
   'Radiance - Showdown Decks: Evelynn vs Seraphine Display':
     identifiers:
       tcgplayerProductId: "711369"
@@ -72,7 +73,8 @@ products:
       miniaturemarketId: "019fd3c2fa6d73ff8ccabbf7da1f9e39"
       bazaarofmagicId: "9172139"
       cardgamecornerId: "224294"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      stompinggroundsId: "15906174271648"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, stompinggroundsId]
   Radiance - Vault Bundle Case:
     identifiers:
       tcgplayerProductId: "711446"
