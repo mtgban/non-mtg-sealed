@@ -102,8 +102,14 @@ func TestNowListed(t *testing.T) {
 		},
 	}
 	want := []string{`mcmId "4" is ignored, yet named as "Tin" (set "A")`}
-	if got := NowListed(g, "mcmId"); !slices.Equal(got, want) {
+	if got := NowListed(g, "mcmId", nil); !slices.Equal(got, want) {
 		t.Errorf("got %q, want %q", got, want)
+	}
+	given := func(ref idfile.Ref, store string) bool {
+		return ref == idfile.Ref{SetCode: "A", Name: "Tin"} && store == "mcmId"
+	}
+	if got := NowListed(g, "mcmId", given); len(got) != 0 {
+		t.Errorf("got %q for a product the datastore gives an id", got)
 	}
 }
 

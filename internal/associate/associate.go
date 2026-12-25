@@ -223,7 +223,9 @@ func (s *session) pick(r idfile.Review, ref idfile.Ref) (result, error) {
 	})
 }
 
-// ignore moves the entry to ignore.yaml with the reason given.
+// ignore moves the entry to ignore.yaml with the reason given. An entry named
+// as a product of the files is written as filed under it: the id is not that
+// product, and propose.NowListed asks about an ignored id with its exact name.
 func (s *session) ignore(r idfile.Review) (result, error) {
 	reason, ok := s.ask("reason [" + defaultReason + "]: ")
 	if !ok {
@@ -232,8 +234,12 @@ func (s *session) ignore(r idfile.Review) (result, error) {
 	if reason == "" {
 		reason = defaultReason
 	}
+	name := r.Name
+	if len(s.named(name)) > 0 {
+		name = "filed under " + name
+	}
 	return s.apply(r, func() {
-		s.g.Ignore = append(s.g.Ignore, idfile.Ignored{Store: r.Store, ID: r.ID, Name: r.Name, Reason: reason})
+		s.g.Ignore = append(s.g.Ignore, idfile.Ignored{Store: r.Store, ID: r.ID, Name: name, Reason: reason})
 	})
 }
 

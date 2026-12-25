@@ -324,19 +324,20 @@ func checkDir(dir string) error {
 type answerer func(store string, listings []prices.Listing) (answers []propose.Answer, unknown int)
 
 // answersFor brings g in line with the datastore at path and answers from it.
-func answersFor(g *idfile.Game, path, game string, stdout io.Writer) (answerer, error) {
+// gives reports the store ids the datastore itself has, nil when it has none.
+func answersFor(g *idfile.Game, path, game string, stdout io.Writer) (answers answerer, gives func(idfile.Ref, string) bool, err error) {
 	if game == idfile.Magic {
 		catalog, err := fillMagic(g, path, stdout)
 		if err != nil {
-			return nil, err
+			return nil, nil, err
 		}
 		return func(store string, listings []prices.Listing) ([]propose.Answer, int) {
 			return catalog.Answers(g, store, listings)
-		}, nil
+		}, catalog.Gives, nil
 	}
 	products, err := readDatastore(path, game)
 	if err != nil {
-		return nil, err
+		return nil, nil, err
 	}
 	printSync(stdout, game, check.Sync(g, products))
 	byID := make(map[string]datastore.Product, len(products))
@@ -353,7 +354,7 @@ func answersFor(g *idfile.Game, path, game string, stdout io.Writer) (answerer, 
 			}
 		}
 		return answers, unknown
-	}, nil
+	}, nil, nil
 }
 
 // proposeIDs syncs a game's files to its datastore, then adds the store ids
@@ -382,7 +383,7 @@ func proposeIDs(args []string, stdout, stderr io.Writer) int {
 		fmt.Fprintf(stderr, "sealedids: %v\n", err)
 		return 1
 	}
-	answers, err := answersFor(g, *store, *game, stdout)
+	answers, gives, err := answersFor(g, *store, *game, stdout)
 	if err != nil {
 		fmt.Fprintf(stderr, "sealedids: %v\n", err)
 		return 1
@@ -395,7 +396,7 @@ func proposeIDs(args []string, stdout, stderr io.Writer) int {
 	}
 	var unpriced []string
 	for _, s := range idfile.StoreList {
-		listed := propose.NowListed(g, s.ID)
+		listed := propose.NowListed(g, s.ID, gives)
 		for _, line := range listed {
 			fmt.Fprintln(stdout, line)
 		}

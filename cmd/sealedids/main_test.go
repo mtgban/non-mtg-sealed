@@ -963,7 +963,7 @@ func TestMagicProposeBuildAssociate(t *testing.T) {
   "u3": {"gamenerdzId": "71"},
   "ignored": {
     "gamenerdzId": {
-      "72": "Duskmourn Bundle"
+      "72": "filed under Duskmourn Bundle"
     }
   }
 }

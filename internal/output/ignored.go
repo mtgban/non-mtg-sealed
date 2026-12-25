@@ -11,9 +11,9 @@ import (
 // ignore.yaml. It stands beside the set codes, or Magic's uuids.
 const ignoredKey = "ignored"
 
-// ignored is that section: identifier name, then each id with the store's
-// name for the product, identifier names in file order and ids in the order
-// ignore.yaml keeps. It is "" when nothing is ignored.
+// ignored is that section: identifier name, then each id with its entry's
+// name, identifier names in file order and ids in the order ignore.yaml keeps.
+// It is "" when nothing is ignored.
 func ignored(g *idfile.Game) (string, error) {
 	lines := map[string][]string{}
 	for _, ig := range g.Ignore {

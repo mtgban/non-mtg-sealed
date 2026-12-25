@@ -139,7 +139,7 @@ type Ignored struct {
 type Review struct {
 	Store  string // one of Stores
 	ID     string
-	Name   string // the store's name for it
+	Name   string // the store's name for it, or the product it was filed under
 	Reason string
 	Hold   bool // replaced on a product by hand; only a person clears it
 }
