@@ -121,8 +121,9 @@ reason goes in `reason`, never in a comment.
 `review.yaml` is a list of `{store, id, name, reason}` too: a store id
 `propose` could not settle, the product it was priced as, and why. An entry
 also carries `hold: true` when `associate` replaced the id; a held id is
-never proposed again until a person settles the entry. In both files every id
-is a quoted string, as in the set files. One id is never in both files, nor
+never proposed again until a person settles the entry. In both files an entry
+lacking any of the four is refused, and every id is a quoted string, as in the
+set files. One id is never in both files, nor
 in either and on a product.
 
 ## Settling an id by hand
