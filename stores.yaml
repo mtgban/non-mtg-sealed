@@ -36,3 +36,5 @@
   scraper: magicstronghold_sealed
 - id: atomicempireId
   scraper: atomicempire_sealed
+- id: hobbiesvilleId
+  scraper: hobbiesville_sealed
