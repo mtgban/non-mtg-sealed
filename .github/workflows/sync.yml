@@ -281,7 +281,7 @@ jobs:
       - name: Commit and push
         run: |
           set -euo pipefail
-          git add data outputs
+          git add data
           if git diff --cached --quiet; then
             echo "nothing changed"
           else
@@ -291,12 +291,12 @@ jobs:
           fi
           git push origin HEAD:master
 
-      # Only after the push, so the bucket never holds what master does not.
+      # Only after the push, so the bucket never holds an id master does not.
       - name: Install b2
         uses: ./.github/actions/b2
 
       # Every built game, changed or not, so each object exists. A failed
-      # upload does not stop the games after it. The .xz is not committed.
+      # upload does not stop the games after it.
       - name: Upload the outputs
         env:
           B2_APPLICATION_KEY_ID: ${{ secrets.B2_APPLICATION_KEY_ID_DATASTORE }}
