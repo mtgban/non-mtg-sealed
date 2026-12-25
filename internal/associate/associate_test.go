@@ -221,9 +221,9 @@ func TestIgnore(t *testing.T) {
 		name, store, input string
 		want               idfile.Ignored
 	}{
-		{"default reason", "mcmId", "i\n\n", idfile.Ignored{Store: "mcmId", ID: "77", Name: "Elite Trainer Box", Reason: "not ours"}},
-		{"given reason", "mcmId", "i\n  accessory \n", idfile.Ignored{Store: "mcmId", ID: "77", Name: "Elite Trainer Box", Reason: "accessory"}},
-		{"held entry", "csiId", "i\n\n", idfile.Ignored{Store: "csiId", ID: "c-9", Name: "Booster Box", Reason: "not ours"}},
+		{"default reason", "mcmId", "i\n\n", idfile.Ignored{Store: "mcmId", ID: "77", Name: "filed under Elite Trainer Box", Reason: "not ours"}},
+		{"given reason", "mcmId", "i\n  accessory \n", idfile.Ignored{Store: "mcmId", ID: "77", Name: "filed under Elite Trainer Box", Reason: "accessory"}},
+		{"held entry", "csiId", "i\n\n", idfile.Ignored{Store: "csiId", ID: "c-9", Name: "filed under Booster Box", Reason: "not ours"}},
 	} {
 		t.Run(tc.name, func(t *testing.T) {
 			g := fixture()
@@ -237,6 +237,17 @@ func TestIgnore(t *testing.T) {
 			sameGame(t, g, want)
 			count(t, r.out, "reason [not ours]: ", 1)
 		})
+	}
+}
+
+func TestIgnoreKeepsTheStoresName(t *testing.T) {
+	g := fixture()
+	g.Review[0].Name = "ETB Sleeves"
+	if r := script(t, g, "mcmId", nil, "i\n\n"); r.err != nil || r.n != 1 {
+		t.Fatalf("n %d, err %v; output:\n%s", r.n, r.err, r.out)
+	}
+	if want := []idfile.Ignored{{Store: "mcmId", ID: "77", Name: "ETB Sleeves", Reason: "not ours"}}; !slices.Equal(g.Ignore, want) {
+		t.Errorf("ignore = %+v, want %+v", g.Ignore, want)
 	}
 }
 
@@ -453,7 +464,7 @@ func TestEndOfInputHalfWay(t *testing.T) {
 	}
 	want := fixture()
 	want.Review = without(want.Review, "mcmId", "77")
-	want.Ignore = []idfile.Ignored{{Store: "mcmId", ID: "77", Name: "Elite Trainer Box", Reason: "not ours"}}
+	want.Ignore = []idfile.Ignored{{Store: "mcmId", ID: "77", Name: "filed under Elite Trainer Box", Reason: "not ours"}}
 	sameGame(t, g, want)
 }
 

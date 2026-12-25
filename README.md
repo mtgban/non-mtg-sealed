@@ -189,7 +189,7 @@ out ids a person has to move. A
   ```
 
   Last comes the `ignored` section, the entries of `ignore.yaml` by id name,
-  each id with the store's name for the product. go-mtgban's sealed scrapers
+  each id with its entry's name. go-mtgban's sealed scrapers
   skip these; datastore-gen passes over them. The reasons stay in
   `ignore.yaml`:
 
@@ -257,7 +257,7 @@ price being there; `sync` shows them on the run's page:
 - an id in `ignore.yaml` has exactly the name of a product that holds no id of
   the store, as when TCGplayer has come to list it. The log names each one:
   where it is the product, take the entry out of `ignore.yaml` so that the id
-  is proposed.
+  is proposed; where it is not, give the entry the store's own name.
 
 A store whose file cannot be read is named with the error and changes nothing; the others are
 still saved, and the command exits 1.
@@ -300,7 +300,8 @@ Then it reads one line:
   name.
 - `m`, `b`: the next or previous five products.
 - `i`: ignore it. It asks for a reason (`not ours` if left empty) and adds
-  the entry to `ignore.yaml`.
+  the entry to `ignore.yaml`. An entry named as one of our products, as
+  `propose` names them, is written as `filed under <product>`.
 - `c`: create a product for it (not for Magic). It asks for the set code, then the name,
   offering the entry's name. A set with no file yet is made only after
   `no <code>.yaml yet, create a new set? [y/N]`; with `-datastore` a set

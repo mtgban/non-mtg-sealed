@@ -46,6 +46,11 @@ func refOf(p datastore.MagicProduct) idfile.Ref {
 	return idfile.Ref{SetCode: p.SetCode, Name: check.PlainQuotes(p.Name)}
 }
 
+// Gives reports whether MTGJSON itself gives the product at ref an id of store.
+func (c *Catalog) Gives(ref idfile.Ref, store string) bool {
+	return c.byRef[ref].Identifiers[store] != ""
+}
+
 // settles reports whether MTGJSON answers for id on p: it gives p an id of
 // the store, or it gives id to some product.
 func (c *Catalog) settles(p datastore.MagicProduct, store, id string) bool {

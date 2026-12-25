@@ -99,3 +99,13 @@ func TestAnswersFollowARename(t *testing.T) {
 		t.Errorf("review %v", g.Review)
 	}
 }
+
+func TestGives(t *testing.T) {
+	c := New([]datastore.MagicProduct{
+		{SetCode: "BBB", Name: "Teferi’s Box", UUID: "u5", Identifiers: map[string]string{"csiId": "2"}},
+	})
+	ref := idfile.Ref{SetCode: "BBB", Name: "Teferi's Box"}
+	if !c.Gives(ref, "csiId") || c.Gives(ref, "scgId") || c.Gives(idfile.Ref{SetCode: "AAA", Name: ref.Name}, "csiId") {
+		t.Error("Gives does not answer by set, name and store")
+	}
+}

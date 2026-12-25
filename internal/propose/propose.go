@@ -57,14 +57,16 @@ func Held(g *idfile.Game, store string) int {
 }
 
 // NowListed has a line for each id of store in ignore.yaml whose name is
-// exactly that of a product holding no id of store. Scrapers skip an ignored
-// id, so no price says when TCGplayer has come to list the product.
-func NowListed(g *idfile.Game, store string) []string {
+// exactly that of a product holding no id of store, in g or by given, which
+// may be nil. Scrapers skip an ignored id, so no price says when TCGplayer has
+// come to list the product.
+func NowListed(g *idfile.Game, store string, given func(ref idfile.Ref, store string) bool) []string {
 	free := map[string][]idfile.Ref{}
 	for code, products := range g.Sets {
 		for name, p := range products {
-			if p.Identifiers[store] == "" {
-				free[name] = append(free[name], idfile.Ref{SetCode: code, Name: name})
+			ref := idfile.Ref{SetCode: code, Name: name}
+			if p.Identifiers[store] == "" && (given == nil || !given(ref, store)) {
+				free[name] = append(free[name], ref)
 			}
 		}
 	}
