@@ -20,3 +20,5 @@
   scraper: bazaarofmagic_sealed
 - id: cardgamecornerId
   scraper: cardgamecorner_sealed
+- id: stompinggroundsId
+  scraper: stompinggrounds_sealed
