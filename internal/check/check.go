@@ -283,18 +283,18 @@ func joinRefs(refs []idfile.Ref) string {
 }
 
 // listRow is one ignore.yaml or review.yaml entry, as Verify sees it.
-type listRow struct{ store, id, reason string }
+type listRow struct{ store, id, name, reason string }
 
 func verifyLists(g *idfile.Game, owners map[string]map[string][]idfile.Ref) []string {
 	ignore := make([]listRow, len(g.Ignore))
 	ignored := map[[2]string]bool{}
 	for i, ig := range g.Ignore {
-		ignore[i] = listRow{ig.Store, ig.ID, ig.Reason}
+		ignore[i] = listRow{ig.Store, ig.ID, ig.Name, ig.Reason}
 		ignored[[2]string{ig.Store, ig.ID}] = true
 	}
 	review := make([]listRow, len(g.Review))
 	for i, r := range g.Review {
-		review[i] = listRow{r.Store, r.ID, r.Reason}
+		review[i] = listRow{r.Store, r.ID, r.Name, r.Reason}
 	}
 	out := verifyList("ignore.yaml", "ignored entry", ignore, owners)
 	out = append(out, verifyList("review.yaml", "review entry", review, owners)...)
@@ -324,6 +324,9 @@ func verifyList(file, what string, rows []listRow, owners map[string]map[string]
 		}
 		if r.id == "" {
 			missing = append(missing, "id")
+		}
+		if r.name == "" {
+			missing = append(missing, "name")
 		}
 		if r.reason == "" {
 			missing = append(missing, "reason")

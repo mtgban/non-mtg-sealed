@@ -256,38 +256,42 @@ func TestVerify(t *testing.T) {
 		{"in set and ignore", idfile.Game{Sets: sets{"A": {"x": tcg("9", "mcmId", "12")}},
 			Ignore: []idfile.Ignored{{Store: "mcmId", ID: "12", Name: "n", Reason: "r"}}},
 			[]string{`product "x" of set "A" has mcmId "12" that is also in ignore.yaml`}},
-		{"ignored incomplete", idfile.Game{Ignore: []idfile.Ignored{{Store: "csiId", ID: "k"}}},
+		{"ignored incomplete", idfile.Game{Ignore: []idfile.Ignored{{Store: "csiId", ID: "k", Name: "n"}}},
 			[]string{"csiId", "\"k\"", "reason"}},
-		{"ignored no store", idfile.Game{Ignore: []idfile.Ignored{{ID: "k", Reason: "r"}}},
+		{"ignored no name", idfile.Game{Ignore: []idfile.Ignored{{Store: "csiId", ID: "k", Reason: "r"}}},
+			[]string{"ignored entry (store \"csiId\", id \"k\") lacks its name"}},
+		{"ignored no store", idfile.Game{Ignore: []idfile.Ignored{{ID: "k", Name: "n", Reason: "r"}}},
 			[]string{"\"k\"", "store"}},
-		{"ignored no id", idfile.Game{Ignore: []idfile.Ignored{{Store: "scgId", Reason: "r"}}},
+		{"ignored no id", idfile.Game{Ignore: []idfile.Ignored{{Store: "scgId", Name: "n", Reason: "r"}}},
 			[]string{"ignored entry (store \"scgId\", id \"\") lacks its id"}},
-		{"ignored unknown store", idfile.Game{Ignore: []idfile.Ignored{{Store: "bogusId", ID: "k", Reason: "r"}}},
+		{"ignored unknown store", idfile.Game{Ignore: []idfile.Ignored{{Store: "bogusId", ID: "k", Name: "n", Reason: "r"}}},
 			[]string{"ignored entry (store \"bogusId\", id \"k\") names an unknown store"}},
-		{"ignored tcgplayer", idfile.Game{Ignore: []idfile.Ignored{{Store: "tcgplayerProductId", ID: "1", Reason: "r"}}},
+		{"ignored tcgplayer", idfile.Game{Ignore: []idfile.Ignored{{Store: "tcgplayerProductId", ID: "1", Name: "n", Reason: "r"}}},
 			[]string{"names an unknown store"}},
 		{"ignored twice", idfile.Game{Ignore: []idfile.Ignored{
-			{Store: "mcmId", ID: "12", Reason: "r"}, {Store: "csiId", ID: "12", Reason: "r"},
-			{Store: "mcmId", ID: "12", Reason: "s"}, {Store: "mcmId", ID: "12", Reason: "t"},
+			{Store: "mcmId", ID: "12", Name: "n", Reason: "r"}, {Store: "csiId", ID: "12", Name: "n", Reason: "r"},
+			{Store: "mcmId", ID: "12", Name: "n", Reason: "s"}, {Store: "mcmId", ID: "12", Name: "n", Reason: "t"},
 		}}, []string{"ignore.yaml lists mcmId \"12\" more than once"}},
 		{"clean review", idfile.Game{Sets: sets{"A": {"x": tcg("1", "mcmId", "5")}},
-			Ignore: []idfile.Ignored{{Store: "mcmId", ID: "6", Reason: "r"}},
-			Review: []idfile.Review{{Store: "mcmId", ID: "7", Reason: "r", Hold: true}, {Store: "csiId", ID: "5", Reason: "r"}}}, nil},
+			Ignore: []idfile.Ignored{{Store: "mcmId", ID: "6", Name: "n", Reason: "r"}},
+			Review: []idfile.Review{{Store: "mcmId", ID: "7", Name: "n", Reason: "r", Hold: true}, {Store: "csiId", ID: "5", Name: "n", Reason: "r"}}}, nil},
 		{"in set and review", idfile.Game{Sets: sets{"A": {"x": tcg("9", "mcmId", "12")}},
-			Review: []idfile.Review{{Store: "mcmId", ID: "12", Reason: "r"}}},
+			Review: []idfile.Review{{Store: "mcmId", ID: "12", Name: "n", Reason: "r"}}},
 			[]string{`product "x" of set "A" has mcmId "12" that is also in review.yaml`}},
 		{"in ignore and review", idfile.Game{
-			Ignore: []idfile.Ignored{{Store: "scgId", ID: "q", Reason: "r"}},
-			Review: []idfile.Review{{Store: "scgId", ID: "q", Reason: "r"}}},
+			Ignore: []idfile.Ignored{{Store: "scgId", ID: "q", Name: "n", Reason: "r"}},
+			Review: []idfile.Review{{Store: "scgId", ID: "q", Name: "n", Reason: "r"}}},
 			[]string{"scgId \"q\" is in both ignore.yaml and review.yaml"}},
-		{"review no reason", idfile.Game{Review: []idfile.Review{{Store: "csiId", ID: "k"}}},
+		{"review no reason", idfile.Game{Review: []idfile.Review{{Store: "csiId", ID: "k", Name: "n"}}},
 			[]string{"review entry (store \"csiId\", id \"k\") lacks its reason"}},
-		{"review no id", idfile.Game{Review: []idfile.Review{{Store: "scgId", Reason: "r"}}},
+		{"review no name", idfile.Game{Review: []idfile.Review{{Store: "csiId", ID: "k", Reason: "r"}}},
+			[]string{"review entry (store \"csiId\", id \"k\") lacks its name"}},
+		{"review no id", idfile.Game{Review: []idfile.Review{{Store: "scgId", Name: "n", Reason: "r"}}},
 			[]string{"review entry (store \"scgId\", id \"\") lacks its id"}},
-		{"review unknown store", idfile.Game{Review: []idfile.Review{{Store: "bogusId", ID: "k", Reason: "r"}}},
+		{"review unknown store", idfile.Game{Review: []idfile.Review{{Store: "bogusId", ID: "k", Name: "n", Reason: "r"}}},
 			[]string{"review entry (store \"bogusId\", id \"k\") names an unknown store"}},
 		{"reviewed twice", idfile.Game{Review: []idfile.Review{
-			{Store: "mcmId", ID: "12", Reason: "r"}, {Store: "mcmId", ID: "12", Reason: "s"},
+			{Store: "mcmId", ID: "12", Name: "n", Reason: "r"}, {Store: "mcmId", ID: "12", Name: "n", Reason: "s"},
 		}}, []string{"review.yaml lists mcmId \"12\" more than once"}},
 	}
 	for _, tc := range tests {
@@ -350,7 +354,7 @@ func TestVerifySorted(t *testing.T) {
 	g := &idfile.Game{Sets: sets{
 		"B": {"x": made()},
 		"A": {"y": tcg("0"), "z": made()},
-	}, Review: []idfile.Review{{Store: "csiId", ID: "k"}}}
+	}, Review: []idfile.Review{{Store: "csiId", ID: "k", Name: "n"}}}
 	got := Verify(g)
 	if len(got) != 4 || !slices.IsSorted(got) {
 		t.Fatalf("got %q, want four sorted lines", got)
