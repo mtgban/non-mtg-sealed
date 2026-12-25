@@ -32,9 +32,10 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       matrix: ${{ steps.select.outputs.matrix }}
+      sha: ${{ steps.head.outputs.sha }}
     steps:
-      # Every job works on the commit the run started from, and the commit
-      # job pushes it to master, so a run from another branch is refused.
+      # Every job works on the commit this one finds at master's head, and the
+      # commit job pushes to master, so a run from another branch is refused.
       - name: Refuse a run off master
         env:
           REF: ${{ github.ref }}
@@ -44,9 +45,14 @@ jobs:
             exit 1
           fi
 
+      # Not github.sha, which is set when the run is queued: the run it waited
+      # for may have pushed since, and the push would then be refused.
       - uses: actions/checkout@v7
         with:
-          ref: ${{ github.sha }}
+          ref: master
+
+      - id: head
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Set up Go
         uses: actions/setup-go@v7
@@ -84,7 +90,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          ref: ${{ github.sha }}
+          ref: ${{ needs.select.outputs.sha }}
 
       - name: Set up Go
         uses: actions/setup-go@v7
@@ -175,7 +181,8 @@ jobs:
             args+=(-datastore "$GAME.json")
           fi
           code=0
-          ./sealedids build "${args[@]}" || code=$?
+          ./sealedids build "${args[@]}" 2>&1 |
+            sed 's/^sealedids: warning: /::warning::/' || code=$?
           echo "code=$code" >> "$GITHUB_OUTPUT"
           if [ "$code" != "4" ]; then
             exit "$code"
@@ -238,7 +245,7 @@ jobs:
       # cannot revert anything they did not see.
       - uses: actions/checkout@v7
         with:
-          ref: ${{ github.sha }}
+          ref: ${{ needs.select.outputs.sha }}
 
       # Outside the checkout, so the artifacts never show up as changes.
       - name: Fetch what the games produced
@@ -296,7 +303,8 @@ jobs:
         uses: ./.github/actions/b2
 
       # Every built game, changed or not, so each object exists. A failed
-      # upload does not stop the games after it.
+      # upload does not stop the games after it. b2 prints the account and
+      # bucket ids on stdout, and these logs are public.
       - name: Upload the outputs
         env:
           B2_APPLICATION_KEY_ID: ${{ secrets.B2_APPLICATION_KEY_ID_DATASTORE }}
@@ -308,7 +316,7 @@ jobs:
           for game in "${games[@]}"; do
             if ! xz -k -f "outputs/$game.json" ||
               ! b2 file upload --no-progress \
-                mtgban-datastore "outputs/$game.json.xz" "$game/sealed/sealed-ids.json.xz"; then
+                mtgban-datastore "outputs/$game.json.xz" "$game/sealed/sealed-ids.json.xz" > /dev/null; then
               echo "::error::uploading $game failed"
               failed+=("$game")
             fi

@@ -1029,3 +1029,15 @@ func TestBuildMagicUnknownProduct(t *testing.T) {
 		t.Errorf("stderr %q", stderr)
 	}
 }
+
+// A product with only proposed ids that MTGJSON no longer lists is a warning.
+func TestBuildMagicGoneWarns(t *testing.T) {
+	code, out, stdout, stderr := buildMagicRun(t, "code: DSK\nproducts:\n  Booster Box:\n    identifiers:\n      csiId: \"7\"\n    proposed: [csiId]\n"+
+		"  Duskmourn Bundle:\n    identifiers:\n      csiId: \"6\"\n")
+	if code != 0 || out != "{\n  \"u2\": {\"csiId\": \"6\"}\n}\n" {
+		t.Errorf("exit %d, out %q", code, out)
+	}
+	if !strings.Contains(stdout, `gone: product "Booster Box"`) || !strings.HasPrefix(stderr, "sealedids: warning: magic: 1 products left out") {
+		t.Errorf("stdout %q, stderr %q", stdout, stderr)
+	}
+}
