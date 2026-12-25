@@ -1,6 +1,7 @@
 package idfile
 
 import (
+	"cmp"
 	"maps"
 	"os"
 	"path/filepath"
@@ -672,10 +673,13 @@ func TestParseStoresRefuses(t *testing.T) {
 }
 
 func TestCompareIDs(t *testing.T) {
-	got := []string{"b", "10", "9", "a", "09"}
-	slices.SortFunc(got, CompareIDs)
-	if want := []string{"09", "9", "10", "a", "b"}; !slices.Equal(got, want) {
-		t.Errorf("sorted = %v, want %v", got, want)
+	want := []string{"-1", "2", "09", "9", "10", "", "10-JP", "1a", "a", "b"}
+	for i, a := range want {
+		for j, b := range want {
+			if got := CompareIDs(a, b); got != cmp.Compare(i, j) {
+				t.Errorf("CompareIDs(%q, %q) = %d, want %d", a, b, got, cmp.Compare(i, j))
+			}
+		}
 	}
 }
 

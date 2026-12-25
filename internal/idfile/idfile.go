@@ -216,12 +216,19 @@ func reserved(base string) bool {
 	return false
 }
 
-// CompareIDs orders whole numbers by value, anything else as strings.
+// CompareIDs orders whole numbers by value, then anything else as strings.
+// Numbers come first, as comparing the two kinds as strings is no order:
+// "2" < "10" < "1a" < "2".
 func CompareIDs(a, b string) int {
 	x, errX := strconv.Atoi(a)
 	y, errY := strconv.Atoi(b)
-	if errX == nil && errY == nil {
+	switch {
+	case errX == nil && errY == nil:
 		return cmp.Or(cmp.Compare(x, y), strings.Compare(a, b))
+	case errX == nil:
+		return -1
+	case errY == nil:
+		return 1
 	}
 	return strings.Compare(a, b)
 }
