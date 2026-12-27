@@ -68,12 +68,14 @@ products:
       tcgplayerProductId: "522699"
       mcmId: "719701"
       cardtraderId: "258633"
+      fullgripgamesId: "584858"
     proposed: [mcmId, cardtraderId]
   151 Mini Tin [Dragonite & Vileplume]:
     identifiers:
       tcgplayerProductId: "522700"
       mcmId: "719702"
       cardtraderId: "258630"
+      fullgripgamesId: "585573"
     proposed: [mcmId, cardtraderId]
   151 Mini Tin [Electabuzz & Magnemites]:
     identifiers:
@@ -81,12 +83,14 @@ products:
       mcmId: "719703"
       cardtraderId: "258634"
       bazaarofmagicId: "9093705"
+      fullgripgamesId: "584857"
     proposed: [mcmId, cardtraderId]
   151 Mini Tin [Gengar & Poliwag]:
     identifiers:
       tcgplayerProductId: "522702"
       mcmId: "719704"
       cardtraderId: "258631"
+      fullgripgamesId: "584856"
     proposed: [mcmId, cardtraderId]
   151 Mini Tin [Hitmonchan & Meowth]:
     identifiers:
@@ -94,6 +98,7 @@ products:
       mcmId: "719708"
       cardtraderId: "258640"
       bazaarofmagicId: "9093712"
+      fullgripgamesId: "584853"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   151 Mini Tin [Hitmonlee & Kadabra]:
     identifiers:
@@ -101,6 +106,8 @@ products:
       mcmId: "719705"
       cardtraderId: "258635"
       bazaarofmagicId: "9093711"
+      collectorscacheId: "702220"
+      fullgripgamesId: "584851"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   151 Mini Tin [Machamp & Cubone]:
     identifiers:
@@ -108,6 +115,8 @@ products:
       mcmId: "719706"
       cardtraderId: "258637"
       bazaarofmagicId: "9093710"
+      collectorscacheId: "702221"
+      fullgripgamesId: "584855"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   151 Mini Tin [Magneton & Ekans]:
     identifiers:
@@ -115,6 +124,7 @@ products:
       mcmId: "719707"
       cardtraderId: "258638"
       bazaarofmagicId: "9093707"
+      fullgripgamesId: "584854"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   151 Mini Tin [Slowpoke & Sandshrew]:
     identifiers:
@@ -122,6 +132,7 @@ products:
       mcmId: "719710"
       cardtraderId: "258643"
       bazaarofmagicId: "9093713"
+      fullgripgamesId: "585572"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   151 Mini Tin [Weezing & Scyther]:
     identifiers:
@@ -129,6 +140,7 @@ products:
       mcmId: "719709"
       cardtraderId: "258641"
       bazaarofmagicId: "9093706"
+      fullgripgamesId: "584852"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   151 Pokemon Center Elite Trainer Box (Exclusive):
     identifiers:

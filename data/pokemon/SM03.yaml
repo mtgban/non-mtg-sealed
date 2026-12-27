@@ -76,6 +76,7 @@ products:
       tcgplayerProductId: "133777"
       mcmId: "298773"
       cardtraderId: "105767"
+      untappedgamesId: "514076"
     proposed: [mcmId, cardtraderId]
   Charizard GX Premium Collection:
     identifiers:
