@@ -11,6 +11,7 @@ products:
       tcgplayerProductId: "518874"
       mcmId: "737456"
       cardtraderId: "270684"
+      hobbiesvilleId: "8328899952778"
     proposed: [mcmId, cardtraderId]
   Phantom Nightmare Sleeved Booster Pack [1st Edition]:
     identifiers:

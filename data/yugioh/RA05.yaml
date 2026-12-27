@@ -7,6 +7,7 @@ products:
       cardtraderId: "364431"
       cardgamecornerId: "212210"
       stompinggroundsId: "15287606444192"
+      hobbiesvilleId: "8797579968650"
     proposed: [mcmId, cardtraderId, stompinggroundsId]
   Rarity Collection 5 Booster Pack:
     identifiers:
@@ -18,3 +19,4 @@ products:
   Rarity Collection 5 Mini Booster Box (Retail Exclusive):
     identifiers:
       tcgplayerProductId: "694075"
+      hobbiesvilleId: "9043642843274"

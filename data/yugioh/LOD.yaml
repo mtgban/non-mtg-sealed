@@ -6,6 +6,8 @@ products:
   Legacy of Darkness Booster Box [Unlimited Edition North American English]:
     identifiers:
       tcgplayerProductId: "57164"
+      mcmId: "254474"
+      cardtraderId: "102488"
   Legacy of Darkness Booster Box [Unlimited Edition Worldwide English]:
     identifiers:
       tcgplayerProductId: "131082"
@@ -15,6 +17,8 @@ products:
   Legacy of Darkness Booster Pack [Unlimited Edition North American English]:
     identifiers:
       tcgplayerProductId: "131080"
+      mcmId: "230043"
+      cardtraderId: "102487"
   Legacy of Darkness Booster Pack [Unlimited Edition Worldwide English]:
     identifiers:
       tcgplayerProductId: "131081"

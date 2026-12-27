@@ -12,6 +12,7 @@ products:
       cardtraderId: "391558"
       cardgamecornerId: "220997"
       stompinggroundsId: "15840032161952"
+      magicmadhouseId: "586857"
     proposed: [mcmId, stompinggroundsId]
   Magnificent Monsters Display:
     identifiers:

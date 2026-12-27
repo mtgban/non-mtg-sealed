@@ -12,6 +12,7 @@ products:
       cardtraderId: "403216"
       cardgamecornerId: "226679"
       stompinggroundsId: "15968237289632"
+      magicmadhouseId: "590066"
     proposed: [mcmId, stompinggroundsId]
   Magnificent Maestros Display:
     identifiers:

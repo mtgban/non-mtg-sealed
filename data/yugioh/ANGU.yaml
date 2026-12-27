@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "229604"
       mcmId: "527350"
       cardtraderId: "151872"
+      hobbiesvilleId: "5611114987542"
     proposed: [mcmId, cardtraderId]
   Ancient Guardians Booster Pack [1st Edition]:
     identifiers:

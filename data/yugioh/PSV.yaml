@@ -6,6 +6,8 @@ products:
   Pharaoh's Servant Booster Box [Unlimited Edition North American English]:
     identifiers:
       tcgplayerProductId: "57168"
+      mcmId: "254472"
+      cardtraderId: "102429"
   Pharaoh's Servant Booster Box [Unlimited Edition Worldwide English]:
     identifiers:
       tcgplayerProductId: "131077"
@@ -15,6 +17,8 @@ products:
   Pharaoh's Servant Booster Pack [Unlimited Edition North American English]:
     identifiers:
       tcgplayerProductId: "131074"
+      mcmId: "230041"
+      cardtraderId: "102428"
   Pharaoh's Servant Booster Pack [Unlimited Edition Worldwide English]:
     identifiers:
       tcgplayerProductId: "131078"

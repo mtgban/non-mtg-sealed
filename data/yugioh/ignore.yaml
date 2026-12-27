@@ -87,6 +87,10 @@
   name: 'Structure Deck: The Dark Emperor'
   reason: English product TCGplayer does not list, so the datastore has no row
 - store: mcmId
+  id: "254335"
+  name: 'Strike of Neos: Special Edition'
+  reason: European tuckbox; TCGplayer lists the US blister
+- store: mcmId
   id: "254344"
   name: 'Raging Battle: Special Edition'
   reason: English product TCGplayer does not list, so the datastore has no row
@@ -5675,6 +5679,10 @@
   name: 'Champion Pack: Game Two Booster'
   reason: English product TCGplayer does not list, so the datastore has no row
 - store: cardtraderId
+  id: "103496"
+  name: 'Strike of Neos: Special Edition'
+  reason: European tuckbox; TCGplayer lists the US blister
+- store: cardtraderId
   id: "103498"
   name: 'Duelist Pack 1&2: Special Edition'
   reason: English product TCGplayer does not list, so the datastore has no row
@@ -8002,3 +8010,7 @@
   id: "226615"
   name: Duel Set World Championship 2025 Limited Accessory Bundle English
   reason: playmat, metal card or accessory bundle
+- store: hobbiesvilleId
+  id: "7747744432266"
+  name: Yu-Gi-Oh Gold Pride Photo Finish 9Pkt
+  reason: 'accessory: album'

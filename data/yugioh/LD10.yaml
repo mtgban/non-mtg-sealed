@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "493307"
       mcmId: "706630"
       cardtraderId: "255540"
+      hobbiesvilleId: "7737934282890"
     proposed: [mcmId, cardtraderId]
   'Legendary Duelists: Soulburning Volcano Booster Pack [1st Edition]':
     identifiers:

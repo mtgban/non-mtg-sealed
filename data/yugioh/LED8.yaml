@@ -8,6 +8,7 @@ products:
       tcgplayerProductId: "240556"
       mcmId: "562127"
       cardtraderId: "155794"
+      hobbiesvilleId: "6561452687382"
     proposed: [mcmId, cardtraderId]
   'Legendary Duelists: Synchro Storm Booster Pack [1st Edition]':
     identifiers:
