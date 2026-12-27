@@ -3,9 +3,13 @@ products:
   HeartGold & SoulSilver Ho-oh Poster Pack Box:
     identifiers:
       tcgplayerProductId: "739644"
+      mcmId: "287084"
+      cardtraderId: "104663"
   HeartGold & SoulSilver Lugia Poster Pack Box:
     identifiers:
       tcgplayerProductId: "739645"
+      mcmId: "287085"
+      cardtraderId: "104666"
   HeartGold SoulSilver Booster Box:
     identifiers:
       tcgplayerProductId: "98531"

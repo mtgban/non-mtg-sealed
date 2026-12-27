@@ -131,8 +131,6 @@ products:
   Astral Radiance Sleeved Booster Pack Case:
     identifiers:
       tcgplayerProductId: "496130"
-      mcmId: "674721"
-    proposed: [mcmId]
   Heavy Hitters Premium Collection:
     identifiers:
       tcgplayerProductId: "279598"

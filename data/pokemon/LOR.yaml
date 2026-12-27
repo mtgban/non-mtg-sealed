@@ -151,8 +151,6 @@ products:
   Lost Origin Sleeved Booster Pack Case:
     identifiers:
       tcgplayerProductId: "496131"
-      mcmId: "674700"
-    proposed: [mcmId]
   Origin Forme Dialga VSTAR Premium Collection:
     identifiers:
       tcgplayerProductId: "282000"
@@ -197,6 +195,7 @@ products:
       mcmId: "670732"
       cardtraderId: "226093"
       stompinggroundsId: "7651518939296"
+      hobbiesvilleId: "7505348427798"
     proposed: [mcmId, stompinggroundsId]
   'Sword & Shield Ultra-Premium Collection: Charizard Case':
     identifiers:

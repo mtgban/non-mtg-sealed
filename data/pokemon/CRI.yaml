@@ -10,6 +10,7 @@ products:
       cardtraderId: "377885"
       bazaarofmagicId: "9157098"
       stompinggroundsId: "15669345419424"
+      pokemonplugId: "46094132084933"
     proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Chaos Rising Booster Box:
     identifiers:
@@ -126,8 +127,6 @@ products:
   Chaos Rising Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "690684"
-      mcmId: "877280"
-    proposed: [mcmId]
   Chaos Rising Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "684448"

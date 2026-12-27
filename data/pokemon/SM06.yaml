@@ -73,6 +73,7 @@ products:
     identifiers:
       tcgplayerProductId: "164301"
       mcmId: "585976"
+      magicmadhouseId: "159916"
     proposed: [mcmId]
   Forbidden Light Single Pack Blister [Rockruff]:
     identifiers:

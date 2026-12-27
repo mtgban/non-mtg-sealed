@@ -35,13 +35,15 @@ products:
   Shrouded Fable Booster Bundle:
     identifiers:
       tcgplayerProductId: "553031"
-      mcmId: "770955"
-      cardtraderId: "287986"
+      mcmId: "770954"
+      cardtraderId: "287985"
       stompinggroundsId: "13704498970784"
-    proposed: [mcmId, stompinggroundsId]
+    proposed: [stompinggroundsId]
   Shrouded Fable Booster Bundle (Retail):
     identifiers:
       tcgplayerProductId: "739642"
+      mcmId: "770955"
+      cardtraderId: "287986"
   Shrouded Fable Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "635736"

@@ -105,12 +105,11 @@ products:
   Eternatus VMAX Premium Collection:
     identifiers:
       tcgplayerProductId: "220277"
-      mcmId: "496280"
-      cardtraderId: "200896"
-    proposed: [mcmId, cardtraderId]
   Eternatus VMAX Premium Collection [International]:
     identifiers:
       tcgplayerProductId: "712959"
+      mcmId: "496280"
+      cardtraderId: "200896"
   Galarian Sirfetch'd V Box:
     identifiers:
       tcgplayerProductId: "220272"

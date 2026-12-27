@@ -55,6 +55,7 @@ products:
     identifiers:
       tcgplayerProductId: "477178"
       mcmId: "586000"
+      magicmadhouseId: "579770"
   2-Pack Blister Pack [Team Rocket's Articuno, Zapdos & Tyranitar]:
     identifiers:
       tcgplayerProductId: "656995"
@@ -558,6 +559,8 @@ products:
       csiId: "451927"
       bazaarofmagicId: "9175545"
       cardgamecornerId: "236359"
+      stompinggroundsId: "15928884887712"
+      hobbiesvilleId: "9240571445386"
     proposed: [mcmId, csiId]
   Deluxe Battle Deck [Koraidon ex]:
     identifiers:
@@ -638,6 +641,7 @@ products:
     identifiers:
       tcgplayerProductId: "271943"
       mcmId: "650944"
+      hobbiesvilleId: "8494601633930"
     proposed: [mcmId]
   Divergent Powers Tin [Hisuian Typhlosion V]:
     identifiers:
@@ -822,6 +826,7 @@ products:
       tcgplayerProductId: "516647"
       mcmId: "731698"
       cardtraderId: "261393"
+      hobbiesvilleId: "7768937857162"
     proposed: [mcmId, cardtraderId]
   Fall 2024 Collector Chest:
     identifiers:
@@ -1142,6 +1147,7 @@ products:
       mcmId: "807399"
       cardtraderId: "319158"
       bazaarofmagicId: "9136249"
+      cardgamecornerId: "173102"
       stompinggroundsId: "15020786352288"
     proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Iron Valiant ex Box:
@@ -1272,12 +1278,11 @@ products:
   Kleavor VSTAR Premium Collection:
     identifiers:
       tcgplayerProductId: "270478"
-      mcmId: "612035"
-      cardtraderId: "290215"
-    proposed: [mcmId, cardtraderId]
   Kleavor VSTAR Premium Collection (International):
     identifiers:
       tcgplayerProductId: "637464"
+      mcmId: "612035"
+      cardtraderId: "290215"
   Kleavor VSTAR Special Collection:
     identifiers:
       tcgplayerProductId: "532560"
@@ -1431,6 +1436,7 @@ products:
   League Battle Deck [Rapid/Single Strike Urshifu VMAX] [Set of 2]:
     identifiers:
       tcgplayerProductId: "248073"
+      hobbiesvilleId: "6908394733590"
   League Battle Deck [Shadow Rider Calyrex VMAX]:
     identifiers:
       tcgplayerProductId: "271946"
@@ -1548,6 +1554,8 @@ products:
   Lillie Premium Tournament Collection Box Case:
     identifiers:
       tcgplayerProductId: "657111"
+      mcmId: "810415"
+      cardtraderId: "321711"
   Lucario VSTAR Premium Collection:
     identifiers:
       tcgplayerProductId: "262637"
@@ -1625,6 +1633,7 @@ products:
       tcgplayerProductId: "680671"
       mcmId: "786660"
       cardtraderId: "315144"
+      magicmadhouseId: "574283"
   Mabosstiff ex Box:
     identifiers:
       tcgplayerProductId: "531572"
@@ -1769,6 +1778,7 @@ products:
       tcgplayerProductId: "656487"
       mcmId: "844445"
       cardtraderId: "352970"
+      hobbiesvilleId: "8651131945098"
     proposed: [mcmId, cardtraderId]
   Mega Lucario ex Premium Figure Collection Case:
     identifiers:
@@ -2189,6 +2199,7 @@ products:
     identifiers:
       tcgplayerProductId: "654590"
       stompinggroundsId: "15264812171424"
+      hobbiesvilleId: "8659834273930"
     proposed: [stompinggroundsId]
   Poke Ball with Two Mini Tins (Sam's Club):
     identifiers:
@@ -2324,6 +2335,7 @@ products:
       mcmId: "859327"
       cardtraderId: "358700"
       bazaarofmagicId: "9149922"
+      stompinggroundsId: "15289912066208"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Pokemon Day 2026 Collection Case:
     identifiers:
@@ -2544,6 +2556,7 @@ products:
       mcmId: "703209"
       cardtraderId: "300063"
       gamenerdzId: "68310"
+      hobbiesvilleId: "7702696263818"
     proposed: [mcmId, cardtraderId]
   'Pokemon TCG: Trainer''s Toolkit (2024)':
     identifiers:
@@ -2742,6 +2755,7 @@ products:
       tcgplayerProductId: "497870"
       mcmId: "709528"
       cardtraderId: "255243"
+      magicmadhouseId: "471113"
   Sword & Shield Ultra-Premium Collection - Zacian & Zamazenta:
     identifiers:
       tcgplayerProductId: "226136"
@@ -3122,6 +3136,7 @@ products:
       tcgplayerProductId: "554175"
       mcmId: "761969"
       cardtraderId: "297680"
+      hobbiesvilleId: "9353293463690"
     proposed: [mcmId, cardtraderId]
   Vibrant Paldea Mini Tin [Arboliva]:
     identifiers:

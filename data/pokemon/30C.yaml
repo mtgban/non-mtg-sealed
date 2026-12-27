@@ -31,6 +31,7 @@ products:
     identifiers:
       tcgplayerProductId: "726826"
       bazaarofmagicId: "9166178"
+      stompinggroundsId: "15915230757024"
   30th Celebration Binder Collection:
     identifiers:
       tcgplayerProductId: "704169"
@@ -51,6 +52,7 @@ products:
       bazaarofmagicId: "9166182"
       cardgamecornerId: "230829"
       stompinggroundsId: "15863027204256"
+      hobbiesvilleId: "9155844014218"
     proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   30th Celebration Booster Bundle Case:
     identifiers:
@@ -263,6 +265,7 @@ products:
     identifiers:
       tcgplayerProductId: "704147"
       bazaarofmagicId: "9166201"
+      stompinggroundsId: "15811953328288"
   30th Celebration Ultra-Premium Collection Case:
     identifiers:
       tcgplayerProductId: "709029"
@@ -295,10 +298,12 @@ products:
     identifiers:
       tcgplayerProductId: "722832"
       bazaarofmagicId: "9166184"
+      stompinggroundsId: "15812991844512"
     proposed: [bazaarofmagicId]
   30th Celebration ex Tin Case (International Version):
     identifiers:
       tcgplayerProductId: "709031"
+      thegamecapitalId: "10558358618370"
   30th Celebration ex Tin [Greninja ex] (International Version):
     identifiers:
       tcgplayerProductId: "704150"
@@ -314,6 +319,7 @@ products:
     identifiers:
       tcgplayerProductId: "704151"
       bazaarofmagicId: "9166831"
+      stompinggroundsId: "15915216797856"
   30th Celebration ex Tin [Set of 2] (Retail Version):
     identifiers:
       tcgplayerProductId: "718675"
@@ -340,6 +346,8 @@ products:
   Pokémon 30th Celebration Mini Tin 4-Pack (Sam's Club) [Motres,Toxel, Lapras, Pikachu]:
     identifiers:
       tcgplayerProductId: "735958"
+      mcmId: "929185"
+      cardtraderId: "427318"
   Pokémon 30th Celebration Mini Tin 4-Pack (Sam's Club) [Motres,Umbreon, Mewtwo, Pikachu]:
     identifiers:
       tcgplayerProductId: "739641"

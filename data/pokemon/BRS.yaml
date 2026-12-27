@@ -127,8 +127,6 @@ products:
   Brilliant Stars Sleeved Booster Pack Case:
     identifiers:
       tcgplayerProductId: "599964"
-      mcmId: "674720"
-    proposed: [mcmId]
   Glaceon / Leafeon VSTAR Special Collection [Set of 2]:
     identifiers:
       tcgplayerProductId: "257375"

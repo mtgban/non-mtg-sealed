@@ -29,8 +29,7 @@ products:
       tcgplayerProductId: "98635"
       mcmId: "287059"
       cardtraderId: "104813"
-      csiId: "324459"
-    proposed: [mcmId, cardtraderId, csiId]
+    proposed: [mcmId, cardtraderId]
   Next Destinies Booster Box:
     identifiers:
       tcgplayerProductId: "98539"

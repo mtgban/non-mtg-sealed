@@ -126,8 +126,6 @@ products:
   Vivid Voltage Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "653200"
-      mcmId: "674715"
-    proposed: [mcmId]
   Vivid Voltage Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "245143"

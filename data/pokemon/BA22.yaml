@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "265253"
       mcmId: "609470"
       cardtraderId: "350795"
+      stompinggroundsId: "7650030616736"
     proposed: [mcmId, cardtraderId]
   'Pokemon TCG: Battle Academy 2022 Case':
     identifiers:

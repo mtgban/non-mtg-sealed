@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "107609"
       mcmId: "286497"
       cardtraderId: "105186"
+      collectorstoreId: "15816801714344"
     proposed: [mcmId, cardtraderId]
   Base Set 2 Booster Box:
     identifiers:

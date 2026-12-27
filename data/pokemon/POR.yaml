@@ -128,8 +128,6 @@ products:
   Perfect Order Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "672411"
-      mcmId: "865395"
-    proposed: [mcmId]
   Perfect Order Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "672412"

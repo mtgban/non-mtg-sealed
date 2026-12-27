@@ -110,8 +110,6 @@ products:
   Fusion Strike Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "547703"
-      mcmId: "674719"
-    proposed: [mcmId]
   Fusion Strike Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "247656"

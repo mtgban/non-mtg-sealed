@@ -137,8 +137,6 @@ products:
   Temporal Forces Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "604248"
-      mcmId: "750405"
-    proposed: [mcmId]
   Temporal Forces Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "538787"

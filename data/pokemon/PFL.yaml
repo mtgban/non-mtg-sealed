@@ -123,8 +123,6 @@ products:
   Phantasmal Flames Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "655282"
-      mcmId: "846731"
-    proposed: [mcmId]
   Phantasmal Flames Sleeved Booster Case (48 ct):
     identifiers:
       tcgplayerProductId: "688345"

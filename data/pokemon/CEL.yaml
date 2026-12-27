@@ -17,6 +17,7 @@ products:
       tcgplayerProductId: "242809"
       mcmId: "570892"
       cardtraderId: "161195"
+      hobbiesvilleId: "6891296784406"
     proposed: [mcmId, cardtraderId]
   Celebrations Collection [Dragapult Prime]:
     identifiers:
@@ -119,6 +120,7 @@ products:
       tcgplayerProductId: "244726"
       mcmId: "570905"
       cardtraderId: "161201"
+      hobbiesvilleId: "6570478501910"
     proposed: [mcmId, cardtraderId]
   Celebrations Pikachu V-Union Collection Case:
     identifiers:
@@ -138,6 +140,7 @@ products:
       mcmId: "570906"
       cardtraderId: "161107"
       stompinggroundsId: "7391234457760"
+      hobbiesvilleId: "6570478469142"
     proposed: [mcmId, cardtraderId, stompinggroundsId]
   Celebrations Premium Playmat Collection [Pikachu V-UNION]:
     identifiers:

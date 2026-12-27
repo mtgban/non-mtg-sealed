@@ -39,6 +39,7 @@ products:
       tcgplayerProductId: "229278"
       mcmId: "544801"
       cardtraderId: "200813"
+      hobbiesvilleId: "5608016150550"
     proposed: [mcmId]
   Battle Styles Build & Battle Box Display:
     identifiers:
@@ -102,8 +103,6 @@ products:
   Battle Styles Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "680964"
-      mcmId: "674716"
-    proposed: [mcmId]
   Battle Styles Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "251879"

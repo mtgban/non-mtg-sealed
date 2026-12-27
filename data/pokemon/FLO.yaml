@@ -3,6 +3,7 @@ products:
   Flowing Fists 3-Pack Blister Case:
     identifiers:
       tcgplayerProductId: "735059"
+      pokemonplugId: "51044330995909"
   Flowing Fists 3-Pack Blister [Wimpod]:
     identifiers:
       tcgplayerProductId: "735058"
@@ -114,8 +115,6 @@ products:
   Flowing Fists Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "735057"
-      mcmId: "924656"
-    proposed: [mcmId]
   Flowing Fists Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "735047"
