@@ -97,12 +97,14 @@ products:
       mcmId: "860570"
       cardtraderId: "359479"
       magicmadhouseId: "568558"
+      collectorscacheId: "771853"
     proposed: [mcmId, cardtraderId]
   Ascended Heroes Mini Tin [Pikachu & Tepig]:
     identifiers:
       tcgplayerProductId: "668531"
       mcmId: "860568"
       cardtraderId: "359477"
+      collectorscacheId: "771852"
     proposed: [mcmId, cardtraderId]
   Ascended Heroes Mini Tin [Riolu & Darumaka]:
     identifiers:
@@ -110,6 +112,7 @@ products:
       mcmId: "860569"
       cardtraderId: "359478"
       magicmadhouseId: "568562"
+      collectorscacheId: "771854"
     proposed: [mcmId, cardtraderId]
   Ascended Heroes Mini Tin [Togepi & Totodile]:
     identifiers:
@@ -117,6 +120,7 @@ products:
       mcmId: "860572"
       cardtraderId: "359481"
       magicmadhouseId: "568561"
+      collectorscacheId: "771855"
     proposed: [mcmId, cardtraderId]
   Ascended Heroes Mini Tin [Zorua & Cramorant]:
     identifiers:
@@ -124,6 +128,7 @@ products:
       mcmId: "860571"
       cardtraderId: "359480"
       magicmadhouseId: "568563"
+      collectorscacheId: "771856"
     proposed: [mcmId, cardtraderId]
   Ascended Heroes Mini Tins 5-Pack:
     identifiers:

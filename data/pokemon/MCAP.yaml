@@ -1592,12 +1592,14 @@ products:
       mcmId: "878508"
       cardtraderId: "380328"
       bazaarofmagicId: "9161746"
+      collectorscacheId: "784180"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Lumiose City Mini Tin [Feraligatr & Budew]:
     identifiers:
       tcgplayerProductId: "685578"
       mcmId: "878509"
       cardtraderId: "380329"
+      collectorscacheId: "784181"
     proposed: [mcmId, cardtraderId]
   Lumiose City Mini Tin [Gallade & Goomy]:
     identifiers:
@@ -1605,12 +1607,14 @@ products:
       mcmId: "878510"
       cardtraderId: "380330"
       bazaarofmagicId: "9161748"
+      collectorscacheId: "784182"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Lumiose City Mini Tin [Meganium & Meowstic]:
     identifiers:
       tcgplayerProductId: "685576"
       mcmId: "878507"
       cardtraderId: "380327"
+      collectorscacheId: "784179"
     proposed: [mcmId, cardtraderId]
   Lumiose City Mini Tin [Salamence & Litleo]:
     identifiers:
@@ -1618,6 +1622,7 @@ products:
       mcmId: "878506"
       cardtraderId: "380326"
       bazaarofmagicId: "9161749"
+      collectorscacheId: "784178"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Lumiose City Mini Tin [Set of 5]:
     identifiers:

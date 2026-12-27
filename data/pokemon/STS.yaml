@@ -123,6 +123,7 @@ products:
       tcgplayerProductId: "120698"
       mcmId: "293303"
       cardtraderId: "105722"
+      untappedgamesId: "427313"
     proposed: [mcmId, cardtraderId]
   Steam Siege Theme Deck - "Ring of Lightning" [Hoopa]:
     identifiers:
