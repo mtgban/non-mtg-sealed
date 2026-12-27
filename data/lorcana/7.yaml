@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "607758"
       mcmId: "807385"
       cardtraderId: "319810"
+      csiId: "404467"
       scgId: "SLD-LOR-BBX-007-EN"
       bazaarofmagicId: "9128149"
       cardgamecornerId: "165119"
@@ -32,6 +33,7 @@ products:
       scgId: "SLD-LOR-BXS-007COLLECTORS-EN"
       gamenerdzId: "261618"
       bazaarofmagicId: "9128523"
+      stompinggroundsId: "14977287880864"
     proposed: [cardtraderId]
   'Disney Lorcana: Archazia''s Island Gift Box Case':
     identifiers:
@@ -45,6 +47,7 @@ products:
       miniaturemarketId: "109bba8f9608bf40529a4e30e3cbb68f"
       gamenerdzId: "261617"
       bazaarofmagicId: "9128157"
+      stompinggroundsId: "14977289486496"
     proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
   'Disney Lorcana: Archazia''s Island Illumineer''s Trove Case':
     identifiers:
@@ -89,4 +92,5 @@ products:
       mcmId: "807389"
       cardtraderId: "319812"
       bazaarofmagicId: "9128158"
+      hobbiesvilleId: "8390954057866"
     proposed: [mcmId, cardtraderId]

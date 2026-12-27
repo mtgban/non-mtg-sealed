@@ -8,6 +8,7 @@ products:
       miniaturemarketId: "019a79b8da107190a3c105389e11d87c"
       bazaarofmagicId: "9147816"
       cardgamecornerId: "215206"
+      atomicempireId: "384394"
     proposed: [mcmId, cardtraderId, miniaturemarketId]
   'Riftbound: Bulk Runes Case':
     identifiers:
@@ -70,6 +71,7 @@ products:
       tcgplayerProductId: "679041"
       mcmId: "871891"
       cardtraderId: "357555"
+      stompinggroundsId: "15614207033504"
     proposed: [mcmId, cardtraderId]
   Spiritforged - Sleeved Booster Pack:
     identifiers:

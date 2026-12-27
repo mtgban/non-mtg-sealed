@@ -7,6 +7,7 @@ products:
       scgId: "SLD-FAB-SAD-SAT-EN"
       miniaturemarketId: "019f6be0521a70ada39fafc8dfeff8b0"
       bazaarofmagicId: "9172122"
+      stompinggroundsId: "15852013224096"
     proposed: [scgId, miniaturemarketId]
   'Silver Age: Usurp the Shadow Throne Deck - Viserai Between Worlds':
     identifiers:

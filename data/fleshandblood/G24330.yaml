@@ -8,6 +8,7 @@ products:
       scgId: "SLD-FAB-BBX-MPG-EN"
       miniaturemarketId: "0a1c064b05ace5b278bdd777a887fb65"
       bazaarofmagicId: "9142002"
+      stompinggroundsId: "15141753585824"
     proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
   Mastery Pack Guardian Booster Box Case:
     identifiers:

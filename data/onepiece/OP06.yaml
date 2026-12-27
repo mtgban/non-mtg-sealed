@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "541542"
       mcmId: "752999"
       cardtraderId: "282831"
+      hobbiesvilleId: "7870520295562"
     proposed: [mcmId, cardtraderId]
   Double Pack Set Volume 3 Display:
     identifiers:
@@ -24,6 +25,7 @@ products:
       tcgplayerProductId: "515080"
       mcmId: "741105"
       cardtraderId: "272175"
+      csiId: "370503"
       gamenerdzId: "179980"
     proposed: [mcmId, cardtraderId]
   Wings of the Captain - Booster Box Case:

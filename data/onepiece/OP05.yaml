@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "498734"
       mcmId: "725745"
       cardtraderId: "256557"
+      csiId: "376229"
     proposed: [mcmId, cardtraderId]
   Awakening of the New Era - Booster Box Case:
     identifiers:

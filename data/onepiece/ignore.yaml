@@ -2230,6 +2230,34 @@
   id: "426710"
   name: Super Premium Collection vol.1
   reason: printing for another language or market
+- store: csiId
+  id: "379034"
+  name: filed under Premium Card Collection -ONE PIECE FILM RED Edition-
+  reason: loose cards, not a sealed product
+- store: csiId
+  id: "404796"
+  name: filed under Premium Card Collection -Uta-
+  reason: loose cards, not a sealed product
+- store: csiId
+  id: "404797"
+  name: filed under Premium Card Collection -Uta-
+  reason: loose cards, not a sealed product
+- store: csiId
+  id: "412484"
+  name: filed under One Piece Card Game Illustration Box Vol. 1
+  reason: loose cards, not a sealed product
+- store: csiId
+  id: "434753"
+  name: filed under One Piece Card Game Illustration Box Vol. 3
+  reason: loose cards, not a sealed product
+- store: csiId
+  id: "442735"
+  name: filed under One Piece Card Game Illustration Box Vol. 5
+  reason: loose cards, not a sealed product
+- store: csiId
+  id: "447359"
+  name: filed under One Piece Card Game Illustration Box Vol. 8
+  reason: loose cards, not a sealed product
 - store: gamenerdzId
   id: "351146"
   name: 'One Piece TCG: Official Card Sleeves V6 - Trafalgar Law (70ct) TCG+ Store Edition'
@@ -2258,3 +2286,91 @@
   id: "233244"
   name: One Piece Card Game TS-03 Tin Pack Set Vol.3 ENG - 1 Piece
   reason: one tin of the set of six, its design not stated
+- store: magicstrongholdId
+  id: "382588"
+  name: 'One Piece [SL-02]: Sound Loader Vol. 2'
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: hobbiesvilleId
+  id: "7504396255254"
+  name: One Piece Grand Ship Collection Moby Dick Model Kit
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "7579646754954"
+  name: One Piece Grand Ship Collection Red Force Model Kit
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "7625976021130"
+  name: One Piece Grand Ship Collection Oro Jackson Model Kit
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "7633181409418"
+  name: One Piece Grand Ship Collection - Nine Snake Pirates Ship
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "7633975935114"
+  name: One Piece Grand Ship Collection - Thousand Sunny Flying Mode
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "7634045239434"
+  name: One Piece Grand Ship Collection Ark Maxim Model Kit
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "7639607574666"
+  name: One Piece - Grand Ship Collection - Baratie
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "7639614324874"
+  name: 'One Piece - Grand Ship Collection #008 - Garp''s Ship'
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "7639621304458"
+  name: One Piece - Grand Ship Collection - Marine Ship
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "7641701220490"
+  name: One Piece Grand Ship Collection Spade Pirates' Ship Model Kit
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "7673833750666"
+  name: 'One Piece - Grand Ship Collection #013 - Big Mom''s Pirate Ship'
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "7673834569866"
+  name: 'One Piece - Grand Ship Collection #009 - Dragon''s Ship'
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "7673835421834"
+  name: 'One Piece - Grand Ship Collection #011 - Marshall D. Teach Pirate Ship'
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "7673837355146"
+  name: One Piece - Thousand Sunny Land of Wano Ver.
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "8079812493450"
+  name: One Piece Card Game - Sound Loader Vol 2 - Enel
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: hobbiesvilleId
+  id: "8257494646922"
+  name: One Piece - Chopper Robot 2 - Chopper Wing
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "8257495203978"
+  name: One Piece - Chopper Robot 3 - Chopper Submarine
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "8257498087562"
+  name: One Piece - Chopper Robot 5 - Chopper Crane
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "9043463536778"
+  name: 'A Netflix Series: One Piece Grand Ship Collection Going Merry Model Kit'
+  reason: 'accessory: model kit'
+- store: hobbiesvilleId
+  id: "16373912666250"
+  name: One Piece Anime Heroes - Crocodile
+  reason: 'accessory: figure'
+- store: hobbiesvilleId
+  id: "16373943468170"
+  name: One Piece Anime Heroes Gear 5 Monkey D. Luffy
+  reason: 'accessory: figure'

@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "543595"
       mcmId: "750525"
       cardtraderId: "283719"
+      hobbiesvilleId: "7831577755786"
     proposed: [mcmId, cardtraderId]
   'Ultra Deck: The Three Brothers Display':
     identifiers:

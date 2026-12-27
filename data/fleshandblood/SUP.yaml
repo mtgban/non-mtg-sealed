@@ -30,4 +30,5 @@ products:
       mcmId: "843974"
       cardtraderId: "341507"
       bazaarofmagicId: "9145536"
+      stompinggroundsId: "15191552622752"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]

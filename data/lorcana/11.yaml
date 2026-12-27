@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "664819"
       mcmId: "861848"
       cardtraderId: "360545"
+      csiId: "428874"
       scgId: "SLD-LOR-BBX-011-EN"
       bazaarofmagicId: "9149726"
       stompinggroundsId: "15287344365728"
@@ -40,6 +41,7 @@ products:
       scgId: "SLD-LOR-BXS-011-EN"
       bazaarofmagicId: "9149727"
       cardgamecornerId: "212215"
+      hobbiesvilleId: "8824863096970"
     proposed: [mcmId, cardtraderId]
   'Disney Lorcana: Winterspell Illumineer''s Trove':
     identifiers:

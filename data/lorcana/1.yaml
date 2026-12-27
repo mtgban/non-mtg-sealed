@@ -11,6 +11,7 @@ products:
       tcgplayerProductId: "485256"
       mcmId: "730469"
       cardtraderId: "258468"
+      csiId: "355514"
       scgId: "SLD-LOR-BBX-TFC-EN"
       stompinggroundsId: "8805134532768"
     proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]

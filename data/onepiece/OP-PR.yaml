@@ -325,8 +325,7 @@ products:
       tcgplayerProductId: "610116"
       mcmId: "820961"
       cardtraderId: "345856"
-      csiId: "412484"
-    proposed: [mcmId, cardtraderId, csiId]
+    proposed: [mcmId, cardtraderId]
   One Piece Card Game Illustration Box Vol. 10:
     identifiers:
       tcgplayerProductId: "733414"
@@ -349,21 +348,22 @@ products:
       tcgplayerProductId: "646591"
       mcmId: "841980"
       cardtraderId: "345859"
-      csiId: "434753"
-    proposed: [mcmId, cardtraderId, csiId]
+      csiId: "422124"
+    proposed: [mcmId, cardtraderId]
   One Piece Card Game Illustration Box Vol. 4:
     identifiers:
       tcgplayerProductId: "646592"
       mcmId: "841981"
       cardtraderId: "345860"
+      csiId: "422125"
     proposed: [mcmId, cardtraderId]
   One Piece Card Game Illustration Box Vol. 5:
     identifiers:
       tcgplayerProductId: "669241"
       mcmId: "866426"
       cardtraderId: "364833"
-      csiId: "442735"
-    proposed: [mcmId, cardtraderId, csiId]
+      csiId: "431214"
+    proposed: [mcmId, cardtraderId]
   One Piece Card Game Illustration Box Vol. 5 Case:
     identifiers:
       tcgplayerProductId: "672601"
@@ -372,6 +372,7 @@ products:
       tcgplayerProductId: "669242"
       mcmId: "866427"
       cardtraderId: "364834"
+      csiId: "431215"
     proposed: [mcmId, cardtraderId]
   One Piece Card Game Illustration Box Vol. 6 Case:
     identifiers:
@@ -392,8 +393,7 @@ products:
       tcgplayerProductId: "694722"
       mcmId: "897418"
       cardtraderId: "395090"
-      csiId: "447359"
-    proposed: [mcmId, cardtraderId, csiId]
+    proposed: [mcmId, cardtraderId]
   One Piece Card Game Illustration Box Vol. 8 Case:
     identifiers:
       tcgplayerProductId: "711512"
@@ -465,6 +465,7 @@ products:
     identifiers:
       tcgplayerProductId: "620280"
       cardtraderId: "376517"
+      hobbiesvilleId: "9417104326794"
     proposed: [cardtraderId]
   One Piece Tin Pack Set Vol. 1 Display Case:
     identifiers:
@@ -502,6 +503,7 @@ products:
   One Piece Tin Pack Set Vol. 2 [Set of 3]:
     identifiers:
       tcgplayerProductId: "669298"
+      stompinggroundsId: "15298406219936"
   Online Regional Participation Pack 2024 Vol. 1:
     identifiers:
       tcgplayerProductId: "539178"
@@ -546,6 +548,7 @@ products:
       tcgplayerProductId: "536278"
       mcmId: "750599"
       cardtraderId: "277390"
+      hobbiesvilleId: "7902736908426"
     proposed: [mcmId, cardtraderId]
   Premium Card Collection -Best Selection Vol. 1-:
     identifiers:
@@ -629,6 +632,8 @@ products:
       tcgplayerProductId: "538837"
       mcmId: "756232"
       cardtraderId: "266510"
+      csiId: "446069"
+      hobbiesvilleId: "7902733893770"
     proposed: [mcmId, cardtraderId]
   Premium Card Collection 25th Edition:
     identifiers:

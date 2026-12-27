@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "690384"
       mcmId: "888292"
       cardtraderId: "394860"
+      csiId: "439087"
       scgId: "SLD-LOR-BBX-013-EN"
       miniaturemarketId: "019e0885f592731a94cd05ca4f3ebd18"
       gamenerdzId: "355872"
@@ -34,6 +35,7 @@ products:
       scgId: "SLD-LOR-BUN-013-EN"
       gamenerdzId: "360384"
       bazaarofmagicId: "9161606"
+      hobbiesvilleId: "9095796293770"
     proposed: [mcmId, cardtraderId, csiId, scgId]
   'Disney Lorcana: Attack of the Vine! Illumineer''s Trove':
     identifiers:

@@ -6,6 +6,7 @@ products:
       mcmId: "732332"
       cardtraderId: "275345"
       csiId: "370502"
+      hobbiesvilleId: "7737940902026"
     proposed: [mcmId, cardtraderId, csiId]
   'Starter Deck 11: Uta Display':
     identifiers:

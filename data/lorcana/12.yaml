@@ -9,6 +9,8 @@ products:
       scgId: "SLD-LOR-STD-012-EN"
       miniaturemarketId: "019d6e98c08670d99cac914dda88dfcb"
       bazaarofmagicId: "9149971"
+      magicmadhouseId: "570987"
+      hobbiesvilleId: "8905091055754"
     proposed: [mcmId, cardtraderId, csiId, scgId]
   'Disney Lorcana: Wilds Unknown 2-Player Starter Set Display':
     identifiers:
@@ -24,6 +26,7 @@ products:
       tcgplayerProductId: "678165"
       mcmId: "882157"
       cardtraderId: "379251"
+      csiId: "434768"
       scgId: "SLD-LOR-BBX-012-EN"
       miniaturemarketId: "019ca0758e1d7238a4688590edc3f8e3"
       bazaarofmagicId: "9154992"

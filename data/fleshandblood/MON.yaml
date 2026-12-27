@@ -43,6 +43,7 @@ products:
       scgId: "SLD-FAB-BBX-MON-EN-UNL"
       bazaarofmagicId: "9065955"
       stompinggroundsId: "6995534610592"
+      hobbiesvilleId: "5611544543254"
     proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   Monarch Booster Pack [1st Edition]:
     identifiers:

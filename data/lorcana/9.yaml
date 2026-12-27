@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "645298"
       mcmId: "830057"
       cardtraderId: "332061"
+      csiId: "417614"
       scgId: "SLD-LOR-BBX-009-EN"
       stompinggroundsId: "15146311450784"
     proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
@@ -39,6 +40,7 @@ products:
       cardtraderId: "346033"
       scgId: "SLD-LOR-BXS-009-EN"
       gamenerdzId: "308111"
+      hobbiesvilleId: "8605717135498"
     proposed: [mcmId, cardtraderId]
   'Disney Lorcana: Fabled Illumineer''s Trove':
     identifiers:
@@ -72,6 +74,7 @@ products:
       cardtraderId: "346029"
       scgId: "SLD-LOR-INT-009-EN-AMBERSAPPHIRE"
       stompinggroundsId: "15146338255008"
+      magicstrongholdId: "415692"
     proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Disney Lorcana: Fabled Starter Deck (Emerald & Ruby)':
     identifiers:
@@ -80,6 +83,7 @@ products:
       cardtraderId: "346030"
       scgId: "SLD-LOR-INT-009-EN-EMERALDRUBY"
       stompinggroundsId: "15146333733024"
+      magicstrongholdId: "415695"
     proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
   'Disney Lorcana: Fabled Starter Deck Display':
     identifiers:

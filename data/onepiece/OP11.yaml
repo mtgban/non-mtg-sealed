@@ -32,6 +32,7 @@ products:
       tcgplayerProductId: "606561"
       mcmId: "829473"
       cardtraderId: "337054"
+      stompinggroundsId: "15097369526432"
     proposed: [mcmId, cardtraderId]
   Double Pack Set Volume 7 Display:
     identifiers:

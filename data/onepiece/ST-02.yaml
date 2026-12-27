@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "288226"
       mcmId: "692266"
       cardtraderId: "244399"
+      hobbiesvilleId: "7501539475478"
     proposed: [mcmId, cardtraderId]
   'Starter Deck 2: Worst Generation Display':
     identifiers:

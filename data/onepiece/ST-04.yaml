@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "288224"
       mcmId: "692259"
       cardtraderId: "244395"
+      hobbiesvilleId: "7501539409942"
     proposed: [mcmId, cardtraderId]
   'Starter Deck 4: Animal Kingdom Pirates Display':
     identifiers:

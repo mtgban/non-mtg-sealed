@@ -13,6 +13,7 @@ products:
       tcgplayerProductId: "516276"
       mcmId: "737343"
       cardtraderId: "262794"
+      csiId: "370724"
       scgId: "SLD-LOR-BBX-002-EN"
       bazaarofmagicId: "9096077"
     proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
