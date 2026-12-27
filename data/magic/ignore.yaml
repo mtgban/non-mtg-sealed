@@ -62,3 +62,51 @@
   id: "207282"
   name: MagicCon Las Vegas 2025 Black Lotus VIP Cap English
   reason: a cap, not a sealed product
+- store: cardgamecornerId
+  id: "211671"
+  name: The Lost Tavern pin, MagicCon Atlanta 2025
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: cardgamecornerId
+  id: "211672"
+  name: Fblthp pin, MagicCon Atlanta 2025
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: cardgamecornerId
+  id: "211673"
+  name: Logo pin, MagicCon Atlanta 2025
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: cardgamecornerId
+  id: "211674"
+  name: Black Lotus magnet, MagicCon Atlanta 2025
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: cardgamecornerId
+  id: "238126"
+  name: 'Secret Lair Drop Series: So Salty Set (MISPRINT)'
+  reason: a misprint copy, not the drop itself
+- store: stompinggroundsId
+  id: "7385010274464"
+  name: Kaladesh Draft Booster Box Display [JPN]
+  reason: printing for another language or market
+- store: stompinggroundsId
+  id: "7385011650720"
+  name: Kaladesh Draft Booster Box Display [KOR]
+  reason: printing for another language or market
+- store: stompinggroundsId
+  id: "7385014403232"
+  name: Kaladesh Draft Booster Box Display [RUS]
+  reason: printing for another language or market
+- store: stompinggroundsId
+  id: "8176099590304"
+  name: 'Ravnica: City of Guilds - Tournament Pack Display [POR]'
+  reason: printing for another language or market
+- store: magicmadhouseId
+  id: "361730"
+  name: 'Magic: The Gathering Interactive Encyclopedia (Windows)'
+  reason: a computer program, not a sealed product
+- store: magicstrongholdId
+  id: "109316"
+  name: Relic Tokens Lineage Collection Box
+  reason: 'accessory: tokens'
+- store: magicstrongholdId
+  id: "302448"
+  name: Relic Tokens Eternal Collection Box
+  reason: 'accessory: tokens'

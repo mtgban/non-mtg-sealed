@@ -58,6 +58,8 @@ products:
     proposed: [cardgamecornerId]
   Marvel Super Heroes Scene Box Set of 2:
     identifiers:
+      bazaarofmagicId: "9151852"
+      cardgamecornerId: "217444"
       stompinggroundsId: "15685876809888"
     proposed: [stompinggroundsId]
   Marvel Super Heroes Scene Box Villains Unleashed:
