@@ -1,5 +1,8 @@
 code: WOE
 products:
+  Magic The Gathering Starter Kit 2023:
+    identifiers:
+      magicstrongholdId: "318103"
   Wilds of Eldraine Bundle:
     identifiers:
       bazaarofmagicId: "9091491"

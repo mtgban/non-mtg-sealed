@@ -1,5 +1,8 @@
 code: SNC
 products:
+  2022 Arena Starter Kit:
+    identifiers:
+      magicstrongholdId: "272302"
   Streets of New Capenna 3-Booster Draft Pack:
     identifiers:
       bazaarofmagicId: "9090039"

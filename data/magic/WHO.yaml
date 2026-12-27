@@ -1,5 +1,8 @@
 code: WHO
 products:
+  Doctor Who Collector Booster Box:
+    identifiers:
+      hobbiesvilleId: "7719905820810"
   Doctor Who Commander Deck Blast From the Past:
     identifiers:
       bazaarofmagicId: "9091440"

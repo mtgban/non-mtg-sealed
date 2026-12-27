@@ -176,6 +176,9 @@ products:
   Secret Lair Drop Black is Magic Foil:
     identifiers:
       bazaarofmagicId: "9060962"
+  Secret Lair Drop Cats Are Better Than Dogs:
+    identifiers:
+      magicstrongholdId: "400774"
   Secret Lair Drop Crocodile Jackson's Monstrous Menagerie:
     identifiers:
       bazaarofmagicId: "9073483"
@@ -184,6 +187,7 @@ products:
   Secret Lair Drop Crocodile Jackson's Monstrous Menagerie Etched:
     identifiers:
       bazaarofmagicId: "9073482"
+      stompinggroundsId: "15050143334560"
   Secret Lair Drop Culture Shocks Bant:
     identifiers:
       bazaarofmagicId: "9065969"
@@ -196,6 +200,12 @@ products:
   Secret Lair Drop Culture Shocks Naya:
     identifiers:
       bazaarofmagicId: "9065970"
+  Secret Lair Drop Dogs Are Better Than Cats:
+    identifiers:
+      magicstrongholdId: "400777"
+  Secret Lair Drop Dogs Are Better Than Cats Rainbow Foil:
+    identifiers:
+      collectorstoreId: "15466719281320"
   Secret Lair Drop Dune Balance of Power:
     identifiers:
       bazaarofmagicId: "9176536"
@@ -412,6 +422,9 @@ products:
   Secret Lair Drop Secret Lair x FINAL FANTASY Weapons Japanese Rainbow Foil:
     identifiers:
       bazaarofmagicId: "9141764"
+  Secret Lair Drop Secret Lair x Fallout Vault Boy Rainbow Foil:
+    identifiers:
+      stompinggroundsId: "15119637741728"
   Secret Lair Drop Secret Lair x Fortnite Landmarks and Locations:
     identifiers:
       bazaarofmagicId: "9078923"
@@ -555,6 +568,9 @@ products:
   Secret Lair Drop Special Guest Matt Jukes:
     identifiers:
       bazaarofmagicId: "9078891"
+  Secret Lair Drop Special Guest Yoji Shinkawa English Foil:
+    identifiers:
+      stompinggroundsId: "15119793914016"
   Secret Lair Drop Special Guest Yuko Shimizu:
     identifiers:
       bazaarofmagicId: "9077142"
@@ -597,6 +613,7 @@ products:
       bazaarofmagicId: "9146979"
       cardgamecornerId: "211085"
       stompinggroundsId: "15259916894368"
+      hobbiesvilleId: "8806781911178"
     proposed: [stompinggroundsId]
   Secret Lair Drop The Last of Us Part II Foil:
     identifiers:
@@ -656,6 +673,7 @@ products:
       bazaarofmagicId: "9146982"
       cardgamecornerId: "211081"
       stompinggroundsId: "15259967586464"
+      hobbiesvilleId: "8806789578890"
     proposed: [stompinggroundsId]
   Secret Lair Drop Uncharted Foil:
     identifiers:

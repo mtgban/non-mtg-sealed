@@ -4,6 +4,7 @@ products:
     identifiers:
       bazaarofmagicId: "9055308"
       stompinggroundsId: "11600687759520"
+      magicstrongholdId: "231119"
     proposed: [stompinggroundsId]
   'Strixhaven: School of Mages Japanese Set Booster Box':
     identifiers:
@@ -16,18 +17,23 @@ products:
   'Strixhaven: School of Mages Prerelease Pack Lorehold':
     identifiers:
       bazaarofmagicId: "9055315"
+      hobbiesvilleId: "9179564736650"
   'Strixhaven: School of Mages Prerelease Pack Prismari':
     identifiers:
       bazaarofmagicId: "9055312"
+      hobbiesvilleId: "9179557331082"
   'Strixhaven: School of Mages Prerelease Pack Quandrix':
     identifiers:
       bazaarofmagicId: "9055316"
+      hobbiesvilleId: "9179552481418"
   'Strixhaven: School of Mages Prerelease Pack Silverquill':
     identifiers:
       bazaarofmagicId: "9055313"
+      hobbiesvilleId: "9179548024970"
   'Strixhaven: School of Mages Prerelease Pack Witherbloom':
     identifiers:
       bazaarofmagicId: "9055314"
+      hobbiesvilleId: "9173885419658"
   'Strixhaven: School of Mages Prerelease Packs Set of 5':
     identifiers:
       bazaarofmagicId: "9055317"
