@@ -11,6 +11,7 @@ products:
       tcgplayerProductId: "619111"
       mcmId: "909667"
       cardtraderId: "341517"
+      collectorstoreId: "9082876788904"
     proposed: [mcmId, cardtraderId]
   'Starter Deck 02: Wings of Advance - Gundam Assemble Starter Set Display':
     identifiers:

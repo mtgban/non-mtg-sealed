@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "594069"
       mcmId: "809496"
       cardtraderId: "323575"
+      csiId: "403118"
     proposed: [mcmId, cardtraderId]
   'Extra Booster: Anime 25th Collection Box Case':
     identifiers:

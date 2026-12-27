@@ -23,12 +23,14 @@ products:
       tcgplayerProductId: "650853"
       mcmId: "755371"
       cardtraderId: "296497"
+      collectorstoreId: "9201639063720"
     proposed: [mcmId]
   Romance Dawn - Booster Box Case (Wave 2 - White):
     identifiers:
       tcgplayerProductId: "450087"
       mcmId: "696228"
       cardtraderId: "296491"
+      collectorstoreId: "15816701477032"
     proposed: [mcmId, cardtraderId]
   Romance Dawn - Booster Pack:
     identifiers:
@@ -42,4 +44,5 @@ products:
       tcgplayerProductId: "531774"
       mcmId: "749903"
       cardtraderId: "296509"
+      collectorstoreId: "9524411334824"
     proposed: [mcmId, cardtraderId]

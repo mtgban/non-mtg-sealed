@@ -20,6 +20,7 @@ products:
       tcgplayerProductId: "628346"
       mcmId: "830647"
       cardtraderId: "339305"
+      csiId: "421251"
       bazaarofmagicId: "9143689"
       stompinggroundsId: "15135108694176"
     proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]

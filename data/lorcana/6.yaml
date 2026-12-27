@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "578093"
       mcmId: "787719"
       cardtraderId: "302010"
+      csiId: "397253"
       scgId: "SLD-LOR-BBX-006-EN"
       gamenerdzId: "246363"
       bazaarofmagicId: "9122494"
@@ -76,6 +77,7 @@ products:
       mcmId: "787723"
       cardtraderId: "302016"
       bazaarofmagicId: "9122503"
+      hobbiesvilleId: "8293892587658"
     proposed: [mcmId, cardtraderId]
   'Disney Lorcana: Stitch Collector''s Gift Set':
     identifiers:
@@ -85,4 +87,5 @@ products:
       scgId: "SLD-LOR-BXS-006COLLECTORS-EN"
       bazaarofmagicId: "9122511"
       cardgamecornerId: "154763"
+      hobbiesvilleId: "8293892227210"
     proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]

@@ -11,6 +11,7 @@ products:
       tcgplayerProductId: "619085"
       mcmId: "909666"
       cardtraderId: "341516"
+      collectorstoreId: "9082875543720"
     proposed: [mcmId, cardtraderId]
   'Starter Deck 01: Heroic Beginnings - Gundam Assemble Starter Set Display':
     identifiers:

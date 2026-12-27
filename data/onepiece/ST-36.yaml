@@ -7,6 +7,7 @@ products:
       cardtraderId: "400458"
       miniaturemarketId: "019cbf3ba52470a88308a1f68cf0ad58"
       bazaarofmagicId: "9150544"
+      stompinggroundsId: "15808595329184"
     proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   'Starter Deck 36: YELLOW Eustass"Captain"Kid Display':
     identifiers:

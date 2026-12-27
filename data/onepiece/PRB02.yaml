@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "628452"
       mcmId: "840415"
       cardtraderId: "351217"
+      csiId: "423849"
       gamenerdzId: "320540"
       cardgamecornerId: "178342"
     proposed: [mcmId, cardtraderId]

@@ -107,18 +107,6 @@
   name: Gift Collection 2023
   reason: the store's prices file it under "Gift Collection 2023" (set "OP-PR"), as they do csiId "375001", "375002", "375005"
 - store: csiId
-  id: "379034"
-  name: Premium Card Collection -ONE PIECE FILM RED Edition-
-  reason: the store's prices file it under "Premium Card Collection -ONE PIECE FILM RED Edition-" (set "OP-PR"), as they do csiId "445073"
-- store: csiId
-  id: "404796"
-  name: Premium Card Collection -Uta-
-  reason: the store's prices file it under "Premium Card Collection -Uta-" (set "OP-PR"), as they do csiId "404797"
-- store: csiId
-  id: "404797"
-  name: Premium Card Collection -Uta-
-  reason: the store's prices file it under "Premium Card Collection -Uta-" (set "OP-PR"), as they do csiId "404796"
-- store: csiId
   id: "408951"
   name: Premium Card Collection -Leader Collection-
   reason: the store's prices file it under "Premium Card Collection -Leader Collection-" (set "OP-PR"), as they do csiId "408954", "408957", "448337"

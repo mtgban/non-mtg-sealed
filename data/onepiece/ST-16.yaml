@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "545036"
       mcmId: "767017"
       cardtraderId: "296512"
+      csiId: "398862"
     proposed: [mcmId, cardtraderId]
   'Starter Deck 16: GREEN Uta Display':
     identifiers:

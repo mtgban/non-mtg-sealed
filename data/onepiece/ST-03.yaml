@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "288227"
       mcmId: "692263"
       cardtraderId: "244397"
+      hobbiesvilleId: "7501539377174"
     proposed: [mcmId, cardtraderId]
   'Starter Deck 3: The Seven Warlords of The Sea Display':
     identifiers:

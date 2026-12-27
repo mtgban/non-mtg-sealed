@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "502975"
       mcmId: "714446"
       cardtraderId: "249396"
+      hobbiesvilleId: "7641576439946"
     proposed: [mcmId, cardtraderId]
   'Starter Deck 8: Monkey.D.Luffy Display':
     identifiers:

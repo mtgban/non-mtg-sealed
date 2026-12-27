@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "409506"
       mcmId: "692261"
       cardtraderId: "244413"
+      hobbiesvilleId: "9433679462538"
     proposed: [mcmId, cardtraderId]
   'Super Pre-Release Starter Deck 1: Straw Hat Crew Display':
     identifiers:

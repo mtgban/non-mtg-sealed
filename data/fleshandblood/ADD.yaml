@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "576967"
       mcmId: "792875"
       cardtraderId: "305358"
+      stompinggroundsId: "14640480321696"
     proposed: [mcmId, cardtraderId]
   'Armory Deck: Dash Case':
     identifiers:

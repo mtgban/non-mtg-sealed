@@ -9,6 +9,7 @@ products:
       scgId: "SLD-LOR-STD-014-EN"
       miniaturemarketId: "019fdd01eac671ff8dbc9ffb7fa69126"
       bazaarofmagicId: "9171014"
+      hobbiesvilleId: "9386983850122"
     proposed: [mcmId, cardtraderId, csiId, scgId]
   'Disney Lorcana: Hyperia City 2-Player Starter Set Case':
     identifiers:

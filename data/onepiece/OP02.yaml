@@ -11,6 +11,7 @@ products:
       tcgplayerProductId: "455866"
       mcmId: "696241"
       cardtraderId: "244179"
+      csiId: "354693"
     proposed: [mcmId, cardtraderId]
   Paramount War - Booster Box Case:
     identifiers:

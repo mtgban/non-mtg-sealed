@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "561689"
       mcmId: "753275"
       cardtraderId: "299850"
+      hobbiesvilleId: "7908217946250"
     proposed: [mcmId, cardtraderId]
   Double Pack Set Volume 5 Display:
     identifiers:
@@ -23,6 +24,7 @@ products:
       tcgplayerProductId: "542504"
       mcmId: "753001"
       cardtraderId: "295737"
+      csiId: "381726"
       gamenerdzId: "243577"
       stompinggroundsId: "14564248060064"
     proposed: [mcmId, cardtraderId, stompinggroundsId]

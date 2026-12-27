@@ -7,6 +7,7 @@ products:
       cardtraderId: "210033"
       scgId: "SLD-FAB-BXS-DVR-EN"
       bazaarofmagicId: "9073422"
+      stompinggroundsId: "7501487374496"
     proposed: [mcmId, cardtraderId]
   'Classic Battles: Rhinar vs. Dorinthea Box Set Case':
     identifiers:
