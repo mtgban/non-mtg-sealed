@@ -10,6 +10,7 @@ products:
     identifiers:
       tcgplayerProductId: "652754"
       mcmId: "828303"
+      hobbiesvilleId: "8668612591754"
   2025 Mega-Pack Mega Pack:
     identifiers:
       tcgplayerProductId: "631994"
@@ -21,6 +22,7 @@ products:
       tcgplayerProductId: "631999"
       mcmId: "827581"
       cardtraderId: "336312"
+      hobbiesvilleId: "9045094760586"
     proposed: [mcmId, cardtraderId]
   2025 Mega-Pack Tin Case:
     identifiers:

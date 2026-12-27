@@ -1,39 +1,7 @@
 - store: mcmId
-  id: "230038"
-  name: Legend of Blue Eyes White Dragon Booster
-  reason: the datastore has one product per print run and the store one listing, not settled
-- store: mcmId
-  id: "230041"
-  name: Pharaoh's Servant Booster
-  reason: the datastore has one product per print run and the store one listing, not settled
-- store: mcmId
-  id: "230042"
-  name: Labyrinth of Nightmare Booster
-  reason: the datastore has one product per print run and the store one listing, not settled
-- store: mcmId
-  id: "230043"
-  name: Legacy of Darkness Booster
-  reason: the datastore has one product per print run and the store one listing, not settled
-- store: mcmId
-  id: "230046"
-  name: Dark Crisis Booster
-  reason: the datastore has one product per print run and the store one listing, not settled
-- store: mcmId
   id: "254334"
   name: 'Shadow of Infinity: Special Edition'
   reason: 'possible match "Shadow of Infinity: Special Edition Box" (set "SOI") or "Shadow of Infinity: Special Edition Box (EU)" (set "SOI"), not settled'
-- store: mcmId
-  id: "254472"
-  name: Pharaoh's Servant Booster Box
-  reason: the datastore has one product per print run and the store one listing, not settled
-- store: mcmId
-  id: "254473"
-  name: Labyrinth of Nightmare Booster Box
-  reason: the datastore has one product per print run and the store one listing, not settled
-- store: mcmId
-  id: "254474"
-  name: Legacy of Darkness Booster Box (24 Booster)
-  reason: possible match in the datastore, not settled
 - store: mcmId
   id: "254476"
   name: Magician's Force Booster Box
@@ -55,45 +23,13 @@
   name: 'Structure Deck: HERO Force'
   reason: TCGplayer does not list it yet
 - store: cardtraderId
-  id: "102392"
-  name: Legend of Blue Eyes White Dragon Booster
-  reason: the datastore has one product per print run and the store one listing, not settled
-- store: cardtraderId
-  id: "102428"
-  name: Pharaoh's Servant Booster
-  reason: the datastore has one product per print run and the store one listing, not settled
-- store: cardtraderId
-  id: "102429"
-  name: Pharaoh's Servant Booster Box
-  reason: the datastore has one product per print run and the store one listing, not settled
-- store: cardtraderId
-  id: "102430"
-  name: Labyrinth of Nightmare Booster
-  reason: the datastore has one product per print run and the store one listing, not settled
-- store: cardtraderId
-  id: "102431"
-  name: Labyrinth of Nightmare Booster Box
-  reason: the datastore has one product per print run and the store one listing, not settled
-- store: cardtraderId
   id: "102456"
   name: Magician's Force Booster Box
-  reason: the datastore has one product per print run and the store one listing, not settled
-- store: cardtraderId
-  id: "102457"
-  name: Dark Crisis Booster
   reason: the datastore has one product per print run and the store one listing, not settled
 - store: cardtraderId
   id: "102458"
   name: Dark Crisis Booster Box
   reason: the datastore has one product per print run and the store one listing, not settled
-- store: cardtraderId
-  id: "102487"
-  name: Legacy of Darkness Booster
-  reason: the datastore has one product per print run and the store one listing, not settled
-- store: cardtraderId
-  id: "102488"
-  name: Legacy of Darkness Booster Box
-  reason: possible match in the datastore, not settled
 - store: cardtraderId
   id: "103460"
   name: 'Shadow of Infinity: Special Edition'
