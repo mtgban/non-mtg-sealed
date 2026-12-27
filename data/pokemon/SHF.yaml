@@ -125,6 +125,7 @@ products:
       tcgplayerProductId: "230392"
       mcmId: "526070"
       cardtraderId: "151492"
+      hobbiesvilleId: "5608689270806"
     proposed: [mcmId, cardtraderId]
   Shining Fates V Tin Case:
     identifiers:

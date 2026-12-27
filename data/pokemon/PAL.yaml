@@ -20,6 +20,7 @@ products:
       tcgplayerProductId: "493975"
       mcmId: "703156"
       cardtraderId: "243552"
+      hobbiesvilleId: "7702623682698"
     proposed: [mcmId, cardtraderId]
   Paldea Evolved Booster Box Case:
     identifiers:
@@ -127,8 +128,6 @@ products:
   Paldea Evolved Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "609027"
-      mcmId: "703163"
-    proposed: [mcmId]
   Paldea Evolved Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "496927"

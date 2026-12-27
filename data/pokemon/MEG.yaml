@@ -131,6 +131,7 @@ products:
       tcgplayerProductId: "644359"
       mcmId: "834818"
       cardtraderId: "341949"
+      hobbiesvilleId: "8650676764810"
     proposed: [mcmId, cardtraderId]
   Mega Evolution Single Pack Blister [Drifloon]:
     identifiers:
@@ -153,8 +154,6 @@ products:
   Mega Evolution Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "650766"
-      mcmId: "834811"
-    proposed: [mcmId]
   Mega Evolution Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "644354"

@@ -38,6 +38,7 @@ products:
       tcgplayerProductId: "565629"
       mcmId: "784953"
       cardtraderId: "299928"
+      collectorstoreId: "15816663924904"
     proposed: [mcmId, cardtraderId]
   Surging Sparks Booster Bundle (Retail):
     identifiers:
@@ -105,6 +106,7 @@ products:
   Surging Sparks Pokemon Center Elite Trainer Box (Exclusive) Case:
     identifiers:
       tcgplayerProductId: "565633"
+      collectorstoreId: "15816682438824"
   Surging Sparks Premium Checklane Blister [Alakazam]:
     identifiers:
       tcgplayerProductId: "565638"
@@ -145,5 +147,3 @@ products:
   Surging Sparks Sleeved Booster Pack Case:
     identifiers:
       tcgplayerProductId: "593687"
-      mcmId: "784952"
-    proposed: [mcmId]

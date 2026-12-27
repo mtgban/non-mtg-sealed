@@ -56,6 +56,7 @@ products:
       tcgplayerProductId: "706959"
       mcmId: "895747"
       cardtraderId: "399557"
+      hobbiesvilleId: "9279310954634"
     proposed: [mcmId, cardtraderId]
   Ascended Heroes Mega Emboar ex Box:
     identifiers:
@@ -95,6 +96,7 @@ products:
       tcgplayerProductId: "668535"
       mcmId: "860570"
       cardtraderId: "359479"
+      magicmadhouseId: "568558"
     proposed: [mcmId, cardtraderId]
   Ascended Heroes Mini Tin [Pikachu & Tepig]:
     identifiers:
@@ -107,18 +109,21 @@ products:
       tcgplayerProductId: "668532"
       mcmId: "860569"
       cardtraderId: "359478"
+      magicmadhouseId: "568562"
     proposed: [mcmId, cardtraderId]
   Ascended Heroes Mini Tin [Togepi & Totodile]:
     identifiers:
       tcgplayerProductId: "668534"
       mcmId: "860572"
       cardtraderId: "359481"
+      magicmadhouseId: "568561"
     proposed: [mcmId, cardtraderId]
   Ascended Heroes Mini Tin [Zorua & Cramorant]:
     identifiers:
       tcgplayerProductId: "668533"
       mcmId: "860571"
       cardtraderId: "359480"
+      magicmadhouseId: "568563"
     proposed: [mcmId, cardtraderId]
   Ascended Heroes Mini Tins 5-Pack:
     identifiers:
@@ -156,15 +161,23 @@ products:
   'Mega Evolution: Ascended Heroes Collection - Erika (1-Tab)':
     identifiers:
       tcgplayerProductId: "709095"
+      cardtraderId: "374015"
   'Mega Evolution: Ascended Heroes Collection - Erika (3-Tab)':
     identifiers:
       tcgplayerProductId: "666906"
+      mcmId: "864105"
+      cardtraderId: "364655"
+      stompinggroundsId: "15314430886048"
   'Mega Evolution: Ascended Heroes Collection - Larry (1-Tab)':
     identifiers:
       tcgplayerProductId: "709097"
+      cardtraderId: "374016"
   'Mega Evolution: Ascended Heroes Collection - Larry (3-Tab)':
     identifiers:
       tcgplayerProductId: "666907"
+      mcmId: "860563"
+      cardtraderId: "359474"
+      stompinggroundsId: "15317609644192"
   'Mega Evolution: Ascended Heroes Collection [Set of 2]':
     identifiers:
       tcgplayerProductId: "691923"

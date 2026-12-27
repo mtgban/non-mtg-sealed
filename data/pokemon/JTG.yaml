@@ -22,6 +22,7 @@ products:
       tcgplayerProductId: "610931"
       mcmId: "805579"
       cardtraderId: "316516"
+      hobbiesvilleId: "9240553357450"
     proposed: [mcmId]
   Journey Together Booster Box Case:
     identifiers:
@@ -143,8 +144,6 @@ products:
   Journey Together Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "624925"
-      mcmId: "805583"
-    proposed: [mcmId]
   Journey Together Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "610934"

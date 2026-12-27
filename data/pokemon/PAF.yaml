@@ -12,6 +12,7 @@ products:
       tcgplayerProductId: "530704"
       mcmId: "794901"
       cardtraderId: "325742"
+      collectorstoreId: "9192696971432"
     proposed: [mcmId, cardtraderId]
   Paldean Fates Booster Bundle Display Case:
     identifiers:
@@ -50,18 +51,21 @@ products:
       tcgplayerProductId: "528063"
       mcmId: "745555"
       cardtraderId: "270294"
+      collectorstoreId: "15815450001576"
     proposed: [mcmId, cardtraderId]
   Paldean Fates International Tin [Great Tusk ex]:
     identifiers:
       tcgplayerProductId: "528060"
       mcmId: "750587"
       cardtraderId: "270296"
+      collectorstoreId: "15816646361256"
     proposed: [mcmId, cardtraderId]
   Paldean Fates International Tin [Iron Treads ex]:
     identifiers:
       tcgplayerProductId: "528059"
       mcmId: "750590"
       cardtraderId: "270298"
+      collectorstoreId: "15816645443752"
     proposed: [mcmId, cardtraderId]
   Paldean Fates International Tins [Set of 3]:
     identifiers:
@@ -144,6 +148,7 @@ products:
   Paldean Fates Tech Sticker Collection Case:
     identifiers:
       tcgplayerProductId: "654599"
+      mcmId: "756233"
   Paldean Fates Tech Sticker Collection [Fidough]:
     identifiers:
       tcgplayerProductId: "528043"

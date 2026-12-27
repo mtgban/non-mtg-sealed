@@ -134,13 +134,12 @@ products:
   Destined Rivals Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "628413"
-      mcmId: "818577"
-    proposed: [mcmId]
   Destined Rivals Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "624684"
       mcmId: "818573"
       cardtraderId: "326992"
+      hobbiesvilleId: "8568439668874"
     proposed: [mcmId, cardtraderId]
   Destined Rivals Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:

@@ -16,12 +16,14 @@ products:
       tcgplayerProductId: "475657"
       mcmId: "690320"
       cardtraderId: "322820"
+      magicmadhouseId: "463004"
     proposed: [mcmId, cardtraderId]
   '2022 World Championship Deck: Rikuto Ohashi (Ice Rider Palkia)':
     identifiers:
       tcgplayerProductId: "475658"
       mcmId: "690324"
       cardtraderId: "322816"
+      hobbiesvilleId: "7683107160202"
     proposed: [mcmId, cardtraderId]
   '2022 World Championship Deck: Sebastian Lashmet (Cheryl Again)':
     identifiers:
@@ -29,4 +31,5 @@ products:
       mcmId: "690327"
       cardtraderId: "322817"
       bazaarofmagicId: "9085775"
+      hobbiesvilleId: "7683107717258"
     proposed: [mcmId, cardtraderId]

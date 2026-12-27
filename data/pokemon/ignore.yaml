@@ -487,14 +487,6 @@
   name: Trainer's Challenge Box
   reason: product not listed by TCGplayer
 - store: mcmId
-  id: "287084"
-  name: 'HGSS Poster Pack: Ho-Oh Poster Pack'
-  reason: product not listed by TCGplayer
-- store: mcmId
-  id: "287085"
-  name: 'HGSS Poster Pack: Lugia Poster Pack'
-  reason: product not listed by TCGplayer
-- store: mcmId
   id: "287086"
   name: Platinum Poster Pack
   reason: product not listed by TCGplayer
@@ -2251,6 +2243,10 @@
   name: Unbroken Bonds Booster (6 Cards)
   reason: product not listed by TCGplayer
 - store: mcmId
+  id: "562407"
+  name: Team Up Booster (6 Cards)
+  reason: product not listed by TCGplayer
+- store: mcmId
   id: "562408"
   name: Lost Thunder Booster (6 Cards)
   reason: product not listed by TCGplayer
@@ -2441,6 +2437,10 @@
 - store: mcmId
   id: "563278"
   name: Call of Legends Sampling Pack (3 Cards)
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "563279"
+  name: Black & White Sampling Pack (3 Cards)
   reason: product not listed by TCGplayer
 - store: mcmId
   id: "563280"
@@ -3811,6 +3811,10 @@
   name: 'Chilling Reign: Pokémon Center Apology Blister'
   reason: product not listed by TCGplayer
 - store: mcmId
+  id: "585743"
+  name: 'Battle Styles: Golisopod Stage 1 Blister'
+  reason: second listing of a product that already holds another id of the store
+- store: mcmId
   id: "585871"
   name: 'Darkness Ablaze: Bonus Pack Blister'
   reason: product not listed by TCGplayer
@@ -4647,6 +4651,14 @@
   name: 'Pokémon GO: Squirtle 3-Pack Blister'
   reason: product not listed by TCGplayer
 - store: mcmId
+  id: "674700"
+  name: Lost Origin 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "674701"
+  name: Silver Tempest 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
+- store: mcmId
   id: "674712"
   name: Sword & Shield 24 Sleeved Booster Case
   reason: product not listed by TCGplayer
@@ -4659,8 +4671,32 @@
   name: Darkness Ablaze 24 Sleeved Booster Case
   reason: product not listed by TCGplayer
 - store: mcmId
+  id: "674715"
+  name: Vivid Voltage 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "674716"
+  name: Battle Styles 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "674717"
+  name: Chilling Reign 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
+- store: mcmId
   id: "674718"
   name: Evolving Skies 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "674719"
+  name: Fusion Strike 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "674720"
+  name: Brilliant Stars 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "674721"
+  name: Astral Radiance 24 Sleeved Booster Case
   reason: product not listed by TCGplayer
 - store: mcmId
   id: "675864"
@@ -4955,6 +4991,10 @@
   name: Scarlet & Violet Booster (6 Cards)
   reason: product not listed by TCGplayer
 - store: mcmId
+  id: "692094"
+  name: Scarlet & Violet 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
+- store: mcmId
   id: "692237"
   name: 'Lost Origin: 2-Pack Klappblister'
   reason: product not listed by TCGplayer
@@ -5055,6 +5095,10 @@
   name: Paldea Evolved Booster (6 Cards)
   reason: product not listed by TCGplayer
 - store: mcmId
+  id: "703163"
+  name: Paldea Evolved 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
+- store: mcmId
   id: "703166"
   name: Japan Post Stamp Box - Cramorant & Pikachu Promos
   reason: foreign product
@@ -5141,6 +5185,10 @@
 - store: mcmId
   id: "715770"
   name: Obsidian Flames Booster (6 Cards)
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "715780"
+  name: Obsidian Flames 24 Sleeved Booster Case
   reason: product not listed by TCGplayer
 - store: mcmId
   id: "716084"
@@ -5245,6 +5293,10 @@
 - store: mcmId
   id: "729183"
   name: Paradox Rift Booster (6 Cards)
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "729188"
+  name: Paradox Rift 24 Sleeved Booster Case
   reason: product not listed by TCGplayer
 - store: mcmId
   id: "732415"
@@ -5371,6 +5423,10 @@
   name: Temporal Forces Booster (6 Cards)
   reason: product not listed by TCGplayer
 - store: mcmId
+  id: "750405"
+  name: Temporal Forces 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
+- store: mcmId
   id: "751818"
   name: Pokémon Card Gym Promo Scarlet & Violet Vol. 5 Booster
   reason: foreign product
@@ -5430,6 +5486,10 @@
   id: "761216"
   name: Mask of Change Booster Box
   reason: foreign product
+- store: mcmId
+  id: "761233"
+  name: Twilight Masquerade 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
 - store: mcmId
   id: "761557"
   name: Shockwave! Tyranitar ex Constructed Standard Deck
@@ -5630,10 +5690,6 @@
   id: "769158"
   name: Night Wanderer Booster Box
   reason: foreign product
-- store: mcmId
-  id: "770954"
-  name: Shrouded Fable Booster Bundle Version 1
-  reason: product not listed by TCGplayer
 - store: mcmId
   id: "770956"
   name: Shrouded Fable Booster Bundle Pokémon Center Version
@@ -6177,6 +6233,10 @@
 - store: mcmId
   id: "784947"
   name: Surging Sparks Booster (6 Cards)
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "784952"
+  name: Surging Sparks 24 Sleeved Booster Case
   reason: product not listed by TCGplayer
 - store: mcmId
   id: "787547"
@@ -6739,6 +6799,10 @@
   name: Journey Together Booster (6 Cards)
   reason: product not listed by TCGplayer
 - store: mcmId
+  id: "805583"
+  name: Journey Together 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
+- store: mcmId
   id: "807418"
   name: Pokémon Card Gym Promo Scarlet & Violet Vol. 9 Booster
   reason: foreign product
@@ -6841,6 +6905,10 @@
 - store: mcmId
   id: "818571"
   name: Destined Rivals Booster (6 Cards)
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "818577"
+  name: Destined Rivals 24 Sleeved Booster Case
   reason: product not listed by TCGplayer
 - store: mcmId
   id: "819063"
@@ -7107,6 +7175,10 @@
   name: WCD 2023 Display
   reason: product not listed by TCGplayer
 - store: mcmId
+  id: "834811"
+  name: Mega Evolution 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
+- store: mcmId
   id: "836277"
   name: 'Black Bolt: Tech Sticker Collection Display'
   reason: product not listed by TCGplayer
@@ -7222,6 +7294,10 @@
   id: "845956"
   name: Inferno X Booster Box Case
   reason: foreign product
+- store: mcmId
+  id: "846731"
+  name: Phantasmal Flames 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
 - store: mcmId
   id: "846745"
   name: Phantasmal Flames Booster Box (18 Boosters)
@@ -7447,10 +7523,6 @@
   name: Mega Evolution ID/TH Booster
   reason: foreign product
 - store: mcmId
-  id: "860563"
-  name: 'Ascended Heroes: Larry''s Komala 2-Pack Blister'
-  reason: product not listed by TCGplayer
-- store: mcmId
   id: "860995"
   name: 'CSNC: Brave Stars Deck Building Gift Box'
   reason: foreign product
@@ -7595,10 +7667,6 @@
   name: Stellar Lightning Booster
   reason: foreign product
 - store: mcmId
-  id: "864105"
-  name: 'Ascended Heroes: Erika''s Tangela 2-Pack Blister'
-  reason: product not listed by TCGplayer
-- store: mcmId
   id: "864281"
   name: Mega Gallade ex Special Set
   reason: foreign product
@@ -7649,6 +7717,10 @@
 - store: mcmId
   id: "865391"
   name: Master Strategy Deck Building Set Miraidon ex
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "865395"
+  name: Perfect Order 24 Sleeved Booster Case
   reason: product not listed by TCGplayer
 - store: mcmId
   id: "866295"
@@ -7807,6 +7879,10 @@
   name: Void Blast Booster Box
   reason: foreign product
 - store: mcmId
+  id: "877280"
+  name: Chaos Rising 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
+- store: mcmId
   id: "877297"
   name: Vaporeon, Jolteon & Flareon VMAX Premium Collection Bundle
   reason: product not listed by TCGplayer
@@ -7898,6 +7974,10 @@
   id: "885521"
   name: 'CSV9C: Stellar Crystal Jumbo Booster Box'
   reason: foreign product
+- store: mcmId
+  id: "885527"
+  name: Pitch Black 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
 - store: mcmId
   id: "886891"
   name: 'CSVNC: Land of Kitakami Special Pack'
@@ -8379,6 +8459,10 @@
   name: 30th Celebration Charizard Collector’s Figure Box
   reason: foreign product
 - store: mcmId
+  id: "903942"
+  name: Delta Reign 24 Sleeved Booster Case
+  reason: product not listed by TCGplayer
+- store: mcmId
   id: "903947"
   name: Delta Reign Build & Battle Box Display
   reason: second listing of a product that already holds another id of the store
@@ -8617,6 +8701,10 @@
 - store: mcmId
   id: "924114"
   name: 'CSVH2C: Happy Set Lucario & Greninja & Zamazenta & Mabosstiff: Happy Set Lucario & Greninja & Zamazenta & Mabosstiff: Theme Deck'
+  reason: product not listed by TCGplayer
+- store: mcmId
+  id: "924656"
+  name: Flowing Fists 24 Sleeved Booster Case
   reason: product not listed by TCGplayer
 - store: mcmId
   id: "925798"
@@ -9485,14 +9573,6 @@
 - store: cardtraderId
   id: "104659"
   name: Trainer's Challenge Box
-  reason: product not listed by TCGplayer
-- store: cardtraderId
-  id: "104663"
-  name: 'HGSS Poster Pack: Ho-Oh Poster Pack'
-  reason: product not listed by TCGplayer
-- store: cardtraderId
-  id: "104666"
-  name: 'HGSS Poster Pack: Lugia Poster Pack'
   reason: product not listed by TCGplayer
 - store: cardtraderId
   id: "104669"
@@ -13907,10 +13987,6 @@
   name: Night Wanderer Booster Box
   reason: foreign product
 - store: cardtraderId
-  id: "287985"
-  name: Shrouded Fable Booster Bundle
-  reason: the tall store bundle; TCGplayer pictures the square one
-- store: cardtraderId
   id: "287999"
   name: 'Shrouded Fable: 9-Pocket Binder'
   reason: 'accessory: album'
@@ -17147,10 +17223,6 @@
   name: 'Shining Legends: Mewtwo Pin'
   reason: 'accessory: memorabilia'
 - store: cardtraderId
-  id: "359474"
-  name: 'Ascended Heroes: Larry''s Komala 2-Pack Blister'
-  reason: product not listed by TCGplayer
-- store: cardtraderId
   id: "359487"
   name: 'Ascended Heroes: Ultra Pro 9-Pocket Binder'
   reason: 'accessory: album'
@@ -17226,10 +17298,6 @@
   id: "363661"
   name: Armarouge Coin {Coin Collection Vol.6}
   reason: 'accessory: memorabilia'
-- store: cardtraderId
-  id: "364655"
-  name: 'Ascended Heroes: Erika''s Tangela 2-Pack Blister'
-  reason: product not listed by TCGplayer
 - store: cardtraderId
   id: "364676"
   name: Mega Gallade ex Special Set
@@ -17730,14 +17798,6 @@
   id: "373099"
   name: Shining Synergy GX Starter Deck {CSM2D}
   reason: foreign product
-- store: cardtraderId
-  id: "374015"
-  name: 'Ascended Heroes: Erika''s Tangela 2-Pack Blister {Pokémon Center}'
-  reason: product not listed by TCGplayer
-- store: cardtraderId
-  id: "374016"
-  name: 'Ascended Heroes: Larry''s Komala 2-Pack Blister {Pokémon Center}'
-  reason: product not listed by TCGplayer
 - store: cardtraderId
   id: "374082"
   name: EUIC 2026 "Mega Charizard X" Competitor Pin
@@ -19022,6 +19082,78 @@
   id: "427312"
   name: Black Bolt Jumbo Booster Box [CSV10.5C]
   reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427639"
+  name: Gem Pack Vol. 8 Booster {CBB8C}
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427640"
+  name: Gem Pack Vol. 8 Booster Box {CBB8C}
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427642"
+  name: 2027 Lunar New Year Gift Box
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427652"
+  name: 'CM1C: Mega Sky Streak Coin Set'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427654"
+  name: 'CM1C: Mega Sky Streak Mini Card Set {Bulbasaur & Shuckle & Celebi}'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427655"
+  name: 'CM1C: Mega Sky Streak | Mega Charizard Pendant Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427656"
+  name: 'CM1C: Mega Sky Streak | Mega Dragonite Pendant Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427657"
+  name: 'CM1C: Mega Sky Streak | Mega Gardevoir Pendant Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427658"
+  name: 'CM1C: Mega Sky Streak | Mega Lucario Pendant Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427663"
+  name: 'CMTC: Winning Partners Booster'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427664"
+  name: 'CMTC: Winning Partners Collectible Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427665"
+  name: 'CMTC: Winning Partners Battle Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427666"
+  name: 'CMTC: Winning Partners N''s Zoroark Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427667"
+  name: 'CMTC: Winning Partners Marnie''s Grimmsnarl Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427668"
+  name: 'CMTC: Winning Partners Iono''s Bellibolt Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427669"
+  name: 'CMTC: Winning Partners Steven''s Metagross Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: cardtraderId
+  id: "427670"
+  name: 'CMTC: Winning Partners Team Rocket''s Mewtwo Gift Box'
+  reason: foreign or Simplified Chinese printing; the datastore is English
+- store: csiId
+  id: "324459"
+  name: Mewtwo-EX - 54/99 (Classic Collection)
+  reason: loose cards, not a sealed product
 - store: bazaarofmagicId
   id: "9067849"
   name: 'Pokémon - Mini Portfolio: Sword & Shield - Brilliant Stars'
@@ -19102,3 +19234,95 @@
   id: "9168887"
   name: 'Pokémon: Mega Evolution - Delta Reign Premium Checklane Blister (set of 2)'
   reason: set of products TCGplayer does not list
+- store: paladincardsId
+  id: "9460429160707"
+  name: 2025 Upper Deck Fleer Ultra Superman Blaster Box
+  reason: trading cards of another line, not Pokemon
+- store: paladincardsId
+  id: "9617506369795"
+  name: 'OverPower CCG: Skybound – Ultimate Launch Bundle'
+  reason: another game
+- store: paladincardsId
+  id: "9617506697475"
+  name: 'OverPower CCG: Skybound – Power & Booster Bundle'
+  reason: another game
+- store: paladincardsId
+  id: "9617507549443"
+  name: 2026 Kakawow Gem Harry Potter 25th Anniversary Hobby Box
+  reason: trading cards of another line, not Pokemon
+- store: paladincardsId
+  id: "9662236360963"
+  name: 'UNION ARENA: Re:ZERO -Starting Life in Another World- Booster Box'
+  reason: another game
+- store: paladincardsId
+  id: "9806732099843"
+  name: 2026 Panini Donruss Football Blaster Box
+  reason: trading cards of another line, not Pokemon
+- store: paladincardsId
+  id: "9806736294147"
+  name: 2026 Panini Prizm WNBA Basketball Factory Sealed 6 Pack Blaster Box
+  reason: trading cards of another line, not Pokemon
+- store: paladincardsId
+  id: "9806741078275"
+  name: 2026 Upper Deck DC Platinum Blaster Box
+  reason: trading cards of another line, not Pokemon
+- store: paladincardsId
+  id: "9817623462147"
+  name: 'Shadowverse: Evolve – Academy Royale & Dusk of Calamity (BP21) Booster Box'
+  reason: another game
+- store: paladincardsId
+  id: "9817633063171"
+  name: 'hololive OFFICIAL CARD GAME: Diva Fever Booster Box (hBP07e)'
+  reason: another game
+- store: paladincardsId
+  id: "9872452550915"
+  name: 'Weiss Schwarz: Forbidden Door Booster Box'
+  reason: another game
+- store: paladincardsId
+  id: "9896183398659"
+  name: 'TOTYM Trading Card Game: Genesis Base Set – 1st Edition Ultimate Starter Bundle'
+  reason: another game
+- store: paladincardsId
+  id: "9923918627075"
+  name: 'Godzilla Card Game: Booster Set #1 – Booster Box'
+  reason: another game
+- store: paladincardsId
+  id: "9924172972291"
+  name: 'Godzilla Card Game: Battle Begins! Destoroyah Starter Deck'
+  reason: another game
+- store: paladincardsId
+  id: "9924197777667"
+  name: 'Godzilla Card Game: SD04 – Battle Begins! Destoroyah Blue Starter Deck'
+  reason: another game
+- store: paladincardsId
+  id: "9924235428099"
+  name: 'Godzilla Card Game: SD05 – Battle Begins! King Ghidorah Green Starter Deck'
+  reason: another game
+- store: magicmadhouseId
+  id: "472467"
+  name: Pokemon Johto League Champions Panini Staks Booster Pack
+  reason: stickers, not a card product
+- store: magicstrongholdId
+  id: "303505"
+  name: Ultra Pro Pokémon First Partner Accessories Bundle
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: magicstrongholdId
+  id: "334071"
+  name: Ultra Pro Pokémon Paldea First Partner Accessories Bundle
+  reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: hobbiesvilleId
+  id: "8674180399242"
+  name: Special Box Pokemon Center Hiroshima's Pikachu
+  reason: printing for another language or market
+- store: hobbiesvilleId
+  id: "8707708354698"
+  name: 'Pokemon "Collect 151: Gathering" Jumbo Booster Box'
+  reason: printing for another language or market
+- store: hobbiesvilleId
+  id: "8709434998922"
+  name: 'Pokémon TCG: Special Box Pokemon Center Fukuoka BOX'
+  reason: printing for another language or market
+- store: hobbiesvilleId
+  id: "9348118610058"
+  name: (Wave 2) Pokemon 30th Celebration Booster Bundle
+  reason: second listing of a product that already holds another id of the store

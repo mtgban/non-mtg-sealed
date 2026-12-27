@@ -109,8 +109,6 @@ products:
   Chilling Reign Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "657836"
-      mcmId: "674717"
-    proposed: [mcmId]
   Chilling Reign Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "242013"

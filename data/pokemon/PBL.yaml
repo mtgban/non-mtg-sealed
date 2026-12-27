@@ -3,6 +3,7 @@ products:
   Pitch Black 3-Pack Blister Case:
     identifiers:
       tcgplayerProductId: "693589"
+      pokemonplugId: "46198357360837"
   Pitch Black 3-Pack Blister [Binacle]:
     identifiers:
       tcgplayerProductId: "692938"
@@ -33,6 +34,7 @@ products:
       bazaarofmagicId: "9161609"
       cardgamecornerId: "224578"
       stompinggroundsId: "15749120688288"
+      hobbiesvilleId: "9014332981386"
     proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Pitch Black Booster Bundle Case:
     identifiers:
@@ -59,6 +61,7 @@ products:
       tcgplayerProductId: "693586"
       mcmId: "885541"
       cardtraderId: "389423"
+      collectorstoreId: "15911985316008"
   Pitch Black Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "692947"
@@ -127,8 +130,7 @@ products:
   Pitch Black Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "692956"
-      mcmId: "885527"
-    proposed: [mcmId]
+      paladincardsId: "9520844931331"
   Pitch Black Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "692957"

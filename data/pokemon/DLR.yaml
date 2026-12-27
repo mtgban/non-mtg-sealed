@@ -8,6 +8,7 @@ products:
       bazaarofmagicId: "9168875"
       cardgamecornerId: "232140"
       stompinggroundsId: "15911291191456"
+      hobbiesvilleId: "9268194672778"
     proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Delta Reign Booster Box:
     identifiers:
@@ -117,8 +118,6 @@ products:
   Delta Reign Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "712111"
-      mcmId: "903942"
-    proposed: [mcmId]
   Delta Reign Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "712112"

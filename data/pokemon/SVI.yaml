@@ -73,6 +73,7 @@ products:
       mcmId: "692101"
       cardtraderId: "237251"
       csiId: "357121"
+      collectorstoreId: "9338524008616"
     proposed: [mcmId, cardtraderId, csiId]
   Scarlet & Violet Elite Trainer Box [Miraidon]:
     identifiers:
@@ -80,6 +81,7 @@ products:
       mcmId: "692102"
       cardtraderId: "237248"
       csiId: "357122"
+      collectorstoreId: "9338562838696"
     proposed: [mcmId, cardtraderId, csiId]
   Scarlet & Violet Elite Trainer Boxes [Set of 2]:
     identifiers:
@@ -146,8 +148,6 @@ products:
   Scarlet & Violet Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "600076"
-      mcmId: "692094"
-    proposed: [mcmId]
   Scarlet & Violet Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "478273"

@@ -90,6 +90,7 @@ products:
       tcgplayerProductId: "649417"
       mcmId: "729187"
       cardtraderId: "317176"
+      hobbiesvilleId: "8559448195210"
   Paradox Rift Pokemon Center Elite Trainer Box (Exclusive) Case [Iron Valiant]:
     identifiers:
       tcgplayerProductId: "657210"
@@ -143,8 +144,6 @@ products:
   Paradox Rift Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "641808"
-      mcmId: "729188"
-    proposed: [mcmId]
   Paradox Rift Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "517210"

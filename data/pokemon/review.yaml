@@ -19,22 +19,6 @@
   name: 'V Powers Tins: Eevee V Tin'
   reason: possible match "V Powers Tin [Eevee V]" (set "MCAP") or "V Powers Tin [Eevee V] (International Version)" (set "MCAP"), not settled
 - store: mcmId
-  id: "562407"
-  name: Team Up Booster (6 Cards)
-  reason: possible match "Team Up - Mini Booster Pack" (set "SM9"), not settled
-- store: mcmId
-  id: "563279"
-  name: Black & White Sampling Pack (3 Cards)
-  reason: possible match "Black and White Preview Pack" (set "BLW"), not settled
-- store: mcmId
-  id: "574907"
-  name: Detective Pikachu Booster (2 Cards)
-  reason: possible match "Detective Pikachu Special Promo Booster Pack" (set "DEP"), not settled
-- store: mcmId
-  id: "585743"
-  name: 'Battle Styles: Golisopod Stage 1 Blister'
-  reason: possible match "Battle Styles Premium Checklane Blister [Golisopod]" (set "BST-2765"), which has mcmId "585733", not settled
-- store: mcmId
   id: "606320"
   name: 2021 Eevee Collector Chest
   reason: possible match "Eevee Pokemon Treasure Chest Tin" (set "MCAP"), not settled
@@ -59,33 +43,13 @@
   name: Costco Scarlet & Violet 5-Pack Mini Tins - Paldea Pals
   reason: possible match "Paldea Friends Mini Tins 5-Pack" (set "MCAP"), not settled
 - store: mcmId
-  id: "756233"
-  name: 'Paldean Fates: Tech Sticker Collection Display'
-  reason: possible match "Paldean Fates Tech Sticker Collection Case" (set "PAF"), not settled
-- store: mcmId
   id: "794913"
   name: '151: Costco 5-Pack Mini Tin Bundle'
   reason: possible match "Costco Pokemon Scarlet & Violet 151 Mini Tin 5-pack (Magneton)" (set "MCAP") or "Costco Pokemon Scarlet & Violet 151 Mini Tin 5-pack (Meowth)" (set "MCAP"), not settled
 - store: mcmId
-  id: "798929"
-  name: 'Prismatic Evolutions: Tech Sticker Collection Display'
-  reason: possible match "Prismatic Evolutions Tech Sticker Collection Case" (set "PRE"), not settled
-- store: mcmId
-  id: "810415"
-  name: Lillie Premium Tournament Collection Display
-  reason: possible match "Lillie Premium Tournament Collection Box Case" (set "MCAP"), not settled
-- store: mcmId
   id: "882851"
   name: Kanto Power Mini Tin Bundle
   reason: possible match "Kanto Power Mini Tins 5-Pack" (set "MCAP"), which has mcmId "579732", not settled
-- store: cardtraderId
-  id: "310246"
-  name: 'Prismatic Evolutions: Tech Sticker Collection Display'
-  reason: possible match "Prismatic Evolutions Tech Sticker Collection Case" (set "PRE"), not settled
-- store: cardtraderId
-  id: "321711"
-  name: Lillie Premium Tournament Collection Display
-  reason: possible match "Lillie Premium Tournament Collection Box Case" (set "MCAP"), not settled
 - store: csiId
   id: "324442"
   name: Pokemon Trading Card Game Classic
