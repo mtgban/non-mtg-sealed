@@ -27,4 +27,5 @@ products:
       mcmId: "804353"
       cardtraderId: "314935"
       bazaarofmagicId: "9138019"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8566956130442"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]

@@ -14,7 +14,8 @@ products:
       cardtraderId: "200368"
       scgId: "SLD-FAB-BBX-EVR-EN-1ST"
       bazaarofmagicId: "9068042"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      hobbiesvilleId: "6908259827734"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, hobbiesvilleId]
   Everfest Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "255920"

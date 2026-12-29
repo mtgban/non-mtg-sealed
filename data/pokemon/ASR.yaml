@@ -7,7 +7,8 @@ products:
     identifiers:
       tcgplayerProductId: "265524"
       mcmId: "611353"
-    proposed: [mcmId]
+      hobbiesvilleId: "7730949324938"
+    proposed: [mcmId, hobbiesvilleId]
   Astral Radiance 3 Pack Blister [Set of 2]:
     identifiers:
       tcgplayerProductId: "265546"

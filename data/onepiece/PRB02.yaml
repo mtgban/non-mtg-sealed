@@ -8,7 +8,8 @@ products:
       csiId: "423849"
       gamenerdzId: "320540"
       cardgamecornerId: "178342"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8456657862794"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Premium Booster Vol. 2 - Booster Box Case:
     identifiers:
       tcgplayerProductId: "628453"

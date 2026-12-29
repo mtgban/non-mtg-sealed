@@ -8,7 +8,8 @@ products:
       scgId: "SLD-FAB-BBX-SUP-EN"
       bazaarofmagicId: "9141008"
       stompinggroundsId: "15130949451936"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "8669713793162"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   Super Slam Booster Box Case:
     identifiers:
       tcgplayerProductId: "647443"

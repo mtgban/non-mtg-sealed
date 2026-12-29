@@ -7,4 +7,5 @@ products:
       stompinggroundsId: "15271679787168"
       collectorstoreId: "9329568776360"
       thegamecapitalId: "9303632806146"
-    proposed: [cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "8697180553354"
+    proposed: [cardgamecornerId, stompinggroundsId, hobbiesvilleId]

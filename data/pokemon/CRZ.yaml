@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "527562"
       mcmId: "800418"
       cardtraderId: "312742"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8297745088650"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Crown Zenith Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "609238"
@@ -201,7 +202,8 @@ products:
     identifiers:
       tcgplayerProductId: "516939"
       mcmId: "801883"
-    proposed: [mcmId]
+      hobbiesvilleId: "7789600473226"
+    proposed: [mcmId, hobbiesvilleId]
   Morpeko V-UNION Premium Treasures Collection Case:
     identifiers:
       tcgplayerProductId: "693210"

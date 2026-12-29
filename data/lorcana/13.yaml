@@ -11,7 +11,8 @@ products:
       gamenerdzId: "355872"
       bazaarofmagicId: "9161569"
       stompinggroundsId: "15749082153120"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "9033685991562"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   'Disney Lorcana: Attack of the Vine! Booster Box Case':
     identifiers:
       tcgplayerProductId: "690385"
@@ -46,7 +47,8 @@ products:
       gamenerdzId: "355875"
       bazaarofmagicId: "9161576"
       stompinggroundsId: "15749094047904"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "9033686155402"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   'Disney Lorcana: Attack of the Vine! Illumineer''s Trove Case':
     identifiers:
       tcgplayerProductId: "693924"
@@ -55,7 +57,8 @@ products:
       tcgplayerProductId: "690389"
       mcmId: "888296"
       cardtraderId: "394862"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9211816149130"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   'Disney Lorcana: Attack of the Vine! Prerelease Box Case':
     identifiers:
       tcgplayerProductId: "705926"

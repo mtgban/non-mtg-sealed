@@ -8,7 +8,8 @@ products:
       tcgplayerProductId: "451303"
       mcmId: "675892"
       cardtraderId: "224140"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7534090354826"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Photon Hypernova Booster Pack:
     identifiers:
       tcgplayerProductId: "451304"

@@ -6,7 +6,8 @@ products:
       mcmId: "818579"
       cardtraderId: "327013"
       stompinggroundsId: "15062555328672"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8575537512586"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Destined Rivals 3 Pack Blister [Set of 2]:
     identifiers:
       tcgplayerProductId: "635328"
@@ -16,7 +17,8 @@ products:
       tcgplayerProductId: "625684"
       mcmId: "818580"
       cardtraderId: "327012"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8575537021066"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Destined Rivals Booster Box:
     identifiers:
       tcgplayerProductId: "624679"
@@ -25,7 +27,8 @@ products:
       gamenerdzId: "303481"
       bazaarofmagicId: "9136061"
       stompinggroundsId: "15062571614368"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "8444623847562"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   Destined Rivals Booster Box Case:
     identifiers:
       tcgplayerProductId: "624678"
@@ -49,7 +52,8 @@ products:
       cardtraderId: "326988"
       gamenerdzId: "346015"
       bazaarofmagicId: "9134338"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      hobbiesvilleId: "9363527368842"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]
   Destined Rivals Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "649711"
@@ -59,7 +63,8 @@ products:
       mcmId: "818583"
       cardtraderId: "335550"
       gamenerdzId: "307680"
-    proposed: [mcmId]
+      hobbiesvilleId: "8563881574538"
+    proposed: [mcmId, hobbiesvilleId]
   Destined Rivals Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "634383"
@@ -130,7 +135,8 @@ products:
       tcgplayerProductId: "633106"
       mcmId: "826143"
       cardtraderId: "327015"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8578618359946"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Destined Rivals Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "628413"

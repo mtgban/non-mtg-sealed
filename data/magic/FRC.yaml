@@ -4,4 +4,5 @@ products:
     identifiers:
       bazaarofmagicId: "9159015"
       cardgamecornerId: "221673"
-    proposed: [cardgamecornerId]
+      hobbiesvilleId: "9051843756170"
+    proposed: [cardgamecornerId, hobbiesvilleId]

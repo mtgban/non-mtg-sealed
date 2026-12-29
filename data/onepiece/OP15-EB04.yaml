@@ -20,7 +20,8 @@ products:
       csiId: "427022"
       gamenerdzId: "345577"
       bazaarofmagicId: "9155878"
-    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
+      hobbiesvilleId: "8678493552778"
+    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId, hobbiesvilleId]
   Adventure on Kami's Island Booster Box Case:
     identifiers:
       tcgplayerProductId: "682058"
@@ -42,7 +43,8 @@ products:
       gamenerdzId: "346016"
       bazaarofmagicId: "9150537"
       stompinggroundsId: "15636059160736"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8686528757898"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Double Pack Set Vol. 10 Display:
     identifiers:
       tcgplayerProductId: "682790"

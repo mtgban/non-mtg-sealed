@@ -8,4 +8,5 @@ products:
       scgId: "SLD-LOR-BXS-013QUEST-EN"
       miniaturemarketId: "019fd36d38707387bb3e527d86962f28"
       bazaarofmagicId: "9161605"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
+      hobbiesvilleId: "9095800553610"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId, hobbiesvilleId]

@@ -13,7 +13,8 @@ products:
       cardgamecornerId: "220997"
       stompinggroundsId: "15840032161952"
       magicmadhouseId: "586857"
-    proposed: [mcmId, stompinggroundsId]
+      hobbiesvilleId: "9060962271370"
+    proposed: [mcmId, stompinggroundsId, hobbiesvilleId]
   Magnificent Monsters Display:
     identifiers:
       tcgplayerProductId: "694826"

@@ -18,7 +18,8 @@ products:
       tcgplayerProductId: "557354"
       mcmId: "776325"
       cardtraderId: "292090"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8176602710154"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Stellar Crown Booster Box Case:
     identifiers:
       tcgplayerProductId: "557365"
@@ -54,7 +55,8 @@ products:
       mcmId: "776335"
       cardtraderId: "292098"
       stompinggroundsId: "14123776540832"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8304747184266"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Stellar Crown Build & Battle Box [Set of 10]:
     identifiers:
       tcgplayerProductId: "557366"
@@ -126,7 +128,8 @@ products:
       tcgplayerProductId: "557352"
       mcmId: "776322"
       cardtraderId: "292093"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8223002263690"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Stellar Crown Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "557361"

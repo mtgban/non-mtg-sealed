@@ -15,7 +15,8 @@ products:
       mcmId: "719695"
       cardtraderId: "258621"
       stompinggroundsId: "9973522989216"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "7734886301834"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   151 Booster Bundle Bulk Case:
     identifiers:
       tcgplayerProductId: "530105"
@@ -167,7 +168,8 @@ products:
       mcmId: "719698"
       cardtraderId: "258646"
       stompinggroundsId: "9973719793824"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "7734896984202"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   151 Ultra-Premium Collection Case:
     identifiers:
       tcgplayerProductId: "515970"
@@ -190,7 +192,8 @@ products:
       cardtraderId: "315107"
       gamenerdzId: "256284"
       stompinggroundsId: "14966959505568"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8359509753994"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Blooming Waters Premium Collection Case:
     identifiers:
       tcgplayerProductId: "737883"

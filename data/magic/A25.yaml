@@ -3,6 +3,8 @@ products:
   Masters 25 Booster Box:
     identifiers:
       bazaarofmagicId: "9030942"
+      hobbiesvilleId: "9179808563338"
+    proposed: [hobbiesvilleId]
   Masters 25 Booster Pack:
     identifiers:
       bazaarofmagicId: "9030941"

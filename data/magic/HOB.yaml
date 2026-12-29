@@ -5,12 +5,14 @@ products:
       bazaarofmagicId: "9159020"
       cardgamecornerId: "220325"
       stompinggroundsId: "15769463619744"
-    proposed: [cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "9051413020810"
+    proposed: [cardgamecornerId, stompinggroundsId, hobbiesvilleId]
   The Hobbit Collector Booster Box:
     identifiers:
       bazaarofmagicId: "9159022"
       cardgamecornerId: "220328"
-    proposed: [cardgamecornerId]
+      hobbiesvilleId: "9400495636618"
+    proposed: [cardgamecornerId, hobbiesvilleId]
   The Hobbit Collector Booster Pack:
     identifiers:
       bazaarofmagicId: "9159021"
@@ -19,19 +21,22 @@ products:
       bazaarofmagicId: "9159023"
       cardgamecornerId: "220323"
       stompinggroundsId: "15769465159840"
-    proposed: [cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "9048333746314"
+    proposed: [cardgamecornerId, stompinggroundsId, hobbiesvilleId]
   The Hobbit Gift Bundle:
     identifiers:
       bazaarofmagicId: "9159024"
       cardgamecornerId: "220327"
       stompinggroundsId: "15769472499872"
-    proposed: [cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "9202326798474"
+    proposed: [cardgamecornerId, stompinggroundsId, hobbiesvilleId]
   The Hobbit Play Booster Box:
     identifiers:
       bazaarofmagicId: "9159026"
       cardgamecornerId: "220326"
       stompinggroundsId: "15769456083104"
-    proposed: [cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "9048332042378"
+    proposed: [cardgamecornerId, stompinggroundsId, hobbiesvilleId]
   The Hobbit Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9159025"
@@ -43,7 +48,8 @@ products:
       bazaarofmagicId: "9159028"
       cardgamecornerId: "220324"
       stompinggroundsId: "15769467420832"
-    proposed: [stompinggroundsId]
+      hobbiesvilleId: "9057115996298"
+    proposed: [stompinggroundsId, hobbiesvilleId]
   The Hobbit Scene Box Treasures of Smaug:
     identifiers:
       bazaarofmagicId: "9159030"

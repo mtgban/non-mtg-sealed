@@ -6,7 +6,8 @@ products:
       mcmId: "806211"
       cardtraderId: "162306"
       scgId: "SLD-FAB-INT-TOABLITZ-EN-DISPLAY"
-    proposed: [scgId]
+      hobbiesvilleId: "6572192464918"
+    proposed: [scgId, hobbiesvilleId]
   Tales of Aria Blitz Deck Display Case:
     identifiers:
       tcgplayerProductId: "245211"
@@ -15,7 +16,8 @@ products:
       tcgplayerProductId: "245214"
       mcmId: "680865"
       bazaarofmagicId: "9110716"
-    proposed: [bazaarofmagicId]
+      hobbiesvilleId: "6572206981142"
+    proposed: [bazaarofmagicId, hobbiesvilleId]
   Tales of Aria Booster Box Case [1st Edition]:
     identifiers:
       tcgplayerProductId: "245202"
@@ -54,7 +56,8 @@ products:
       mcmId: "605079"
       cardtraderId: "216225"
       scgId: "SLD-FAB-PCK-TOA-EN-1ST"
-    proposed: [mcmId, cardtraderId, scgId]
+      hobbiesvilleId: "7731132825738"
+    proposed: [mcmId, cardtraderId, scgId, hobbiesvilleId]
   Tales of Aria Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "253571"

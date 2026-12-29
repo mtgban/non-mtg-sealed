@@ -12,6 +12,10 @@ products:
   'Innistrad: Midnight Hunt Draft Booster Pack':
     identifiers:
       bazaarofmagicId: "9063069"
+  'Innistrad: Midnight Hunt Prerelease Pack':
+    identifiers:
+      hobbiesvilleId: "6908414787606"
+    proposed: [hobbiesvilleId]
   'Innistrad: Midnight Hunt Set Booster Box':
     identifiers:
       bazaarofmagicId: "9063079"

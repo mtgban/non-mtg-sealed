@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "588110"
       mcmId: "791274"
       cardtraderId: "314381"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8315376107658"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Blue-Eyes White Destiny Structure Deck Display:
     identifiers:
       tcgplayerProductId: "588104"

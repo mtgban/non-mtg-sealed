@@ -11,4 +11,5 @@ products:
       tcgplayerProductId: "98383"
       mcmId: "282502"
       cardtraderId: "104039"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7730947326090"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]

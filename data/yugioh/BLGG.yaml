@@ -6,7 +6,8 @@ products:
       mcmId: "880079"
       cardtraderId: "380907"
       cardgamecornerId: "216385"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8882637799562"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   'Battles of Legend: Glorious Gallery Booster Pack [1st Edition]':
     identifiers:
       tcgplayerProductId: "678648"

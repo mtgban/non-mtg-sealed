@@ -7,7 +7,8 @@ products:
       cardtraderId: "394811"
       csiId: "428780"
       cardgamecornerId: "220373"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8695150608522"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   'Starter Deck EX: Luffy & Ace Bonus Pack':
     identifiers:
       tcgplayerProductId: "692140"

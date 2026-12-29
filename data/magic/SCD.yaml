@@ -6,6 +6,8 @@ products:
   Starter Commander Deck Draconic Destruction:
     identifiers:
       bazaarofmagicId: "9081742"
+      hobbiesvilleId: "8901565513866"
+    proposed: [hobbiesvilleId]
   Starter Commander Deck First Flight:
     identifiers:
       bazaarofmagicId: "9081739"

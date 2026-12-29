@@ -11,7 +11,8 @@ products:
       tcgplayerProductId: "529789"
       mcmId: "748060"
       cardtraderId: "277272"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7755797463178"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   'Battles of Legend: Chapter 1 Box Display':
     identifiers:
       tcgplayerProductId: "529790"

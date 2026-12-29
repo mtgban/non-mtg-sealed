@@ -11,6 +11,8 @@ products:
   Shining Victories - Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "116036"
+      hobbiesvilleId: "6565458247702"
+    proposed: [hobbiesvilleId]
   Shining Victories - Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "215258"

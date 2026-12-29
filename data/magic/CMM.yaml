@@ -10,6 +10,8 @@ products:
   Commander Masters Commander Deck Enduring Enchantments:
     identifiers:
       bazaarofmagicId: "9088436"
+      hobbiesvilleId: "7748894589066"
+    proposed: [hobbiesvilleId]
   Commander Masters Commander Deck Planeswalker Party:
     identifiers:
       bazaarofmagicId: "9088437"

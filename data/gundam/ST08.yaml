@@ -6,7 +6,8 @@ products:
       mcmId: "908756"
       cardtraderId: "364767"
       bazaarofmagicId: "9150521"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      hobbiesvilleId: "8629196488842"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]
   'Starter Deck 08: Flash of Radiance Display':
     identifiers:
       tcgplayerProductId: "662119"

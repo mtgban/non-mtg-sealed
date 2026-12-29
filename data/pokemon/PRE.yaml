@@ -24,7 +24,8 @@ products:
       gamenerdzId: "303661"
       bazaarofmagicId: "9124918"
       stompinggroundsId: "14966975660192"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "8339943227530"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   Prismatic Evolutions Accessory Pouch Special Collection Case:
     identifiers:
       tcgplayerProductId: "629828"
@@ -42,7 +43,8 @@ products:
       cardtraderId: "310225"
       bazaarofmagicId: "9124914"
       stompinggroundsId: "14955155914912"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "8339921240202"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   Prismatic Evolutions Booster Bundle + Surprise Box Bundle (Sam's Club):
     identifiers:
       tcgplayerProductId: "678555"
@@ -168,7 +170,8 @@ products:
       gamenerdzId: "252666"
       bazaarofmagicId: "9124920"
       stompinggroundsId: "14909051207840"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "8339927826570"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   Prismatic Evolutions Poster Collection Case:
     identifiers:
       tcgplayerProductId: "598486"
@@ -194,7 +197,8 @@ products:
       csiId: "410036"
       bazaarofmagicId: "9136620"
       stompinggroundsId: "15062544122016"
-    proposed: [mcmId, cardtraderId, csiId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "8473229590666"
+    proposed: [mcmId, cardtraderId, csiId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   Prismatic Evolutions Super-Premium Collection Case:
     identifiers:
       tcgplayerProductId: "638058"
@@ -219,13 +223,15 @@ products:
       tcgplayerProductId: "593451"
       mcmId: "798927"
       cardtraderId: "310245"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8340063715466"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Prismatic Evolutions Tech Sticker Collection [Leafeon]:
     identifiers:
       tcgplayerProductId: "593453"
       mcmId: "798926"
       cardtraderId: "310244"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8340069187722"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Prismatic Evolutions Tech Sticker Collection [Set of 3]:
     identifiers:
       tcgplayerProductId: "598490"
@@ -236,4 +242,5 @@ products:
       tcgplayerProductId: "593450"
       mcmId: "798928"
       cardtraderId: "310243"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8340068630666"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]

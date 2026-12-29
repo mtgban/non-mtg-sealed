@@ -42,7 +42,8 @@ products:
       cardtraderId: "341937"
       gamenerdzId: "330968"
       bazaarofmagicId: "9142006"
-    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
+      hobbiesvilleId: "9006180794506"
+    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId, hobbiesvilleId]
   Mega Evolution Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "657875"
@@ -86,7 +87,8 @@ products:
       mcmId: "834827"
       cardtraderId: "341934"
       stompinggroundsId: "15135081169056"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8665287491722"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Mega Evolution Enhanced Booster Case:
     identifiers:
       tcgplayerProductId: "646173"

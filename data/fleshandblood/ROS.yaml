@@ -8,7 +8,8 @@ products:
       scgId: "SLD-FAB-INT-ROSBLITZ-EN-COLLECTION"
       bazaarofmagicId: "9121377"
       stompinggroundsId: "14205297918112"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8298318626954"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Rosetta Booster Box:
     identifiers:
       tcgplayerProductId: "555706"

@@ -56,7 +56,8 @@ products:
       tcgplayerProductId: "210562"
       mcmId: "453278"
       cardtraderId: "109187"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "4355556442134"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Rebel Clash Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "265316"

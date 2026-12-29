@@ -5,13 +5,15 @@ products:
       tcgplayerProductId: "513433"
       mcmId: "728733"
       cardtraderId: "258579"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7774019387530"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paradox Rift 3 Pack Blister [Cetitan]:
     identifiers:
       tcgplayerProductId: "513434"
       mcmId: "728732"
       cardtraderId: "258581"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7774019780746"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paradox Rift 3 Pack Blister [Set of 2]:
     identifiers:
       tcgplayerProductId: "513437"
@@ -21,7 +23,8 @@ products:
       mcmId: "728718"
       cardtraderId: "258248"
       gamenerdzId: "161676"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7745952907402"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paradox Rift Booster Box Case:
     identifiers:
       tcgplayerProductId: "512828"
@@ -38,7 +41,8 @@ products:
       tcgplayerProductId: "512822"
       mcmId: "728716"
       cardtraderId: "258249"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9363550994570"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paradox Rift Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "512831"
@@ -47,7 +51,8 @@ products:
       tcgplayerProductId: "514068"
       mcmId: "728724"
       cardtraderId: "258582"
-    proposed: [mcmId]
+      hobbiesvilleId: "7829620457610"
+    proposed: [mcmId, hobbiesvilleId]
   Paradox Rift Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "514069"
@@ -133,14 +138,16 @@ products:
       mcmId: "728734"
       cardtraderId: "258576"
       bazaarofmagicId: "9096171"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7796888273034"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paradox Rift Single Pack Blister [Sinistea]:
     identifiers:
       tcgplayerProductId: "514223"
       mcmId: "728735"
       cardtraderId: "258578"
       stompinggroundsId: "11046418284704"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "7796887879818"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Paradox Rift Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "641808"
@@ -149,7 +156,8 @@ products:
       tcgplayerProductId: "517210"
       mcmId: "728743"
       cardtraderId: "258619"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7796873035914"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paradox Rift Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "526674"

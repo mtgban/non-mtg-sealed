@@ -21,7 +21,8 @@ products:
       scgId: "SLD-RIFT-BBX-SFD-EN"
       miniaturemarketId: "019a79b894fc730385b8cab0ccd7d8ef"
       bazaarofmagicId: "9143888"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
+      hobbiesvilleId: "8644766302346"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId, hobbiesvilleId]
   Spiritforged - Booster Display Case:
     identifiers:
       tcgplayerProductId: "661937"
@@ -53,7 +54,8 @@ products:
       mcmId: "861000"
       cardtraderId: "346726"
       scgId: "SLD-RIFT-INT-SFD-EN-RUMBLE"
-    proposed: [mcmId, cardtraderId, scgId]
+      hobbiesvilleId: "8742913573002"
+    proposed: [mcmId, cardtraderId, scgId, hobbiesvilleId]
   Spiritforged - Champion Deck (Rumble) Display:
     identifiers:
       tcgplayerProductId: "661948"

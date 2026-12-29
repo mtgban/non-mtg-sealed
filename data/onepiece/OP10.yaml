@@ -16,7 +16,8 @@ products:
       gamenerdzId: "262619"
       bazaarofmagicId: "9132862"
       stompinggroundsId: "14997481947296"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "8100953882762"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   Royal Blood Booster Box Case:
     identifiers:
       tcgplayerProductId: "586673"

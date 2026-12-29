@@ -7,7 +7,8 @@ products:
       cardtraderId: "364842"
       gamenerdzId: "335026"
       bazaarofmagicId: "9150526"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      hobbiesvilleId: "8551785103498"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]
   Double Pack Set Vol. 9 Display:
     identifiers:
       tcgplayerProductId: "666579"

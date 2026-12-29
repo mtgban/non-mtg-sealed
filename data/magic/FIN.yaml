@@ -8,6 +8,10 @@ products:
       bazaarofmagicId: "9145763"
       stompinggroundsId: "15241305850016"
     proposed: [stompinggroundsId]
+  Final Fantasy Collector Booster Box:
+    identifiers:
+      hobbiesvilleId: "8460715589770"
+    proposed: [hobbiesvilleId]
   Final Fantasy Collector Booster Pack:
     identifiers:
       gamenerdzId: "307893"
@@ -43,4 +47,5 @@ products:
       bazaarofmagicId: "9132445"
       cardgamecornerId: "167317"
       stompinggroundsId: "15034399817888"
-    proposed: [cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "8460733448330"
+    proposed: [cardgamecornerId, stompinggroundsId, hobbiesvilleId]

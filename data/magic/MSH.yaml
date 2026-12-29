@@ -6,13 +6,15 @@ products:
       bazaarofmagicId: "9151784"
       cardgamecornerId: "217454"
       stompinggroundsId: "15685870518432"
-    proposed: [stompinggroundsId]
+      hobbiesvilleId: "8851312902282"
+    proposed: [stompinggroundsId, hobbiesvilleId]
   Marvel Super Heroes Bundle:
     identifiers:
       bazaarofmagicId: "9151785"
       cardgamecornerId: "217445"
       stompinggroundsId: "15685827756192"
-    proposed: [cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "8851305627786"
+    proposed: [cardgamecornerId, stompinggroundsId, hobbiesvilleId]
   Marvel Super Heroes Collector Booster Box:
     identifiers:
       bazaarofmagicId: "9151843"
@@ -25,16 +27,20 @@ products:
       bazaarofmagicId: "9151795"
       cardgamecornerId: "221694"
       stompinggroundsId: "15685884477600"
-    proposed: [cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "8874983915658"
+    proposed: [cardgamecornerId, stompinggroundsId, hobbiesvilleId]
   Marvel Super Heroes Gift Bundle:
     identifiers:
       bazaarofmagicId: "9151783"
+      hobbiesvilleId: "8874981916810"
+    proposed: [hobbiesvilleId]
   Marvel Super Heroes Jumpstart Booster Box:
     identifiers:
       gamenerdzId: "346625"
       bazaarofmagicId: "9151846"
       stompinggroundsId: "15685888966816"
-    proposed: [stompinggroundsId]
+      hobbiesvilleId: "8851301826698"
+    proposed: [stompinggroundsId, hobbiesvilleId]
   Marvel Super Heroes Jumpstart Booster Pack:
     identifiers:
       bazaarofmagicId: "9151796"
@@ -42,7 +48,8 @@ products:
     identifiers:
       bazaarofmagicId: "9151847"
       stompinggroundsId: "15685857411232"
-    proposed: [stompinggroundsId]
+      hobbiesvilleId: "8851294978186"
+    proposed: [stompinggroundsId, hobbiesvilleId]
   Marvel Super Heroes Play Booster Pack:
     identifiers:
       gamenerdzId: "346707"
@@ -61,7 +68,8 @@ products:
       bazaarofmagicId: "9151852"
       cardgamecornerId: "217444"
       stompinggroundsId: "15685876809888"
-    proposed: [stompinggroundsId]
+      hobbiesvilleId: "8874983129226"
+    proposed: [stompinggroundsId, hobbiesvilleId]
   Marvel Super Heroes Scene Box Villains Unleashed:
     identifiers:
       bazaarofmagicId: "9151801"

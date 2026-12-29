@@ -4,8 +4,14 @@ products:
     identifiers:
       miniaturemarketId: "d38ae3e12010a77bf5b56d864fea7bac"
       bazaarofmagicId: "9133594"
+  Edge of Eternities Commander Deck World Shaper:
+    identifiers:
+      hobbiesvilleId: "8685745766538"
+    proposed: [hobbiesvilleId]
   Edge of Eternities Commander Decks Set of 2:
     identifiers:
       gamenerdzId: "348395"
       bazaarofmagicId: "9133592"
       stompinggroundsId: "15106114388128"
+      hobbiesvilleId: "8543966527626"
+    proposed: [hobbiesvilleId]

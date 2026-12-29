@@ -33,7 +33,8 @@ products:
       cardtraderId: "270264"
       gamenerdzId: "175241"
       stompinggroundsId: "11766850093216"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "7827886899338"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Paldean Fates Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "530700"
@@ -45,7 +46,8 @@ products:
       tcgplayerProductId: "665113"
       mcmId: "866034"
       cardtraderId: "363307"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9282672197770"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paldean Fates International Tin [Charizard ex]:
     identifiers:
       tcgplayerProductId: "528063"
@@ -129,13 +131,15 @@ products:
       tcgplayerProductId: "528079"
       mcmId: "745562"
       cardtraderId: "270299"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7838479384714"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paldean Fates Premium Collection [Quaquaval ex]:
     identifiers:
       tcgplayerProductId: "528082"
       mcmId: "745564"
       cardtraderId: "270302"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7838482595978"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paldean Fates Premium Collection [Set of 3]:
     identifiers:
       tcgplayerProductId: "528324"
@@ -144,7 +148,8 @@ products:
       tcgplayerProductId: "528080"
       mcmId: "745563"
       cardtraderId: "270300"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7838481481866"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paldean Fates Tech Sticker Collection Case:
     identifiers:
       tcgplayerProductId: "654599"
@@ -154,7 +159,8 @@ products:
       tcgplayerProductId: "528043"
       mcmId: "745545"
       cardtraderId: "270258"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7838473814154"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paldean Fates Tech Sticker Collection [Greavard]:
     identifiers:
       tcgplayerProductId: "528045"
@@ -180,7 +186,8 @@ products:
       tcgplayerProductId: "528056"
       mcmId: "745556"
       cardtraderId: "270289"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7838509662346"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paldean Fates Tin [Great Tusk ex]:
     identifiers:
       tcgplayerProductId: "528057"
@@ -192,7 +199,8 @@ products:
       tcgplayerProductId: "528058"
       mcmId: "750591"
       cardtraderId: "270292"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7854731034762"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paldean Fates Tins [Set of 3]:
     identifiers:
       tcgplayerProductId: "528228"

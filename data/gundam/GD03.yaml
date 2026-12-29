@@ -8,7 +8,8 @@ products:
       miniaturemarketId: "77d33ac915b68bf8e8357f4ff58b75b2"
       bazaarofmagicId: "9151844"
       stompinggroundsId: "15287793057952"
-    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "8629196226698"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   Steel Requiem Booster Box Case:
     identifiers:
       tcgplayerProductId: "662115"
@@ -21,7 +22,8 @@ products:
       mcmId: "908773"
       cardtraderId: "359468"
       bazaarofmagicId: "9150523"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      hobbiesvilleId: "8886202007690"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]
   Steel Requiem Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "662117"

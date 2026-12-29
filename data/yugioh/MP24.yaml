@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "544442"
       mcmId: "765841"
       cardtraderId: "290926"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7970691580042"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   '25th Anniversary Tin: Dueling Mirrors Case':
     identifiers:
       tcgplayerProductId: "544443"

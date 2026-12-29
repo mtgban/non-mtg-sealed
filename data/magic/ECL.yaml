@@ -23,12 +23,17 @@ products:
   Lorwyn Eclipsed Collector Booster Pack:
     identifiers:
       bazaarofmagicId: "9145792"
+  Lorwyn Eclipsed Draft Night:
+    identifiers:
+      hobbiesvilleId: "8670091903114"
+    proposed: [hobbiesvilleId]
   Lorwyn Eclipsed Play Booster Box:
     identifiers:
       bazaarofmagicId: "9145799"
       cardgamecornerId: "206231"
       stompinggroundsId: "15195529314464"
-    proposed: [cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "8659198836874"
+    proposed: [cardgamecornerId, stompinggroundsId, hobbiesvilleId]
   Lorwyn Eclipsed Play Booster Pack:
     identifiers:
       gamenerdzId: "346590"

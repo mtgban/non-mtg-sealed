@@ -23,7 +23,8 @@ products:
       miniaturemarketId: "019fd2f1168873d98207f87362c66881"
       gamenerdzId: "366158"
       bazaarofmagicId: "9168626"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
+      hobbiesvilleId: "9070300004490"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId, hobbiesvilleId]
   'Disney Lorcana: Hyperia City Booster Box Case':
     identifiers:
       tcgplayerProductId: "706240"

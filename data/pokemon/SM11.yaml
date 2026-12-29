@@ -51,7 +51,8 @@ products:
       tcgplayerProductId: "191882"
       mcmId: "377487"
       cardtraderId: "105892"
-    proposed: [mcmId]
+      hobbiesvilleId: "4356887478294"
+    proposed: [mcmId, hobbiesvilleId]
   Unified Minds Booster Pack:
     identifiers:
       tcgplayerProductId: "191883"

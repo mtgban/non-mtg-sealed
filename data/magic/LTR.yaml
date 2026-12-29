@@ -29,7 +29,8 @@ products:
     identifiers:
       bazaarofmagicId: "9088165"
       stompinggroundsId: "8287292457120"
-    proposed: [stompinggroundsId]
+      hobbiesvilleId: "9273553092746"
+    proposed: [stompinggroundsId, hobbiesvilleId]
   'The Lord of the Rings: Tales of Middle-earth Set Booster Pack':
     identifiers:
       bazaarofmagicId: "9088164"

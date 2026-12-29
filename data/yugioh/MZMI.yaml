@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "517371"
       mcmId: "737448"
       cardtraderId: "272040"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7829780758666"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Maze of Millennia Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "517377"

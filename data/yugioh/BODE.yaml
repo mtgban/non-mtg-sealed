@@ -8,7 +8,8 @@ products:
       tcgplayerProductId: "243716"
       mcmId: "574176"
       cardtraderId: "163520"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "6895463104534"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Burst of Destiny Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "243715"

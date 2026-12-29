@@ -10,6 +10,8 @@ products:
     identifiers:
       gamenerdzId: "52790"
       bazaarofmagicId: "9071227"
+      hobbiesvilleId: "7216147824662"
+    proposed: [hobbiesvilleId]
   Streets of New Capenna Collector Booster Box:
     identifiers:
       bazaarofmagicId: "9071229"

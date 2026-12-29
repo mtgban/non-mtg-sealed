@@ -8,7 +8,8 @@ products:
       tcgplayerProductId: "457028"
       mcmId: "687404"
       cardtraderId: "237201"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7600242065546"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Maze of Memories Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "457030"

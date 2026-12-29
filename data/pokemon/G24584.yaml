@@ -35,7 +35,8 @@ products:
       bazaarofmagicId: "9165901"
       cardgamecornerId: "222481"
       stompinggroundsId: "15766078357664"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8916729692298"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   First Partner Illustration Collection (Series 3):
     identifiers:
       tcgplayerProductId: "695400"
@@ -44,7 +45,8 @@ products:
       bazaarofmagicId: "9168874"
       cardgamecornerId: "226838"
       stompinggroundsId: "15816056340640"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "9046752952458"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   First Partner Illustration Collection Case (Series 1):
     identifiers:
       tcgplayerProductId: "673439"

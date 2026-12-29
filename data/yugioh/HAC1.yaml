@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "265053"
       mcmId: "577264"
       cardtraderId: "260736"
-    proposed: [cardtraderId]
+      hobbiesvilleId: "6908293251094"
+    proposed: [cardtraderId, hobbiesvilleId]
   'Hidden Arsenal: Chapter 1 Box [1st Edition]':
     identifiers:
       tcgplayerProductId: "252698"

@@ -45,7 +45,8 @@ products:
       cardtraderId: "379252"
       scgId: "SLD-LOR-PCK-012-EN"
       bazaarofmagicId: "9154981"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      hobbiesvilleId: "9190908657802"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, hobbiesvilleId]
   'Disney Lorcana: Wilds Unknown Illumineer''s Trove':
     identifiers:
       tcgplayerProductId: "678168"
@@ -63,6 +64,8 @@ products:
       tcgplayerProductId: "682077"
       mcmId: "882164"
       cardtraderId: "379254"
+      hobbiesvilleId: "8903143489674"
+    proposed: [hobbiesvilleId]
   'Disney Lorcana: Wilds Unknown Prerelease Box Case':
     identifiers:
       tcgplayerProductId: "694066"

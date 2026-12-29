@@ -8,7 +8,8 @@ products:
       miniaturemarketId: "019a024381327125bdf87bce8545b8e2"
       bazaarofmagicId: "9150554"
       stompinggroundsId: "15665699520672"
-    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
+      hobbiesvilleId: "8672677593226"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, hobbiesvilleId]
   Phantom Aria Booster Box Case:
     identifiers:
       tcgplayerProductId: "682303"

@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "586046"
       mcmId: "790024"
       cardtraderId: "302347"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8302669660298"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Supreme Darkness Booster Box [1st Edition] Mini Box (Retail Exclusive):
     identifiers:
       tcgplayerProductId: "620233"

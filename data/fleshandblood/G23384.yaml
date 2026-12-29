@@ -7,4 +7,5 @@ products:
       cardtraderId: "270690"
       scgId: "SLD-FAB-INT-HVYBLITZ-EN-KASSAI"
       bazaarofmagicId: "9103677"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      hobbiesvilleId: "7891576094858"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, hobbiesvilleId]

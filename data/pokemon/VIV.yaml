@@ -32,13 +32,15 @@ products:
       tcgplayerProductId: "222987"
       mcmId: "523000"
       cardtraderId: "149514"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "5591385079830"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Sword & Shield Elite Trainer Box Plus [Zamazenta]:
     identifiers:
       tcgplayerProductId: "222986"
       mcmId: "523005"
       cardtraderId: "149515"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "4364867403798"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Vivid Voltage 3 Pack Blister [Sobble]:
     identifiers:
       tcgplayerProductId: "221744"

@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "619072"
       mcmId: "908778"
       cardtraderId: "341508"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8600469995658"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Newtype Rising Booster Box Case:
     identifiers:
       tcgplayerProductId: "619073"

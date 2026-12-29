@@ -14,6 +14,8 @@ products:
     identifiers:
       tcgplayerProductId: "241421"
       mcmId: "680862"
+      hobbiesvilleId: "5615316697110"
+    proposed: [hobbiesvilleId]
   Monarch Booster Box Case [1st Edition]:
     identifiers:
       tcgplayerProductId: "231039"
@@ -59,4 +61,5 @@ products:
       cardtraderId: "157315"
       scgId: "SLD-FAB-PCK-MON-EN-UNL"
       bazaarofmagicId: "9065956"
-    proposed: [mcmId, cardtraderId, scgId]
+      hobbiesvilleId: "7731133874314"
+    proposed: [mcmId, cardtraderId, scgId, hobbiesvilleId]

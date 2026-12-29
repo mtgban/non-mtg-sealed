@@ -33,7 +33,8 @@ products:
       tcgplayerProductId: "496914"
       mcmId: "703164"
       cardtraderId: "243553"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7702637641866"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paldea Evolved Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "656928"
@@ -42,7 +43,8 @@ products:
       tcgplayerProductId: "493976"
       mcmId: "703155"
       cardtraderId: "243554"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8630762537098"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paldea Evolved Booster Pack Art Bundle [Set of 5]:
     identifiers:
       tcgplayerProductId: "496913"
@@ -118,13 +120,15 @@ products:
       tcgplayerProductId: "494001"
       mcmId: "703167"
       cardtraderId: "243557"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8472847253642"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paldea Evolved Single Pack Blister [Smoliv]:
     identifiers:
       tcgplayerProductId: "493999"
       mcmId: "703168"
       cardtraderId: "243556"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8472847679626"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paldea Evolved Sleeved Booster Case:
     identifiers:
       tcgplayerProductId: "609027"

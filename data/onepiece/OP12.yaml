@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "628348"
       mcmId: "845308"
       cardtraderId: "348428"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8549761745034"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Double Pack Set Vol. 8 Display:
     identifiers:
       tcgplayerProductId: "628349"
@@ -23,7 +24,8 @@ products:
       csiId: "421251"
       bazaarofmagicId: "9143689"
       stompinggroundsId: "15135108694176"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "8456713601162"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   Legacy of the Master Booster Box Case:
     identifiers:
       tcgplayerProductId: "628347"
@@ -37,7 +39,8 @@ products:
       cardtraderId: "339310"
       gamenerdzId: "354781"
       bazaarofmagicId: "9143688"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      hobbiesvilleId: "8687597551754"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]
   Special DON!! Card Pack DP-08:
     identifiers:
       tcgplayerProductId: "651980"

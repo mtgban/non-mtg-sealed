@@ -8,19 +8,22 @@ products:
       tcgplayerProductId: "536229"
       mcmId: "750415"
       cardtraderId: "275769"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7970773532810"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Temporal Forces 3 Pack Blister [Cyclizar]:
     identifiers:
       tcgplayerProductId: "536227"
       mcmId: "750416"
       cardtraderId: "275770"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7970774253706"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Temporal Forces Booster Box:
     identifiers:
       tcgplayerProductId: "536225"
       mcmId: "750403"
       cardtraderId: "275351"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7854730215562"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Temporal Forces Booster Box Case:
     identifiers:
       tcgplayerProductId: "537417"
@@ -37,7 +40,8 @@ products:
       tcgplayerProductId: "532841"
       mcmId: "750399"
       cardtraderId: "275763"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9363547357322"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Temporal Forces Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "538786"
@@ -83,6 +87,8 @@ products:
       tcgplayerProductId: "649416"
       mcmId: "750404"
       cardtraderId: "289480"
+      hobbiesvilleId: "8630769909898"
+    proposed: [hobbiesvilleId]
   Temporal Forces Pokemon Center Elite Trainer Box (Exclusive) [Iron Leaves]:
     identifiers:
       tcgplayerProductId: "532853"
@@ -118,13 +124,15 @@ products:
       tcgplayerProductId: "536594"
       mcmId: "750417"
       cardtraderId: "275768"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8224521781386"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Temporal Forces Single Pack Blister [Carvanha]:
     identifiers:
       tcgplayerProductId: "536284"
       mcmId: "750418"
       cardtraderId: "275767"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8224519618698"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Temporal Forces Single Pack Blister [Palafin]:
     identifiers:
       tcgplayerProductId: "617012"

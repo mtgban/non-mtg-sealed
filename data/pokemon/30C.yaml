@@ -40,7 +40,8 @@ products:
       bazaarofmagicId: "9166181"
       cardgamecornerId: "229920"
       stompinggroundsId: "15862960259232"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "9155804463242"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   30th Celebration Binder Collection Case:
     identifiers:
       tcgplayerProductId: "709032"
@@ -130,7 +131,8 @@ products:
       mcmId: "895559"
       cardtraderId: "399235"
       stompinggroundsId: "15809027244192"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "9145356124298"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   30th Celebration Knock Out Collection Case:
     identifiers:
       tcgplayerProductId: "709035"
@@ -230,7 +232,8 @@ products:
       bazaarofmagicId: "9166199"
       cardgamecornerId: "229921"
       stompinggroundsId: "15808027558048"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "9145231442058"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   30th Celebration Poster Collection Case:
     identifiers:
       tcgplayerProductId: "709033"
@@ -253,14 +256,16 @@ products:
       mcmId: "895554"
       cardtraderId: "399244"
       bazaarofmagicId: "9166202"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9145237569674"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   30th Celebration Tech Sticker Collection [Lucario]:
     identifiers:
       tcgplayerProductId: "704146"
       mcmId: "895555"
       cardtraderId: "399243"
       bazaarofmagicId: "9166203"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9145238683786"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   30th Celebration Tech Sticker Collection [Set of 2]:
     identifiers:
       tcgplayerProductId: "704147"
@@ -281,7 +286,8 @@ products:
       bazaarofmagicId: "9166205"
       cardgamecornerId: "235553"
       stompinggroundsId: "15863850205344"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "9279198822538"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   30th Celebration Ultra-Premium Collection [Night]:
     identifiers:
       tcgplayerProductId: "704191"
@@ -290,7 +296,8 @@ products:
       gamenerdzId: "362033"
       bazaarofmagicId: "9166206"
       cardgamecornerId: "235561"
-    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
+      hobbiesvilleId: "9279192465546"
+    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId, hobbiesvilleId]
   30th Celebration ex Box Case:
     identifiers:
       tcgplayerProductId: "709037"

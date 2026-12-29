@@ -8,7 +8,8 @@ products:
       scgId: "SLD-RIFT-BBX-OGN-EN"
       miniaturemarketId: "5989105374e36f3a63ad1129befe23a5"
       bazaarofmagicId: "9136590"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId]
+      hobbiesvilleId: "16373699084426"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId, hobbiesvilleId]
   Origins - Booster Display Case:
     identifiers:
       tcgplayerProductId: "635369"
@@ -49,7 +50,8 @@ products:
       mcmId: "845735"
       cardtraderId: "330794"
       scgId: "SLD-RIFT-INT-OGN-EN-VIKTOR"
-    proposed: [mcmId, cardtraderId, scgId]
+      hobbiesvilleId: "8527246622858"
+    proposed: [mcmId, cardtraderId, scgId, hobbiesvilleId]
   Origins - Champion Deck (Viktor) Display:
     identifiers:
       tcgplayerProductId: "635373"

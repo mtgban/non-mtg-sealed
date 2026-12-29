@@ -8,7 +8,8 @@ products:
       cardgamecornerId: "227654"
       stompinggroundsId: "16000503709856"
       magicstrongholdId: "475036"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "9334093283466"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Glorious Victors Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "713237"

@@ -29,7 +29,8 @@ products:
       tcgplayerProductId: "247654"
       mcmId: "574592"
       cardtraderId: "167196"
-    proposed: [mcmId]
+      hobbiesvilleId: "6572351651862"
+    proposed: [mcmId, hobbiesvilleId]
   Fusion Strike Booster Box Case:
     identifiers:
       tcgplayerProductId: "247655"
@@ -49,10 +50,13 @@ products:
       tcgplayerProductId: "247659"
       mcmId: "574595"
       cardtraderId: "167198"
-    proposed: [mcmId]
+      hobbiesvilleId: "6892572147734"
+    proposed: [mcmId, hobbiesvilleId]
   Fusion Strike Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "247660"
+      hobbiesvilleId: "8874965008522"
+    proposed: [hobbiesvilleId]
   Fusion Strike Build & Battle Stadium:
     identifiers:
       tcgplayerProductId: "247666"
@@ -142,7 +146,8 @@ products:
       tcgplayerProductId: "283599"
       mcmId: "672616"
       cardtraderId: "311235"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7505915641878"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Rapid Strike Urshifu VMAX Premium Collection:
     identifiers:
       tcgplayerProductId: "253454"

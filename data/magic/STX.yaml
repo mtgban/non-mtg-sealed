@@ -6,6 +6,10 @@ products:
       stompinggroundsId: "11600687759520"
       magicstrongholdId: "231119"
     proposed: [stompinggroundsId]
+  'Strixhaven: School of Mages Draft Booster Box':
+    identifiers:
+      hobbiesvilleId: "6535960068118"
+    proposed: [hobbiesvilleId]
   'Strixhaven: School of Mages Japanese Set Booster Box':
     identifiers:
       bazaarofmagicId: "9057325"
@@ -40,6 +44,8 @@ products:
   'Strixhaven: School of Mages Set Booster Box':
     identifiers:
       bazaarofmagicId: "9055300"
+      hobbiesvilleId: "6535961673750"
+    proposed: [hobbiesvilleId]
   'Strixhaven: School of Mages Set Booster Pack':
     identifiers:
       bazaarofmagicId: "9055297"

@@ -3,13 +3,23 @@ products:
   Fallout Commander Deck Hail Caesar:
     identifiers:
       bazaarofmagicId: "9100783"
+      hobbiesvilleId: "7807329403018"
+    proposed: [hobbiesvilleId]
+  Fallout Commander Deck Mutant Menace:
+    identifiers:
+      hobbiesvilleId: "7807326847114"
+    proposed: [hobbiesvilleId]
   Fallout Commander Deck Science:
     identifiers:
       bazaarofmagicId: "9100785"
+      hobbiesvilleId: "7807329992842"
+    proposed: [hobbiesvilleId]
   Fallout Commander Deck Scrappy Survivors:
     identifiers:
       gamenerdzId: "180497"
       bazaarofmagicId: "9100784"
+      hobbiesvilleId: "7807324848266"
+    proposed: [hobbiesvilleId]
   Fallout Commander Decks Set of 4:
     identifiers:
       bazaarofmagicId: "9100787"

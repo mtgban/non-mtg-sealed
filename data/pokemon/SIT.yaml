@@ -41,7 +41,8 @@ products:
       tcgplayerProductId: "283396"
       mcmId: "672334"
       cardtraderId: "224189"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7505835524118"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Silver Tempest Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "562366"
@@ -51,7 +52,8 @@ products:
       mcmId: "672323"
       cardtraderId: "224199"
       bazaarofmagicId: "9079700"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7705943834762"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Silver Tempest Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "285778"
@@ -78,7 +80,8 @@ products:
       mcmId: "672338"
       cardtraderId: "224156"
       bazaarofmagicId: "9079699"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      hobbiesvilleId: "7505103028246"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]
   Silver Tempest Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "285777"
@@ -128,7 +131,8 @@ products:
       tcgplayerProductId: "283397"
       mcmId: "674699"
       cardtraderId: "224200"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7598072955018"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Silver Tempest Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "283400"

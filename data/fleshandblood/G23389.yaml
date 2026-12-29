@@ -7,4 +7,5 @@ products:
       cardtraderId: "272599"
       scgId: "SLD-FAB-INT-HVYBLITZ-EN-RHINAR"
       bazaarofmagicId: "9103683"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      hobbiesvilleId: "7891576750218"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, hobbiesvilleId]

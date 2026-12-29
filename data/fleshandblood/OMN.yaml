@@ -9,7 +9,8 @@ products:
       miniaturemarketId: "019d01e147277121b1a200ea6c38ab52"
       bazaarofmagicId: "9162896"
       stompinggroundsId: "15660081381536"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "9074788368522"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   Omens of the Third Age Booster Box Case:
     identifiers:
       tcgplayerProductId: "682815"
@@ -31,4 +32,5 @@ products:
       mcmId: "877663"
       cardtraderId: "377941"
       bazaarofmagicId: "9161826"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      hobbiesvilleId: "9074781454474"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]

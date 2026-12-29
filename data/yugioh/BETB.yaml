@@ -6,7 +6,8 @@ products:
       mcmId: "902999"
       cardtraderId: "401040"
       cardgamecornerId: "224295"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9121845870730"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Beyond the Brave Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "711264"

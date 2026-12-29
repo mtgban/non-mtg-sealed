@@ -206,7 +206,8 @@ products:
       miniaturemarketId: "019ffbf38011736a88e691a81ab7a25e"
       bazaarofmagicId: "9175844"
       cardgamecornerId: "232053"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "16326330286218"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Gift Collection -ONE PIECE Heroines- Set Display:
     identifiers:
       tcgplayerProductId: "727130"
@@ -333,7 +334,8 @@ products:
       cardtraderId: "423268"
       miniaturemarketId: "019ffbf3991a70dd9903da04c81721a7"
       cardgamecornerId: "233247"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9116133228682"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   One Piece Card Game Illustration Box Vol. 10 Case:
     identifiers:
       tcgplayerProductId: "733413"
@@ -363,7 +365,8 @@ products:
       mcmId: "866426"
       cardtraderId: "364833"
       csiId: "431214"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8608490750090"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   One Piece Card Game Illustration Box Vol. 5 Case:
     identifiers:
       tcgplayerProductId: "672601"
@@ -373,7 +376,8 @@ products:
       mcmId: "866427"
       cardtraderId: "364834"
       csiId: "431215"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8608491765898"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   One Piece Card Game Illustration Box Vol. 6 Case:
     identifiers:
       tcgplayerProductId: "672604"
@@ -384,7 +388,8 @@ products:
       cardtraderId: "395089"
       gamenerdzId: "346582"
       cardgamecornerId: "226064"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8884846133386"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   One Piece Card Game Illustration Box Vol. 7 Case:
     identifiers:
       tcgplayerProductId: "711511"
@@ -393,7 +398,8 @@ products:
       tcgplayerProductId: "694722"
       mcmId: "897418"
       cardtraderId: "395090"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8884846231690"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   One Piece Card Game Illustration Box Vol. 8 Case:
     identifiers:
       tcgplayerProductId: "711512"
@@ -404,7 +410,8 @@ products:
       cardtraderId: "423266"
       miniaturemarketId: "019ffbf3ae7372baad4540484db33f81"
       cardgamecornerId: "233246"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9116130443402"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   One Piece Card Game Illustration Box Vol. 9 Case:
     identifiers:
       tcgplayerProductId: "733412"
@@ -568,7 +575,8 @@ products:
       mcmId: "823239"
       cardtraderId: "315244"
       csiId: "445075"
-    proposed: [mcmId, cardtraderId, csiId]
+      hobbiesvilleId: "8324445733002"
+    proposed: [mcmId, cardtraderId, csiId, hobbiesvilleId]
   Premium Card Collection -Best Selection Vol. 4-:
     identifiers:
       tcgplayerProductId: "649681"
@@ -580,7 +588,8 @@ products:
       tcgplayerProductId: "657215"
       mcmId: "873744"
       cardtraderId: "374943"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8632699060362"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Premium Card Collection -Best Selection Vol. 6-:
     identifiers:
       tcgplayerProductId: "694874"

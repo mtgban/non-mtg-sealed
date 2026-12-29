@@ -6,7 +6,8 @@ products:
       mcmId: "722719"
       cardtraderId: "266546"
       csiId: "375083"
-    proposed: [mcmId, cardtraderId, csiId]
+      hobbiesvilleId: "7735355342986"
+    proposed: [mcmId, cardtraderId, csiId, hobbiesvilleId]
   Devil Fruits Collection Vol. 1 Case:
     identifiers:
       tcgplayerProductId: "516301"

@@ -10,7 +10,8 @@ products:
       bazaarofmagicId: "9128149"
       cardgamecornerId: "165119"
       stompinggroundsId: "14977289322656"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "8390952059018"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   'Disney Lorcana: Archazia''s Island Booster Box Case':
     identifiers:
       tcgplayerProductId: "607759"

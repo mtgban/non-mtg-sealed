@@ -26,7 +26,8 @@ products:
       bazaarofmagicId: "9124161"
       cardgamecornerId: "151678"
       stompinggroundsId: "14585944146080"
-    proposed: [mcmId, bazaarofmagicId, cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "8267736481930"
+    proposed: [mcmId, bazaarofmagicId, cardgamecornerId, stompinggroundsId, hobbiesvilleId]
   Surging Sparks Booster Box Case:
     identifiers:
       tcgplayerProductId: "580708"
@@ -66,7 +67,8 @@ products:
       mcmId: "784966"
       cardtraderId: "299922"
       stompinggroundsId: "14585965052064"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8332371624074"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Surging Sparks Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "565600"
@@ -125,7 +127,8 @@ products:
       tcgplayerProductId: "565637"
       mcmId: "784956"
       cardtraderId: "299921"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8285181509770"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Surging Sparks Single Pack Blister [Sinistcha]:
     identifiers:
       tcgplayerProductId: "606614"
@@ -134,7 +137,8 @@ products:
       tcgplayerProductId: "565636"
       mcmId: "784955"
       cardtraderId: "299920"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8285181771914"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Surging Sparks Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "565602"

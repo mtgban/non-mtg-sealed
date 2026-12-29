@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "555696"
       mcmId: "774289"
       cardtraderId: "291404"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8181981773962"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Rage of the Abyss Booster Box [1st Edition] Mini Box (Retail Exclusive):
     identifiers:
       tcgplayerProductId: "601490"

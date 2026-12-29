@@ -3,6 +3,8 @@ products:
   Core Set 2020 Booster Box:
     identifiers:
       bazaarofmagicId: "9038519"
+      hobbiesvilleId: "8903139917962"
+    proposed: [hobbiesvilleId]
   Core Set 2020 Booster Pack:
     identifiers:
       bazaarofmagicId: "9038517"
@@ -12,3 +14,5 @@ products:
   Core Set 2020 Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9038533"
+      hobbiesvilleId: "9199013625994"
+    proposed: [hobbiesvilleId]

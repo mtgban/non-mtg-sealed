@@ -7,7 +7,8 @@ products:
       cardtraderId: "399837"
       bazaarofmagicId: "9170380"
       cardgamecornerId: "220362"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
+      hobbiesvilleId: "8862680285322"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId, hobbiesvilleId]
   Double Pack Set Vol. 12 Display:
     identifiers:
       tcgplayerProductId: "704878"
@@ -27,7 +28,8 @@ products:
       gamenerdzId: "346674"
       bazaarofmagicId: "9170165"
       stompinggroundsId: "15811853353120"
-    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "8801196998794"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   The World's Strongest Warriors Booster Box Case:
     identifiers:
       tcgplayerProductId: "704754"

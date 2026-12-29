@@ -8,7 +8,8 @@ products:
       miniaturemarketId: "26e394a2a4263fa1331c50237ab0d030"
       bazaarofmagicId: "9145853"
       stompinggroundsId: "15193765216416"
-    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "8673759297674"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   'Starter Deck 05: Iron Bloom Display':
     identifiers:
       tcgplayerProductId: "650742"

@@ -20,7 +20,8 @@ products:
       bazaarofmagicId: "9145922"
       cardgamecornerId: "216335"
       stompinggroundsId: "15271573749920"
-    proposed: [cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "8743066665098"
+    proposed: [cardgamecornerId, stompinggroundsId, hobbiesvilleId]
   Teenage Mutant Ninja Turtles Pizza Bundle:
     identifiers:
       bazaarofmagicId: "9145936"
@@ -30,7 +31,8 @@ products:
       bazaarofmagicId: "9145929"
       cardgamecornerId: "206754"
       stompinggroundsId: "15271698038944"
-    proposed: [cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "8697206374538"
+    proposed: [cardgamecornerId, stompinggroundsId, hobbiesvilleId]
   Teenage Mutant Ninja Turtles Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9145924"
@@ -38,6 +40,8 @@ products:
     identifiers:
       gamenerdzId: "330768"
       bazaarofmagicId: "9145932"
+      hobbiesvilleId: "9134746665098"
+    proposed: [hobbiesvilleId]
   Teenage Mutant Ninja Turtles Tin Donatello:
     identifiers:
       bazaarofmagicId: "9154801"

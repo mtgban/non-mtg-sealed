@@ -5,6 +5,8 @@ products:
       tcgplayerProductId: "534532"
       mcmId: "752808"
       cardtraderId: "287153"
+      hobbiesvilleId: "7889381884042"
+    proposed: [hobbiesvilleId]
   25th Anniversary Rarity Collection II Booster Pack:
     identifiers:
       tcgplayerProductId: "534539"

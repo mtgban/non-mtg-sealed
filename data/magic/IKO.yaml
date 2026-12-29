@@ -3,6 +3,14 @@ products:
   'Ikoria: Lair of Behemoths Bundle':
     identifiers:
       bazaarofmagicId: "9043817"
+  'Ikoria: Lair of Behemoths Draft Booster Box':
+    identifiers:
+      hobbiesvilleId: "8361997140106"
+    proposed: [hobbiesvilleId]
+  'Ikoria: Lair of Behemoths Japanese Collector Booster Box':
+    identifiers:
+      hobbiesvilleId: "9282754838666"
+    proposed: [hobbiesvilleId]
   'Ikoria: Lair of Behemoths Japanese Draft Booster Box':
     identifiers:
       bazaarofmagicId: "9046654"

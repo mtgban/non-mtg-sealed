@@ -11,7 +11,8 @@ products:
       tcgplayerProductId: "205306"
       mcmId: "413604"
       cardtraderId: "169294"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7613421781130"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   'Ignition Assault: Special Edition Box':
     identifiers:
       tcgplayerProductId: "209413"

@@ -8,10 +8,13 @@ products:
       tcgplayerProductId: "275786"
       mcmId: "650570"
       cardtraderId: "207406"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7329476608022"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Power of the Elements Booster Box [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "457020"
+      hobbiesvilleId: "7731138330762"
+    proposed: [hobbiesvilleId]
   Power of the Elements Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "275784"
@@ -21,3 +24,5 @@ products:
   Power of the Elements Booster Pack [Unlimited Edition]:
     identifiers:
       tcgplayerProductId: "457022"
+      hobbiesvilleId: "7731138461834"
+    proposed: [hobbiesvilleId]

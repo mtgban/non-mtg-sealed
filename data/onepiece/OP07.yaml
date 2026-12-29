@@ -7,7 +7,8 @@ products:
       cardtraderId: "289590"
       csiId: "387398"
       gamenerdzId: "201702"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7830490546314"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   500 Years in the Future - Booster Box Case:
     identifiers:
       tcgplayerProductId: "532107"

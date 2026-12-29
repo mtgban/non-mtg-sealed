@@ -31,7 +31,8 @@ products:
       cardtraderId: "408228"
       cardgamecornerId: "232131"
       stompinggroundsId: "15910230556832"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "9123382952074"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Delta Reign Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "712098"
@@ -51,7 +52,8 @@ products:
       tcgplayerProductId: "712101"
       mcmId: "903946"
       cardtraderId: "408229"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9268196278410"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Delta Reign Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "712102"
@@ -125,7 +127,8 @@ products:
       cardtraderId: "408226"
       gamenerdzId: "368499"
       cardgamecornerId: "232134"
-    proposed: [mcmId, cardtraderId, gamenerdzId]
+      hobbiesvilleId: "9436586737802"
+    proposed: [mcmId, cardtraderId, gamenerdzId, hobbiesvilleId]
   Delta Reign Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "712113"

@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "265251"
       mcmId: "609084"
       cardtraderId: "266342"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7216821796886"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Arceus V Figure Collection Case:
     identifiers:
       tcgplayerProductId: "651285"
@@ -25,7 +26,8 @@ products:
       mcmId: "583512"
       cardtraderId: "200492"
       cardgamecornerId: "79739"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "6895882600470"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Brilliant Stars Booster Box Case:
     identifiers:
       tcgplayerProductId: "256145"
@@ -105,13 +107,15 @@ products:
       tcgplayerProductId: "256129"
       mcmId: "606761"
       cardtraderId: "350653"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7216084156438"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Brilliant Stars Single Pack Blister [Flapple]:
     identifiers:
       tcgplayerProductId: "256128"
       mcmId: "606762"
       cardtraderId: "350654"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7216084123670"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Brilliant Stars Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "256125"

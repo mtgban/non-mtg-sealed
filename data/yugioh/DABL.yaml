@@ -3,6 +3,8 @@ products:
   Darkwing Blast Blister Pack:
     identifiers:
       tcgplayerProductId: "540139"
+      hobbiesvilleId: "7691567235210"
+    proposed: [hobbiesvilleId]
   Darkwing Blast Booster Box:
     identifiers:
       tcgplayerProductId: "276698"

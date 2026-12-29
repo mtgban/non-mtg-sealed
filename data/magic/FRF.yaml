@@ -3,6 +3,8 @@ products:
   Fate Reforged Booster Box:
     identifiers:
       bazaarofmagicId: "9015963"
+      hobbiesvilleId: "9002071818378"
+    proposed: [hobbiesvilleId]
   Fate Reforged Booster Pack:
     identifiers:
       bazaarofmagicId: "9015962"

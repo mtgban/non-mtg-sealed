@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "594707"
       mcmId: "800168"
       cardtraderId: "317236"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8327598112906"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Maze of the Master Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "594711"

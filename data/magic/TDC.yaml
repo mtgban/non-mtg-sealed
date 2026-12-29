@@ -3,19 +3,31 @@ products:
   'Tarkir: Dragonstorm Commander Deck Abzan Armor':
     identifiers:
       bazaarofmagicId: "9132501"
+      hobbiesvilleId: "8528858153098"
+    proposed: [hobbiesvilleId]
   'Tarkir: Dragonstorm Commander Deck Jeskai Striker':
     identifiers:
       bazaarofmagicId: "9132497"
+      hobbiesvilleId: "8528859562122"
+    proposed: [hobbiesvilleId]
   'Tarkir: Dragonstorm Commander Deck Mardu Surge':
     identifiers:
       bazaarofmagicId: "9132502"
+      hobbiesvilleId: "8528859267210"
+    proposed: [hobbiesvilleId]
   'Tarkir: Dragonstorm Commander Deck Sultai Arisen':
     identifiers:
       bazaarofmagicId: "9132503"
+      hobbiesvilleId: "8528857727114"
+    proposed: [hobbiesvilleId]
   'Tarkir: Dragonstorm Commander Deck Temur Roar':
     identifiers:
       bazaarofmagicId: "9132496"
+      hobbiesvilleId: "8528853500042"
+    proposed: [hobbiesvilleId]
   'Tarkir: Dragonstorm Commander Decks Set of 5':
     identifiers:
       gamenerdzId: "266543"
       bazaarofmagicId: "9132495"
+      hobbiesvilleId: "8469182054538"
+    proposed: [hobbiesvilleId]

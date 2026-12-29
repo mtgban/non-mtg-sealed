@@ -17,7 +17,8 @@ products:
       tcgplayerProductId: "270708"
       mcmId: "653700"
       cardtraderId: "218084"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7326495571990"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Pokemon GO Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "271513"
@@ -214,4 +215,5 @@ products:
       mcmId: "653702"
       cardtraderId: "218114"
       stompinggroundsId: "7751639335072"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "7499895341078"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]

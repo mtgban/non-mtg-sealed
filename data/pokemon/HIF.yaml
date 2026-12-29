@@ -32,7 +32,8 @@ products:
       tcgplayerProductId: "194729"
       mcmId: "381198"
       cardtraderId: "105912"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "5600001720342"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Hidden Fates Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "648466"

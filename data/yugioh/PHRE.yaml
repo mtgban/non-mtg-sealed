@@ -6,7 +6,8 @@ products:
       mcmId: "857554"
       cardtraderId: "357348"
       stompinggroundsId: "15219398934688"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8639601737866"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Phantom Revenge Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "656957"

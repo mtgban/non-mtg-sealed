@@ -12,7 +12,8 @@ products:
       tcgplayerProductId: "270511"
       mcmId: "680866"
       bazaarofmagicId: "9110718"
-    proposed: [bazaarofmagicId]
+      hobbiesvilleId: "7502026178582"
+    proposed: [bazaarofmagicId, hobbiesvilleId]
   Uprising Booster Box:
     identifiers:
       tcgplayerProductId: "270480"

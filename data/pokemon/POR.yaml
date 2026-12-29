@@ -20,7 +20,8 @@ products:
       bazaarofmagicId: "9154766"
       cardgamecornerId: "217075"
       stompinggroundsId: "15634314461344"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "8679814430858"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId, stompinggroundsId, hobbiesvilleId]
   Perfect Order Booster Box Case:
     identifiers:
       tcgplayerProductId: "672395"
@@ -54,7 +55,8 @@ products:
       tcgplayerProductId: "672400"
       mcmId: "865397"
       cardtraderId: "367214"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8900362305674"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Perfect Order Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "690172"
@@ -67,7 +69,8 @@ products:
       bazaarofmagicId: "9154767"
       cardgamecornerId: "217074"
       stompinggroundsId: "15634325045408"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "8738111488138"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId, stompinggroundsId, hobbiesvilleId]
   Perfect Order Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "672402"
@@ -133,7 +136,8 @@ products:
       tcgplayerProductId: "672412"
       mcmId: "865409"
       cardtraderId: "367222"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9007766995082"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Perfect Order Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "672413"

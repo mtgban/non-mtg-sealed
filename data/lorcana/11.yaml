@@ -9,7 +9,8 @@ products:
       scgId: "SLD-LOR-BBX-011-EN"
       bazaarofmagicId: "9149726"
       stompinggroundsId: "15287344365728"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "8675494297738"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   'Disney Lorcana: Winterspell Booster Box Case':
     identifiers:
       tcgplayerProductId: "664820"

@@ -39,4 +39,5 @@ products:
       mcmId: "605074"
       cardtraderId: "157311"
       scgId: "SLD-FAB-PCK-ARC-EN-UNL"
-    proposed: [mcmId, cardtraderId, scgId]
+      hobbiesvilleId: "7731119095946"
+    proposed: [mcmId, cardtraderId, scgId, hobbiesvilleId]

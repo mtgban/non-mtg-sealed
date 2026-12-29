@@ -7,13 +7,16 @@ products:
       cardtraderId: "297824"
       scgId: "SLD-FAB-INT-AUR-EN"
       bazaarofmagicId: "9121378"
-    proposed: [bazaarofmagicId]
+      hobbiesvilleId: "8267685003402"
+    proposed: [bazaarofmagicId, hobbiesvilleId]
   1st Strike Blitz Deck - Terra:
     identifiers:
       tcgplayerProductId: "557181"
       mcmId: "784971"
       cardtraderId: "297825"
       scgId: "SLD-FAB-INT-TER-EN"
+      hobbiesvilleId: "8267684511882"
+    proposed: [hobbiesvilleId]
   1st Strike Blitz Deck Display:
     identifiers:
       tcgplayerProductId: "557182"

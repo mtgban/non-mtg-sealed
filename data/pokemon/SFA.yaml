@@ -12,7 +12,8 @@ products:
       mcmId: "770967"
       cardtraderId: "287987"
       gamenerdzId: "201784"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8104955281546"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Kingambit Illustration Collection Case:
     identifiers:
       tcgplayerProductId: "553094"
@@ -68,7 +69,8 @@ products:
       cardtraderId: "288001"
       gamenerdzId: "183323"
       bazaarofmagicId: "9116167"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      hobbiesvilleId: "8088611618954"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]
   Shrouded Fable Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "553099"

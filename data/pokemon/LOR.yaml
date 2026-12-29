@@ -79,7 +79,8 @@ products:
       tcgplayerProductId: "277346"
       mcmId: "666149"
       cardtraderId: "219768"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7502186545174"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Lost Origin Build & Battle Stadium Case:
     identifiers:
       tcgplayerProductId: "648474"

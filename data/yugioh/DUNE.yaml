@@ -6,7 +6,8 @@ products:
       mcmId: "703219"
       cardtraderId: "243537"
       cardgamecornerId: "32402"
-    proposed: [mcmId, cardtraderId, cardgamecornerId]
+      hobbiesvilleId: "7712117915786"
+    proposed: [mcmId, cardtraderId, cardgamecornerId, hobbiesvilleId]
   Duelist Nexus Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "490050"

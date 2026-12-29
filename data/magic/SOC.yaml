@@ -6,15 +6,23 @@ products:
   Secrets of Strixhaven Commander Deck Prismari Artistry:
     identifiers:
       bazaarofmagicId: "9151805"
+      hobbiesvilleId: "9028283007114"
+    proposed: [hobbiesvilleId]
   Secrets of Strixhaven Commander Deck Quandrix Unlimited:
     identifiers:
       bazaarofmagicId: "9151806"
+      hobbiesvilleId: "9028285563018"
+    proposed: [hobbiesvilleId]
   Secrets of Strixhaven Commander Deck Silverquill Influence:
     identifiers:
       bazaarofmagicId: "9151807"
+      hobbiesvilleId: "9028286513290"
+    proposed: [hobbiesvilleId]
   Secrets of Strixhaven Commander Deck Witherbloom Pestilence:
     identifiers:
       bazaarofmagicId: "9151808"
+      hobbiesvilleId: "9028288249994"
+    proposed: [hobbiesvilleId]
   Secrets of Strixhaven Commander Decks Set of 5:
     identifiers:
       gamenerdzId: "346640"

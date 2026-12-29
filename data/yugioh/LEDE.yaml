@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "531836"
       mcmId: "749675"
       cardtraderId: "279054"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7877188780170"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Legacy of Destruction Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "531839"

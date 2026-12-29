@@ -55,7 +55,8 @@ products:
       mcmId: "570895"
       cardtraderId: "161102"
       stompinggroundsId: "7355410350240"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "6570478338070"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Celebrations Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "251895"
@@ -164,7 +165,8 @@ products:
       tcgplayerProductId: "245140"
       mcmId: "570907"
       cardtraderId: "161106"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "6572595150870"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Celebrations Ultra-Premium Collection Case:
     identifiers:
       tcgplayerProductId: "518638"

@@ -27,7 +27,8 @@ products:
       csiId: "381726"
       gamenerdzId: "243577"
       stompinggroundsId: "14564248060064"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "7897541083274"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Two Legends - Booster Box Case:
     identifiers:
       tcgplayerProductId: "542505"

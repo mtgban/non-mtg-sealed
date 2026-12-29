@@ -5,6 +5,8 @@ products:
       miniaturemarketId: "1407a8a09314eff56747ed17e3357058"
       gamenerdzId: "303977"
       bazaarofmagicId: "9132446"
+      hobbiesvilleId: "8593712185482"
+    proposed: [hobbiesvilleId]
   Final Fantasy Commander Deck Counter Blitz Collector's Edition:
     identifiers:
       gamenerdzId: "303982"
@@ -13,6 +15,8 @@ products:
     identifiers:
       gamenerdzId: "303976"
       bazaarofmagicId: "9132443"
+      hobbiesvilleId: "8593701306506"
+    proposed: [hobbiesvilleId]
   Final Fantasy Commander Deck Limit Break Collector's Edition:
     identifiers:
       gamenerdzId: "303980"
@@ -24,6 +28,8 @@ products:
   Final Fantasy Commander Deck Revival Trance:
     identifiers:
       bazaarofmagicId: "9132442"
+      hobbiesvilleId: "8593715560586"
+    proposed: [hobbiesvilleId]
   Final Fantasy Commander Deck Revival Trance Collector's Edition:
     identifiers:
       gamenerdzId: "303981"
@@ -31,6 +37,8 @@ products:
   Final Fantasy Commander Deck Scions & Spellcraft:
     identifiers:
       bazaarofmagicId: "9132447"
+      hobbiesvilleId: "8593710284938"
+    proposed: [hobbiesvilleId]
   Final Fantasy Commander Deck Scions & Spellcraft Collector's Edition:
     identifiers:
       gamenerdzId: "303983"
@@ -39,7 +47,11 @@ products:
       bazaarofmagicId: "9132452"
       stompinggroundsId: "15034396180640"
       thegamecapitalId: "9028739137794"
+      hobbiesvilleId: "8563883933834"
+    proposed: [hobbiesvilleId]
   Final Fantasy Commander Decks Set of 4:
     identifiers:
       bazaarofmagicId: "9132451"
       stompinggroundsId: "15034395852960"
+      hobbiesvilleId: "8460739412106"
+    proposed: [hobbiesvilleId]

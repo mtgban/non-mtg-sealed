@@ -3,6 +3,8 @@ products:
   The Lord of the Rings Tales of Middle earth Commander Deck Elven Council:
     identifiers:
       bazaarofmagicId: "9088171"
+      hobbiesvilleId: "7731585384586"
+    proposed: [hobbiesvilleId]
   The Lord of the Rings Tales of Middle earth Commander Deck The Hosts of Mordor:
     identifiers:
       bazaarofmagicId: "9088170"

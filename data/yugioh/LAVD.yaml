@@ -6,4 +6,5 @@ products:
       mcmId: "897514"
       cardtraderId: "401044"
       csiId: "439112"
-    proposed: [mcmId, cardtraderId, csiId]
+      hobbiesvilleId: "9036043878538"
+    proposed: [mcmId, cardtraderId, csiId, hobbiesvilleId]

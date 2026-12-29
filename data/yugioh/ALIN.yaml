@@ -6,7 +6,8 @@ products:
       mcmId: "806128"
       cardtraderId: "322703"
       stompinggroundsId: "15063518576800"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8389331320970"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Alliance Insight Booster Box [1st Edition] Mini Box (Retail Exclusive):
     identifiers:
       tcgplayerProductId: "630023"

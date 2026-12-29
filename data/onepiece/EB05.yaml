@@ -23,7 +23,8 @@ products:
       miniaturemarketId: "019ffbf366d370729a48d37f39dacb87"
       gamenerdzId: "353369"
       bazaarofmagicId: "9173786"
-    proposed: [mcmId, cardtraderId, miniaturemarketId]
+      hobbiesvilleId: "16510938153098"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, hobbiesvilleId]
   'Extra Booster: One Piece Heroines Edition Vol.2 - Sleeved Booster Pack':
     identifiers:
       tcgplayerProductId: "711384"

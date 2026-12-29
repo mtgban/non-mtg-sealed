@@ -124,7 +124,8 @@ products:
       cardtraderId: "286878"
       bazaarofmagicId: "9113054"
       stompinggroundsId: "13406926438560"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "7899884945546"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Ascended Heroes Elite Trainer Box and Pokeball (Sam's Club):
     identifiers:
       tcgplayerProductId: "723301"
@@ -192,7 +193,8 @@ products:
       tcgplayerProductId: "549454"
       mcmId: "766687"
       cardtraderId: "285871"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8046164115594"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   'Battle Arena Deck: Rayquaza GX':
     identifiers:
       tcgplayerProductId: "198526"
@@ -247,7 +249,8 @@ products:
       tcgplayerProductId: "575897"
       mcmId: "786052"
       cardtraderId: "311024"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8297723494538"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Boltund V Box:
     identifiers:
       tcgplayerProductId: "262968"
@@ -277,7 +280,8 @@ products:
       gamenerdzId: "308126"
       bazaarofmagicId: "9140973"
       stompinggroundsId: "15058588139680"
-    proposed: [mcmId, cardtraderId, csiId, gamenerdzId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "9419530928266"
+    proposed: [mcmId, cardtraderId, csiId, gamenerdzId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   Charizard ex Special Collection Case:
     identifiers:
       tcgplayerProductId: "639446"
@@ -395,7 +399,8 @@ products:
       tcgplayerProductId: "532385"
       mcmId: "749086"
       cardtraderId: "280961"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7858833293450"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Combined Powers Premium Collection Case:
     identifiers:
       tcgplayerProductId: "532402"
@@ -504,7 +509,8 @@ products:
       mcmId: "698558"
       cardtraderId: "321023"
       bazaarofmagicId: "9091403"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      hobbiesvilleId: "7677251223690"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]
   Cynthia's Garchomp ex Premium Collection:
     identifiers:
       tcgplayerProductId: "625952"
@@ -602,7 +608,8 @@ products:
       mcmId: "749929"
       cardtraderId: "288020"
       cardgamecornerId: "139364"
-    proposed: [mcmId, cardtraderId, cardgamecornerId]
+      hobbiesvilleId: "7958294986890"
+    proposed: [mcmId, cardtraderId, cardgamecornerId, hobbiesvilleId]
   'Deluxe Battle Deck: Miraidon ex/Koraidon ex  [Set of 2]':
     identifiers:
       tcgplayerProductId: "564248"
@@ -841,7 +848,8 @@ products:
       cardtraderId: "349039"
       gamenerdzId: "335179"
       cardgamecornerId: "212263"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8659854852234"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Flareon VMAX Premium Collection:
     identifiers:
       tcgplayerProductId: "249705"
@@ -1005,7 +1013,8 @@ products:
       tcgplayerProductId: "546458"
       mcmId: "752019"
       cardtraderId: "281417"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7964303556746"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Grand Adventure Collection:
     identifiers:
       tcgplayerProductId: "594896"
@@ -1086,7 +1095,8 @@ products:
       mcmId: "829738"
       cardtraderId: "336857"
       cardgamecornerId: "203728"
-    proposed: [mcmId, cardtraderId, cardgamecornerId]
+      hobbiesvilleId: "8640818643082"
+    proposed: [mcmId, cardtraderId, cardgamecornerId, hobbiesvilleId]
   Holiday Calendar 2025 Case:
     identifiers:
       tcgplayerProductId: "639830"
@@ -1134,7 +1144,8 @@ products:
       mcmId: "751837"
       cardtraderId: "281419"
       stompinggroundsId: "14098449957024"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "7889191272586"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Iono Premium Tournament Collection Display:
     identifiers:
       tcgplayerProductId: "545404"
@@ -1155,7 +1166,8 @@ products:
       tcgplayerProductId: "516578"
       mcmId: "731701"
       cardtraderId: "282430"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7769038717066"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Jirachi GX Collection:
     identifiers:
       tcgplayerProductId: "226133"
@@ -1166,7 +1178,8 @@ products:
     identifiers:
       tcgplayerProductId: "583776"
       mcmId: "731421"
-    proposed: [mcmId]
+      hobbiesvilleId: "8513516503178"
+    proposed: [mcmId, hobbiesvilleId]
   Jolteon VMAX Premium Collection:
     identifiers:
       tcgplayerProductId: "249693"
@@ -1402,7 +1415,8 @@ products:
       tcgplayerProductId: "718643"
       mcmId: "904773"
       cardtraderId: "425078"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "16465970233482"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   League Battle Deck [Mega Lucario ex]:
     identifiers:
       tcgplayerProductId: "684106"
@@ -1412,7 +1426,8 @@ products:
       bazaarofmagicId: "9161728"
       cardgamecornerId: "220372"
       stompinggroundsId: "15807950422176"
-    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "9097914024074"
+    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   League Battle Deck [Miraidon ex]:
     identifiers:
       tcgplayerProductId: "516580"
@@ -1426,7 +1441,8 @@ products:
       mcmId: "698561"
       cardtraderId: "321022"
       bazaarofmagicId: "9091402"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      hobbiesvilleId: "7677270130826"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]
   League Battle Deck [Rapid Strike Urshifu VMAX]:
     identifiers:
       tcgplayerProductId: "248072"
@@ -1460,7 +1476,8 @@ products:
       tcgplayerProductId: "654567"
       mcmId: "844435"
       cardtraderId: "353008"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8652918489226"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   League Battle Deck [Zacian V]:
     identifiers:
       tcgplayerProductId: "226138"
@@ -1582,7 +1599,8 @@ products:
       mcmId: "878511"
       cardtraderId: "380325"
       cardgamecornerId: "221043"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8930298560650"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Lumiose City Mini Tin Display Case:
     identifiers:
       tcgplayerProductId: "685581"
@@ -1644,7 +1662,8 @@ products:
       tcgplayerProductId: "531572"
       mcmId: "749087"
       cardtraderId: "279178"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7858834669706"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Mabosstiff ex Box Case:
     identifiers:
       tcgplayerProductId: "532404"
@@ -1658,7 +1677,8 @@ products:
       tcgplayerProductId: "241093"
       mcmId: "565749"
       cardtraderId: "164211"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "6567518011414"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Marshadow Box (International Version):
     identifiers:
       tcgplayerProductId: "236549"
@@ -1670,7 +1690,8 @@ products:
       mcmId: "822319"
       cardtraderId: "331616"
       csiId: "413828"
-    proposed: [mcmId, cardtraderId, csiId]
+      hobbiesvilleId: "8540243493002"
+    proposed: [mcmId, cardtraderId, csiId, hobbiesvilleId]
   Meddling Sparks Premium Collection:
     identifiers:
       tcgplayerProductId: "606605"
@@ -1683,7 +1704,8 @@ products:
       mcmId: "841990"
       cardtraderId: "345798"
       stompinggroundsId: "15223341187232"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8650218864778"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Mega Battle Deck (Mega Gengar ex):
     identifiers:
       tcgplayerProductId: "659192"
@@ -1721,7 +1743,8 @@ products:
       gamenerdzId: "329081"
       bazaarofmagicId: "9149338"
       stompinggroundsId: "15211364122784"
-    proposed: [mcmId, cardtraderId, csiId, gamenerdzId, stompinggroundsId]
+      hobbiesvilleId: "8711600832650"
+    proposed: [mcmId, cardtraderId, csiId, gamenerdzId, stompinggroundsId, hobbiesvilleId]
   Mega Charizard X ex Ultra Premium Collection Case:
     identifiers:
       tcgplayerProductId: "664895"
@@ -1734,7 +1757,8 @@ products:
       mcmId: "894474"
       cardtraderId: "403245"
       cardgamecornerId: "236988"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9104605315210"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Mega Forces Tin [Mega Dragonite ex]:
     identifiers:
       tcgplayerProductId: "702505"
@@ -1748,7 +1772,8 @@ products:
       mcmId: "894475"
       cardtraderId: "403244"
       cardgamecornerId: "236979"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9104607346826"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Mega Forces Tin [Set of 3]:
     identifiers:
       tcgplayerProductId: "702508"
@@ -1760,7 +1785,8 @@ products:
       bazaarofmagicId: "9161799"
       cardgamecornerId: "224582"
       stompinggroundsId: "15775451119776"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "9024382369930"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   Mega Greninja ex Premium Collection Case:
     identifiers:
       tcgplayerProductId: "690661"
@@ -1798,14 +1824,16 @@ products:
       cardtraderId: "380381"
       bazaarofmagicId: "9161732"
       cardgamecornerId: "221045"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      hobbiesvilleId: "8930301575306"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]
   Mega Moonlit Tin [Mega Gengar ex]:
     identifiers:
       tcgplayerProductId: "686437"
       mcmId: "878504"
       cardtraderId: "380380"
       cardgamecornerId: "221042"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8930301444234"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Mega Rayquaza ex Premium Tournament Collection:
     identifiers:
       tcgplayerProductId: "739092"
@@ -1820,7 +1848,8 @@ products:
       csiId: "425003"
       cardgamecornerId: "211661"
       stompinggroundsId: "15259423277216"
-    proposed: [mcmId, cardtraderId, csiId, cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "8659488047242"
+    proposed: [mcmId, cardtraderId, csiId, cardgamecornerId, stompinggroundsId, hobbiesvilleId]
   Mega Zygarde ex Premium Collection:
     identifiers:
       tcgplayerProductId: "682939"
@@ -1907,7 +1936,8 @@ products:
       tcgplayerProductId: "576482"
       mcmId: "786054"
       cardtraderId: "311860"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8281237094538"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Oinkologne ex Box:
     identifiers:
       tcgplayerProductId: "527801"
@@ -1925,7 +1955,8 @@ products:
       tcgplayerProductId: "532025"
       mcmId: "749098"
       cardtraderId: "276777"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7862914777226"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paldea Adventure Chest Case:
     identifiers:
       tcgplayerProductId: "621135"
@@ -2040,7 +2071,8 @@ products:
     identifiers:
       tcgplayerProductId: "504330"
       mcmId: "803376"
-    proposed: [mcmId]
+      hobbiesvilleId: "7734593355914"
+    proposed: [mcmId, hobbiesvilleId]
   Paldea Partners Tin [Meowscarada ex] [International Edition]:
     identifiers:
       tcgplayerProductId: "504332"
@@ -2051,7 +2083,8 @@ products:
     identifiers:
       tcgplayerProductId: "504438"
       mcmId: "803383"
-    proposed: [mcmId]
+      hobbiesvilleId: "7734593847434"
+    proposed: [mcmId, hobbiesvilleId]
   Paldea Partners Tin [Quaquaval ex] [International]:
     identifiers:
       tcgplayerProductId: "504442"
@@ -2065,7 +2098,8 @@ products:
     identifiers:
       tcgplayerProductId: "504431"
       mcmId: "803381"
-    proposed: [mcmId]
+      hobbiesvilleId: "7734593618058"
+    proposed: [mcmId, hobbiesvilleId]
   Paldea Partners Tin [Skeledirge ex] [International Edition]:
     identifiers:
       tcgplayerProductId: "504435"
@@ -2077,6 +2111,8 @@ products:
       tcgplayerProductId: "544241"
       mcmId: "761006"
       cardtraderId: "281476"
+      hobbiesvilleId: "7946713137290"
+    proposed: [hobbiesvilleId]
   Paradox Clash Tin [Iron Leaves ex] (International):
     identifiers:
       tcgplayerProductId: "549432"
@@ -2087,6 +2123,8 @@ products:
       tcgplayerProductId: "544239"
       mcmId: "761004"
       cardtraderId: "281472"
+      hobbiesvilleId: "7946712973450"
+    proposed: [hobbiesvilleId]
   Paradox Clash Tin [Walking Wake ex] (International):
     identifiers:
       tcgplayerProductId: "549433"
@@ -2103,7 +2141,8 @@ products:
       tcgplayerProductId: "562356"
       mcmId: "775992"
       cardtraderId: "300053"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8229230051466"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paradox Destinies Tin [Iron Crown ex]:
     identifiers:
       tcgplayerProductId: "562354"
@@ -2341,7 +2380,8 @@ products:
       cardtraderId: "358700"
       bazaarofmagicId: "9149922"
       stompinggroundsId: "15289912066208"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      hobbiesvilleId: "8744934736010"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]
   Pokemon Day 2026 Collection Case:
     identifiers:
       tcgplayerProductId: "668591"
@@ -2436,13 +2476,15 @@ products:
       tcgplayerProductId: "549453"
       mcmId: "766690"
       cardtraderId: "285864"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8103086653578"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   'Pokemon TCG: Back to School Eraser Blister 2024 [Gengar]':
     identifiers:
       tcgplayerProductId: "549452"
       mcmId: "766689"
       cardtraderId: "285862"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8103085834378"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   'Pokemon TCG: Back to School Eraser Blister 2024 [Set of 2]':
     identifiers:
       tcgplayerProductId: "549451"
@@ -2569,14 +2611,16 @@ products:
       mcmId: "781909"
       cardtraderId: "295808"
       stompinggroundsId: "14996931051680"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8325424513162"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   'Pokemon TCG: Trainer''s Toolkit (2025)':
     identifiers:
       tcgplayerProductId: "653203"
       mcmId: "841988"
       cardtraderId: "345800"
       stompinggroundsId: "15223352656032"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8640847020170"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   'Pokemon TCG: Twin Mini Portfolio & Booster Packs [Mega Mewtwo & Guzzlord]':
     identifiers:
       tcgplayerProductId: "624518"
@@ -2644,7 +2688,8 @@ products:
       mcmId: "813965"
       cardtraderId: "323140"
       stompinggroundsId: "15062513975456"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8567593861258"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Roaring Moon ex Box:
     identifiers:
       tcgplayerProductId: "516577"
@@ -2662,7 +2707,8 @@ products:
       mcmId: "838384"
       cardtraderId: "357912"
       stompinggroundsId: "15208541651104"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8631242817674"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Shaymin VSTAR Premium Collection:
     identifiers:
       tcgplayerProductId: "286619"
@@ -2714,7 +2760,8 @@ products:
       tcgplayerProductId: "623647"
       mcmId: "813961"
       cardtraderId: "323143"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8559640969354"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Slashing Legends Tin [Zacian ex]:
     identifiers:
       tcgplayerProductId: "623648"
@@ -2799,6 +2846,8 @@ products:
       tcgplayerProductId: "649193"
       mcmId: "832233"
       cardtraderId: "338937"
+      hobbiesvilleId: "8625435967626"
+    proposed: [hobbiesvilleId]
   Team Rocket Tin [Team Rocket's Mewtwo ex] (International Version):
     identifiers:
       tcgplayerProductId: "649200"
@@ -3270,19 +3319,22 @@ products:
       tcgplayerProductId: "527671"
       mcmId: "723925"
       cardtraderId: "288008"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7759009349770"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   ex Battle Deck [Houndoom ex]:
     identifiers:
       tcgplayerProductId: "531574"
       mcmId: "749089"
       cardtraderId: "288024"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7971662692490"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   ex Battle Deck [Iron Leaves ex]:
     identifiers:
       tcgplayerProductId: "564278"
       mcmId: "794228"
       cardtraderId: "395299"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8325454823562"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   ex Battle Deck [Kangaskhan ex]:
     identifiers:
       tcgplayerProductId: "527674"
@@ -3301,7 +3353,8 @@ products:
       tcgplayerProductId: "531573"
       mcmId: "749088"
       cardtraderId: "288023"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7971673014410"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   ex Battle Deck [Miraidon ex]:
     identifiers:
       tcgplayerProductId: "557327"

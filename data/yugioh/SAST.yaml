@@ -11,7 +11,8 @@ products:
       tcgplayerProductId: "182464"
       mcmId: "366880"
       cardtraderId: "104357"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "5614041137174"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   'Savage Strike: Special Edition Box':
     identifiers:
       tcgplayerProductId: "183537"

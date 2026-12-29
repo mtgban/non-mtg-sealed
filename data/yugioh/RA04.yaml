@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "605103"
       mcmId: "804152"
       cardtraderId: "314263"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8367819653258"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Quarter Century Stampede Booster Pack:
     identifiers:
       tcgplayerProductId: "605104"

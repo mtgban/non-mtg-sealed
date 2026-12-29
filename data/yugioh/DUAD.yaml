@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "628480"
       mcmId: "816804"
       cardtraderId: "326399"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8535746478218"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Duelist's Advance Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "628481"
@@ -16,3 +17,5 @@ products:
   Duelist's Advance Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "680958"
+      hobbiesvilleId: "8610960867466"
+    proposed: [hobbiesvilleId]

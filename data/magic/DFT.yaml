@@ -4,7 +4,8 @@ products:
     identifiers:
       bazaarofmagicId: "9128131"
       stompinggroundsId: "14977279885472"
-    proposed: [stompinggroundsId]
+      hobbiesvilleId: "8379658207370"
+    proposed: [stompinggroundsId, hobbiesvilleId]
   Aetherdrift Collector Booster Box:
     identifiers:
       bazaarofmagicId: "9128144"
@@ -12,7 +13,8 @@ products:
     identifiers:
       bazaarofmagicId: "9128133"
       cardgamecornerId: "162387"
-    proposed: [cardgamecornerId]
+      hobbiesvilleId: "8882669650058"
+    proposed: [cardgamecornerId, hobbiesvilleId]
   Aetherdrift Finish Line Bundle:
     identifiers:
       bazaarofmagicId: "9128132"
@@ -22,12 +24,16 @@ products:
       bazaarofmagicId: "9128143"
       cardgamecornerId: "161530"
       stompinggroundsId: "14977274609824"
-    proposed: [cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "8379676360842"
+    proposed: [cardgamecornerId, stompinggroundsId, hobbiesvilleId]
   Aetherdrift Play Booster Pack:
     identifiers:
       bazaarofmagicId: "9128142"
+      hobbiesvilleId: "8882672631946"
+    proposed: [hobbiesvilleId]
   Aetherdrift Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9128145"
       stompinggroundsId: "14977266057376"
-    proposed: [stompinggroundsId]
+      hobbiesvilleId: "8444555427978"
+    proposed: [stompinggroundsId, hobbiesvilleId]

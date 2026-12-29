@@ -71,7 +71,8 @@ products:
       mcmId: "867792"
       cardtraderId: "359077"
       stompinggroundsId: "15264586104992"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "9303233167498"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Unova Mini Tin Display:
     identifiers:
       tcgplayerProductId: "630446"
@@ -136,7 +137,8 @@ products:
       cardtraderId: "331820"
       bazaarofmagicId: "9136658"
       stompinggroundsId: "15097492439200"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8611038986378"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Unova Poster Collection Case:
     identifiers:
       tcgplayerProductId: "630613"

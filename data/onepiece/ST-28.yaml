@@ -6,7 +6,8 @@ products:
       mcmId: "826851"
       cardtraderId: "334713"
       csiId: "403183"
-    proposed: [mcmId, cardtraderId, csiId]
+      hobbiesvilleId: "8341626454154"
+    proposed: [mcmId, cardtraderId, csiId, hobbiesvilleId]
   'Starter Deck 28: GREEN/YELLOW Yamato Display':
     identifiers:
       tcgplayerProductId: "627680"

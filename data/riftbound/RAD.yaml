@@ -9,7 +9,8 @@ products:
       scgId: "SLD-RIFT-BBX-RAD-EN"
       miniaturemarketId: "019fd3c2d75e71769061cb8847480e8d"
       bazaarofmagicId: "9172137"
-    proposed: [mcmId, cardtraderId, csiId, scgId, miniaturemarketId, bazaarofmagicId]
+      hobbiesvilleId: "9036045942922"
+    proposed: [mcmId, cardtraderId, csiId, scgId, miniaturemarketId, bazaarofmagicId, hobbiesvilleId]
   Radiance - Booster Display Case:
     identifiers:
       tcgplayerProductId: "711366"
@@ -40,7 +41,8 @@ products:
       tcgplayerProductId: "711370"
       mcmId: "897519"
       cardtraderId: "399491"
-    proposed: [cardtraderId]
+      hobbiesvilleId: "16363611979914"
+    proposed: [cardtraderId, hobbiesvilleId]
   'Radiance - Showdown Decks: Evelynn vs Seraphine':
     identifiers:
       tcgplayerProductId: "711368"
@@ -51,7 +53,8 @@ products:
       bazaarofmagicId: "9172138"
       cardgamecornerId: "224296"
       stompinggroundsId: "15905366999200"
-    proposed: [mcmId, cardtraderId, csiId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "9397763244170"
+    proposed: [mcmId, cardtraderId, csiId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   'Radiance - Showdown Decks: Evelynn vs Seraphine Display':
     identifiers:
       tcgplayerProductId: "711369"
@@ -74,7 +77,8 @@ products:
       bazaarofmagicId: "9172139"
       cardgamecornerId: "224294"
       stompinggroundsId: "15906174271648"
-    proposed: [mcmId, cardtraderId, miniaturemarketId, stompinggroundsId]
+      hobbiesvilleId: "9338800701578"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, stompinggroundsId, hobbiesvilleId]
   Radiance - Vault Bundle Case:
     identifiers:
       tcgplayerProductId: "711446"

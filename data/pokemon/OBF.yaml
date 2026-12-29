@@ -22,7 +22,8 @@ products:
       cardtraderId: "248439"
       gamenerdzId: "88821"
       cardgamecornerId: "92397"
-    proposed: [mcmId, cardgamecornerId]
+      hobbiesvilleId: "7714416623754"
+    proposed: [mcmId, cardgamecornerId, hobbiesvilleId]
   Obsidian Flames Booster Box Case:
     identifiers:
       tcgplayerProductId: "501258"
@@ -34,13 +35,15 @@ products:
       mcmId: "715781"
       cardtraderId: "248440"
       stompinggroundsId: "9617618895008"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "7727977922698"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Obsidian Flames Booster Pack:
     identifiers:
       tcgplayerProductId: "501256"
       mcmId: "715466"
       cardtraderId: "248466"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7760429351050"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Obsidian Flames Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "515079"
@@ -97,7 +100,8 @@ products:
       tcgplayerProductId: "557084"
       mcmId: "715776"
       cardtraderId: "248449"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9397673459850"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Obsidian Flames Single Blister Pack [Houndstone]:
     identifiers:
       tcgplayerProductId: "557086"
@@ -106,7 +110,8 @@ products:
       tcgplayerProductId: "557085"
       mcmId: "715775"
       cardtraderId: "248448"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9397672542346"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Obsidian Flames Single Blister Pack [Revavroom]:
     identifiers:
       tcgplayerProductId: "557087"
@@ -115,13 +120,15 @@ products:
       tcgplayerProductId: "512047"
       mcmId: "720948"
       cardtraderId: "258531"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8472844435594"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Obsidian Flames Single Pack Blister [Pawmi]:
     identifiers:
       tcgplayerProductId: "501262"
       mcmId: "715774"
       cardtraderId: "248447"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8472844796042"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Obsidian Flames Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "534087"

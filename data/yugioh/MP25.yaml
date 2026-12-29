@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "631893"
       mcmId: "827585"
       cardtraderId: "336313"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8573459595402"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   2025 Mega-Pack Bundle Display:
     identifiers:
       tcgplayerProductId: "652754"

@@ -3,6 +3,8 @@ products:
   'Kamigawa: Neon Dynasty Bundle':
     identifiers:
       bazaarofmagicId: "9068242"
+      hobbiesvilleId: "9029933400202"
+    proposed: [hobbiesvilleId]
   'Kamigawa: Neon Dynasty Set Booster Box':
     identifiers:
       gamenerdzId: "50678"

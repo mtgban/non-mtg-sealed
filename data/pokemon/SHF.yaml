@@ -36,7 +36,8 @@ products:
       tcgplayerProductId: "228821"
       mcmId: "526120"
       cardtraderId: "151477"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "5608689139734"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Shining Fates Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "266962"
@@ -135,13 +136,15 @@ products:
       tcgplayerProductId: "228823"
       mcmId: "526090"
       cardtraderId: "151478"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "5612899237910"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Shining Fates V Tin [Cramorant V]:
     identifiers:
       tcgplayerProductId: "228824"
       mcmId: "526095"
       cardtraderId: "151479"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "5612899336214"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Shining Fates V Tin [Eldegoss V]:
     identifiers:
       tcgplayerProductId: "228822"

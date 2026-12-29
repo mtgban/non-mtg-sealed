@@ -1,10 +1,18 @@
 code: DRC
 products:
+  Aetherdrift Commander Deck Eternal Might:
+    identifiers:
+      hobbiesvilleId: "8469202469002"
+    proposed: [hobbiesvilleId]
   Aetherdrift Commander Deck Living Energy:
     identifiers:
       bazaarofmagicId: "9128136"
+      hobbiesvilleId: "8469208662154"
+    proposed: [hobbiesvilleId]
   Aetherdrift Commander Decks Set of 2:
     identifiers:
       gamenerdzId: "348399"
       bazaarofmagicId: "9128134"
       stompinggroundsId: "14977275953312"
+      hobbiesvilleId: "8379656962186"
+    proposed: [hobbiesvilleId]

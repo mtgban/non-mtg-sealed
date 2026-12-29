@@ -34,7 +34,8 @@ products:
       scgId: "SLD-LOR-TRV-004-EN"
       gamenerdzId: "241662"
       bazaarofmagicId: "9110357"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      hobbiesvilleId: "7995723055242"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, hobbiesvilleId]
   'Disney Lorcana: Ursula''s Return Illumineer''s Trove Case':
     identifiers:
       tcgplayerProductId: "690739"

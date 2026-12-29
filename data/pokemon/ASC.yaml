@@ -23,7 +23,8 @@ products:
       tcgplayerProductId: "672434"
       mcmId: "860562"
       cardtraderId: "359485"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9279183880330"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Ascended Heroes Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "668496"
@@ -64,7 +65,8 @@ products:
       mcmId: "864108"
       cardtraderId: "363647"
       bazaarofmagicId: "9149944"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      hobbiesvilleId: "8799356616842"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]
   Ascended Heroes Mega Feraligatr ex Box:
     identifiers:
       tcgplayerProductId: "672735"
@@ -78,7 +80,8 @@ products:
       mcmId: "864107"
       cardtraderId: "363646"
       bazaarofmagicId: "9149946"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      hobbiesvilleId: "8799356321930"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]
   Ascended Heroes Mega ex Boxes Case:
     identifiers:
       tcgplayerProductId: "672737"
@@ -87,7 +90,8 @@ products:
       tcgplayerProductId: "679556"
       mcmId: "860567"
       cardtraderId: "359482"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8789141520522"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Ascended Heroes Mini Tin Display Case:
     identifiers:
       tcgplayerProductId: "689031"

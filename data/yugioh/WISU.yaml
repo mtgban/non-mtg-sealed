@@ -6,11 +6,13 @@ products:
       mcmId: "697059"
       cardtraderId: "238492"
       cardgamecornerId: "99119"
-    proposed: [mcmId, cardtraderId, cardgamecornerId]
+      hobbiesvilleId: "7696836624522"
+    proposed: [mcmId, cardtraderId, cardgamecornerId, hobbiesvilleId]
   Wild Survivors Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "485089"
       mcmId: "697060"
       cardtraderId: "238493"
       cardgamecornerId: "158802"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7731136561290"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]

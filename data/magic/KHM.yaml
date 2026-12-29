@@ -3,3 +3,7 @@ products:
   Kaldheim Bundle:
     identifiers:
       bazaarofmagicId: "9053596"
+  Kaldheim Prerelease Pack:
+    identifiers:
+      hobbiesvilleId: "9040474308746"
+    proposed: [hobbiesvilleId]

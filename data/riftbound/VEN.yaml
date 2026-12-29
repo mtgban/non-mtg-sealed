@@ -9,7 +9,8 @@ products:
       miniaturemarketId: "019d683d4a3c71ff97f23bc494605ab3"
       bazaarofmagicId: "9165976"
       cardgamecornerId: "220338"
-    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId, cardgamecornerId]
+      hobbiesvilleId: "8899947561098"
+    proposed: [mcmId, cardtraderId, scgId, miniaturemarketId, bazaarofmagicId, cardgamecornerId, hobbiesvilleId]
   Vendetta - Booster Display Case:
     identifiers:
       tcgplayerProductId: "693382"

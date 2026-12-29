@@ -6,7 +6,8 @@ products:
       mcmId: "804909"
       cardtraderId: "321704"
       gamenerdzId: "267088"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8233215525002"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   'Starter Deck EX: Gear 5 Bonus Pack':
     identifiers:
       tcgplayerProductId: "628485"

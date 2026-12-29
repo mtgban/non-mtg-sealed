@@ -4,6 +4,8 @@ products:
     identifiers:
       bazaarofmagicId: "9028678"
       cardgamecornerId: "229560"
+      hobbiesvilleId: "9040471949450"
+    proposed: [hobbiesvilleId]
   Iconic Masters Draft Booster Pack:
     identifiers:
       bazaarofmagicId: "9028677"

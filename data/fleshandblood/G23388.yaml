@@ -7,4 +7,5 @@ products:
       cardtraderId: "272594"
       scgId: "SLD-FAB-INT-HVYBLITZ-EN-KAYO"
       bazaarofmagicId: "9103682"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      hobbiesvilleId: "7891577962634"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, hobbiesvilleId]

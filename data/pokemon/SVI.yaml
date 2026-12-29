@@ -6,14 +6,16 @@ products:
       mcmId: "692097"
       cardtraderId: "237284"
       stompinggroundsId: "7750872662176"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "7706823852170"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Scarlet & Violet 3 Pack Blister [Dondozo]:
     identifiers:
       tcgplayerProductId: "478762"
       mcmId: "692098"
       cardtraderId: "237286"
       stompinggroundsId: "7750824001696"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "7706824114314"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Scarlet & Violet 3 Pack Blister [Set of 2]:
     identifiers:
       tcgplayerProductId: "478763"
@@ -23,7 +25,8 @@ products:
       mcmId: "692092"
       cardtraderId: "237238"
       gamenerdzId: "66338"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7608971001994"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Scarlet & Violet Booster Box Case:
     identifiers:
       tcgplayerProductId: "476453"
@@ -51,7 +54,8 @@ products:
       mcmId: "692099"
       cardtraderId: "417561"
       csiId: "357124"
-    proposed: [mcmId, cardtraderId, csiId]
+      hobbiesvilleId: "7626785095818"
+    proposed: [mcmId, cardtraderId, csiId, hobbiesvilleId]
   Scarlet & Violet Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "478254"
@@ -74,7 +78,8 @@ products:
       cardtraderId: "237251"
       csiId: "357121"
       collectorstoreId: "9338524008616"
-    proposed: [mcmId, cardtraderId, csiId]
+      hobbiesvilleId: "7625222029450"
+    proposed: [mcmId, cardtraderId, csiId, hobbiesvilleId]
   Scarlet & Violet Elite Trainer Box [Miraidon]:
     identifiers:
       tcgplayerProductId: "478336"
@@ -82,7 +87,8 @@ products:
       cardtraderId: "237248"
       csiId: "357122"
       collectorstoreId: "9338562838696"
-    proposed: [mcmId, cardtraderId, csiId]
+      hobbiesvilleId: "7625221669002"
+    proposed: [mcmId, cardtraderId, csiId, hobbiesvilleId]
   Scarlet & Violet Elite Trainer Boxes [Set of 2]:
     identifiers:
       tcgplayerProductId: "489369"

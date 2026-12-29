@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "663407"
       mcmId: "864323"
       cardtraderId: "364887"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8825088835722"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   'THE CHRONICLES DECK: Spirit Charmers (All-Foil Edition) Deck Display':
     identifiers:
       tcgplayerProductId: "663418"

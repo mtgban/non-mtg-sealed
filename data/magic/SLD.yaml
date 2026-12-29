@@ -211,7 +211,8 @@ products:
       bazaarofmagicId: "9176536"
       cardgamecornerId: "237936"
       stompinggroundsId: "15998102274208"
-    proposed: [stompinggroundsId]
+      hobbiesvilleId: "16501292859530"
+    proposed: [stompinggroundsId, hobbiesvilleId]
   Secret Lair Drop Dune Balance of Power Foil:
     identifiers:
       bazaarofmagicId: "9177230"
@@ -221,7 +222,8 @@ products:
       bazaarofmagicId: "9176535"
       cardgamecornerId: "237962"
       stompinggroundsId: "15997790257312"
-    proposed: [stompinggroundsId]
+      hobbiesvilleId: "16501297512586"
+    proposed: [stompinggroundsId, hobbiesvilleId]
   Secret Lair Drop Dune Deserts of Arrakis Foil:
     identifiers:
       bazaarofmagicId: "9177229"
@@ -252,6 +254,8 @@ products:
       gamenerdzId: "351878"
       bazaarofmagicId: "9151752"
       cardgamecornerId: "220469"
+      hobbiesvilleId: "9010456330378"
+    proposed: [hobbiesvilleId]
   Secret Lair Drop Fallout Beyond Vault 33 Foil:
     identifiers:
       bazaarofmagicId: "9156263"

@@ -5,7 +5,8 @@ products:
       bazaarofmagicId: "9143426"
       cardgamecornerId: "206170"
       stompinggroundsId: "15193688211616"
-    proposed: [cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "8621941129354"
+    proposed: [cardgamecornerId, stompinggroundsId, hobbiesvilleId]
   'Avatar: The Last Airbender Bundle':
     identifiers:
       bazaarofmagicId: "9143304"
@@ -29,12 +30,14 @@ products:
     identifiers:
       bazaarofmagicId: "9143310"
       stompinggroundsId: "15193761743008"
-    proposed: [stompinggroundsId]
+      hobbiesvilleId: "8621139656842"
+    proposed: [stompinggroundsId, hobbiesvilleId]
   'Avatar: The Last Airbender Play Booster Pack':
     identifiers:
       bazaarofmagicId: "9143309"
       cardgamecornerId: "209256"
-    proposed: [cardgamecornerId]
+      hobbiesvilleId: "8757151760522"
+    proposed: [cardgamecornerId, hobbiesvilleId]
   'Avatar: The Last Airbender Prerelease Pack Aang':
     identifiers:
       bazaarofmagicId: "9143433"
@@ -59,7 +62,8 @@ products:
       bazaarofmagicId: "9143432"
       cardgamecornerId: "207280"
       stompinggroundsId: "15193740411040"
-    proposed: [stompinggroundsId]
+      hobbiesvilleId: "8621942997130"
+    proposed: [stompinggroundsId, hobbiesvilleId]
   'Avatar: The Last Airbender Scene Box The Black Sun Invasion':
     identifiers:
       bazaarofmagicId: "9143429"

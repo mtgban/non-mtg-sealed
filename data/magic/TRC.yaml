@@ -5,7 +5,8 @@ products:
       gamenerdzId: "364654"
       bazaarofmagicId: "9166871"
       cardgamecornerId: "233192"
-    proposed: [cardgamecornerId]
+      hobbiesvilleId: "9436009463946"
+    proposed: [cardgamecornerId, hobbiesvilleId]
   Star Trek Commander Deck Federation Fleet Collector's Edition:
     identifiers:
       bazaarofmagicId: "9166866"
@@ -14,7 +15,8 @@ products:
       gamenerdzId: "364655"
       bazaarofmagicId: "9166872"
       cardgamecornerId: "233220"
-    proposed: [cardgamecornerId]
+      hobbiesvilleId: "9436573335690"
+    proposed: [cardgamecornerId, hobbiesvilleId]
   Star Trek Commander Deck Klingon Fury Collector's Edition:
     identifiers:
       bazaarofmagicId: "9166867"
@@ -23,7 +25,8 @@ products:
       gamenerdzId: "364656"
       bazaarofmagicId: "9166873"
       cardgamecornerId: "233233"
-    proposed: [cardgamecornerId]
+      hobbiesvilleId: "9436011593866"
+    proposed: [cardgamecornerId, hobbiesvilleId]
   Star Trek Commander Deck Landing Party Collector's Edition:
     identifiers:
       bazaarofmagicId: "9166868"
@@ -32,7 +35,8 @@ products:
       gamenerdzId: "364653"
       bazaarofmagicId: "9166874"
       cardgamecornerId: "233203"
-    proposed: [cardgamecornerId]
+      hobbiesvilleId: "9436577923210"
+    proposed: [cardgamecornerId, hobbiesvilleId]
   Star Trek Commander Deck We Are the Borg Collector's Edition:
     identifiers:
       bazaarofmagicId: "9166869"
@@ -41,7 +45,8 @@ products:
       gamenerdzId: "364644"
       bazaarofmagicId: "9166865"
       cardgamecornerId: "229545"
-    proposed: [cardgamecornerId]
+      hobbiesvilleId: "9409305968778"
+    proposed: [cardgamecornerId, hobbiesvilleId]
   Star Trek Commander Decks Set of 4:
     identifiers:
       bazaarofmagicId: "9166870"

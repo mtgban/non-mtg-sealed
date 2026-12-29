@@ -27,7 +27,8 @@ products:
       cardtraderId: "272175"
       csiId: "370503"
       gamenerdzId: "179980"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7750346014858"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Wings of the Captain - Booster Box Case:
     identifiers:
       tcgplayerProductId: "515081"

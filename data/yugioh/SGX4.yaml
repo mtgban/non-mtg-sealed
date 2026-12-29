@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "530881"
       mcmId: "746101"
       cardtraderId: "279053"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7946702028938"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   'Speed Duel GX: Midterm Destruction Mini Box Display':
     identifiers:
       tcgplayerProductId: "530882"

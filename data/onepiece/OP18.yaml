@@ -7,7 +7,8 @@ products:
       cardtraderId: "415848"
       miniaturemarketId: "019ffbf3dcc873ff965e94103555259c"
       cardgamecornerId: "230872"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9050878247050"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Double Pack Set Vol. 13 Display:
     identifiers:
       tcgplayerProductId: "712909"

@@ -13,7 +13,8 @@ products:
       cardgamecornerId: "226679"
       stompinggroundsId: "15968237289632"
       magicmadhouseId: "590066"
-    proposed: [mcmId, stompinggroundsId]
+      hobbiesvilleId: "9244600074378"
+    proposed: [mcmId, stompinggroundsId, hobbiesvilleId]
   Magnificent Maestros Display:
     identifiers:
       tcgplayerProductId: "711214"

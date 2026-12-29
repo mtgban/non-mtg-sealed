@@ -5,25 +5,30 @@ products:
       tcgplayerProductId: "649421"
       mcmId: "761220"
       cardtraderId: "289479"
+      hobbiesvilleId: "8494677459082"
+    proposed: [hobbiesvilleId]
   Twilight Masquerade 3 Pack Blister [Revavroom]:
     identifiers:
       tcgplayerProductId: "544172"
       mcmId: "761223"
       cardtraderId: "281994"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8098307375242"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Twilight Masquerade 3 Pack Blister [Snorlax]:
     identifiers:
       tcgplayerProductId: "544171"
       mcmId: "761224"
       cardtraderId: "281993"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8098306982026"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Twilight Masquerade Booster Box:
     identifiers:
       tcgplayerProductId: "543846"
       mcmId: "761219"
       cardtraderId: "289441"
       gamenerdzId: "197550"
-    proposed: [mcmId]
+      hobbiesvilleId: "7950996111498"
+    proposed: [mcmId, hobbiesvilleId]
   Twilight Masquerade Booster Box Case:
     identifiers:
       tcgplayerProductId: "544384"
@@ -35,7 +40,8 @@ products:
       tcgplayerProductId: "543852"
       mcmId: "761221"
       cardtraderId: "282002"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7950996504714"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Twilight Masquerade Booster Pack:
     identifiers:
       tcgplayerProductId: "543843"
@@ -50,7 +56,8 @@ products:
       tcgplayerProductId: "544386"
       mcmId: "761222"
       cardtraderId: "282005"
-    proposed: [mcmId]
+      hobbiesvilleId: "8176901980298"
+    proposed: [mcmId, hobbiesvilleId]
   Twilight Masquerade Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "549489"
@@ -61,7 +68,8 @@ products:
       cardtraderId: "282006"
       gamenerdzId: "197551"
       stompinggroundsId: "13114241155232"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "7950996373642"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Twilight Masquerade Elite Trainer Box Case:
     identifiers:
       tcgplayerProductId: "544385"
@@ -105,19 +113,22 @@ products:
       tcgplayerProductId: "544177"
       mcmId: "761225"
       cardtraderId: "281996"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8224527974538"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Twilight Masquerade Single Pack Blister [Toxel]:
     identifiers:
       tcgplayerProductId: "544179"
       mcmId: "761226"
       cardtraderId: "281998"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8224527319178"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Twilight Masquerade Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "544170"
       mcmId: "761218"
       cardtraderId: "281992"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "8077177716874"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Twilight Masquerade Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "549494"

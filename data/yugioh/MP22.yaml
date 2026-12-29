@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "275402"
       mcmId: "610446"
       cardtraderId: "208064"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7326821548054"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   2022 Tin of the Pharaoh's Gods Case:
     identifiers:
       tcgplayerProductId: "275400"

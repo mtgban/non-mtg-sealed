@@ -7,4 +7,5 @@ products:
       cardtraderId: "272595"
       scgId: "SLD-FAB-INT-HVYBLITZ-EN-OLYMPIA"
       bazaarofmagicId: "9103681"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      hobbiesvilleId: "7891578257546"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, hobbiesvilleId]

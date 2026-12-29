@@ -7,4 +7,5 @@ products:
       cardtraderId: "272597"
       scgId: "SLD-FAB-INT-HVYBLITZ-EN-VICTOR"
       bazaarofmagicId: "9103680"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      hobbiesvilleId: "7891576324234"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, hobbiesvilleId]

@@ -16,7 +16,8 @@ products:
       csiId: "370724"
       scgId: "SLD-LOR-BBX-002-EN"
       bazaarofmagicId: "9096077"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      hobbiesvilleId: "7779467001994"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, hobbiesvilleId]
   'Disney Lorcana: Rise of the Floodborn Booster Box Case':
     identifiers:
       tcgplayerProductId: "518639"
@@ -62,7 +63,8 @@ products:
       cardtraderId: "262791"
       scgId: "SLD-LOR-INT-002-AMBERSAPPHIRE"
       stompinggroundsId: "11603936903328"
-    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
+      hobbiesvilleId: "7819931517066"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId, hobbiesvilleId]
   'Disney Lorcana: Rise of the Floodborn Starter Deck (Amethyst & Steel)':
     identifiers:
       tcgplayerProductId: "516293"
@@ -71,7 +73,8 @@ products:
       scgId: "SLD-LOR-INT-002-AMETHYSTSTEEL"
       bazaarofmagicId: "9096090"
       stompinggroundsId: "11603905839264"
-    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
+      hobbiesvilleId: "7819929452682"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId, hobbiesvilleId]
   'Disney Lorcana: Rise of the Floodborn Starter Deck Display':
     identifiers:
       tcgplayerProductId: "518643"

@@ -9,7 +9,8 @@ products:
       scgId: "SLD-LOR-BBX-003-EN"
       gamenerdzId: "181087"
       bazaarofmagicId: "9103759"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId]
+      hobbiesvilleId: "7865330335882"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, hobbiesvilleId]
   'Disney Lorcana: Into the Inklands Booster Box Case':
     identifiers:
       tcgplayerProductId: "531522"
@@ -37,7 +38,8 @@ products:
       gamenerdzId: "326100"
       bazaarofmagicId: "9103764"
       stompinggroundsId: "12433191436448"
-    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "7881031188618"
+    proposed: [mcmId, cardtraderId, scgId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   'Disney Lorcana: Into the Inklands Illumineer''s Trove':
     identifiers:
       tcgplayerProductId: "531524"
@@ -71,7 +73,8 @@ products:
       scgId: "SLD-LOR-INT-003-AMBEREMERALD"
       bazaarofmagicId: "9103769"
       stompinggroundsId: "12432996728992"
-    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
+      hobbiesvilleId: "7865332039818"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId, hobbiesvilleId]
   'Disney Lorcana: Into the Inklands Starter Deck (Ruby & Sapphire)':
     identifiers:
       tcgplayerProductId: "531527"
@@ -80,7 +83,8 @@ products:
       scgId: "SLD-LOR-INT-003-RUBYSAPPHIRE"
       bazaarofmagicId: "9103770"
       stompinggroundsId: "12432753066144"
-    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId]
+      hobbiesvilleId: "7865332203658"
+    proposed: [mcmId, cardtraderId, scgId, stompinggroundsId, hobbiesvilleId]
   'Disney Lorcana: Into the Inklands Starter Deck Display':
     identifiers:
       tcgplayerProductId: "531525"

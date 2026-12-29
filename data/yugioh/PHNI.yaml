@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "518873"
       mcmId: "737455"
       cardtraderId: "270683"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7804205432970"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Phantom Nightmare Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "518874"

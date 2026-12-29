@@ -5,7 +5,8 @@ products:
       tcgplayerProductId: "512533"
       mcmId: "727615"
       cardtraderId: "269103"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7829791965322"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Valiant Smashers Booster Pack [1st Edition]:
     identifiers:
       tcgplayerProductId: "512537"

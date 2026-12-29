@@ -3,24 +3,32 @@ products:
   Marvel Super Heroes Commander Deck Avengers Assemble:
     identifiers:
       bazaarofmagicId: "9151791"
+      hobbiesvilleId: "9198895825034"
+    proposed: [hobbiesvilleId]
   Marvel Super Heroes Commander Deck Avengers Assemble Collector's Edition:
     identifiers:
       bazaarofmagicId: "9151787"
   Marvel Super Heroes Commander Deck Doom Prevails:
     identifiers:
       bazaarofmagicId: "9151792"
+      hobbiesvilleId: "9198896545930"
+    proposed: [hobbiesvilleId]
   Marvel Super Heroes Commander Deck Doom Prevails Collector's Edition:
     identifiers:
       bazaarofmagicId: "9151788"
   Marvel Super Heroes Commander Deck The Fantastic Four:
     identifiers:
       bazaarofmagicId: "9151793"
+      hobbiesvilleId: "9198897266826"
+    proposed: [hobbiesvilleId]
   Marvel Super Heroes Commander Deck The Fantastic Four Collector's Edition:
     identifiers:
       bazaarofmagicId: "9151789"
   Marvel Super Heroes Commander Deck Wakanda Forever:
     identifiers:
       bazaarofmagicId: "9151794"
+      hobbiesvilleId: "9198898512010"
+    proposed: [hobbiesvilleId]
   Marvel Super Heroes Commander Deck Wakanda Forever Collector's Edition:
     identifiers:
       bazaarofmagicId: "9151790"
@@ -30,7 +38,8 @@ products:
       bazaarofmagicId: "9151849"
       cardgamecornerId: "217443"
       stompinggroundsId: "15685894865056"
-    proposed: [stompinggroundsId]
+      hobbiesvilleId: "9133066813578"
+    proposed: [stompinggroundsId, hobbiesvilleId]
   Marvel Super Heroes Commander Decks Set of 4:
     identifiers:
       gamenerdzId: "346619"

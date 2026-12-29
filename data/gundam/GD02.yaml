@@ -7,7 +7,8 @@ products:
       cardtraderId: "353541"
       miniaturemarketId: "735681c52dbe2b9e14893e3faed8a309"
       bazaarofmagicId: "9142025"
-    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
+      hobbiesvilleId: "8715027447946"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, hobbiesvilleId]
   Dual Impact Booster Box Case:
     identifiers:
       tcgplayerProductId: "650749"
@@ -21,7 +22,8 @@ products:
       cardtraderId: "353542"
       miniaturemarketId: "b3c922337774ba33ea5377f789b78f48"
       bazaarofmagicId: "9142026"
-    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
+      hobbiesvilleId: "8806800883850"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, hobbiesvilleId]
   Dual Impact Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "660721"

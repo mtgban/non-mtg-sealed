@@ -1,8 +1,18 @@
 code: C19
 products:
+  Commander 2019 Commander Deck Faceless Menace:
+    identifiers:
+      hobbiesvilleId: "9283863019658"
+    proposed: [hobbiesvilleId]
   Commander 2019 Commander Deck Mystic Intellect:
     identifiers:
       bazaarofmagicId: "9039908"
+      hobbiesvilleId: "9283858759818"
+    proposed: [hobbiesvilleId]
+  Commander 2019 Commander Deck Primal Genesis:
+    identifiers:
+      hobbiesvilleId: "9283852533898"
+    proposed: [hobbiesvilleId]
   Commander 2019 Commander Decks Set of 4:
     identifiers:
       bazaarofmagicId: "9039911"

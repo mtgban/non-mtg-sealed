@@ -11,7 +11,8 @@ products:
       cardtraderId: "389432"
       bazaarofmagicId: "9161607"
       stompinggroundsId: "15749122097312"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
+      hobbiesvilleId: "9046589210762"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   Pitch Black Booster Box:
     identifiers:
       tcgplayerProductId: "692939"
@@ -46,7 +47,8 @@ products:
       cardtraderId: "389433"
       gamenerdzId: "364175"
       bazaarofmagicId: "9161608"
-    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
+      hobbiesvilleId: "9363538673802"
+    proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId, hobbiesvilleId]
   Pitch Black Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "692945"
@@ -55,7 +57,8 @@ products:
       tcgplayerProductId: "692946"
       mcmId: "885540"
       cardtraderId: "389422"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9207103324298"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Pitch Black Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "693586"
@@ -136,7 +139,8 @@ products:
       tcgplayerProductId: "692957"
       mcmId: "885546"
       cardtraderId: "389434"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "9198010466442"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Pitch Black Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:
       tcgplayerProductId: "692958"

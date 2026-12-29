@@ -6,6 +6,8 @@ products:
   Guilds of Ravnica Booster Pack:
     identifiers:
       bazaarofmagicId: "9034743"
+      hobbiesvilleId: "8624089596042"
+    proposed: [hobbiesvilleId]
   Guilds of Ravnica Bundle:
     identifiers:
       bazaarofmagicId: "9034746"

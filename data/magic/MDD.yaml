@@ -8,7 +8,8 @@ products:
     identifiers:
       bazaarofmagicId: "9172273"
       cardgamecornerId: "231994"
-    proposed: [cardgamecornerId]
+      hobbiesvilleId: "9405324001418"
+    proposed: [cardgamecornerId, hobbiesvilleId]
   'Marvel: Darkhold Destiny Booster Pack':
     identifiers:
       bazaarofmagicId: "9172272"
@@ -16,6 +17,8 @@ products:
     identifiers:
       bazaarofmagicId: "9172274"
       cardgamecornerId: "231995"
+      hobbiesvilleId: "9396041285770"
+    proposed: [hobbiesvilleId]
   'Marvel: Darkhold Destiny Collector Booster Box':
     identifiers:
       bazaarofmagicId: "9172276"

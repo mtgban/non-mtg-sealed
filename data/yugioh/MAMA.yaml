@@ -10,7 +10,8 @@ products:
       tcgplayerProductId: "282048"
       mcmId: "662996"
       cardtraderId: "221796"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7501092487190"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Magnificent Mavens Box Display:
     identifiers:
       tcgplayerProductId: "282050"

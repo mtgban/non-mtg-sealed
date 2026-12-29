@@ -6,7 +6,8 @@ products:
       mcmId: "805586"
       cardtraderId: "316526"
       stompinggroundsId: "15020772688032"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8513447624842"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Journey Together 3 Pack Blister [Set of 2]:
     identifiers:
       tcgplayerProductId: "631972"
@@ -16,7 +17,8 @@ products:
       mcmId: "805585"
       cardtraderId: "316525"
       stompinggroundsId: "15020768198816"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8513447755914"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Journey Together Booster Box:
     identifiers:
       tcgplayerProductId: "610931"
@@ -36,7 +38,8 @@ products:
       mcmId: "805584"
       cardtraderId: "316518"
       stompinggroundsId: "15019306188960"
-    proposed: [mcmId, cardtraderId, stompinggroundsId]
+      hobbiesvilleId: "8404320288906"
+    proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Journey Together Booster Bundle Case:
     identifiers:
       tcgplayerProductId: "625584"
@@ -57,7 +60,8 @@ products:
       cardtraderId: "316523"
       gamenerdzId: "272318"
       stompinggroundsId: "15020765315232"
-    proposed: [mcmId, gamenerdzId, stompinggroundsId]
+      hobbiesvilleId: "8505786663050"
+    proposed: [mcmId, gamenerdzId, stompinggroundsId, hobbiesvilleId]
   Journey Together Build & Battle Box Display:
     identifiers:
       tcgplayerProductId: "629568"
@@ -83,7 +87,8 @@ products:
       cardtraderId: "316517"
       gamenerdzId: "261836"
       bazaarofmagicId: "9128726"
-    proposed: [mcmId, cardtraderId, bazaarofmagicId]
+      hobbiesvilleId: "8374745694346"
+    proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]
   Journey Together Enhanced Booster Box Case:
     identifiers:
       tcgplayerProductId: "625583"
