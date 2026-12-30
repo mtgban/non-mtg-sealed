@@ -36,7 +36,8 @@ products:
       tcgplayerProductId: "149377"
       mcmId: "301168"
       cardtraderId: "105791"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "5605942984726"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Crimson Invasion Prerelease Kit:
     identifiers:
       tcgplayerProductId: "153081"

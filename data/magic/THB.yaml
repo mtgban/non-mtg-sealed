@@ -18,6 +18,8 @@ products:
   Theros Beyond Death Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9042804"
+      hobbiesvilleId: "9212637380746"
+    proposed: [hobbiesvilleId]
   Theros Beyond Death Theme Booster Pack Red:
     identifiers:
       bazaarofmagicId: "9042810"

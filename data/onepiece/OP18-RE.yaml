@@ -3,4 +3,6 @@ products:
   The Dominance of God - 4th Anniversary Tournament Pack:
     identifiers:
       tcgplayerProductId: "733372"
+      mcmId: "929628"
       cardtraderId: "424341"
+    proposed: [mcmId]

@@ -7,7 +7,8 @@ products:
       cardtraderId: "376108"
       miniaturemarketId: "019cd43f18d5728a92183ab1b037ff11"
       bazaarofmagicId: "9167245"
-    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
+      hobbiesvilleId: "8846911668362"
+    proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId, hobbiesvilleId]
   Freedom Ascension Booster Box Case:
     identifiers:
       tcgplayerProductId: "693622"

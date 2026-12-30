@@ -1082,7 +1082,8 @@ products:
       tcgplayerProductId: "505939"
       mcmId: "720134"
       cardtraderId: "261396"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7734589161610"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Holiday Calendar 2024:
     identifiers:
       tcgplayerProductId: "559089"

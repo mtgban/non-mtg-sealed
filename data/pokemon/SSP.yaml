@@ -34,7 +34,7 @@ products:
       mcmId: "784950"
       cardtraderId: "344307"
     proposed: [mcmId, cardtraderId]
-  Surging Sparks Booster Bundle (LGS):
+  Surging Sparks Booster Bundle:
     identifiers:
       tcgplayerProductId: "565629"
       mcmId: "784953"

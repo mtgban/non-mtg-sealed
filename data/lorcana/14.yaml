@@ -67,7 +67,8 @@ products:
       tcgplayerProductId: "706245"
       mcmId: "902484"
       cardtraderId: "406654"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "16547507568778"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   'Disney Lorcana: Hyperia City Prerelease Box Case':
     identifiers:
       tcgplayerProductId: "706246"

@@ -62,7 +62,8 @@ products:
       tcgplayerProductId: "501267"
       mcmId: "715784"
       cardtraderId: "248444"
-    proposed: [mcmId, cardtraderId]
+      hobbiesvilleId: "7728283648138"
+    proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Obsidian Flames Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "501264"
