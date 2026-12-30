@@ -80,3 +80,27 @@
   scraper: turnzerogames_sealed
 - id: untappedgamesId
   scraper: untappedgames_sealed
+- id: astralgamesId
+  scraper: astralgames_sealed
+- id: axionnowId
+  scraper: axionnow_sealed
+- id: fusiongamingId
+  scraper: fusiongaming_sealed
+- id: gamezillaId
+  scraper: gamezilla_sealed
+- id: hairytId
+  scraper: hairyt_sealed
+- id: kingdomtitansId
+  scraper: kingdomtitans_sealed
+- id: smokeandmirrorsId
+  scraper: smokeandmirrors_sealed
+- id: spankysId
+  scraper: spankys_sealed
+- id: totalcardsId
+  scraper: totalcards_sealed
+- id: trolltraderId
+  scraper: trolltrader_sealed
+- id: unioncountyId
+  scraper: unioncounty_sealed
+- id: wizardtowerId
+  scraper: wizardtower_sealed
