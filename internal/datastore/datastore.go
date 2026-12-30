@@ -14,7 +14,7 @@ import (
 )
 
 // Games lists every game with a datastore, in the order used everywhere.
-var Games = []string{"riftbound", "lorcana", "onepiece", "yugioh", "fleshandblood", "pokemon", "gundam", "palworld"}
+var Games = []string{"riftbound", "lorcana", "onepiece", "yugioh", "fleshandblood", "pokemon", "gundam"}
 
 // Product is one sealed product: the datastore's own id for it, its TCGplayer
 // product id, 0 for a product our list created, and its name and set.

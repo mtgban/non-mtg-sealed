@@ -129,7 +129,7 @@ func TestBuildRefusesWhatItCannotWrite(t *testing.T) {
 // TestOtherGamesUnchanged holds the non-Magic games to what they
 // were: Load then Save rewrites every file as it is, and Build takes them.
 func TestOtherGamesUnchanged(t *testing.T) {
-	for _, game := range []string{"fleshandblood", "gundam", "lorcana", "onepiece", "palworld", "pokemon", "riftbound", "yugioh"} {
+	for _, game := range []string{"fleshandblood", "gundam", "lorcana", "onepiece", "pokemon", "riftbound", "yugioh"} {
 		t.Run(game, func(t *testing.T) {
 			src := filepath.Join("..", "..", "data", game)
 			g, err := idfile.Load(src)

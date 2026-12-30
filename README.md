@@ -21,7 +21,7 @@ other games' files, with these differences:
   `-datastore <AllPrintings.json>`, MTGJSON's file. `validate` takes none.
 
 The other games (riftbound, lorcana, onepiece, yugioh, fleshandblood,
-pokemon, gundam, palworld) carry one outside id only, the TCGplayer product
+pokemon, gundam) carry one outside id only, the TCGplayer product
 id, so every other store's sealed product used to be matched by its name
 while the scrape ran: unreviewed, redone on every scrape, and a wrong answer
 silently put one product's prices on another. This repository holds the match
