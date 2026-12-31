@@ -11,4 +11,5 @@ products:
       gamenerdzId: "353745"
       bazaarofmagicId: "9159005"
       stompinggroundsId: "15837181477024"
-    proposed: [stompinggroundsId]
+      hobbiesvilleId: "9052864577674"
+    proposed: [stompinggroundsId, hobbiesvilleId]

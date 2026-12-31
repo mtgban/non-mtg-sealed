@@ -50,6 +50,9 @@ products:
       tcgplayerProductId: "678555"
       mcmId: "903964"
     proposed: [mcmId]
+  Prismatic Evolutions Booster Bundle Case:
+    identifiers:
+      tcgplayerProductId: "740066"
   Prismatic Evolutions Booster Bundle Display:
     identifiers:
       tcgplayerProductId: "610317"

@@ -1,0 +1,6 @@
+code: G17
+products:
+  2017 Gift Pack:
+    identifiers:
+      hobbiesvilleId: "9040455630986"
+    proposed: [hobbiesvilleId]

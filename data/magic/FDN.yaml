@@ -20,3 +20,5 @@ products:
   Foundations Starter Collection:
     identifiers:
       bazaarofmagicId: "9119802"
+      hobbiesvilleId: "8336543842442"
+    proposed: [hobbiesvilleId]

@@ -17,6 +17,10 @@ products:
   Guilds of Ravnica Planeswalker Decks Set of 2:
     identifiers:
       bazaarofmagicId: "9034753"
+  Guilds of Ravnica Prerelease Packs Set of 5:
+    identifiers:
+      hobbiesvilleId: "16594705186954"
+    proposed: [hobbiesvilleId]
   Guilds of Ravnica Theme Booster Pack Boros:
     identifiers:
       bazaarofmagicId: "9034758"

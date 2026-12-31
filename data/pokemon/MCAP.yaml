@@ -2457,6 +2457,21 @@ products:
   Pokemon Stacking Tins [Set of 6]:
     identifiers:
       tcgplayerProductId: "260868"
+  'Pokemon Stacking Tins: Mega Evolution Display':
+    identifiers:
+      tcgplayerProductId: "740070"
+  'Pokemon Stacking Tins: Mega Evolution [Mega Diancie]':
+    identifiers:
+      tcgplayerProductId: "740074"
+  'Pokemon Stacking Tins: Mega Evolution [Mega Gengar]':
+    identifiers:
+      tcgplayerProductId: "740072"
+  'Pokemon Stacking Tins: Mega Evolution [Mega Lucario]':
+    identifiers:
+      tcgplayerProductId: "740073"
+  'Pokemon Stacking Tins: Mega Evolution [Set of 3]':
+    identifiers:
+      tcgplayerProductId: "740071"
   'Pokemon Stacking Tins: Treasures of Ruin, Paradox Pokemon, Ogerpon Display':
     identifiers:
       tcgplayerProductId: "616298"

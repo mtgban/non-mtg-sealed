@@ -6,3 +6,7 @@ products:
   Oath of the Gatewatch Fat Pack:
     identifiers:
       bazaarofmagicId: "9020190"
+  Oath of the Gatewatch Prerelease Pack:
+    identifiers:
+      hobbiesvilleId: "16594715574410"
+    proposed: [hobbiesvilleId]

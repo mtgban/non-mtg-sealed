@@ -3,3 +3,7 @@ products:
   Shadows over Innistrad Fat Pack:
     identifiers:
       bazaarofmagicId: "9020704"
+  Shadows over Innistrad Prerelease Pack:
+    identifiers:
+      hobbiesvilleId: "16594659770506"
+    proposed: [hobbiesvilleId]

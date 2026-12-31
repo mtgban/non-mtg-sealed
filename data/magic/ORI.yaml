@@ -3,6 +3,8 @@ products:
   Magic Origins Booster Box:
     identifiers:
       bazaarofmagicId: "9018119"
+      hobbiesvilleId: "16594589909130"
+    proposed: [hobbiesvilleId]
   Magic Origins Booster Pack:
     identifiers:
       bazaarofmagicId: "9018118"
