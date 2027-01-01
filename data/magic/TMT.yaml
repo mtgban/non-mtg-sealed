@@ -65,4 +65,5 @@ products:
       bazaarofmagicId: "9145939"
       cardgamecornerId: "216334"
       stompinggroundsId: "15271675560096"
-    proposed: [cardgamecornerId, stompinggroundsId]
+      hobbiesvilleId: "8743068008586"
+    proposed: [cardgamecornerId, stompinggroundsId, hobbiesvilleId]
