@@ -1,8 +1,4 @@
 - store: mcmId
-  id: "693375"
-  name: FILM RED Promotion Card Set
-  reason: possible match "One Piece Film Red Uta Promo Pack" (set "OP-PR"), not settled
-- store: mcmId
   id: "897455"
   name: Premium Card Collection - Best Selection Vol.7
   reason: TCGplayer does not list it yet
