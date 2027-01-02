@@ -53,6 +53,7 @@ products:
   Legacy - Champion Deck Display:
     identifiers:
       tcgplayerProductId: "736008"
+      scgId: "SLD-RIFT-STD-LGC-EN-SETOF4"
   Legacy - Pre-Rift Event Kit:
     identifiers:
       tcgplayerProductId: "712809"
@@ -66,6 +67,7 @@ products:
       tcgplayerProductId: "712813"
       mcmId: "917596"
       cardtraderId: "408699"
+      scgId: "SLD-RIFT-VLT-LGC-EN"
       miniaturemarketId: "01a140ac330a70af87adbd78e160040e"
       cardgamecornerId: "233225"
     proposed: [miniaturemarketId, cardgamecornerId]
