@@ -95,6 +95,10 @@
   name: Kaladesh Draft Booster Box Display [RUS]
   reason: printing for another language or market
 - store: stompinggroundsId
+  id: "7385107857568"
+  name: Dragon's Maze - Random Prerelease Guild Kit
+  reason: one of several products sent at random
+- store: stompinggroundsId
   id: "8176099590304"
   name: 'Ravnica: City of Guilds - Tournament Pack Display [POR]'
   reason: printing for another language or market
@@ -110,3 +114,175 @@
   id: "302448"
   name: Relic Tokens Eternal Collection Box
   reason: 'accessory: tokens'
+- store: hobbiesvilleId
+  id: "8444555427978"
+  name: MTG - Aetherdrift - At-Home Prerelease
+  reason: second listing of a product that already holds another id of the store
+- store: hobbiesvilleId
+  id: "9207005315210"
+  name: MTG Star Trek Collector Booster + Play Booster
+  reason: 'two products in one: a collector box and a play box'
+- store: hobbiesvilleId
+  id: "9308058615946"
+  name: 'Magic: The Gathering The Wandering Emperor Tin Lunch Box'
+  reason: a lunch box, not a sealed product
+- store: hobbiesvilleId
+  id: "16349226729610"
+  name: 'MTG Nauctis: The Sunken Realm Collector Booster Box + Booster Display (Pre Order)'
+  reason: 'two products in one: a collector box and a booster box'
+- store: hobbiesvilleId
+  id: "16557166526602"
+  name: (Early Access) MTG x Star Wars Booster Box + 1 Collector Booster Pack (Pre Order)
+  reason: 'two products in one: a box and a pack'
+- store: ahiddenfortressId
+  id: "471558"
+  name: Streets of New Capenna Mega Bundle
+  reason: bundle made by the store
+- store: ahiddenfortressId
+  id: "576585"
+  name: 'Marvel Legends Series Marvel Super Heroes Magic: The Gathering Captain America (Avengers: Twilight) Figure + Card'
+  reason: a figure with a card, listed by neither MTGJSON nor TCGplayer
+- store: ccghouseId
+  id: "81991"
+  name: Starter 2000 - 2-Player Starter Set (Dutch Rules)
+  reason: regional version with Dutch rules
+- store: ccghouseId
+  id: "81993"
+  name: Starter 2000 - 2-Player Starter Set (Greek & Turkish Rules)
+  reason: regional version with Greek and Turkish rules
+- store: ccghouseId
+  id: "431231"
+  name: 'World''s Smallest - Duel Decks: Ajani vs. Nicol Bolas'
+  reason: World's Smallest toy, not the deck
+- store: ccghouseId
+  id: "533603"
+  name: 'Duel Decks: Jace vs. Vraska - World''s Smallest'
+  reason: World's Smallest toy, not the deck
+- store: collectorscacheId
+  id: "115633"
+  name: MTG Magic 2012 M12 Deck Builder's Toolkit
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "655858"
+  name: MTG Streets of New Capenna Prerelease Pack (RANDOM)
+  reason: one of several products sent at random
+- store: collectorscacheId
+  id: "659053"
+  name: MTG Streets of New Capenna Prerelease Pack CASE (15 Packs)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "666090"
+  name: MTG The Brothers War Prerelease CASE (16 Prerelease Kits)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "703584"
+  name: MTG Outlaws of Thunder Junction Prerelease Pack CASE (15 Prerelease Kits)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "738935"
+  name: MTG Aetherdrift Prerelease Pack CASE (15 Prerelease Packs)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "756895"
+  name: MTG Avatar The Last Airbender Prerelease CASE (15 Prerelease Packs)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "779187"
+  name: MTG Secrets of Strixhaven Prerelease CASE (15 Prerelease Packs)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: lesecretdeskorrigansId
+  id: "518259"
+  name: Chaos Draft Pack
+  reason: packs made by the store
+- store: lesecretdeskorrigansId
+  id: "595462"
+  name: Les Secrets de Strixhaven Boosters de Jeu (Play Booster)
+  reason: French play booster, another language
+- store: theendgamesId
+  id: "1667292"
+  name: Dance Macabre
+  reason: deck made by the store
+- store: theendgamesId
+  id: "1669274"
+  name: You've Taken Me For Granite
+  reason: deck made by the store
+- store: untappedgamesId
+  id: "131738"
+  name: 1000 MTG with 100 Lands Assorted Card Lot
+  reason: lot of cards
+- store: untappedgamesId
+  id: "131740"
+  name: 100 MTG Rares Assorted Card Lot
+  reason: lot of cards
+- store: untappedgamesId
+  id: "307663"
+  name: 1000 MTG Foils Assorted Card Lot
+  reason: lot of cards
+- store: untappedgamesId
+  id: "687011"
+  name: 80 Foil MTG Cards Assorted Card Lot
+  reason: lot of cards
+- store: untappedgamesId
+  id: "695948"
+  name: 200 MTG Basic Lands Assorted Card Lot
+  reason: lot of cards
+- store: astralgamesId
+  id: "9028129194141"
+  name: Gatherers' Tavern MTG Secret Lair Li'l'est Walkers Mystery Boxes
+  reason: mystery boxes of another maker
+- store: axionnowId
+  id: "15139104784764"
+  name: Marvel's Spider-Man 4 Prerelease Packs
+  reason: lot of 4 prerelease packs
+- store: axionnowId
+  id: "15139122905468"
+  name: Marvel's Spider-Man Prerelease Pack & 2 Play Boosters
+  reason: prerelease pack sold with 2 boosters
+- store: axionnowId
+  id: "15139315450236"
+  name: Marvel's Spider-Man 4 Prerelease Packs & 8 Play Boosters
+  reason: lot of prerelease packs and boosters
+- store: axionnowId
+  id: "15139351560572"
+  name: Marvel's Spider-Man 12 Prerelease Packs
+  reason: lot of 12 prerelease packs
+- store: axionnowId
+  id: "15139375350140"
+  name: Marvel's Spider-Man 12 Prerelease Packs & 24 Play Boosters
+  reason: lot of prerelease packs and boosters
+- store: axionnowId
+  id: "15865407930748"
+  name: Teenage Mutant Ninja Turtles Prerelease Pack & 2 Play Boosters
+  reason: prerelease pack sold with 2 boosters
+- store: unioncountyId
+  id: "15446394601858"
+  name: Mega Evolution Premium Checklane Blister (One Random)
+  reason: 'another game: Pokemon'
+- store: unioncountyId
+  id: "15460063314306"
+  name: Heroines Special Set
+  reason: 'another game: One Piece'
+- store: wizardtowerId
+  id: "15415580983466"
+  name: 'Magic the Gathering Marvel Darkhold Destiny Combo #1 - Play, Bundle, 4 Commander Deck'
+  reason: combo made by the store
+- store: wizardtowerId
+  id: "15415588683946"
+  name: 'Magic the Gathering Marvel Darkhold Destiny Combo #2 - Collector, Bundle, 4 Commander Decks'
+  reason: combo made by the store
+- store: wizardtowerId
+  id: "15415595827370"
+  name: 'Magic the Gathering Marvel Darkhold Destiny Combo #3 - Play, Collector, Bundle'
+  reason: combo made by the store
+- store: wizardtowerId
+  id: "15466425188522"
+  name: 'Magic the Gathering Nauctis The Sunken Realm Combo #1 - Booster Box, Bundle, Set of 4 Commander Decks'
+  reason: combo made by the store
+- store: wizardtowerId
+  id: "15466425974954"
+  name: 'Magic the Gathering Nauctis The Sunken Realm Combo #2 - Collector, Bundle, Set of 4 Commander Decks'
+  reason: combo made by the store
+- store: wizardtowerId
+  id: "15466427351210"
+  name: 'Magic the Gathering Nauctis The Sunken Realm Combo #3 - Booster Box, Collector, Bundle'
+  reason: combo made by the store
