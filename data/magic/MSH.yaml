@@ -69,6 +69,7 @@ products:
       cardgamecornerId: "217444"
       stompinggroundsId: "15685876809888"
       hobbiesvilleId: "8874983129226"
+      terracruxId: "518455"
     proposed: [stompinggroundsId, hobbiesvilleId]
   Marvel Super Heroes Scene Box Villains Unleashed:
     identifiers:

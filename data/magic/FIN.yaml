@@ -48,4 +48,5 @@ products:
       cardgamecornerId: "167317"
       stompinggroundsId: "15034399817888"
       hobbiesvilleId: "8460733448330"
+      collectorscacheId: "745634"
     proposed: [cardgamecornerId, stompinggroundsId, hobbiesvilleId]

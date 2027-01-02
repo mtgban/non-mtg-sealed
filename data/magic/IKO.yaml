@@ -10,6 +10,8 @@ products:
   'Ikoria: Lair of Behemoths Japanese Collector Booster Box':
     identifiers:
       hobbiesvilleId: "9282754838666"
+      dollysId: "860933"
+      godsarenaId: "1847152"
     proposed: [hobbiesvilleId]
   'Ikoria: Lair of Behemoths Japanese Draft Booster Box':
     identifiers:

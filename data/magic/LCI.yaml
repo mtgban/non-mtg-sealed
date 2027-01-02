@@ -7,6 +7,12 @@ products:
     identifiers:
       stompinggroundsId: "11111410466976"
     proposed: [stompinggroundsId]
+  The Lost Caverns of Ixalan Foil Box Topper Pack:
+    identifiers:
+      ccghouseId: "487658"
+  The Lost Caverns of Ixalan Non-Foil Box Topper Pack:
+    identifiers:
+      ccghouseId: "487657"
   The Lost Caverns of Ixalan Prerelease Pack:
     identifiers:
       bazaarofmagicId: "9098323"

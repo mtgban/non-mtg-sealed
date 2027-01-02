@@ -4,7 +4,11 @@ products:
     identifiers:
       bazaarofmagicId: "9167223"
       cardgamecornerId: "236340"
+      collectorscacheId: "817692"
     proposed: [cardgamecornerId]
+  'Nauctis: The Sunken Realm Booster Box Case':
+    identifiers:
+      collectorscacheId: "817693"
   'Nauctis: The Sunken Realm Booster Pack':
     identifiers:
       bazaarofmagicId: "9167222"

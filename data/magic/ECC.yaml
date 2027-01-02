@@ -4,6 +4,9 @@ products:
     identifiers:
       hobbiesvilleId: "8844746555530"
     proposed: [hobbiesvilleId]
+  Lorwyn Eclipsed Commander Deck Dance of the Elements:
+    identifiers:
+      levaletId: "603306"
   Lorwyn Eclipsed Commander Decks Set of 2:
     identifiers:
       stompinggroundsId: "15195554742432"
