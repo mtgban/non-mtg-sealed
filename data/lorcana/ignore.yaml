@@ -1150,3 +1150,11 @@
   id: "462401"
   name: Disney Lorcana Quest of Wonders - An Illumineer's Lorebook
   reason: a book, a magazine or its promo
+- store: gamekeeperId
+  id: "946371"
+  name: Le Trésor des Illumineurs Disney Lorcana - La Mer Azurite
+  reason: printing for another language or market
+- store: kingdomtitansId
+  id: "10378567155898"
+  name: Lorcana Pocahontas Guiding the Tribe 3/PD1 EN 13 Sealed
+  reason: a promo card, not a sealed product
