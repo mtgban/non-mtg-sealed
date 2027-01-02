@@ -43,6 +43,7 @@ products:
       cardtraderId: "399835"
       miniaturemarketId: "019cd43fc8757205a031da5d7e5c4b69"
       bazaarofmagicId: "9170164"
+      cartamagicaId: "1064951"
     proposed: [mcmId, cardtraderId, miniaturemarketId, bazaarofmagicId]
   The World's Strongest Warriors Sleeved Booster Pack:
     identifiers:

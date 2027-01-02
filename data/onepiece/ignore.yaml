@@ -2286,6 +2286,10 @@
   id: "233244"
   name: One Piece Card Game TS-03 Tin Pack Set Vol.3 ENG - 1 Piece
   reason: one tin of the set of six, its design not stated
+- store: collectorstoreId
+  id: "9291655381160"
+  name: 'One Piece TCG: Tin Pack Vol. 2 (Random)'
+  reason: one tin of the set of three, its design not stated
 - store: magicstrongholdId
   id: "382588"
   name: 'One Piece [SL-02]: Sound Loader Vol. 2'
@@ -2374,3 +2378,7 @@
   id: "16373943468170"
   name: One Piece Anime Heroes Gear 5 Monkey D. Luffy
   reason: 'accessory: figure'
+- store: collectorscacheId
+  id: "808859"
+  name: World's Greatest Card Chase - One Piece Edition
+  reason: a repack of loose cards by another company

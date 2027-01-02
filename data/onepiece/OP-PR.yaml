@@ -418,6 +418,7 @@ products:
   One Piece Film Red Uta Promo Pack:
     identifiers:
       tcgplayerProductId: "488903"
+      mcmId: "693375"
   One Piece Mini Case Set Vol. 3 -Boa Hancock- (Sunohara Artwork):
     identifiers:
       tcgplayerProductId: "725382"
@@ -453,6 +454,8 @@ products:
       tcgplayerProductId: "725379"
       mcmId: "920184"
       cardtraderId: "398993"
+      collectorscacheId: "774003"
+      kingdomtitansId: "10426656817338"
   One Piece Mini Case Set Vol. 3 Display Case:
     identifiers:
       tcgplayerProductId: "725378"
@@ -511,6 +514,7 @@ products:
     identifiers:
       tcgplayerProductId: "669298"
       stompinggroundsId: "15298406219936"
+      magicmadhouseId: "546216"
   Online Regional Participation Pack 2024 Vol. 1:
     identifiers:
       tcgplayerProductId: "539178"
