@@ -3,6 +3,7 @@ products:
   2021 Arena Starter Kit:
     identifiers:
       stompinggroundsId: "7745518960800"
+      magicstrongholdId: "248618"
     proposed: [stompinggroundsId]
   Adventures in the Forgotten Realms Gift Bundle:
     identifiers:

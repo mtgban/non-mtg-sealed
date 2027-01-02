@@ -5,6 +5,7 @@ products:
       bazaarofmagicId: "9055308"
       stompinggroundsId: "11600687759520"
       magicstrongholdId: "231119"
+      collectorscacheId: "633912"
     proposed: [stompinggroundsId]
   'Strixhaven: School of Mages Draft Booster Box':
     identifiers:

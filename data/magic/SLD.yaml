@@ -7,10 +7,14 @@ products:
   Secret Lair Commander Deck Everyone's Invited!:
     identifiers:
       bazaarofmagicId: "9140062"
+      ccghouseId: "550958"
   Secret Lair Commander Deck From Cute to Brute:
     identifiers:
       stompinggroundsId: "14994598133920"
     proposed: [stompinggroundsId]
+  Secret Lair Commander Deck Heads I Win Tails You Lose:
+    identifiers:
+      ccghouseId: "457247"
   Secret Lair Drop A Box of Rocks:
     identifiers:
       bazaarofmagicId: "9057043"
@@ -100,6 +104,7 @@ products:
     identifiers:
       bazaarofmagicId: "9073494"
       stompinggroundsId: "15199603490976"
+      sagesshoppeId: "1805372"
     proposed: [stompinggroundsId]
   Secret Lair Drop Astrology Lands Gemini:
     identifiers:
@@ -249,6 +254,13 @@ products:
   Secret Lair Drop Eldraine Wonderland:
     identifiers:
       bazaarofmagicId: "9043643"
+  Secret Lair Drop Extra Life 2024 Pixel Perfect:
+    identifiers:
+      ccghouseId: "539322"
+      collectorscacheId: "734472"
+  Secret Lair Drop Extra Life 2024 Pixel Perfect Rainbow Foil:
+    identifiers:
+      ccghouseId: "539323"
   Secret Lair Drop Fallout Beyond Vault 33:
     identifiers:
       gamenerdzId: "351878"
@@ -330,6 +342,9 @@ products:
   Secret Lair Drop Just Some Totally Normal Guys Foil:
     identifiers:
       bazaarofmagicId: "9078909"
+  Secret Lair Drop Li'l Giri Saves the Day Foil:
+    identifiers:
+      magicstrongholdId: "296750"
   Secret Lair Drop Lilest Walkers Rainbow Foil:
     identifiers:
       bazaarofmagicId: "9113213"
@@ -399,6 +414,19 @@ products:
   Secret Lair Drop Rule the Room Foil:
     identifiers:
       bazaarofmagicId: "9080140"
+  Secret Lair Drop Secret Lair Promo Deadeye Navigator:
+    identifiers:
+      ccghouseId: "548966"
+  Secret Lair Drop Secret Lair Promo x Avatar The Last Airbender Path of Ancestry:
+    identifiers:
+      ccghouseId: "572731"
+  Secret Lair Drop Secret Lair Promo x Marvel Arcane Signet:
+    identifiers:
+      collectorscacheId: "736478"
+  Secret Lair Drop Secret Lair Promo x Twisted Metal Sol Ring:
+    identifiers:
+      ccghouseId: "571572"
+      collectorscacheId: "771745"
   Secret Lair Drop Secret Lair x Arcane Lands:
     identifiers:
       bazaarofmagicId: "9073493"
@@ -423,15 +451,32 @@ products:
   Secret Lair Drop Secret Lair x FINAL FANTASY Game Over Japanese:
     identifiers:
       bazaarofmagicId: "9141771"
+  Secret Lair Drop Secret Lair x FINAL FANTASY Game Over Japanese Rainbow Foil:
+    identifiers:
+      magicstrongholdId: "413303"
   Secret Lair Drop Secret Lair x FINAL FANTASY Weapons Japanese Rainbow Foil:
     identifiers:
       bazaarofmagicId: "9141764"
+      magicstrongholdId: "413309"
   Secret Lair Drop Secret Lair x Fallout Vault Boy Rainbow Foil:
     identifiers:
       stompinggroundsId: "15119637741728"
   Secret Lair Drop Secret Lair x Fortnite Landmarks and Locations:
     identifiers:
       bazaarofmagicId: "9078923"
+  Secret Lair Drop Secret Lair x Hatsune Miku Digital Sensation Japanese:
+    identifiers:
+      magicstrongholdId: "468111"
+      ccghouseId: "532305"
+  Secret Lair Drop Secret Lair x Hatsune Miku Electric Entourage English Rainbow Foil:
+    identifiers:
+      stompinggroundsId: "15049555345568"
+  Secret Lair Drop Secret Lair x Hatsune Miku Sakura Superstar Japanese:
+    identifiers:
+      ccghouseId: "532302"
+  Secret Lair Drop Secret Lair x Hatsune Miku Sakura Superstar Japanese Rainbow Foil:
+    identifiers:
+      ccghouseId: "532301"
   Secret Lair Drop Secret Lair x Jurassic World Dr Ian Malcolm Rainbow Foil:
     identifiers:
       stompinggroundsId: "15049610461344"
@@ -569,12 +614,21 @@ products:
   Secret Lair Drop Showcase Thrilling Tales of the Undead Foil:
     identifiers:
       bazaarofmagicId: "9071217"
+  Secret Lair Drop Slay the Day:
+    identifiers:
+      ccghouseId: "553635"
+  Secret Lair Drop Special Guest Junji Ito Japanese Etched:
+    identifiers:
+      magicstrongholdId: "467395"
   Secret Lair Drop Special Guest Matt Jukes:
     identifiers:
       bazaarofmagicId: "9078891"
   Secret Lair Drop Special Guest Yoji Shinkawa English Foil:
     identifiers:
       stompinggroundsId: "15119793914016"
+  Secret Lair Drop Special Guest Yoji Shinkawa Japanese Foil:
+    identifiers:
+      magicstrongholdId: "466895"
   Secret Lair Drop Special Guest Yuko Shimizu:
     identifiers:
       bazaarofmagicId: "9077142"
@@ -609,9 +663,11 @@ products:
     identifiers:
       bazaarofmagicId: "9146978"
       cardgamecornerId: "211083"
+      collectorscacheId: "771736"
   Secret Lair Drop The Last of Us Part I Foil:
     identifiers:
       bazaarofmagicId: "9149953"
+      collectorscacheId: "771735"
   Secret Lair Drop The Last of Us Part II:
     identifiers:
       bazaarofmagicId: "9146979"

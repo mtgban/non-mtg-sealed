@@ -6,3 +6,6 @@ products:
   Dragons of Tarkir Booster Pack:
     identifiers:
       bazaarofmagicId: "9016482"
+  Dragons of Tarkir Event Deck Landslide Charge:
+    identifiers:
+      collectorscacheId: "162213"

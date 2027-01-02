@@ -35,5 +35,5 @@ products:
     identifiers:
       bazaarofmagicId: "9128145"
       stompinggroundsId: "14977266057376"
-      hobbiesvilleId: "8444555427978"
-    proposed: [stompinggroundsId, hobbiesvilleId]
+      hobbiesvilleId: "8669291085962"
+    proposed: [stompinggroundsId]

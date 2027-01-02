@@ -3,6 +3,8 @@ products:
   Magic The Gathering Starter Kit 2023:
     identifiers:
       magicstrongholdId: "318103"
+      ccghouseId: "479701"
+      nextridgeId: "532066"
   Wilds of Eldraine Bundle:
     identifiers:
       bazaarofmagicId: "9091491"
