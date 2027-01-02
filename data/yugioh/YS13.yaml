@@ -8,4 +8,5 @@ products:
       tcgplayerProductId: "69029"
       mcmId: "262173"
       cardtraderId: "103916"
+      collectorscacheId: "382483"
     proposed: [mcmId, cardtraderId]

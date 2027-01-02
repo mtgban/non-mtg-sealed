@@ -9,4 +9,5 @@ products:
       mcmId: "435984"
       cardtraderId: "108577"
       hobbiesvilleId: "6565403164694"
+      untappedgamesId: "670584"
     proposed: [mcmId, cardtraderId, hobbiesvilleId]
