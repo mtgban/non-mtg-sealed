@@ -21,6 +21,7 @@ products:
       cardgamecornerId: "217075"
       stompinggroundsId: "15634314461344"
       hobbiesvilleId: "8679814430858"
+      collectorscacheId: "773405"
     proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId, stompinggroundsId, hobbiesvilleId]
   Perfect Order Booster Box Case:
     identifiers:
@@ -46,6 +47,7 @@ products:
       cardtraderId: "367211"
       gamenerdzId: "349163"
       bazaarofmagicId: "9154765"
+      collectorscacheId: "773413"
     proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
   Perfect Order Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -127,6 +129,7 @@ products:
       mcmId: "865399"
       cardtraderId: "367217"
       stompinggroundsId: "15749788172448"
+      cartamagicaId: "1059995"
     proposed: [mcmId, cardtraderId, stompinggroundsId]
   Perfect Order Sleeved Booster Case:
     identifiers:

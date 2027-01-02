@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "218789"
       mcmId: "488309"
       cardtraderId: "145682"
+      collectorscacheId: "633936"
     proposed: [mcmId, cardtraderId]
   Champion's Path Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -38,6 +39,7 @@ products:
   'Champion''s Path Pin Collection Display: Turffield, Hulbury, & Motostoke Gyms':
     identifiers:
       tcgplayerProductId: "218792"
+      collectorscacheId: "674618"
   Champion's Path Pin Collection [Ballonlea Gym]:
     identifiers:
       tcgplayerProductId: "218799"
@@ -79,6 +81,7 @@ products:
       tcgplayerProductId: "218807"
       mcmId: "519701"
       cardtraderId: "200809"
+      dollysId: "726813"
     proposed: [mcmId, cardtraderId]
   Champion's Path Special Pin Collection [Circhester]:
     identifiers:

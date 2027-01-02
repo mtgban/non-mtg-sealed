@@ -79,6 +79,7 @@ products:
       mcmId: "899353"
       cardtraderId: "403009"
       cardgamecornerId: "226839"
+      magicmadhouseId: "595490"
   2-Pack Blister [Zarude] (3-Tab):
     identifiers:
       tcgplayerProductId: "706250"
@@ -267,6 +268,7 @@ products:
       mcmId: "725585"
       cardtraderId: "266344"
       gamenerdzId: "161042"
+      ccghouseId: "531291"
     proposed: [mcmId]
   Charizard ex Premium Collection Case:
     identifiers:
@@ -281,6 +283,7 @@ products:
       bazaarofmagicId: "9140973"
       stompinggroundsId: "15058588139680"
       hobbiesvilleId: "9419530928266"
+      untappedgamesId: "776310"
     proposed: [mcmId, cardtraderId, csiId, gamenerdzId, bazaarofmagicId, stompinggroundsId, hobbiesvilleId]
   Charizard ex Special Collection Case:
     identifiers:
@@ -293,6 +296,7 @@ products:
       gamenerdzId: "244806"
       bazaarofmagicId: "9124184"
       cardgamecornerId: "154167"
+      ccghouseId: "538767"
     proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId]
   Charizard ex Super-Premium Collection Case:
     identifiers:
@@ -320,6 +324,7 @@ products:
       tcgplayerProductId: "598499"
       mcmId: "749085"
       cardtraderId: "323203"
+      magicmadhouseId: "535419"
   Checklane 2-Pack Blister [Pawmot] (3-tab):
     identifiers:
       tcgplayerProductId: "653625"
@@ -741,12 +746,14 @@ products:
       tcgplayerProductId: "199787"
       mcmId: "370308"
       cardtraderId: "104628"
+      godsarenaId: "1773589"
     proposed: [mcmId, cardtraderId]
   Elemental Power Tin [Jolteon GX]:
     identifiers:
       tcgplayerProductId: "199789"
       mcmId: "370309"
       cardtraderId: "104504"
+      godsarenaId: "1714468"
     proposed: [mcmId, cardtraderId]
   Elemental Power Tin [Vaporeon GX]:
     identifiers:
@@ -812,6 +819,7 @@ products:
       tcgplayerProductId: "200142"
       mcmId: "412294"
       cardtraderId: "104686"
+      collectorscacheId: "619036"
     proposed: [mcmId, cardtraderId]
   Fall 2020 Collector's Chest Tin + Great Ball 2-Pack (Retail Exclusive):
     identifiers:
@@ -1008,6 +1016,7 @@ products:
     identifiers:
       tcgplayerProductId: "190360"
       mcmId: "905506"
+      magicmadhouseId: "577193"
   Grafaiai ex Box:
     identifiers:
       tcgplayerProductId: "546458"
@@ -1083,12 +1092,14 @@ products:
       mcmId: "720134"
       cardtraderId: "261396"
       hobbiesvilleId: "7734589161610"
+      collectorscacheId: "688258"
     proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Holiday Calendar 2024:
     identifiers:
       tcgplayerProductId: "559089"
       mcmId: "773883"
       cardtraderId: "290688"
+      collectorscacheId: "729344"
     proposed: [mcmId, cardtraderId]
   Holiday Calendar 2025:
     identifiers:
@@ -1097,6 +1108,7 @@ products:
       cardtraderId: "336857"
       cardgamecornerId: "203728"
       hobbiesvilleId: "8640818643082"
+      collectorscacheId: "756487"
     proposed: [mcmId, cardtraderId, cardgamecornerId, hobbiesvilleId]
   Holiday Calendar 2025 Case:
     identifiers:
@@ -1454,6 +1466,7 @@ products:
     identifiers:
       tcgplayerProductId: "248073"
       hobbiesvilleId: "6908394733590"
+      collectorscacheId: "649205"
   League Battle Deck [Shadow Rider Calyrex VMAX]:
     identifiers:
       tcgplayerProductId: "271946"
@@ -1465,6 +1478,7 @@ products:
     identifiers:
       tcgplayerProductId: "271997"
       cardtraderId: "257410"
+      collectorscacheId: "658780"
     proposed: [cardtraderId]
   League Battle Deck [Single Strike Urshifu VMAX]:
     identifiers:
@@ -1574,6 +1588,7 @@ products:
       tcgplayerProductId: "657111"
       mcmId: "810415"
       cardtraderId: "321711"
+      collectorscacheId: "745295"
   Lucario VSTAR Premium Collection:
     identifiers:
       tcgplayerProductId: "262637"
@@ -1735,6 +1750,7 @@ products:
   Mega Charizard Tin Case:
     identifiers:
       tcgplayerProductId: "679554"
+      collectorscacheId: "781924"
   Mega Charizard X ex Ultra Premium Collection:
     identifiers:
       tcgplayerProductId: "654213"
@@ -1961,6 +1977,7 @@ products:
   Paldea Adventure Chest Case:
     identifiers:
       tcgplayerProductId: "621135"
+      collectorscacheId: "702148"
   Paldea Collection [Fuecoco/Koraidon ex]:
     identifiers:
       tcgplayerProductId: "451119"
@@ -2164,6 +2181,7 @@ products:
     identifiers:
       tcgplayerProductId: "562360"
       gamenerdzId: "348321"
+      collectorscacheId: "725276"
   Paradox Fury Premium Collection:
     identifiers:
       tcgplayerProductId: "575185"
@@ -2228,6 +2246,7 @@ products:
     identifiers:
       tcgplayerProductId: "516946"
       cardtraderId: "261411"
+      collectorscacheId: "688568"
     proposed: [cardtraderId]
   Poke Ball Tin Display (Q4 2018):
     identifiers:
@@ -2239,12 +2258,14 @@ products:
     identifiers:
       tcgplayerProductId: "564280"
       cardtraderId: "295805"
+      collectorscacheId: "728956"
     proposed: [cardtraderId]
   Poke Ball Tin Display (Q4 2025):
     identifiers:
       tcgplayerProductId: "654590"
       stompinggroundsId: "15264812171424"
       hobbiesvilleId: "8659834273930"
+      collectorscacheId: "763238"
     proposed: [stompinggroundsId]
   Poke Ball with Two Mini Tins (Sam's Club):
     identifiers:
@@ -2442,6 +2463,7 @@ products:
       mcmId: "804347"
       cardtraderId: "314941"
       bazaarofmagicId: "9132864"
+      fullgripgamesId: "624549"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   'Pokemon Stacking Tin: Water':
     identifiers:
@@ -2457,6 +2479,7 @@ products:
   Pokemon Stacking Tins [Set of 6]:
     identifiers:
       tcgplayerProductId: "260868"
+      collectorscacheId: "655838"
   'Pokemon Stacking Tins: Mega Evolution Display':
     identifiers:
       tcgplayerProductId: "740070"
@@ -2477,6 +2500,7 @@ products:
       tcgplayerProductId: "616298"
       mcmId: "804354"
       cardtraderId: "314939"
+      collectorscacheId: "739233"
   'Pokemon Stacking Tins: Treasures of Ruin, Paradox Pokemon, Ogerpon [Set of 3]':
     identifiers:
       tcgplayerProductId: "616297"
@@ -2547,6 +2571,7 @@ products:
       tcgplayerProductId: "549443"
       mcmId: "766688"
       cardtraderId: "285868"
+      collectorscacheId: "715398"
     proposed: [mcmId]
   'Pokemon TCG: Basic Energy Box':
     identifiers:
@@ -2801,6 +2826,8 @@ products:
     identifiers:
       tcgplayerProductId: "261779"
       mcmId: "606294"
+      ccghouseId: "455459"
+      collectorscacheId: "656089"
     proposed: [mcmId]
   Spring 2022 Collector Chest:
     identifiers:
@@ -2824,6 +2851,7 @@ products:
       mcmId: "709528"
       cardtraderId: "255243"
       magicmadhouseId: "471113"
+      collectorscacheId: "684676"
   Sword & Shield Ultra-Premium Collection - Zacian & Zamazenta:
     identifiers:
       tcgplayerProductId: "226136"
@@ -2992,6 +3020,7 @@ products:
       tcgplayerProductId: "263542"
       mcmId: "584315"
       cardtraderId: "311228"
+      magicmadhouseId: "429874"
     proposed: [mcmId, cardtraderId]
   V Battle Deck Bundle [Rayquaza V/Noivern V]:
     identifiers:
@@ -3175,6 +3204,7 @@ products:
     identifiers:
       tcgplayerProductId: "735297"
       mcmId: "923872"
+      paladincardsId: "9771239997699"
     proposed: [mcmId]
   Valentine's Day Box Case:
     identifiers:
@@ -3207,6 +3237,7 @@ products:
       mcmId: "761969"
       cardtraderId: "297680"
       hobbiesvilleId: "9353293463690"
+      collectorscacheId: "712134"
     proposed: [mcmId, cardtraderId]
   Vibrant Paldea Mini Tin [Arboliva]:
     identifiers:

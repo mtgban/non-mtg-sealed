@@ -67,6 +67,7 @@ products:
       tcgplayerProductId: "242812"
       mcmId: "579844"
       cardtraderId: "207411"
+      ccghouseId: "455428"
     proposed: [mcmId, cardtraderId]
   Celebrations Mini Tin [Alola]:
     identifiers:

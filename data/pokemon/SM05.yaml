@@ -62,6 +62,7 @@ products:
       tcgplayerProductId: "155662"
       mcmId: "315122"
       cardtraderId: "105799"
+      collectorscacheId: "597770"
     proposed: [mcmId, cardtraderId]
   Ultra Prism Booster Pack Art Bundle [Set of 4]:
     identifiers:

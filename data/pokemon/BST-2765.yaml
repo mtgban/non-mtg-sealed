@@ -31,6 +31,7 @@ products:
       mcmId: "527435"
       cardtraderId: "151640"
       gamenerdzId: "44502"
+      collectorscacheId: "637746"
     proposed: [mcmId, cardtraderId, gamenerdzId]
   Battle Styles Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -135,6 +136,7 @@ products:
     identifiers:
       tcgplayerProductId: "231293"
       mcmId: "546846"
+      collectorscacheId: "638205"
     proposed: [mcmId]
   V Strikers Tin [Empoleon V]:
     identifiers:

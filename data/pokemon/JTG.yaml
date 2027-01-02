@@ -31,6 +31,7 @@ products:
       tcgplayerProductId: "614449"
       mcmId: "805582"
       cardtraderId: "328127"
+      collectorscacheId: "808821"
     proposed: [mcmId, cardtraderId]
   Journey Together Booster Bundle:
     identifiers:
@@ -49,6 +50,7 @@ products:
       mcmId: "805575"
       cardtraderId: "316519"
       bazaarofmagicId: "9128727"
+      collectorscacheId: "738948"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Journey Together Booster Pack Art Bundle [Set of 4]:
     identifiers:

@@ -41,6 +41,7 @@ products:
       tcgplayerProductId: "247646"
       mcmId: "574591"
       cardtraderId: "167195"
+      collectorscacheId: "648380"
     proposed: [mcmId, cardtraderId]
   Fusion Strike Booster Pack Art Bundle [Set of 4]:
     identifiers:

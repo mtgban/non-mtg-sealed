@@ -42,6 +42,7 @@ products:
       mcmId: "728716"
       cardtraderId: "258249"
       hobbiesvilleId: "9363550994570"
+      collectorscacheId: "688603"
     proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paradox Rift Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -104,12 +105,14 @@ products:
       tcgplayerProductId: "512801"
       mcmId: "728729"
       cardtraderId: "258595"
+      collectorscacheId: "756529"
     proposed: [mcmId, cardtraderId]
   Paradox Rift Pokemon Center Elite Trainer Box (Exclusive) [Roaring Moon]:
     identifiers:
       tcgplayerProductId: "512809"
       mcmId: "728728"
       cardtraderId: "258591"
+      collectorscacheId: "756530"
     proposed: [mcmId, cardtraderId]
   Paradox Rift Pokemon Center Elite Trainer Box (Exclusive) [Set of 2]:
     identifiers:

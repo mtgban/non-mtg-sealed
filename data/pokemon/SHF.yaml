@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "232636"
       mcmId: "526125"
       cardtraderId: "151476"
+      collectorscacheId: "637787"
     proposed: [mcmId, cardtraderId]
   Shining Fates Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -48,6 +49,7 @@ products:
       tcgplayerProductId: "233315"
       mcmId: "580607"
       cardtraderId: "200816"
+      collectorscacheId: "637784"
     proposed: [mcmId, cardtraderId]
   Shining Fates Mad Party Pin Collection [Bunnelby]:
     identifiers:
@@ -120,6 +122,7 @@ products:
       tcgplayerProductId: "230391"
       mcmId: "526075"
       cardtraderId: "151488"
+      collectorscacheId: "637785"
     proposed: [mcmId, cardtraderId]
   Shining Fates Premium Collection [Shiny Dragapult]:
     identifiers:
@@ -127,10 +130,12 @@ products:
       mcmId: "526070"
       cardtraderId: "151492"
       hobbiesvilleId: "5608689270806"
+      collectorscacheId: "637786"
     proposed: [mcmId, cardtraderId]
   Shining Fates V Tin Case:
     identifiers:
       tcgplayerProductId: "268482"
+      collectorscacheId: "796277"
   Shining Fates V Tin [Boltund V]:
     identifiers:
       tcgplayerProductId: "228823"

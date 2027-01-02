@@ -30,6 +30,7 @@ products:
       tcgplayerProductId: "133774"
       mcmId: "298777"
       cardtraderId: "105765"
+      collectorscacheId: "587710"
     proposed: [mcmId, cardtraderId]
   Burning Shadows Booster Pack Art Bundle [Set of 4]:
     identifiers:

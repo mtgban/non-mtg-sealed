@@ -53,6 +53,7 @@ products:
       gamenerdzId: "346015"
       bazaarofmagicId: "9134338"
       hobbiesvilleId: "9363527368842"
+      collectorscacheId: "745194"
     proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]
   Destined Rivals Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -64,6 +65,7 @@ products:
       cardtraderId: "335550"
       gamenerdzId: "307680"
       hobbiesvilleId: "8563881574538"
+      collectorscacheId: "745199"
     proposed: [mcmId, hobbiesvilleId]
   Destined Rivals Build & Battle Box Display:
     identifiers:

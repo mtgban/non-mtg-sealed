@@ -22,6 +22,7 @@ products:
       tcgplayerProductId: "528038"
       mcmId: "745544"
       cardtraderId: "270313"
+      collectorscacheId: "700915"
     proposed: [mcmId, cardtraderId]
   Paldean Fates Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -187,6 +188,7 @@ products:
       mcmId: "745556"
       cardtraderId: "270289"
       hobbiesvilleId: "7838509662346"
+      ccghouseId: "531292"
     proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Paldean Fates Tin [Great Tusk ex]:
     identifiers:

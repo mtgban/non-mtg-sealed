@@ -50,6 +50,7 @@ products:
       tcgplayerProductId: "164297"
       mcmId: "316136"
       cardtraderId: "105810"
+      collectorscacheId: "598197"
     proposed: [mcmId, cardtraderId]
   Forbidden Light Booster Pack Art Bundle [Set of 4]:
     identifiers:

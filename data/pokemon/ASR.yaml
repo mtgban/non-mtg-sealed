@@ -37,6 +37,7 @@ products:
       tcgplayerProductId: "265521"
       mcmId: "611350"
       cardtraderId: "208133"
+      collectorscacheId: "656108"
     proposed: [mcmId, cardtraderId]
   Astral Radiance Booster Pack Art Bundle [Set of 5]:
     identifiers:

@@ -31,6 +31,7 @@ products:
       tcgplayerProductId: "244337"
       mcmId: "568764"
       cardtraderId: "161014"
+      collectorscacheId: "644321"
     proposed: [mcmId, cardtraderId]
   Evolving Skies Booster Pack Art Bundle [Set of 4]:
     identifiers:

@@ -25,6 +25,7 @@ products:
       tcgplayerProductId: "513405"
       mcmId: "794902"
       collectorstoreId: "9077044379816"
+      collectorscacheId: "687547"
     proposed: [mcmId]
   151 Booster Bundle Display Case:
     identifiers:
@@ -35,6 +36,7 @@ products:
       mcmId: "719694"
       cardtraderId: "258625"
       gamenerdzId: "361358"
+      collectorscacheId: "687544"
     proposed: [mcmId, cardtraderId, gamenerdzId]
   151 Collection Alakazam ex Case:
     identifiers:
@@ -60,6 +62,7 @@ products:
       mcmId: "719711"
       cardtraderId: "258628"
       stompinggroundsId: "9973571879072"
+      godsarenaId: "1759918"
     proposed: [mcmId, cardtraderId, stompinggroundsId]
   151 Mini Tin Display Case:
     identifiers:
@@ -184,6 +187,7 @@ products:
       tcgplayerProductId: "502007"
       mcmId: "719700"
       cardtraderId: "258655"
+      ccghouseId: "572726"
     proposed: [mcmId, cardtraderId]
   Blooming Waters Premium Collection:
     identifiers:

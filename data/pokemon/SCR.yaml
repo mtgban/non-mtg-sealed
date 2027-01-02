@@ -45,6 +45,7 @@ products:
       mcmId: "776321"
       cardtraderId: "292092"
       bazaarofmagicId: "9116733"
+      collectorscacheId: "717236"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Stellar Crown Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -61,6 +62,7 @@ products:
     identifiers:
       tcgplayerProductId: "557366"
       mcmId: "855677"
+      collectorscacheId: "717226"
   Stellar Crown Elite Trainer Box:
     identifiers:
       tcgplayerProductId: "557350"
@@ -123,6 +125,7 @@ products:
   Stellar Crown Sleeved Booster Master Carton:
     identifiers:
       tcgplayerProductId: "559530"
+      collectorscacheId: "717224"
   Stellar Crown Sleeved Booster Pack:
     identifiers:
       tcgplayerProductId: "557352"

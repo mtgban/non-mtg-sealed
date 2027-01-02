@@ -26,6 +26,7 @@ products:
       tcgplayerProductId: "216852"
       mcmId: "462244"
       cardtraderId: "144699"
+      collectorscacheId: "628398"
     proposed: [mcmId, cardtraderId]
   Darkness Ablaze Booster Pack Art Bundle [Set of 4]:
     identifiers:

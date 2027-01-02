@@ -67,6 +67,7 @@ products:
       tcgplayerProductId: "593294"
       mcmId: "798923"
       cardtraderId: "310240"
+      collectorscacheId: "733523"
     proposed: [mcmId, cardtraderId]
   Prismatic Evolutions Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -185,6 +186,7 @@ products:
       cardtraderId: "352632"
       bazaarofmagicId: "9145844"
       stompinggroundsId: "15239364477088"
+      ccghouseId: "574510"
     proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Prismatic Evolutions Premium Figure Collection Case:
     identifiers:
@@ -221,6 +223,7 @@ products:
       tcgplayerProductId: "598489"
       mcmId: "798929"
       cardtraderId: "310246"
+      collectorscacheId: "736496"
   Prismatic Evolutions Tech Sticker Collection [Glaceon]:
     identifiers:
       tcgplayerProductId: "593451"

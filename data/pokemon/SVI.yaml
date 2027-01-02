@@ -44,6 +44,7 @@ products:
       tcgplayerProductId: "476451"
       mcmId: "692088"
       cardtraderId: "237243"
+      collectorscacheId: "674650"
     proposed: [mcmId, cardtraderId]
   Scarlet & Violet Booster Pack Art Bundle [Set of 4]:
     identifiers:

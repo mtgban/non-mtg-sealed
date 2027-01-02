@@ -27,6 +27,7 @@ products:
       cardtraderId: "368294"
       bazaarofmagicId: "9161796"
       magicmadhouseId: "578304"
+      collectorscacheId: "778090"
     proposed: [mcmId, cardtraderId]
   '2025 World Championship Deck: Yuyu Okita (JP Raging Bolt)':
     identifiers:

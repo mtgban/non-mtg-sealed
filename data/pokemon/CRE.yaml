@@ -31,6 +31,7 @@ products:
       tcgplayerProductId: "236257"
       mcmId: "557969"
       cardtraderId: "155355"
+      collectorscacheId: "641352"
     proposed: [mcmId, cardtraderId]
   Chilling Reign Booster Pack Art Bundle [Set of 5]:
     identifiers:
@@ -54,15 +55,18 @@ products:
       tcgplayerProductId: "236260"
       mcmId: "557971"
       cardtraderId: "155359"
+      collectorscacheId: "642642"
     proposed: [mcmId, cardtraderId]
   Chilling Reign Elite Trainer Box [Set of 2]:
     identifiers:
       tcgplayerProductId: "244410"
+      collectorscacheId: "642643"
   Chilling Reign Elite Trainer Box [Shadow Rider Calyrex]:
     identifiers:
       tcgplayerProductId: "236261"
       mcmId: "557972"
       cardtraderId: "155358"
+      collectorscacheId: "641353"
     proposed: [mcmId, cardtraderId]
   Chilling Reign Fun Pack:
     identifiers:

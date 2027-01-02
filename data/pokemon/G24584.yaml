@@ -5,18 +5,21 @@ products:
       tcgplayerProductId: "694977"
       mcmId: "875198"
       cardtraderId: "389939"
+      collectorscacheId: "784521"
     proposed: [mcmId, cardtraderId]
   First Partner Collection 2026 Series 2 Booster Pack:
     identifiers:
       tcgplayerProductId: "701484"
       mcmId: "882853"
       cardtraderId: "389940"
+      collectorscacheId: "794555"
     proposed: [mcmId, cardtraderId]
   First Partner Collection 2026 Series 3 Booster Pack:
     identifiers:
       tcgplayerProductId: "701485"
       mcmId: "895778"
       cardtraderId: "399558"
+      collectorscacheId: "801562"
     proposed: [mcmId, cardtraderId]
   First Partner Illustration Collection (Series 1):
     identifiers:
@@ -26,6 +29,7 @@ products:
       bazaarofmagicId: "9154763"
       cardgamecornerId: "217064"
       stompinggroundsId: "15633684693152"
+      collectorscacheId: "777979"
     proposed: [mcmId, cardtraderId, stompinggroundsId]
   First Partner Illustration Collection (Series 2):
     identifiers:
@@ -36,6 +40,7 @@ products:
       cardgamecornerId: "222481"
       stompinggroundsId: "15766078357664"
       hobbiesvilleId: "8916729692298"
+      collectorscacheId: "784519"
     proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   First Partner Illustration Collection (Series 3):
     identifiers:
@@ -46,6 +51,7 @@ products:
       cardgamecornerId: "226838"
       stompinggroundsId: "15816056340640"
       hobbiesvilleId: "9046752952458"
+      collectorscacheId: "791411"
     proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   First Partner Illustration Collection Case (Series 1):
     identifiers:

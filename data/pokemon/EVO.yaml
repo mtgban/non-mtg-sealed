@@ -153,6 +153,7 @@ products:
       tcgplayerProductId: "123446"
       mcmId: "293332"
       cardtraderId: "105733"
+      collectorscacheId: "508013"
     proposed: [mcmId, cardtraderId]
   XY Evolutions Booster Box Case:
     identifiers:
@@ -168,6 +169,7 @@ products:
       tcgplayerProductId: "123447"
       mcmId: "293929"
       cardtraderId: "105738"
+      untappedgamesId: "781599"
     proposed: [mcmId, cardtraderId]
   XY Evolutions Prerelease Kit:
     identifiers:

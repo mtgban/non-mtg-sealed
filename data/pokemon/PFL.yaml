@@ -51,6 +51,7 @@ products:
       mcmId: "846729"
       cardtraderId: "359025"
       bazaarofmagicId: "9149422"
+      collectorscacheId: "758895"
     proposed: [mcmId, cardtraderId, bazaarofmagicId]
   Phantasmal Flames Booster Pack Art Bundle [Set of 4]:
     identifiers:
