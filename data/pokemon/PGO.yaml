@@ -63,6 +63,7 @@ products:
     identifiers:
       tcgplayerProductId: "271500"
       cardtraderId: "218090"
+      collectorscacheId: "660609"
     proposed: [cardtraderId]
   Pokemon GO Mini Tin [Snorlax]:
     identifiers:
@@ -73,6 +74,7 @@ products:
   Pokemon GO Pin Collection Case:
     identifiers:
       tcgplayerProductId: "692922"
+      collectorscacheId: "659044"
   Pokemon GO Pin Collection [Bulbasaur]:
     identifiers:
       tcgplayerProductId: "275825"
@@ -120,6 +122,8 @@ products:
       tcgplayerProductId: "271511"
       mcmId: "653721"
       cardtraderId: "218100"
+      collectorscacheId: "659015"
+      fullgripgamesId: "567684"
     proposed: [mcmId, cardtraderId]
   Pokemon GO Poke Ball Tin [Set of 3]:
     identifiers:
@@ -131,6 +135,7 @@ products:
       tcgplayerProductId: "270709"
       mcmId: "653701"
       cardtraderId: "218101"
+      godsarenaId: "1725143"
     proposed: [mcmId, cardtraderId]
   Pokemon GO Premier Deck Holder Collection [Dragonite VSTAR]:
     identifiers:
@@ -184,6 +189,7 @@ products:
     identifiers:
       tcgplayerProductId: "271503"
       cardtraderId: "218111"
+      collectorscacheId: "658934"
     proposed: [cardtraderId]
   Pokemon GO Tin [Snorlax]:
     identifiers:
@@ -194,6 +200,7 @@ products:
   Pokemon GO V Battle Deck Bundle Case [Mewtwo V/Melmetal V]:
     identifiers:
       tcgplayerProductId: "675282"
+      collectorscacheId: "658360"
   Pokemon GO V Battle Deck Bundle [Mewtwo V/Melmetal V]:
     identifiers:
       tcgplayerProductId: "270712"

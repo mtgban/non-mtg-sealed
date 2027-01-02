@@ -26,6 +26,7 @@ products:
   Shrouded Fable 3-Pack Blister Case:
     identifiers:
       tcgplayerProductId: "665643"
+      collectorscacheId: "716601"
   Shrouded Fable 3-Pack Blister [Pecharunt]:
     identifiers:
       tcgplayerProductId: "553007"
@@ -61,6 +62,7 @@ products:
       tcgplayerProductId: "552997"
       mcmId: "770953"
       cardtraderId: "287998"
+      collectorscacheId: "712194"
     proposed: [mcmId, cardtraderId]
   Shrouded Fable Elite Trainer Box:
     identifiers:
@@ -126,6 +128,7 @@ products:
       tcgplayerProductId: "553009"
       bazaarofmagicId: "9116402"
       stompinggroundsId: "13704579809440"
+      collectorscacheId: "716600"
     proposed: [bazaarofmagicId, stompinggroundsId]
   Shrouded Fable Pokemon Center Elite Trainer Box (Exclusive):
     identifiers:

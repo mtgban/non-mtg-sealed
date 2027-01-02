@@ -5,6 +5,7 @@ products:
       tcgplayerProductId: "198634"
       mcmId: "381201"
       cardtraderId: "105901"
+      collectorscacheId: "618817"
     proposed: [mcmId, cardtraderId]
   Hidden Fates Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -88,6 +89,7 @@ products:
       tcgplayerProductId: "193438"
       mcmId: "381216"
       cardtraderId: "105904"
+      ccghouseId: "551116"
     proposed: [mcmId, cardtraderId]
   Hidden Fates Tin [Set of 3]:
     identifiers:

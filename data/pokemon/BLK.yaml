@@ -148,7 +148,9 @@ products:
       mcmId: "824106"
       cardtraderId: "331821"
       bazaarofmagicId: "9136657"
+      collectorscacheId: "752570"
     proposed: [mcmId, cardtraderId]
   Unova Victini Illustration Collection Case:
     identifiers:
       tcgplayerProductId: "649220"
+      collectorscacheId: "752571"

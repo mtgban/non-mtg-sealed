@@ -11,6 +11,7 @@ products:
   30th Celebration Battle Deck Case:
     identifiers:
       tcgplayerProductId: "709016"
+      collectorscacheId: "797930"
   30th Celebration Battle Deck [Espeon ex]:
     identifiers:
       tcgplayerProductId: "704187"
@@ -32,6 +33,7 @@ products:
       tcgplayerProductId: "726826"
       bazaarofmagicId: "9166178"
       stompinggroundsId: "15915230757024"
+      collectorscacheId: "797929"
   30th Celebration Binder Collection:
     identifiers:
       tcgplayerProductId: "704169"
@@ -99,6 +101,7 @@ products:
   30th Celebration Figure Collection Case:
     identifiers:
       tcgplayerProductId: "709019"
+      collectorscacheId: "816271"
   30th Celebration Figure Collection [Mew]:
     identifiers:
       tcgplayerProductId: "704193"
@@ -107,6 +110,7 @@ products:
       bazaarofmagicId: "9166188"
       cardgamecornerId: "235552"
       stompinggroundsId: "15872339542176"
+      cartamagicaId: "1068913"
     proposed: [mcmId, cardtraderId, stompinggroundsId]
   30th Celebration Figure Collection [Mewtwo]:
     identifiers:
@@ -116,6 +120,7 @@ products:
       bazaarofmagicId: "9166189"
       cardgamecornerId: "235560"
       stompinggroundsId: "15870513053856"
+      cartamagicaId: "1068914"
     proposed: [mcmId, cardtraderId, stompinggroundsId]
   30th Celebration Greninja ex Box:
     identifiers:
@@ -250,6 +255,7 @@ products:
       tcgplayerProductId: "709034"
       mcmId: "916759"
       cardtraderId: "417571"
+      pokemonplugId: "46536400961733"
   30th Celebration Tech Sticker Collection [Alolan Exeggutor]:
     identifiers:
       tcgplayerProductId: "704145"
@@ -274,10 +280,12 @@ products:
   30th Celebration Ultra-Premium Collection Case:
     identifiers:
       tcgplayerProductId: "709029"
+      pokemonplugId: "10421812166853"
   30th Celebration Ultra-Premium Collection Set [Day & Night]:
     identifiers:
       tcgplayerProductId: "738951"
       bazaarofmagicId: "9166204"
+      collectorscacheId: "816762"
   30th Celebration Ultra-Premium Collection [Day]:
     identifiers:
       tcgplayerProductId: "704190"
@@ -311,6 +319,7 @@ products:
     identifiers:
       tcgplayerProductId: "709031"
       thegamecapitalId: "10558358618370"
+      collectorscacheId: "797956"
   30th Celebration ex Tin [Greninja ex] (International Version):
     identifiers:
       tcgplayerProductId: "704150"

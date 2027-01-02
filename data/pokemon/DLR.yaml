@@ -18,6 +18,7 @@ products:
       bazaarofmagicId: "9168878"
       cardgamecornerId: "232124"
       stompinggroundsId: "15909921325216"
+      collectorscacheId: "802984"
     proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId, stompinggroundsId]
   Delta Reign Booster Box Case:
     identifiers:
@@ -43,6 +44,7 @@ products:
       cardtraderId: "408225"
       gamenerdzId: "368501"
       bazaarofmagicId: "9168876"
+      collectorscacheId: "803054"
     proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId]
   Delta Reign Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -116,6 +118,7 @@ products:
       mcmId: "903949"
       cardtraderId: "408232"
       bazaarofmagicId: "9170825"
+      collectorscacheId: "802989"
     proposed: [mcmId, cardtraderId]
   Delta Reign Sleeved Booster Case:
     identifiers:

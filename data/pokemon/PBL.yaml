@@ -48,6 +48,7 @@ products:
       gamenerdzId: "364175"
       bazaarofmagicId: "9161608"
       hobbiesvilleId: "9363538673802"
+      collectorscacheId: "784574"
     proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId, hobbiesvilleId]
   Pitch Black Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -129,6 +130,7 @@ products:
       mcmId: "885534"
       cardtraderId: "389428"
       stompinggroundsId: "15749124358304"
+      collectorscacheId: "784581"
     proposed: [mcmId, cardtraderId, stompinggroundsId]
   Pitch Black Sleeved Booster Case:
     identifiers:

@@ -47,6 +47,7 @@ products:
       tcgplayerProductId: "543843"
       mcmId: "761217"
       cardtraderId: "281991"
+      collectorscacheId: "707618"
     proposed: [mcmId, cardtraderId]
   Twilight Masquerade Booster Pack Art Bundle [Set of 4]:
     identifiers:

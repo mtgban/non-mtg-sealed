@@ -40,6 +40,7 @@ products:
       tcgplayerProductId: "735046"
       mcmId: "924658"
       cardtraderId: "424122"
+      collectorscacheId: "813260"
     proposed: [mcmId, cardtraderId]
   Flowing Fists Booster Pack Art Bundle [Set of 4]:
     identifiers:

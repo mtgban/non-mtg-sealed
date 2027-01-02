@@ -41,6 +41,7 @@ products:
       mcmId: "750399"
       cardtraderId: "275763"
       hobbiesvilleId: "9363547357322"
+      collectorscacheId: "701295"
     proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Temporal Forces Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -150,6 +151,7 @@ products:
       tcgplayerProductId: "538787"
       mcmId: "750400"
       cardtraderId: "275764"
+      hobbiesvilleId: "7881168322698"
     proposed: [mcmId, cardtraderId]
   Temporal Forces Sleeved Booster Pack Art Bundle [Set of 4]:
     identifiers:

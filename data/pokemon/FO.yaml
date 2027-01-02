@@ -24,6 +24,7 @@ products:
       tcgplayerProductId: "107608"
       mcmId: "286495"
       cardtraderId: "105175"
+      collectorscacheId: "752159"
     proposed: [mcmId, cardtraderId]
   Pokemon Fossil [1st Edition] Booster Box:
     identifiers:

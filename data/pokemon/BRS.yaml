@@ -38,6 +38,7 @@ products:
       tcgplayerProductId: "256124"
       mcmId: "583513"
       cardtraderId: "200779"
+      collectorscacheId: "653702"
     proposed: [mcmId, cardtraderId]
   Brilliant Stars Booster Pack Art Bundle [Set of 4]:
     identifiers:

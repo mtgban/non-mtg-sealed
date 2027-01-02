@@ -43,6 +43,7 @@ products:
       gamenerdzId: "330968"
       bazaarofmagicId: "9142006"
       hobbiesvilleId: "9006180794506"
+      collectorscacheId: "756588"
     proposed: [mcmId, cardtraderId, gamenerdzId, bazaarofmagicId, hobbiesvilleId]
   Mega Evolution Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -93,6 +94,7 @@ products:
     identifiers:
       tcgplayerProductId: "646173"
       mcmId: "835600"
+      thegamecapitalId: "9118033969410"
   Mega Evolution Fun Pack:
     identifiers:
       tcgplayerProductId: "715706"

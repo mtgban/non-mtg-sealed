@@ -5,6 +5,8 @@ products:
       tcgplayerProductId: "133810"
       mcmId: "299108"
       cardtraderId: "104499"
+      ccghouseId: "455411"
+      collectorscacheId: "568203"
     proposed: [mcmId, cardtraderId]
   Bewear GX Box:
     identifiers:

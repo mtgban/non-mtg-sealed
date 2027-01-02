@@ -33,6 +33,7 @@ products:
       mcmId: "523000"
       cardtraderId: "149514"
       hobbiesvilleId: "5591385079830"
+      fullgripgamesId: "545647"
     proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Sword & Shield Elite Trainer Box Plus [Zamazenta]:
     identifiers:
@@ -40,6 +41,7 @@ products:
       mcmId: "523005"
       cardtraderId: "149515"
       hobbiesvilleId: "4364867403798"
+      fullgripgamesId: "545648"
     proposed: [mcmId, cardtraderId, hobbiesvilleId]
   Vivid Voltage 3 Pack Blister [Sobble]:
     identifiers:
@@ -71,6 +73,7 @@ products:
       tcgplayerProductId: "221312"
       mcmId: "494514"
       cardtraderId: "149522"
+      collectorscacheId: "632880"
     proposed: [mcmId, cardtraderId]
   Vivid Voltage Booster Pack Art Bundle [Set of 4]:
     identifiers:

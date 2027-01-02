@@ -8,6 +8,7 @@ products:
       bazaarofmagicId: "9149923"
       cardgamecornerId: "218962"
       stompinggroundsId: "15314414960800"
+      collectorscacheId: "771837"
     proposed: [mcmId, cardtraderId, bazaarofmagicId, cardgamecornerId, stompinggroundsId]
   Ascended Heroes Booster Bundle Case:
     identifiers:
@@ -137,6 +138,8 @@ products:
   Ascended Heroes Mini Tins 5-Pack:
     identifiers:
       tcgplayerProductId: "668530"
+      magicmadhouseId: "570884"
+      collectorscacheId: "782855"
   Ascended Heroes Pokemon Center Elite Trainer Box (Exclusive):
     identifiers:
       tcgplayerProductId: "668497"
@@ -177,6 +180,8 @@ products:
       mcmId: "864105"
       cardtraderId: "364655"
       stompinggroundsId: "15314430886048"
+      magicmadhouseId: "568553"
+      collectorscacheId: "771846"
   'Mega Evolution: Ascended Heroes Collection - Larry (1-Tab)':
     identifiers:
       tcgplayerProductId: "709097"
@@ -187,12 +192,16 @@ products:
       mcmId: "860563"
       cardtraderId: "359474"
       stompinggroundsId: "15317609644192"
+      magicmadhouseId: "568554"
+      ccghouseId: "561229"
+      collectorscacheId: "771845"
   'Mega Evolution: Ascended Heroes Collection [Set of 2]':
     identifiers:
       tcgplayerProductId: "691923"
   'Mega Evolution: Ascended Heroes Collection case':
     identifiers:
       tcgplayerProductId: "685195"
+      collectorscacheId: "771847"
   'Mega Evolution: Ascended Heroes Tech Sticker Collection - Charmander':
     identifiers:
       tcgplayerProductId: "666908"

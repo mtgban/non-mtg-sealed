@@ -11,6 +11,7 @@ products:
       bazaarofmagicId: "9157098"
       stompinggroundsId: "15669345419424"
       pokemonplugId: "46094132084933"
+      hobbiesvilleId: "8908914655370"
     proposed: [mcmId, cardtraderId, bazaarofmagicId, stompinggroundsId]
   Chaos Rising Booster Box:
     identifiers:
@@ -20,11 +21,13 @@ products:
       bazaarofmagicId: "9157097"
       cardgamecornerId: "220370"
       stompinggroundsId: "15669337620640"
+      collectorscacheId: "780471"
     proposed: [mcmId, bazaarofmagicId, stompinggroundsId]
   Chaos Rising Booster Box Case:
     identifiers:
       tcgplayerProductId: "684445"
       mcmId: "877281"
+      collectorscacheId: "780472"
     proposed: [mcmId]
   Chaos Rising Booster Bundle:
     identifiers:
@@ -46,6 +49,7 @@ products:
       cardtraderId: "377878"
       bazaarofmagicId: "9157094"
       hobbiesvilleId: "9363533987978"
+      collectorscacheId: "780479"
     proposed: [mcmId, cardtraderId, bazaarofmagicId, hobbiesvilleId]
   Chaos Rising Booster Pack Art Bundle [Set of 4]:
     identifiers:
@@ -122,6 +126,7 @@ products:
       cardtraderId: "377887"
       bazaarofmagicId: "9157100"
       stompinggroundsId: "15750302924960"
+      fullgripgamesId: "645178"
     proposed: [mcmId, cardtraderId, stompinggroundsId]
   Chaos Rising Single Pack Blister [Zacian/Mimikyu]:
     identifiers:
