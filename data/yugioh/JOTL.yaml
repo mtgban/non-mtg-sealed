@@ -22,4 +22,6 @@ products:
       tcgplayerProductId: "70754"
       mcmId: "264000"
       cardtraderId: "103922"
+      collectorscacheId: "242973"
+      dollysId: "746294"
     proposed: [mcmId, cardtraderId]

@@ -5,11 +5,13 @@ products:
       tcgplayerProductId: "60262"
       mcmId: "257495"
       cardtraderId: "103868"
+      collectorscacheId: "389083"
   '2012 Collectors Tin: Wave 1 - Heroic Champion - Excalibur':
     identifiers:
       tcgplayerProductId: "60261"
       mcmId: "257494"
       cardtraderId: "103867"
+      collectorscacheId: "389073"
   '2012 Collectors Tin: Wave 2 - Hieratic Sun Dragon Overlord of Heliopolis':
     identifiers:
       tcgplayerProductId: "67171"
@@ -25,3 +27,4 @@ products:
       tcgplayerProductId: "67172"
       mcmId: "259942"
       cardtraderId: "103871"
+      collectorscacheId: "389113"

@@ -37,7 +37,7 @@
 - store: cardtraderId
   id: "109203"
   name: 'Legendary Duelists: Season 1 Case | 12 Booster Boxes'
-  reason: possible match in the datastore, not settled
+  reason: named a 12-box case but linked to Cardmarket 453243, the 8-box display, not settled
 - store: cardtraderId
   id: "418951"
   name: 'Structure Deck: Seto Kaiba Reprint | © 2020'
@@ -54,3 +54,39 @@
   id: "50190"
   name: Yugi's Legendary Decks Box - Unlimited English
   reason: two unlimited printings listed, 205315 (2019) and 616049 (2020 date reprint); the title names neither
+- store: magicmadhouseId
+  id: "439276"
+  name: Power of the Elements Booster Box
+  reason: TCGplayer lists two print runs and the title names none
+- store: hobbiesvilleId
+  id: "7730946867338"
+  name: Yugioh TCG Legacy of the Valiant Booster Pack [9 Cards]
+  reason: TCGplayer lists two print runs and the title names none
+- store: hobbiesvilleId
+  id: "7735875207306"
+  name: 'Yugioh - Battles of Legend: Monstrous Revenge Blister - 1st Edition'
+  reason: TCGplayer lists a sleeved pack, not a blister, not settled
+- store: hobbiesvilleId
+  id: "7899366981770"
+  name: Yugioh - Phantom Nightmare Blister- 1st Edition
+  reason: TCGplayer lists a sleeved pack, not a blister, not settled
+- store: gamekeeperId
+  id: "743803"
+  name: Legendary Decks II
+  reason: TCGplayer lists three print runs and the title names none
+- store: gamekeeperId
+  id: "816852"
+  name: DARK NEOSTORM BOOSTER Box
+  reason: TCGplayer lists two print runs and the title names none
+- store: untappedgamesId
+  id: "708479"
+  name: Power Of The Elements Booster Box
+  reason: TCGplayer lists two print runs and the title names none
+- store: gamezillaId
+  id: "7557376180433"
+  name: YGO Invasion of Vengeance Booster Pack
+  reason: TCGplayer lists two print runs and the title names none
+- store: gamezillaId
+  id: "7557377097937"
+  name: YGO Power of the Elements Booster Pack
+  reason: TCGplayer lists two print runs and the title names none

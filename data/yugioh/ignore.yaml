@@ -8010,15 +8010,447 @@
   id: "226615"
   name: Duel Set World Championship 2025 Limited Accessory Bundle English
   reason: playmat, metal card or accessory bundle
+- store: pokemonplugId
+  id: "46714380124357"
+  name: YuGiOh! Magnificent Monsters (MAMO) Case
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: magicmadhouseId
+  id: "471043"
+  name: 'Maximum Gold: El Dorado Tuckbox (Unlimited Edition)'
+  reason: the unlimited mini box, which TCGplayer does not list; the product listed is the 1st Edition one
+- store: magicmadhouseId
+  id: "541179"
+  name: 'Mega Tin 2016: Mega Pack'
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: magicmadhouseId
+  id: "566743"
+  name: Cyberstorm Access Tuckbox
+  reason: '3-pack European tuckbox: TCGplayer lists no Cyberstorm Access tuckbox'
+- store: magicmadhouseId
+  id: "591950"
+  name: 'Structure Deck: Yugi Muto'
+  reason: the 2026 reprint, which TCGplayer does not list yet
+- store: magicmadhouseId
+  id: "591951"
+  name: 'Structure Deck: Seto Kaiba'
+  reason: the 2026 reprint, which TCGplayer does not list yet
+- store: magicmadhouseId
+  id: "595759"
+  name: Yu-Gi-Oh! - Hero Force Structure Deck
+  reason: the standard edition; TCGplayer lists the All Foil Edition only
+- store: hobbiesvilleId
+  id: "6565403656214"
+  name: Yugioh Tin Of Lost Memories 1st Edition Pack Bundle (24 Packs)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: hobbiesvilleId
+  id: "7499668389910"
+  name: Yugioh Secret Slayers 1st Edition Blister Pack Sealed New
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: hobbiesvilleId
+  id: "7501585514518"
+  name: 'Yugioh: Legendary Duelists: Duels From the Deep Case'
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: hobbiesvilleId
+  id: "7728745382026"
+  name: Yugioh - Wild Survivors - Blister
+  reason: English product TCGplayer does not list, so the datastore has no row
 - store: hobbiesvilleId
   id: "7747744432266"
   name: Yu-Gi-Oh Gold Pride Photo Finish 9Pkt
   reason: 'accessory: album'
+- store: hobbiesvilleId
+  id: "7782060982410"
+  name: Konami - Yu-Gi-Oh! - Legendary Duelists - Soulburning Volcano - Blister Pack
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: hobbiesvilleId
+  id: "8315585921162"
+  name: Yugioh Rage Of The Abyss Sleeved Booster Pack 1st Edition
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: hobbiesvilleId
+  id: "8369613275274"
+  name: Yugioh - Crossover Breakers Blister Pack - 1st Edition
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: hobbiesvilleId
+  id: "8495116877962"
+  name: Yugioh Maze Of The Masters Blister Pack 1st Edition
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: hobbiesvilleId
+  id: "8551594852490"
+  name: Yugioh - Alliance Insight 1st Edition Blister
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: hobbiesvilleId
+  id: "8806749831306"
+  name: Yugioh Phantom Revenge 1st Edition Blister Pack
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: hobbiesvilleId
+  id: "9085923197066"
+  name: Yugioh Chaos Origins 1st Edition Sleeved Booster Pack
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: hobbiesvilleId
+  id: "9354010034314"
+  name: Yugioh Beyond The Brave 1st Edition Blister Pack
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: collectorscacheId
+  id: "84704"
+  name: 'Yu-Gi-Oh Ultimate Edition #2 Blister Pack'
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: collectorscacheId
+  id: "84767"
+  name: 'Yu-Gi-Oh Structure Deck: Lost Sanctuary Display Box 8ct - 1st Edition'
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "244223"
+  name: 'Yu-Gi-Oh Hidden Arsenal #6 Omega XYZ Unlimited Booster Pack'
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: collectorscacheId
+  id: "245353"
+  name: 'Yu-Gi-Oh Super Starter: Space-Time Showdown Power Box'
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: collectorscacheId
+  id: "264103"
+  name: 'Yu-Gi-Oh Battle Pack #3: Sealed Play Battle-Kit - Unbreakable Spirit/Typhoon'
+  reason: second listing of a product that has its id
+- store: collectorscacheId
+  id: "264113"
+  name: 'Yu-Gi-Oh Battle Pack #3: Sealed Play Battle-Kit - Freya, Spirit of Victory'
+  reason: second listing of a product that has its id
+- store: collectorscacheId
+  id: "353873"
+  name: 'Yu-Gi-Oh Structure Deck: Synchron Extreme 1st Edition Display Box (8ct)'
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "379083"
+  name: Yu-Gi-Oh Hidden Arsenal Special Edition Display Box
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "382473"
+  name: Yu-Gi-Oh 2012 Starter Deck XYZ Symphony Display Box
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "587712"
+  name: Yu-Gi-Oh 2017 Starter Deck Link Strike Display Box 1st Edition (10ct)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "590589"
+  name: 'Yu-Gi-Oh Structure Deck: Cyberse Link Display Box 8ct'
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "599788"
+  name: 'Yu-Gi-Oh 2018 Starter Deck: Codebreaker 10ct Display Box'
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "618261"
+  name: Yu-Gi-Oh Ultimate Predators Speed Duel Starter Deck - 1st Edition
+  reason: the picture is the 10-deck display, which TCGplayer does not list
+- store: collectorscacheId
+  id: "629696"
+  name: Yu-Gi-Oh Duelist Alliance Deluxe Edition - Lightsworn
+  reason: second box art of a product that has its id
+- store: collectorscacheId
+  id: "638170"
+  name: Yu-Gi-Oh Genesis Impact 1st Edition Booster Box CASE (12 Booster Boxes) FACTORY SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "639613"
+  name: Yu-Gi-Oh Blazing Vortex 1st Edition Booster CASE (12 Booster Boxes) FACTORY SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "641236"
+  name: 'Yu-Gi-Oh Structure Deck: Egyptian God Decks - BOTH DECKS 1st Edition'
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "642533"
+  name: Yu-Gi-Oh Lightning Overdrive 1st Edition Booster CASE (12 Boxes)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "642599"
+  name: 'Yu-Gi-Oh Legendary Duelists: Synchro Storm 1st Edition Booster CASE (12 Booster Boxes) FACTORY SEALED'
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "642604"
+  name: Yu-Gi-Oh Dawn of Majesty 1st Edition Booster CASE (12 Booster Boxes) FACTORY SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "642646"
+  name: Yu-Gi-Oh Ancient Guardians 1st Edition Booster CASE (12 Booster Boxes) FACTORY SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "644723"
+  name: Yu-Gi-Oh Brothers of Legend 1st Edition Booster CASE (12 Booster Boxes) SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "647072"
+  name: 'Yu-Gi-Oh Maximum Gold: El Dorado Display Box CASE (4 Display Boxes)'
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "647095"
+  name: Yu-Gi-Oh Burst of Destiny 1st Edition Booster CASE (12 Booster Boxes)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "648318"
+  name: Yu-Gi-Oh The Grand Creators 1st Edition Booster CASE (12 Booster Boxes) FACTORY SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "648747"
+  name: 'Yu-Gi-Oh Speed Duel GX: Duel Academy Box CASE (12 Boxes)'
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "652420"
+  name: Yu-Gi-Oh Duel Terminal 5A Box (88600)
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: collectorscacheId
+  id: "655830"
+  name: Yu-Gi-Oh Dimension Force 1st Edition Booster CASE (12 Booster Boxes) FACTORY SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "656206"
+  name: Yu-Gi-Oh Tactical Masters 1st Edition Booster CASE (12 Booster Boxes) FACTORY SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "658071"
+  name: Konami Yu-Gi-Oh! Elemental Hero - 50ct
+  reason: accessory or empty box
+- store: collectorscacheId
+  id: "658368"
+  name: Yu-Gi-Oh Hidden Arsenal Chapter 1 Display Box CASE (6 Display Boxes)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "658727"
+  name: Yu-Gi-Oh Space-Time Showdown Super Starter Deck 1st Edition DISPLAY Box (10 Decks)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "665601"
+  name: 'Yu-Gi-Oh Legendary Duelists Season #3 MASTER Case (6 Display Boxes)'
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "666180"
+  name: Yugioh Yu-Gi-Oh 2021 Tin of Ancient Battles Mega Pack 36ct Lot
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "668662"
+  name: Yugioh Yu-Gi-Oh 2022 Tin of the Pharaoh's Gods Mega Pack 36ct Lot
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "670865"
+  name: 'Yu-Gi-Oh Structure Deck: Saga of Blue-Eyes White Dragon Display Box 8ct - Unlimited Edition'
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "673059"
+  name: Yu-Gi-Oh Maze of Memories 1st Edition Booster Box CASE (12 Booster Boxes)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "679341"
+  name: Yu-Gi-Oh Wild Survivors 1st Edition Booster CASE (12 Booster Boxes)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "679472"
+  name: 'Yu-Gi-Oh Battles of Legend: Monstrous Revenge 1st Edition Booster CASE (12 Boxes)'
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "681659"
+  name: Yu-Gi-Oh Duelist Nexus 1st Edition Booster CASE (12 Booster Boxes) FACTORY SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "684006"
+  name: 'Yu-Gi-Oh Legendary Duelists: Soulburning Volcano 1st Edition Booster Box CASE (12 Boxes)'
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "688822"
+  name: Yu-Gi-Oh Battles of Legend Chapter 1 Display Box CASE (6 Display Boxes)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "712162"
+  name: Yu-Gi-Oh Legendary Decks II Box Set CASE - REPRINT (15 Box Sets)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "728113"
+  name: Yu-Gi-Oh Crossover Breakers 1st Edition Booster CASE (12 Booster Boxes) FACTORY SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "732621"
+  name: Yu-Gi-Oh Supreme Darkness 1st Edition Booster CASE (12 Booster Boxes) FACTORY SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "736472"
+  name: Yu-Gi-Oh Maze of the MASTER 1st Edition Booster CASE (12 Booster Boxes) FACTORY SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "746802"
+  name: Yu-Gi-Oh Duelist's Advance 1st Edition Booster CASE (12 Booster Boxes) FACTORY SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "752848"
+  name: Yu-Gi-Oh Doom of Dimensions 1st Edition Booster CASE (12 Booster Boxes) FACTORY SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "760762"
+  name: Yu-Gi-Oh Phantom Revenge 1st Edition Booster CASE (12 Booster Boxes) FACTORY SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "763279"
+  name: Yu-Gi-Oh Limited Pack World Championship 2025 Booster Display CASE (24 Display Boxes)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "773389"
+  name: Yu-Gi-Oh Yugi's Legendary 5D's Deck Collector's Set CASE (12 Deck Sets)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "773819"
+  name: Yu-Gi-Oh Blazing Dominion 1st Edition Booster Box CASE (12 Booster Boxes) FACTORY SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "787565"
+  name: Yu-Gi-Oh Legendary ARC-V Decks Set CASE (12 Sets)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "790242"
+  name: Yu-Gi-Oh Limited Pack World Championship 2026 Booster Display CASE (24 Display Boxes)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "790736"
+  name: Yu-Gi-Oh Magnificent Monsters Booster Pack Bundle 4-Box Display CASE (40 Mini-Boxes)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "794510"
+  name: Yu-Gi-Oh Beyond the Brave 1st Edition Booster Box CASE (12 Booster Boxes)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "803003"
+  name: Yu-Gi-Oh Glorious Victors 1st Edition Booster Box CASE (12 Booster Boxes) FACTORY SEALED
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "809418"
+  name: Yu-Gi-Oh Immortal Phoenix 1st Edition Booster Box CASE (12 Booster Boxes) FACTORY SEALED -- NO REFUNDS OR CANCELLATIONS, ALL SALES ARE FINAL
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "816269"
+  name: Yu-Gi-Oh Magnificent Maestros Booster Pack Bundle 4-Box Display CASE (40 Mini-Boxes)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: collectorscacheId
+  id: "821386"
+  name: Yu-Gi-Oh Pride and Soul 1st Edition Booster Box CASE (12 Booster Boxes) FACTORY SEALED -- NO REFUNDS OR CANCELLATIONS, ALL SALES ARE FINAL
+  reason: a case, bundle or second pack count TCGplayer does not list
 - store: dollysId
-  id: "895739"
-  name: HERO Force Structure Deck - 1st Edition
-  reason: the standard edition; TCGplayer lists the All Foil Edition only
+  id: "386932"
+  name: Secrets of Eternity Unlimited Booster Pack
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: dollysId
+  id: "734556"
+  name: Mega Tin 2016 1st Edition Booster Pack
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: dollysId
+  id: "734559"
+  name: 10x Assorted Yu-Gi-Oh! Booster Packs (Includes 1x Mega Pack!)
+  reason: loose packs from several sets, not one sealed product
+- store: dollysId
+  id: "734629"
+  name: Genesis Impact 1st Edition Booster Case (12 Booster Boxes)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: dollysId
+  id: "735545"
+  name: 2020 Dolly's Yu-Gi-Oh! Holiday Mini Bundle
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: dollysId
+  id: "735546"
+  name: 2020 Dolly's Yu-Gi-Oh! Holiday Bundle
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: dollysId
+  id: "738502"
+  name: Lightning Overdrive 1st Edition Booster Case
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: dollysId
+  id: "750038"
+  name: Duelist Saga 5-Cards 1st Edition Booster Pack
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: dollysId
+  id: "786093"
+  name: 24x Assorted Booster Packs (Random Booster Box Quantity of Yu-Gi-Oh! Sets)
+  reason: loose packs from several sets, not one sealed product
+- store: dollysId
+  id: "842696"
+  name: 10x Assorted Yu-Gi-Oh! Booster Packs (Includes 1x Quarter Century Bonanza!)
+  reason: loose packs from several sets, not one sealed product
+- store: dollysId
+  id: "842697"
+  name: 10x Assorted Yu-Gi-Oh! Booster Packs (Includes 1x Rarity Collection 2!)
+  reason: loose packs from several sets, not one sealed product
+- store: dollysId
+  id: "891604"
+  name: Magnificent Maestros & Monsters Box Set Bundle
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: dollysId
+  id: "895890"
+  name: 10x Assorted Yu-Gi-Oh! Booster Packs (Includes 1x Magnificent Maestros!)
+  reason: loose packs from several sets, not one sealed product
+- store: dollysId
+  id: "895891"
+  name: 10x Assorted Yu-Gi-Oh! Booster Packs (Includes 1x Magnificent Monsters!)
+  reason: loose packs from several sets, not one sealed product
 - store: gamekeeperId
   id: "129483"
   name: Saga of the Blue Eyes White Dragon
   reason: the title names no print run, and TCGplayer lists three
+- store: untappedgamesId
+  id: "49442"
+  name: 1000 Yu-Gi-Oh! Assorted Card Lot with 100 Foils & Rares
+  reason: loose cards, not sealed
+- store: untappedgamesId
+  id: "60304"
+  name: 100 Yu-Gi-Oh! Foil Rares Assorted Card Lot
+  reason: loose cards, not sealed
+- store: untappedgamesId
+  id: "135823"
+  name: 800 Yu-Gi-Oh! Assorted Card Lot
+  reason: loose cards, not sealed
+- store: totalcardsId
+  id: "7483774828644"
+  name: Yu-Gi-Oh! - OTS 14 - Booster Pack
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: totalcardsId
+  id: "7485633757284"
+  name: Yu-Gi-Oh! - OTS 18 - Booster Pack
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: totalcardsId
+  id: "7486054006884"
+  name: Yu-Gi-Oh! - OTS 19 - Booster Pack
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: totalcardsId
+  id: "7487310987364"
+  name: Yu-Gi-Oh! - OTS 20 - Booster Pack
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: totalcardsId
+  id: "7487500091492"
+  name: Yu-Gi-Oh! - OTS 21 - Booster Pack
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: totalcardsId
+  id: "7488961183844"
+  name: Yu-Gi-Oh! - OTS 22 - Booster Pack
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: totalcardsId
+  id: "7494040748132"
+  name: Yu-Gi-Oh! - OTS 23 - Booster Pack
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: totalcardsId
+  id: "15792753967485"
+  name: Yu-Gi-Oh! - Speed Duel GX - Duelists of Shadows - Deck - Helios SGX3-ENF
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: totalcardsId
+  id: "15792754295165"
+  name: Yu-Gi-Oh! - Speed Duel GX - Duelists of Shadows - Deck - Ruthless Means SGX3-ENS
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: totalcardsId
+  id: "15792754524541"
+  name: Yu-Gi-Oh! - Speed Duel GX - Duelists of Shadows - Deck - Evil Hero Malicious Edge SGX3-ENA
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: totalcardsId
+  id: "15903847383421"
+  name: Yu-Gi-Oh! - Magnificent Monsters Box - Sealed Case (12 Boxes)
+  reason: a case, bundle or second pack count TCGplayer does not list
+- store: totalcardsId
+  id: "16142541291901"
+  name: Yu-Gi-Oh! - Yugi's Legendary Decks - Deck - Valkyrion The Magna Warrior
+  reason: English product TCGplayer does not list, so the datastore has no row
+- store: totalcardsId
+  id: "16142541455741"
+  name: Yu-Gi-Oh! - Yugi's Legendary Decks - Deck - Magician of Black Chaos
+  reason: English product TCGplayer does not list, so the datastore has no row

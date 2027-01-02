@@ -7,6 +7,7 @@ products:
       cardtraderId: "357348"
       stompinggroundsId: "15219398934688"
       hobbiesvilleId: "8639601737866"
+      amazingmtgId: "1793469"
     proposed: [mcmId, cardtraderId, stompinggroundsId, hobbiesvilleId]
   Phantom Revenge Booster Pack [1st Edition]:
     identifiers:

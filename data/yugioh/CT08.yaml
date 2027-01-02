@@ -10,13 +10,16 @@ products:
       tcgplayerProductId: "57117"
       mcmId: "248808"
       cardtraderId: "103755"
+      collectorscacheId: "84687"
   '2011 Collectors Tin: Wave 2 - Galaxy-Eyes Photon Dragon':
     identifiers:
       tcgplayerProductId: "57118"
       mcmId: "251818"
       cardtraderId: "103756"
+      collectorscacheId: "84689"
   '2011 Collectors Tin: Wave 2 - Number 10: Illumiknight':
     identifiers:
       tcgplayerProductId: "57119"
       mcmId: "251819"
       cardtraderId: "103757"
+      collectorscacheId: "84688"

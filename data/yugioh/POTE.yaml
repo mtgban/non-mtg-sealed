@@ -20,6 +20,7 @@ products:
       tcgplayerProductId: "275784"
       mcmId: "650572"
       cardtraderId: "207405"
+      untappedgamesId: "708480"
     proposed: [mcmId, cardtraderId]
   Power of the Elements Booster Pack [Unlimited Edition]:
     identifiers:

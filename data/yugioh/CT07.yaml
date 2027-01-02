@@ -5,16 +5,19 @@ products:
       tcgplayerProductId: "206931"
       mcmId: "254401"
       cardtraderId: "103701"
+      collectorscacheId: "84627"
   '2010 Collectors Tin: Wave 1 - Dragon Knight Draco-Equiste':
     identifiers:
       tcgplayerProductId: "206932"
       mcmId: "254402"
       cardtraderId: "103699"
+      collectorscacheId: "84628"
   '2010 Collectors Tin: Wave 1 - Majestic Red Dragon':
     identifiers:
       tcgplayerProductId: "206930"
       mcmId: "254400"
       cardtraderId: "103700"
+      collectorscacheId: "84626"
   '2010 Collectors Tin: Wave 2 - Red Nova Dragon':
     identifiers:
       tcgplayerProductId: "206934"
