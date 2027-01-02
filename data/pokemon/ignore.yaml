@@ -19427,6 +19427,10 @@
   name: 2024 World Championship Deck (Set of 4)
   reason: set of products TCGplayer does not list
 - store: collectorscacheId
+  id: "67630"
+  name: Pokemon Fossil Theme Deck - Lockdown - TCGPlayer
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
   id: "513353"
   name: Pokemon 2016 World Championships Decks - Set of All 4 Decks
   reason: set of products TCGplayer does not list
@@ -19547,6 +19551,54 @@
   name: Pokemon SWSH12 Silver Tempest Build & Battle Stadium Box SEALED CASE (6 STADIUM Boxes)
   reason: case or display not listed by TCGplayer
 - store: collectorscacheId
+  id: "669008"
+  name: Pokemon Hidden Fates Booster Pack - Charizard Artwork
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "669009"
+  name: Pokemon Hidden Fates Booster Pack - Mew Artwork
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "669010"
+  name: Pokemon Hidden Fates Booster Pack - Mewtwo Artwork
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "669011"
+  name: Pokemon Hidden Fates Booster Pack - Legendary Birds Artwork
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "669012"
+  name: Pokemon Champion's Path Booster Pack - Alcremie Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "669013"
+  name: Pokemon Champion's Path Booster Pack - Gardevoir Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "669014"
+  name: Pokemon Champion's Path Booster Pack - Drednaw Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "669015"
+  name: Pokemon Champion's Path Booster Pack - Galarian Obstagoon Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "669016"
+  name: Pokemon Shining Fates Booster Pack - Shiny Charizard Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "669017"
+  name: Pokemon Shining Fates Booster Pack - Shiny Toxtricity Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "669018"
+  name: Pokemon Shining Fates Booster Pack - Shiny Corviknight Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "669019"
+  name: Pokemon Shining Fates Booster Pack - Shiny Dragapult Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
   id: "672795"
   name: Pokemon Crown Zenith 36ct Booster Pack Lot
   reason: a lot of loose packs, not listed by TCGplayer
@@ -19603,6 +19655,14 @@
   name: Pokemon SV4 Paradox Rift Checklane Blister - Both Checklane Blisters
   reason: set of products TCGplayer does not list
 - store: collectorscacheId
+  id: "688841"
+  name: Pokemon Sun & Moon SM3 Burning Shadows Booster Pack -- Ho-oh Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "688842"
+  name: Pokemon Sun & Moon SM3 Burning Shadows Booster Pack -- Marshadow Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
   id: "690593"
   name: Pokemon Kangaskhan ex/Greninja ex Battle Deck DISPLAY (6 ex Battle Decks)
   reason: case or display not listed by TCGplayer
@@ -19647,6 +19707,50 @@
   name: Pokemon Ninetales ex/Zapdos ex Deluxe Battle Decks DISPLAY (6 Decks)
   reason: case or display not listed by TCGplayer
 - store: collectorscacheId
+  id: "703371"
+  name: Pokemon SM5 Ultra Prism Booster Pack -- Dawn Wings Necrozma Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "703372"
+  name: Pokemon SM5 Ultra Prism Booster Pack -- Dusk Mane Necrozma Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "703373"
+  name: Pokemon SM5 Ultra Prism Booster Pack -- Giratina Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "703375"
+  name: Pokemon Sun & Moon SM6 Forbidden Light Booster Pack -- Greninja Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "703376"
+  name: Pokemon Sun & Moon SM6 Forbidden Light Booster Pack -- Naganadel Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "703377"
+  name: Pokemon Sun & Moon SM6 Forbidden Light Booster Pack -- Ultra Necrozma Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "703378"
+  name: Pokemon Sun & Moon SM6 Forbidden Light Booster Pack -- Zygarde Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "705158"
+  name: Pokemon SV5 Temporal Forces Booster Pack - Raging Bolt Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "705159"
+  name: Pokemon SV5 Temporal Forces Booster Pack - Walking Wake Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "705160"
+  name: Pokemon SV5 Temporal Forces Booster Pack - Iron Leaves Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "705161"
+  name: Pokemon SV5 Temporal Forces Booster Pack - Iron Crown Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
   id: "707610"
   name: Pokemon SV6 Twilight Masquerade 3-Pack Blister - Both 3-Pack Blisters
   reason: set of products TCGplayer does not list
@@ -19658,6 +19762,18 @@
   id: "707621"
   name: Pokemon SV6 Twilight Masquerade Checklane Blisters - BOTH Checklane Blisters
   reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "707629"
+  name: Pokemon SV6 Twilight Masquerade Booster Pack - Dragapult
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "707630"
+  name: Pokemon SV6 Twilight Masquerade Booster Pack - Matcha
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "707631"
+  name: Pokemon SV6 Twilight Masquerade Booster Pack - Ursaluna
+  reason: second listing of a product that already holds another id of the store
 - store: collectorscacheId
   id: "709649"
   name: Pokemon Paradox Clash Tins - BOTH Tins
@@ -19671,13 +19787,233 @@
   name: Pokemon 2024 Back to School Collector Chest Tin CASE (9 Chest Tins) (Iron Valiant)
   reason: case or display not listed by TCGplayer
 - store: collectorscacheId
+  id: "715405"
+  name: Pokemon SWSH9 Brilliant Stars Booster Pack -- Charizard Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715406"
+  name: Pokemon SWSH9 Brilliant Stars Booster Pack -- Arceus Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715407"
+  name: Pokemon SWSH9 Brilliant Stars Booster Pack -- Shaymin Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715408"
+  name: Pokemon SWSH9 Brilliant Stars Booster Pack -- Whimsicott Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715409"
+  name: Pokemon SWSH10 Astral Radiance Booster Pack -- Palkia Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715410"
+  name: Pokemon SWSH10 Astral Radiance Booster Pack -- Dialga Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715411"
+  name: Pokemon SWSH10 Astral Radiance Booster Pack -- Samurott Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715412"
+  name: Pokemon SWSH10 Astral Radiance Booster Pack -- Decidueye Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715557"
+  name: Pokemon SWSH2 Rebel Clash Booster Pack -- Rillaboom Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715558"
+  name: Pokemon SWSH2 Rebel Clash Booster Pack -- Cinderace Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715559"
+  name: Pokemon SWSH3 Darkness Ablaze Booster Pack -- Charizard Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715560"
+  name: Pokemon SWSH3 Darkness Ablaze Booster Pack -- Centiskorch Vmax Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715561"
+  name: Pokemon SWSH3 Darkness Ablaze Booster Pack -- Eternatus Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715562"
+  name: Pokemon SWSH3 Darkness Ablaze Booster Pack -- Grimmsnarl Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715563"
+  name: Pokemon SWSH4 Vivid Voltage Booster Pack -- Zarude Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715564"
+  name: Pokemon SWSH4 Vivid Voltage Booster Pack -- Pikachu Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715565"
+  name: Pokemon SWSH4 Vivid Voltage Booster Pack -- Orbeetle Vmax Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715566"
+  name: Pokemon SWSH4 Vivid Voltage Booster Pack -- Celebi Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715567"
+  name: Pokemon SWSH5 Battle Styles Booster Pack -- Single Strike Urshifu Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715568"
+  name: Pokemon SWSH5 Battle Styles Booster Pack --Rapid Strike Urshifu Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715569"
+  name: Pokemon SWSH5 Battle Styles Booster Pack -- Empoleon Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715570"
+  name: Pokemon SWSH5 Battle Styles Booster Pack -- Tyranitar Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715571"
+  name: Pokemon SWSH6 Chilling Reign Booster Pack -- Ice Rider Calyrex Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715572"
+  name: Pokemon SWSH6 Chilling Reign Booster Pack -- Shadow Rider Calyrex Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715573"
+  name: Pokemon SWSH6 Chilling Reign Booster Pack -- Galarian Articuno Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715574"
+  name: Pokemon SWSH6 Chilling Reign Booster Pack -- Galarian Moltres Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715575"
+  name: Pokemon SWSH6 Chilling Reign Booster Pack -- Galarian Zapdos Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715577"
+  name: Pokemon SWSH7 Evolving Skies Booster Pack -- Sylveon Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715578"
+  name: Pokemon SWSH7 Evolving Skies Booster Pack -- Rayquaza Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715579"
+  name: Pokemon SWSH7 Evolving Skies Booster Pack -- Duraludon Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715713"
+  name: Pokemon SWSH8 Fusion Strike Booster Pack -- Mew Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715714"
+  name: Pokemon SWSH8 Fusion Strike Booster Pack -- Gengar Vmax Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715715"
+  name: Pokemon SWSH8 Fusion Strike Booster Pack -- Genesect Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715716"
+  name: Pokemon SWSH8 Fusion Strike Booster Pack -- Boltund Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715717"
+  name: Pokemon SV1 Scarlet & Violet BASE Booster Pack -- Paldean Starters Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715719"
+  name: Pokemon SV1 Scarlet & Violet BASE Booster Pack -- Miraidon Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715721"
+  name: Pokemon SV2 Paldea Evolved Booster Pack -- Ting Lu Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715722"
+  name: Pokemon SV2 Paldea Evolved Booster Pack -- Chien Pao Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715723"
+  name: Pokemon SV2 Paldea Evolved Booster Pack -- Skeledirge Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715724"
+  name: Pokemon SV2 Paldea Evolved Booster Pack -- Quaquaval Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715725"
+  name: Pokemon SV2 Paldea Evolved Booster Pack -- Meowscarada Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715726"
+  name: Pokemon SV3 Obsidian Flames Booster Pack -- Charizard Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715727"
+  name: Pokemon SV3 Obsidian Flames Booster Pack -- Revavroom Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715728"
+  name: Pokemon SV3 Obsidian Flames Booster Pack -- Tyranitar Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715729"
+  name: Pokemon SV3 Obsidian Flames Booster Pack -- Dragonite Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715730"
+  name: Pokemon SV4 Paradox Rift Booster Pack -- Armarogue Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715731"
+  name: Pokemon SV4 Paradox Rift Booster Pack - Garchomp Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715732"
+  name: Pokemon SV4 Paradox Rift Booster Pack -- Iron Valiant Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "715733"
+  name: Pokemon SV4 Paradox Rift Booster Pack -- Roaring Moon Pack Art
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
   id: "715755"
   name: Pokemon Miraidon ex/Victini ex Battle Deck DISPLAY (6 ex Battle Decks)
   reason: case or display not listed by TCGplayer
 - store: collectorscacheId
+  id: "716596"
+  name: Pokemon SV6.5 Shrouded Fable Booster Pack - Pecharunt ex
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "716597"
+  name: Pokemon SV6.5 Shrouded Fable Booster Pack - Okidogi ex
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "716599"
+  name: Pokemon SV6.5 Shrouded Fable Booster Pack - Fezandipiti ex
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
   id: "717233"
   name: Pokemon SV7 Stellar Crown 3-Pack Blister - Both 3-Pack Blisters
   reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "717237"
+  name: Pokemon SV7 Stellar Crown Booster Pack - Terapagos
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "717239"
+  name: Pokemon SV7 Stellar Crown Booster Pack - Galvantula
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "717240"
+  name: Pokemon SV7 Stellar Crown Booster Pack - Cinderace
+  reason: second listing of a product that already holds another id of the store
 - store: collectorscacheId
   id: "725277"
   name: Pokemon Paradox Destinies Tins CASE (8-Tins)
@@ -19686,6 +20022,22 @@
   id: "728072"
   name: Pokemon SV8 Surging Sparks Checklane Blisters - BOTH Checklane Blisters
   reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "728079"
+  name: Pokemon SV8 Surging Sparks Booster Pack - Pikachu
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "728080"
+  name: Pokemon SV8 Surging Sparks Booster Pack - Latias
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "728081"
+  name: Pokemon SV8 Surging Sparks Booster Pack - Archaludon
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "728082"
+  name: Pokemon SV8 Surging Sparks Booster Pack - Exeggutor
+  reason: second listing of a product that already holds another id of the store
 - store: collectorscacheId
   id: "728955"
   name: 'Pokemon 2024 Trainer''s Toolkit #5 Box CASE (6 Toolkits)'
@@ -19707,6 +20059,22 @@
   name: Pokemon SV8 Surging Sparks 36ct Booster Pack Lot
   reason: a lot of loose packs, not listed by TCGplayer
 - store: collectorscacheId
+  id: "733519"
+  name: Pokemon SV8.5 Prismatic Evolutions Booster Pack - Eevee and Sylveon
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "733520"
+  name: Pokemon SV8.5 Prismatic Evolutions Booster Pack - Espeon and Umbreon
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "733521"
+  name: Pokemon SV8.5 Prismatic Evolutions Booster Pack - Leafeon and Glaceon
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "733522"
+  name: Pokemon SV8.5 Prismatic Evolutions Booster Pack - Vaporeon, Jolteon, and Flareon
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
   id: "733535"
   name: Pokemon SV8.5 Prismatic Evolutions 36ct Booster Pack Lot
   reason: a lot of loose packs, not listed by TCGplayer
@@ -19718,6 +20086,18 @@
   id: "738940"
   name: Pokemon SV9 Journey Together 36ct Booster Pack Lot
   reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "738949"
+  name: Pokemon SV9 Journey Together Booster Pack - Iono
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "738951"
+  name: Pokemon SV9 Journey Together Booster Pack - N
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "738952"
+  name: Pokemon SV9 Journey Together Booster Pack - Hop
+  reason: second listing of a product that already holds another id of the store
 - store: collectorscacheId
   id: "739237"
   name: Pokemon 2024 World Championships Deck DISPLAY (8 World Championship Decks)
@@ -19747,6 +20127,22 @@
   name: Pokemon SV10 Destined Rivals Checklane Blisters - BOTH Checklane Blisters
   reason: set of products TCGplayer does not list
 - store: collectorscacheId
+  id: "745281"
+  name: Pokemon SV10 Destined Rivals Booster Pack - Cynthia's Garchomp
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "745282"
+  name: Pokemon SV10 Destined Rivals Booster Pack - Ethan's Ho-Oh
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "745283"
+  name: Pokemon SV10 Destined Rivals Booster Pack - Giovanni's Mewtwo
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "745284"
+  name: Pokemon SV10 Destined Rivals Booster Pack - Team Rocket
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
   id: "745672"
   name: Pokemon SV6 Twilight Masquerade Booster Bundle CASE 25ct
   reason: case or display not listed by TCGplayer
@@ -19770,6 +20166,22 @@
   id: "756581"
   name: Pokemon ME01 Mega Evolution 36ct Booster Pack Lot
   reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "756589"
+  name: Pokemon ME01 Mega Evolution Booster Pack - Mega Venusaur
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "756590"
+  name: Pokemon ME01 Mega Evolution Booster Pack - Mega Lucario
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "756591"
+  name: Pokemon ME01 Mega Evolution Booster Pack - Mega Kangaskhan
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "756592"
+  name: Pokemon ME01 Mega Evolution Booster Pack - Mega Gardevoir
+  reason: second listing of a product that already holds another id of the store
 - store: collectorscacheId
   id: "756596"
   name: Pokemon ME01 Mega Evolution Checklane Blister Pack INNER CASE (16ct)
@@ -19795,6 +20207,22 @@
   name: Pokemon ME02 Phantasmal Flames 36ct Booster Pack Lot
   reason: a lot of loose packs, not listed by TCGplayer
 - store: collectorscacheId
+  id: "758896"
+  name: Pokemon ME02 Phantasmal Flames Booster Pack - Mega Charizard X
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "758897"
+  name: Pokemon ME02 Phantasmal Flames Booster Pack - Mega Gengar
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "758898"
+  name: Pokemon ME02 Phantasmal Flames Booster Pack - Mega Heracross
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "758899"
+  name: Pokemon ME02 Phantasmal Flames Booster Pack - Mega Lopunny
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
   id: "760756"
   name: 'Pokemon 2025 Trainer''s Toolkit #6 Box CASE (6 Toolkits)'
   reason: case or display not listed by TCGplayer
@@ -19814,6 +20242,22 @@
   id: "763308"
   name: Pokemon Mega Venusaur ex Premium Collection Box CASE (6 Boxes)
   reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "766141"
+  name: Pokemon SV4.5 Paldean Fates Booster Pack - Shiny Pikachu
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "766142"
+  name: Pokemon SV4.5 Paldean Fates Booster Pack - Shiny Tinkaton
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "766143"
+  name: Pokemon SV4.5 Paldean Fates Booster Pack - Shiny Ceruledge
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "766144"
+  name: Pokemon SV4.5 Paldean Fates Booster Pack - Shiny Dondozo
+  reason: second listing of a product that already holds another id of the store
 - store: collectorscacheId
   id: "768343"
   name: Ultra Pro Pokemon Iono and Bellibolt 4-Pocket Binder
@@ -19843,6 +20287,22 @@
   name: Pokemon ME03 Perfect Order 36ct Booster Pack Lot
   reason: a lot of loose packs, not listed by TCGplayer
 - store: collectorscacheId
+  id: "773409"
+  name: Pokemon ME03 Perfect Order Booster Pack - Mega Starmie
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "773410"
+  name: Pokemon ME03 Perfect Order Booster Pack - Mega Clefable
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "773411"
+  name: Pokemon ME03 Perfect Order Booster Pack - Mega Zygarde
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "773412"
+  name: Pokemon ME03 Perfect Order Booster Pack - Meowth
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
   id: "773418"
   name: Pokemon ME03 Perfect Order Checklane Blister Pack INNER CASE (16ct)
   reason: case or display not listed by TCGplayer
@@ -19855,13 +20315,61 @@
   name: Pokemon ME04 Chaos Rising 36ct Booster Pack Lot
   reason: a lot of loose packs, not listed by TCGplayer
 - store: collectorscacheId
+  id: "780475"
+  name: Pokemon ME04 Chaos Rising Booster Pack - Mega Greninja
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "780476"
+  name: Pokemon ME04 Chaos Rising Booster Pack - Mega Floette
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "780477"
+  name: Pokemon ME04 Chaos Rising Booster Pack - Mega Dragalge
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "780478"
+  name: Pokemon ME04 Chaos Rising Booster Pack - Mega Pyroar
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
   id: "780483"
   name: Pokemon ME04 Chaos Rising Checklane Blister Pack INNER CASE (16ct)
   reason: case or display not listed by TCGplayer
 - store: collectorscacheId
+  id: "782861"
+  name: Perfect Order Booster Box - TCGPlayer
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "784457"
+  name: Ascended Heroes Booster Bundle - TCGPlayer
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
   id: "784569"
   name: Pokemon ME05 Pitch Black 36ct Booster Pack Lot
   reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "784575"
+  name: Pokemon ME05 Pitch Black Booster Pack - Mega Chandelure
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "784576"
+  name: Pokemon ME05 Pitch Black Booster Pack - Mega Darkrai
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "784577"
+  name: Pokemon ME05 Pitch Black Booster Pack - Mega Excadrill
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "784578"
+  name: Pokemon ME05 Pitch Black Booster Pack - Mega Zeraora
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "784621"
+  name: Chaos Rising Booster Box - TCGPlayer
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "784622"
+  name: Chaos Rising Booster Box Case (6 Boxes) - TCGPlayer
+  reason: second listing of a product that already holds another id of the store
 - store: collectorscacheId
   id: "787547"
   name: Pokemon ME02.5 Ascended Heroes Mega ex Collection Box - Set of 3
@@ -19879,13 +20387,45 @@
   name: Pokemon ME06 Delta Reign 36ct Booster Pack Lot
   reason: a lot of loose packs, not listed by TCGplayer
 - store: collectorscacheId
+  id: "803055"
+  name: Pokemon ME06 Delta Reign Booster Pack - Mega Golisopod
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "803056"
+  name: Pokemon ME06 Delta Reign Booster Pack - Mega Golurk
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "803057"
+  name: Pokemon ME06 Delta Reign Booster Pack - Mega Malamar
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
   id: "809202"
   name: Pokemon SM9 Team Up Theme Deck Display Box
   reason: case or display not listed by TCGplayer
 - store: collectorscacheId
+  id: "811680"
+  name: Delta Reign Booster Box - TCGPlayer
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
   id: "813255"
   name: Pokemon ME07 Flowing Fists 36ct Booster Loose Pack Lot -- NO REFUNDS OR CANCELLATIONS, ALL SALES ARE FINAL
   reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "813261"
+  name: Pokemon ME07 Flowing Fists Booster Pack - Mega Lucario Z -- NO REFUNDS OR CANCELLATIONS, ALL SALES ARE FINAL
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "813262"
+  name: Pokemon ME07 Flowing Fists Booster Pack - Mega Garchomp Z -- NO REFUNDS OR CANCELLATIONS, ALL SALES ARE FINAL
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "813263"
+  name: Pokemon ME07 Flowing Fists Booster Pack - Mega Absol Z -- NO REFUNDS OR CANCELLATIONS, ALL SALES ARE FINAL
+  reason: second listing of a product that already holds another id of the store
+- store: collectorscacheId
+  id: "813264"
+  name: Pokemon ME07 Flowing Fists Booster Pack - Mega Glimmora -- NO REFUNDS OR CANCELLATIONS, ALL SALES ARE FINAL
+  reason: second listing of a product that already holds another id of the store
 - store: collectorscacheId
   id: "816810"
   name: Mewtwo Pokemon 30th Celebration Anniversary Figure
