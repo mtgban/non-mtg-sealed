@@ -19234,6 +19234,18 @@
   id: "9168887"
   name: 'Pokémon: Mega Evolution - Delta Reign Premium Checklane Blister (set of 2)'
   reason: set of products TCGplayer does not list
+- store: stompinggroundsId
+  id: "15062580232352"
+  name: 2024 World Championship Decks [Set of 4]
+  reason: set of products TCGplayer does not list
+- store: stompinggroundsId
+  id: "15314413453472"
+  name: 'Mega Evolution: Ascended Heroes - Premium Poster Collection Mega Lucario & Mega Gardevoir [Set Of 2]'
+  reason: set of products TCGplayer does not list
+- store: stompinggroundsId
+  id: "16004194107552"
+  name: 'Mega Moonlight Tins: Gengar ex & Clefable ex [Set of 2]'
+  reason: set of products TCGplayer does not list
 - store: paladincardsId
   id: "9460429160707"
   name: 2025 Upper Deck Fleer Ultra Superman Blaster Box
@@ -19279,9 +19291,25 @@
   name: 'Weiss Schwarz: Forbidden Door Booster Box'
   reason: another game
 - store: paladincardsId
+  id: "9893163335939"
+  name: 'Pokémon TCG: 30th Celebration Binder & Battle Deck Bundle (Random Deck)'
+  reason: the store's own bundle of products
+- store: paladincardsId
+  id: "9893180080387"
+  name: 'Pokémon TCG: Unova Heavy Hitters & Mega Greninja ex Battle Bundle'
+  reason: the store's own bundle of products
+- store: paladincardsId
+  id: "9893227856131"
+  name: 'Pokémon TCG: 30th Celebration Ultra-Premium & Deck Crafter’s Bundle (Random UPC)'
+  reason: the store's own bundle of products
+- store: paladincardsId
   id: "9896183398659"
   name: 'TOTYM Trading Card Game: Genesis Base Set – 1st Edition Ultimate Starter Bundle'
   reason: another game
+- store: paladincardsId
+  id: "9905412047107"
+  name: 'Pokémon TCG: Mega Forces & 30th Celebration Collector’s Bundle'
+  reason: the store's own bundle of products
 - store: paladincardsId
   id: "9923918627075"
   name: 'Godzilla Card Game: Booster Set #1 – Booster Box'
@@ -19298,10 +19326,50 @@
   id: "9924235428099"
   name: 'Godzilla Card Game: SD05 – Battle Begins! King Ghidorah Green Starter Deck'
   reason: another game
+- store: paladincardsId
+  id: "9947245248771"
+  name: Pokémon TCG Mega Forces & 30th Celebration Tin Bundle
+  reason: the store's own bundle of products
+- store: paladincardsId
+  id: "9956916330755"
+  name: Pokémon Palmsize Wonders Blind Box - Happy Ditto
+  reason: figures, not cards
+- store: pokemonplugId
+  id: "10619591557317"
+  name: 2002 Snorlax WOTC Black Star Promo - Art Illustration Contest - Craig Turvey - FACTORY SEALED CELLO PACK OF 25 COPIES
+  reason: product not listed by TCGplayer
+- store: magicmadhouseId
+  id: "421432"
+  name: Pokemon Basic Energy Sealed Pack
+  reason: energy cards, not listed by TCGplayer
 - store: magicmadhouseId
   id: "472467"
   name: Pokemon Johto League Champions Panini Staks Booster Pack
   reason: stickers, not a card product
+- store: magicmadhouseId
+  id: "536789"
+  name: World Championship Deck 2024 Bundle of All 4 Decks
+  reason: set of products TCGplayer does not list
+- store: magicmadhouseId
+  id: "540482"
+  name: Emerging Powers SAMPLING Pack
+  reason: product not listed by TCGplayer
+- store: magicmadhouseId
+  id: "595451"
+  name: SWSH Silver Tempest HALF Booster Box
+  reason: 18-booster box not listed by TCGplayer
+- store: magicmadhouseId
+  id: "595460"
+  name: 'Pokemon Gifting Bundle - 30th Celebration Figure Collection: Mewtwo & Eevee Building Set 72151'
+  reason: the store's own bundle of products
+- store: magicmadhouseId
+  id: "595461"
+  name: 'Pokemon Gifting Bundle - 30th Celebration Figure Collection: Mew & Eevee Building Set 72151'
+  reason: the store's own bundle of products
+- store: magicmadhouseId
+  id: "596107"
+  name: Pokemon Gifting Bundle - 30th Celebration 2 Pack Blister - Pokémon 8-inch Umbreon Plush
+  reason: the store's own bundle of products
 - store: magicstrongholdId
   id: "303505"
   name: Ultra Pro Pokémon First Partner Accessories Bundle
@@ -19310,6 +19378,10 @@
   id: "334071"
   name: Ultra Pro Pokémon Paldea First Partner Accessories Bundle
   reason: accessory or bundle of accessories, not listed by TCGplayer
+- store: hobbiesvilleId
+  id: "8670196433034"
+  name: Paldean Fates 24 Pack Bundle
+  reason: the store's own bundle of products
 - store: hobbiesvilleId
   id: "8674180399242"
   name: Special Box Pokemon Center Hiroshima's Pikachu
@@ -19323,6 +19395,582 @@
   name: 'Pokémon TCG: Special Box Pokemon Center Fukuoka BOX'
   reason: printing for another language or market
 - store: hobbiesvilleId
+  id: "9070348599434"
+  name: Pokemon - World Championship Decks 2025 - Bundle of 4
+  reason: set of products TCGplayer does not list
+- store: hobbiesvilleId
   id: "9348118610058"
   name: (Wave 2) Pokemon 30th Celebration Booster Bundle
   reason: second listing of a product that already holds another id of the store
+- store: hobbiesvilleId
+  id: "9363206242442"
+  name: Pokemon Silver Tempest Sleeved Pack Standing Display (96 Packs)
+  reason: case or display not listed by TCGplayer
+- store: ahiddenfortressId
+  id: "569750"
+  name: Rayquaza - 93/113 - Holo Rare
+  reason: a single card
+- store: cartamagicaId
+  id: "1063012"
+  name: Premiers Partenaires Collection Illustration (serie 2) ( First Partner )
+  reason: foreign product
+- store: cartamagicaId
+  id: "1064534"
+  name: POKÉMON  -  COLLECTION ILLUSTRATION PREMIERS PARTENAIRES - SÉRIE 3
+  reason: foreign product
+- store: ccghouseId
+  id: "455489"
+  name: Pokemon First Partner Collector’s Binder
+  reason: accessory
+- store: ccghouseId
+  id: "550990"
+  name: 2024 World Championship Deck (Set of 4)
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "513353"
+  name: Pokemon 2016 World Championships Decks - Set of All 4 Decks
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "513453"
+  name: Pokemon 2016 World Championships Decks - Display Box
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "618818"
+  name: Pokemon Hidden Fates 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "628399"
+  name: Pokemon SWSH3 Darkness Ablaze Theme Decks - Set of 2
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "633939"
+  name: Pokemon Champion's Path Booster Pack Lot - 36ct
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "642607"
+  name: Pokemon Shining Fates 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "648383"
+  name: Pokemon SWSH8 Fusion Strike Checklane Blisters - BOTH Checklane Blisters
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "653200"
+  name: Pokemon 25th Celebrations 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "653698"
+  name: Pokemon SWSH9 Brilliant Stars Checklane Blisters - BOTH Checklane Blisters
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "653704"
+  name: Pokemon SWSH9 Brilliant Stars Build & Battle Stadium Box SEALED CASE (6 Boxes)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "654430"
+  name: Pokemon V Battle Deck DISPLAY Box - Corviknight V & Lycanroc V (Contains 8 Decks)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "654432"
+  name: Pokemon V Battle Deck BUNDLE - Corviknight VS Lycanroc CASE (6 Bundles)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "655979"
+  name: Ultra Pro Pokemon First Partner Bundle
+  reason: accessory
+- store: collectorscacheId
+  id: "656115"
+  name: Pokemon SWSH10 Astral Radiance Build & Battle Stadium Box SEALED CASE (6 Boxes)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "656339"
+  name: Pokemon V Heroes Tin CASE (6 Tins)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "658692"
+  name: Pokemon GO 36ct Booster Pack Lot ENGLISH
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "658693"
+  name: Pokemon SWSH5 Battle Styles 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "658960"
+  name: Pokemon Champion's Path Hatterene V Collection Box CASE (6 Boxes)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "658971"
+  name: Pokemon Morpeko V-UNION Special Collection Box CASE (6 Boxes)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "659025"
+  name: Pokemon Boltund V Box CASE (6 Boxes)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "663878"
+  name: Pokemon Divergent Powers Tin CASE (6 Tins)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "664171"
+  name: Pokemon SWSH3 Darkness Ablaze 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "664172"
+  name: Pokemon SWSH4 Vivid Voltage 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "664173"
+  name: Pokemon SWSH6 Chilling Reign 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "664174"
+  name: Pokemon SWSH7 Evolving Skies 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "664175"
+  name: Pokemon SWSH8 Fusion Strike 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "664176"
+  name: Pokemon SWSH9 Brilliant Stars 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "664410"
+  name: Pokemon GO Collection Box - Alolan Exeggutor V CASE (6 Boxes)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "665878"
+  name: Pokemon V Battle Deck DISPLAY Box - Deoxys V & Zeraora V (8 Decks)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "666008"
+  name: Pokemon SWSH12 Silver Tempest Build & Battle Stadium Box SEALED CASE (6 STADIUM Boxes)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "672795"
+  name: Pokemon Crown Zenith 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "674666"
+  name: Pokemon SV1 Scarlet & Violet 3-Pack Blister CASE (24ct)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "674702"
+  name: Pokemon 2022 World Championships Deck DISPLAY (8 World Championship Decks)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "677231"
+  name: Pokemon SV1 Scarlet & Violet Build & Battle STADIUM Box CASE (6 Boxes)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "677849"
+  name: Pokemon SV2 Paldea Evolved Checklane Blister - Both Checklane Blisters
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "679256"
+  name: Pokemon League Battle Deck - Origin Forme Palkia VSTAR CASE (6 Decks)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "679352"
+  name: Pokemon Ampharos ex/Lucario ex Battle Deck DISPLAY (6 ex Battle Decks)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "681429"
+  name: 'Pokemon 2023 Trainer''s Toolkit #4 Box CASE (6 Toolkits)'
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "684043"
+  name: Pokemon SV3 Obsidian Flames 3-Pack Blister CASE (24ct)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "684050"
+  name: Pokemon SV3 Obsidian Flames Checklane Blister - Both Checklane Blisters
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "687545"
+  name: English Pokemon SV3.5 Scarlet & Violet 151 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "688598"
+  name: Pokemon SV4 Paradox Rift 3-Pack Blister CASE (24ct)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "688602"
+  name: Pokemon SV4 Paradox Rift Booster Bundle CASE 25ct
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "688607"
+  name: Pokemon SV4 Paradox Rift Checklane Blister - Both Checklane Blisters
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "690593"
+  name: Pokemon Kangaskhan ex/Greninja ex Battle Deck DISPLAY (6 ex Battle Decks)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "694782"
+  name: Pokemon Roaring Moon ex/Iron Valiant ex Box - Set of Both
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "695289"
+  name: Pokemon SV3.5 Scarlet & Violet 151 9-Pocket Binder
+  reason: accessory
+- store: collectorscacheId
+  id: "700916"
+  name: Pokemon SV4.5 Paldean Fates 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "701289"
+  name: Pokemon SV5 Temporal Forces 3-Pack Blister - Both 3-Pack Blisters
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "702005"
+  name: Pokemon 2023 World Championships Deck DISPLAY (8 World Championship Decks)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "702119"
+  name: Pokemon SV1 Scarlet & Violet 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "702120"
+  name: Pokemon SV2 Paldea Evolved 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "702121"
+  name: Pokemon SV3 Obsidian Flames 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "702122"
+  name: Pokemon SV4 Paradox Rift 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "702211"
+  name: Pokemon Ninetales ex/Zapdos ex Deluxe Battle Decks DISPLAY (6 Decks)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "707610"
+  name: Pokemon SV6 Twilight Masquerade 3-Pack Blister - Both 3-Pack Blisters
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "707613"
+  name: Pokemon SV6 Twilight Masquerade 3-Pack Blister CASE (24ct)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "707621"
+  name: Pokemon SV6 Twilight Masquerade Checklane Blisters - BOTH Checklane Blisters
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "709649"
+  name: Pokemon Paradox Clash Tins - BOTH Tins
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "709650"
+  name: Pokemon Paradox Clash 6-Tin CASE
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "715404"
+  name: Pokemon 2024 Back to School Collector Chest Tin CASE (9 Chest Tins) (Iron Valiant)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "715755"
+  name: Pokemon Miraidon ex/Victini ex Battle Deck DISPLAY (6 ex Battle Decks)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "717233"
+  name: Pokemon SV7 Stellar Crown 3-Pack Blister - Both 3-Pack Blisters
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "725277"
+  name: Pokemon Paradox Destinies Tins CASE (8-Tins)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "728072"
+  name: Pokemon SV8 Surging Sparks Checklane Blisters - BOTH Checklane Blisters
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "728955"
+  name: 'Pokemon 2024 Trainer''s Toolkit #5 Box CASE (6 Toolkits)'
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "732723"
+  name: Pokemon SV5 Temporal Forces 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "732724"
+  name: Pokemon SV6 Twilight Masquerade 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "732725"
+  name: Pokemon SV7 Stellar Crown 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "732726"
+  name: Pokemon SV8 Surging Sparks 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "733535"
+  name: Pokemon SV8.5 Prismatic Evolutions 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "738920"
+  name: Pokemon Azure Legends Tin CASE (6 Azure Legends Tins)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "738940"
+  name: Pokemon SV9 Journey Together 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "739237"
+  name: Pokemon 2024 World Championships Deck DISPLAY (8 World Championship Decks)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "741329"
+  name: Pokemon SV9 Journey Together Hop's Zacian ex Box CASE (6 Boxes)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "742198"
+  name: Pokemon Prismatic Evolutions Binder
+  reason: accessory
+- store: collectorscacheId
+  id: "743408"
+  name: Pokemon Iono's Bellibolt ex Premium Collection Box CASE (6 Boxes)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "745204"
+  name: Pokemon SV10 Destined Rivals 3-Pack Blister CASE (24ct)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "745205"
+  name: Pokemon SV10 Destined Rivals 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "745207"
+  name: Pokemon SV10 Destined Rivals Checklane Blisters - BOTH Checklane Blisters
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "745672"
+  name: Pokemon SV6 Twilight Masquerade Booster Bundle CASE 25ct
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "750596"
+  name: Pokemon Masks of Ogerpon Premium Collection Box CASE (6 Boxes)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "752559"
+  name: Pokemon SV10.5 Black Bolt 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "752560"
+  name: Pokemon SV10.5 White Flare 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "752836"
+  name: Pokemon 2024 World Championships Decks - Set of 4
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "756581"
+  name: Pokemon ME01 Mega Evolution 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "756596"
+  name: Pokemon ME01 Mega Evolution Checklane Blister Pack INNER CASE (16ct)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "756597"
+  name: Pokemon ME01 Mega Evolution Checklane Blisters - BOTH Checklane Blisters
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "756608"
+  name: Pokemon ME01 Mega Evolution Elite Trainer Box - Both ETBs
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "758849"
+  name: Pokemon Mega Latias ex Box CASE (6 Boxes)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "758889"
+  name: Pokemon ME02 Phantasmal Flames 3-Pack Blister - Both 3-Pack Blisters
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "758890"
+  name: Pokemon ME02 Phantasmal Flames 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "760756"
+  name: 'Pokemon 2025 Trainer''s Toolkit #6 Box CASE (6 Toolkits)'
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "762851"
+  name: Pokemon League Battle Deck - Team Rocket’s Mewtwo ex CASE (6 Decks)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "763297"
+  name: Pokemon Fall 2025 Collector Chest Tin (Mega Gardevoir & Mega Lucario) (9 Chest Tins)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "763306"
+  name: Pokemon Mega Kangaskhan ex Box CASE (6 Boxes)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "763308"
+  name: Pokemon Mega Venusaur ex Premium Collection Box CASE (6 Boxes)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "768343"
+  name: Ultra Pro Pokemon Iono and Bellibolt 4-Pocket Binder
+  reason: accessory
+- store: collectorscacheId
+  id: "768344"
+  name: Ultra Pro Pokemon Iono and Bellibolt 9-Pocket Binder
+  reason: accessory
+- store: collectorscacheId
+  id: "769081"
+  name: Ultra Pro Pokemon Mega Charizard X & Y 9-Pocket Binder
+  reason: accessory
+- store: collectorscacheId
+  id: "769085"
+  name: Ultra Pro Pokemon Mega Charizard X & Y 4-Pocket Binder
+  reason: accessory
+- store: collectorscacheId
+  id: "771231"
+  name: Pokemon ME02 Phantasmal Flames Checklane Blister - Both Checklane Blisters
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "771858"
+  name: Pokemon ME02.5 Ascended Heroes 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "773404"
+  name: Pokemon ME03 Perfect Order 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "773418"
+  name: Pokemon ME03 Perfect Order Checklane Blister Pack INNER CASE (16ct)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "778093"
+  name: Pokemon 2025 World Championships Deck - Set of 4
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "780470"
+  name: Pokemon ME04 Chaos Rising 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "780483"
+  name: Pokemon ME04 Chaos Rising Checklane Blister Pack INNER CASE (16ct)
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "784569"
+  name: Pokemon ME05 Pitch Black 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "787547"
+  name: Pokemon ME02.5 Ascended Heroes Mega ex Collection Box - Set of 3
+  reason: set of products TCGplayer does not list
+- store: collectorscacheId
+  id: "787796"
+  name: Pokemon ME02.5 Ascended Heroes Mega Gardevoir ex Premium POSTER
+  reason: accessory
+- store: collectorscacheId
+  id: "793441"
+  name: Pokemon 30th Celebration Anniversary 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "802983"
+  name: Pokemon ME06 Delta Reign 36ct Booster Pack Lot
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "809202"
+  name: Pokemon SM9 Team Up Theme Deck Display Box
+  reason: case or display not listed by TCGplayer
+- store: collectorscacheId
+  id: "813255"
+  name: Pokemon ME07 Flowing Fists 36ct Booster Loose Pack Lot -- NO REFUNDS OR CANCELLATIONS, ALL SALES ARE FINAL
+  reason: a lot of loose packs, not listed by TCGplayer
+- store: collectorscacheId
+  id: "816810"
+  name: Mewtwo Pokemon 30th Celebration Anniversary Figure
+  reason: accessory
+- store: collectorscacheId
+  id: "816811"
+  name: Mew Pokemon 30th Celebration Anniversary Figure
+  reason: accessory
+- store: dollysId
+  id: "880586"
+  name: 30th Celebration Elite Trainer Box & Deck Bundle
+  reason: the store's own bundle of products
+- store: dollysId
+  id: "894018"
+  name: 10x Pokemon Sleeved Booster Packs (Mix of Pitch Black / Perfect Order / Chaos Rising)
+  reason: the store's own bundle of products
+- store: fullgripgamesId
+  id: "548474"
+  name: Pokemon First Partner Collector’s Binder
+  reason: accessory
+- store: levaletId
+  id: "625308"
+  name: 30th Celebration Battle Deck [Umbreon ex] (FRAÇAIS)
+  reason: foreign product
+- store: theendgamesId
+  id: "1661934"
+  name: 2026 Tristar Hidden Treasures World's Greatest Card Chase Pokemon Box
+  reason: another maker's product
+- store: untappedgamesId
+  id: "49144"
+  name: 120 Pokemon Energy Assorted Card Lot
+  reason: loose cards, not a sealed product
+- store: untappedgamesId
+  id: "54806"
+  name: 50 Pokemon Foil Rare Assorted Card Lot
+  reason: loose cards, not a sealed product
+- store: untappedgamesId
+  id: "683308"
+  name: 100 Pokemon with 10 Rares, & 5 Foils Assorted Card Lot
+  reason: loose cards, not a sealed product
+- store: untappedgamesId
+  id: "695945"
+  name: 5 Oversized Jumbo Pokemon Cards in TOP LOADERS! EX GX Legendary Full Art V VMAX
+  reason: loose cards, not a sealed product
+- store: untappedgamesId
+  id: "695947"
+  name: 25 Rare Pokemon with 100 HP or Higher with No Duplicates Assorted Card Lot
+  reason: loose cards, not a sealed product
+- store: untappedgamesId
+  id: "708467"
+  name: 1000 Pokemon Cards With 60 Foils & Rares
+  reason: loose cards, not a sealed product
+- store: untappedgamesId
+  id: "813764"
+  name: 400 SV10 Destined Rivals Pokemon Code Cards
+  reason: loose cards, not a sealed product
+- store: hairytId
+  id: "7187470581965"
+  name: Basic Energy Pack (2022)
+  reason: energy cards, not listed by TCGplayer
+- store: totalcardsId
+  id: "15322144539005"
+  name: Pokemon - Pokemon Center Tohoku - Special Box
+  reason: foreign product
+- store: totalcardsId
+  id: "15322204733821"
+  name: Pokemon - Pokemon Center Hiroshima - Special Box
+  reason: foreign product
+- store: totalcardsId
+  id: "15322224001405"
+  name: Pokemon - Pokemon Center Fukuoka - Special Box
+  reason: foreign product
+- store: totalcardsId
+  id: "15706976878973"
+  name: Pokémon - Collector's Chest - Random Used Empty Tin
+  reason: empty packaging
+- store: unioncountyId
+  id: "15446509453698"
+  name: Marvel's Spider-Man Scene Box - Spidey's Sensational Showdown
+  reason: another game
+- store: unioncountyId
+  id: "15446510895490"
+  name: 'Avatar: The Last Airbender Scene Box – Tea Time at the Jasmine Dragon'
+  reason: another game
+- store: unioncountyId
+  id: "15460063314306"
+  name: Heroines Special Set
+  reason: another game
